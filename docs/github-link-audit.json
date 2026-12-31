@@ -1,7 +1,7 @@
 {
   "scope": "public personal GitHub source/evidence URL audit",
-  "unique_urls": 133,
-  "verified": 133,
+  "unique_urls": 145,
+  "verified": 145,
   "review": 0,
   "review_links": [],
   "results": [
@@ -89,6 +89,16 @@
       "url": "https://github.com/saSaimon/ai-reliability-lab/blob/main/evidence/ollama-v2/model-report.json",
       "status": "PASS",
       "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/delivery-planning-lab",
+      "status": "PASS",
+      "method": "Public repository"
+    },
+    {
+      "url": "https://github.com/saSaimon/delivery-planning-lab/actions/runs/53054979189",
+      "status": "PASS",
+      "method": "Exact public Actions run"
     },
     {
       "url": "https://github.com/saSaimon/document-intelligence-qa",
@@ -246,6 +256,16 @@
       "method": "Exact public Actions run"
     },
     {
+      "url": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53054415080",
+      "status": "PASS",
+      "method": "Exact public Actions run"
+    },
+    {
+      "url": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53054817666",
+      "status": "PASS",
+      "method": "Exact public Actions run"
+    },
+    {
       "url": "https://github.com/saSaimon/orderflow-quality-platform/actions/workflows/orderflow-maestro.yml",
       "status": "PASS",
       "method": "Workflow source file"
@@ -342,6 +362,11 @@
     },
     {
       "url": "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-mobile-walker/evidence/expanded-validation.json",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-mobile-walker/evidence/hosted-full-53049470830/diagnosis.json",
       "status": "PASS",
       "method": "Exact public Git tree path"
     },
@@ -454,6 +479,16 @@
       "url": "https://github.com/saSaimon/orderflow-quality-platform/tree/main/suites/selenium-grid/evidence/expanded",
       "status": "PASS",
       "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/product-discovery-lab",
+      "status": "PASS",
+      "method": "Public repository"
+    },
+    {
+      "url": "https://github.com/saSaimon/product-discovery-lab/actions/runs/53055057851",
+      "status": "PASS",
+      "method": "Exact public Actions run"
     },
     {
       "url": "https://github.com/saSaimon/qa-career-evidence",
@@ -642,6 +677,31 @@
     },
     {
       "url": "https://github.com/saSaimon/qa-career-evidence/tree/main/mobility-orchestrator/evidence",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/secure-saas-quality-gate",
+      "status": "PASS",
+      "method": "Public repository"
+    },
+    {
+      "url": "https://github.com/saSaimon/secure-saas-quality-gate/actions/runs/53055103602",
+      "status": "PASS",
+      "method": "Exact public Actions run"
+    },
+    {
+      "url": "https://github.com/saSaimon/secure-saas-quality-gate/blob/main/cases.json",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/secure-saas-quality-gate/blob/main/evidence/fault-detections.json",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/secure-saas-quality-gate/blob/main/evidence/verification.json",
       "status": "PASS",
       "method": "Exact public Git tree path"
     },

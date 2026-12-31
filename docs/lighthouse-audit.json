@@ -85,6 +85,217 @@
       ]
     }
   ],
-  "after": null,
-  "change": "Darkened project-count text to improve measured contrast of 4.03:1; after audit pending."
+  "after": [
+    {
+      "route": "https://sasaimon.github.io/evidence/",
+      "timestamp": "2026-12-31T23:26:52.763Z",
+      "lighthouse_version": "13.9.1",
+      "form_factor": "mobile",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 902.2735,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 902.2735,
+          "unit": "millisecond"
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "speed-index": {
+          "value": 999.7032639802933,
+          "unit": "millisecond"
+        }
+      },
+      "accessibility_findings": []
+    },
+    {
+      "route": "https://sasaimon.github.io/",
+      "timestamp": "2026-12-31T23:26:46.405Z",
+      "lighthouse_version": "13.9.1",
+      "form_factor": "mobile",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 1154.955,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 1154.955,
+          "unit": "millisecond"
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "speed-index": {
+          "value": 1390.7027518303867,
+          "unit": "millisecond"
+        }
+      },
+      "accessibility_findings": []
+    },
+    {
+      "route": "https://sasaimon.github.io/product-management/",
+      "timestamp": "2026-12-31T23:27:03.753Z",
+      "lighthouse_version": "13.9.1",
+      "form_factor": "mobile",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 902.828,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 902.828,
+          "unit": "millisecond"
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "speed-index": {
+          "value": 979.295026137066,
+          "unit": "millisecond"
+        }
+      },
+      "accessibility_findings": []
+    },
+    {
+      "route": "https://sasaimon.github.io/project-management/",
+      "timestamp": "2026-12-31T23:26:58.283Z",
+      "lighthouse_version": "13.9.1",
+      "form_factor": "mobile",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 902.2875,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 902.2875,
+          "unit": "millisecond"
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "speed-index": {
+          "value": 964.2540158638953,
+          "unit": "millisecond"
+        }
+      },
+      "accessibility_findings": []
+    },
+    {
+      "route": "https://sasaimon.github.io/technical-support/",
+      "timestamp": "2026-12-31T23:27:09.255Z",
+      "lighthouse_version": "13.9.1",
+      "form_factor": "mobile",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 905.822,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 905.822,
+          "unit": "millisecond"
+        },
+        "total-blocking-time": {
+          "value": 2,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "speed-index": {
+          "value": 1007.4503442991256,
+          "unit": "millisecond"
+        }
+      },
+      "accessibility_findings": []
+    },
+    {
+      "route": "https://sasaimon.github.io/qa-leadership/",
+      "timestamp": "2026-12-31T23:28:08.246Z",
+      "lighthouse_version": "13.9.1",
+      "form_factor": "mobile",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 1207.4625,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 1207.4625,
+          "unit": "millisecond"
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "speed-index": {
+          "value": 1525.4870760269164,
+          "unit": "millisecond"
+        }
+      },
+      "accessibility_findings": []
+    }
+  ],
+  "change": "Darkened project-count text from #837564 to #6f604e. On the measured live mobile lab runs, homepage accessibility improved 96 to 100; all six audited pages scored 100 in four categories. These are lab results, not production-user Core Web Vitals, accessibility certification or SEO ranking."
 }
