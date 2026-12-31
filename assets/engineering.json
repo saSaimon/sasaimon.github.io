@@ -96,6 +96,10 @@
         [
           "Failure diagnosis",
           "https://github.com/saSaimon/document-intelligence-qa/blob/main/evidence/findings.md"
+        ],
+        [
+          "Passing hosted evaluator unit CI",
+          "https://github.com/saSaimon/document-intelligence-qa/actions/runs/53048602999"
         ]
       ],
       "detail": "../projects/document-intelligence-qa.html",
@@ -142,6 +146,10 @@
         [
           "Persisted-state evidence",
           "https://github.com/saSaimon/locator-recovery-qa/blob/main/evidence/public/state-evidence.json"
+        ],
+        [
+          "Passing hosted 260/260 browser CI",
+          "https://github.com/saSaimon/locator-recovery-qa/actions/runs/53048621440"
         ]
       ],
       "detail": "../projects/locator-recovery-qa.html",
@@ -188,6 +196,10 @@
         [
           "Case-level results",
           "https://github.com/saSaimon/support-ops-quality-lab/blob/main/reports/test-cases.csv"
+        ],
+        [
+          "Passing hosted contract/incident CI",
+          "https://github.com/saSaimon/support-ops-quality-lab/actions/runs/53048544925"
         ]
       ],
       "detail": "../projects/support-ops-quality-lab.html",

@@ -1,7 +1,7 @@
 {
   "scope": "local actual Chromium responsive navigation smoke",
-  "case_count": 51,
-  "passed": 51,
+  "case_count": 57,
+  "passed": 57,
   "cases": [
     {
       "viewport": 320,
@@ -89,6 +89,16 @@
       "status": "PASS"
     },
     {
+      "viewport": 320,
+      "check": "project search, empty state, reset and delivery filter",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "full-page certificate and keyboard dismiss",
+      "status": "PASS"
+    },
+    {
       "viewport": 390,
       "route": "/",
       "status": "PASS"
@@ -174,6 +184,16 @@
       "status": "PASS"
     },
     {
+      "viewport": 390,
+      "check": "project search, empty state, reset and delivery filter",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "full-page certificate and keyboard dismiss",
+      "status": "PASS"
+    },
+    {
       "viewport": 1440,
       "route": "/",
       "status": "PASS"
@@ -256,6 +276,16 @@
     {
       "viewport": 1440,
       "check": "role navigation and active tab",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "project search, empty state, reset and delivery filter",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "full-page certificate and keyboard dismiss",
       "status": "PASS"
     }
   ]
