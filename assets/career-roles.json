@@ -1,6 +1,100 @@
 {
   "profiles": [
     {
+      "slug": "qa-leadership",
+      "title": "QA Leadership & Quality Strategy",
+      "seo": "QA Lead, QA Manager & Quality Engineering Portfolio",
+      "description": "QA leadership, release risk, manual and automation strategy, mentoring, multidisciplinary quality execution and evidence-based decision-making.",
+      "positioning": "Hands-on manual and automation QA, combined with team leadership, risk-based quality strategy, stakeholder communication and release readiness.",
+      "strengths": [
+        "Team leadership and mentoring",
+        "Risk-based test strategy",
+        "Manual and automation coverage",
+        "Release quality gates",
+        "Defect triage and escalation",
+        "AI quality and independent evidence"
+      ],
+      "cases": [
+        {
+          "title": "QA team leadership across multiple companies",
+          "context": "QA Harbor \u00b7 Ekopii \u00b7 TulipTech",
+          "problem": "Coordinate QA responsibilities and priorities across teams with different product and delivery needs.",
+          "contribution": "Led teams of up to 10 at QA Harbor, approximately 7\u20138 at Ekopii, and 4 at TulipTech. Responsibilities included team coordination, QA management and project delivery alongside hands-on quality work.",
+          "outcome": "Leadership scope is specific; no invented productivity savings, headcount totals or release metrics.",
+          "evidence": "Team sizes and responsibilities personally confirmed by Saimon.",
+          "links": [
+            [
+              "Career experience",
+              "../#experience"
+            ],
+            [
+              "Project management profile",
+              "../project-management/"
+            ]
+          ]
+        },
+        {
+          "title": "Manual-first and automated cross-surface quality",
+          "context": "Mobility \u00b7 IoT \u00b7 mobile AI \u00b7 business systems",
+          "problem": "Cover high-risk product workflows across native apps, web, API and connected devices; distinguish application defects, test failures and environment blockers.",
+          "contribution": "Combined practical exploratory/functional testing and automation coverage, investigated release risks and coordinated with stakeholders. Product experience includes mobility, AI notetaker and connected-device workflows.",
+          "outcome": "Public case studies show work scope; independent synthetic framework results demonstrate executable risk coverage without exposing employer data.",
+          "evidence": "Professional product work context supplied by Saimon; demo reports are separate.",
+          "links": [
+            [
+              "Mobility product work",
+              "../projects/otoride.html"
+            ],
+            [
+              "AI notes product QA",
+              "../projects/raycon-notes.html"
+            ],
+            [
+              "Automation execution evidence",
+              "../automation/"
+            ]
+          ]
+        },
+        {
+          "title": "Autonomous QA and evidence-gated AI quality",
+          "context": "AI-driven QA orchestration \u00b7 knowledge-assisted testing",
+          "problem": "Reduce repetitive test execution work while ensuring AI actions, claims and verdicts can be reviewed.",
+          "contribution": "Designed a knowledge-based ticket-to-test workflow integrating development assistants and ticket/collaboration context, with test generation and Android emulator/ADB execution.",
+          "outcome": "A user-confirmed professional milestone, illustrated by independent synthetic agentic and model-evaluation projects. No production time savings or full-autonomy success rate is claimed.",
+          "evidence": "User-confirmed workflow; local lab metrics only on the separately published sample.",
+          "links": [
+            [
+              "Professional orchestration case",
+              "../projects/orchestrator.html"
+            ],
+            [
+              "Real model and deterministic quality evidence",
+              "../projects/ai-reliability-lab.html"
+            ],
+            [
+              "Agentic QA work sample",
+              "../projects/agentic-lab.html"
+            ]
+          ]
+        }
+      ],
+      "sample": "quality-leadership-gate",
+      "lab": {
+        "title": "Evidence-Based Quality Gate",
+        "summary": "Review actual independent synthetic QA outcomes across frameworks, native device risks, AI model evaluation and fault injection. A release reviewer separates product quality, test infrastructure, unexecuted work and human sign-off rather than relying on a pass percentage.",
+        "metrics": {
+          "Appium full matrix": "219/219",
+          "Walker first attempt": "110 P \u00b7 54 F \u00b7 55 NR",
+          "Real model holdout": "80 generations",
+          "Release": "No implied sign-off"
+        },
+        "report": "../evidence/",
+        "repo": "https://github.com/saSaimon/orderflow-quality-platform",
+        "note": "Illustrative QA leadership decision based on observed synthetic demo results. Walker first attempt is a historical snapshot; see the current evidence directory for targeted retest. Not an actual employer release decision or assertion of product defect.",
+        "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53049470830"
+      }
+    },
+    {
       "slug": "project-management",
       "title": "Project Management & Scrum",
       "seo": "Project Manager & Scrum Master Portfolio",

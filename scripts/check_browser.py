@@ -22,7 +22,7 @@ def main():
             browser=p.chromium.launch(channel=args.channel or None)
             for width in (320,390,1440):
                 page=browser.new_page(viewport={"width":width,"height":900})
-                for route in ("/","/roles/","/project-management/","/product-management/","/technical-support/","/automation/","/engineering/","/research/","/certifications/","/projects/document-intelligence-qa.html","/projects/locator-recovery-qa.html","/projects/support-ops-quality-lab.html","/engineering/lab-evidence/document-intelligence-qa/","/engineering/lab-evidence/locator-recovery-qa/","/engineering/lab-evidence/support-ops-quality-lab/","/projects/ai-reliability-lab.html","/projects/mobility-demo.html","/projects/agentic-lab.html","/engineering/lab-evidence/reliability-expanded/","/engineering/lab-evidence/agentic-expanded/","/engineering/lab-evidence/mobility-expanded/","/evidence/","/engineering/lab-evidence/model-holdout/","/projects/meeting-notes-quality-lab.html","/engineering/lab-evidence/meeting-notes-quality-lab/","/automation/reports/native-full-initial/","/roles/work-samples/product-discovery/","/roles/work-samples/delivery-planning/output/","/projects/secure-saas-quality-gate.html","/engineering/lab-evidence/secure-saas-quality-gate/"):
+                for route in ("/","/roles/","/qa-leadership/","/project-management/","/product-management/","/technical-support/","/automation/","/engineering/","/research/","/certifications/","/projects/document-intelligence-qa.html","/projects/locator-recovery-qa.html","/projects/support-ops-quality-lab.html","/engineering/lab-evidence/document-intelligence-qa/","/engineering/lab-evidence/locator-recovery-qa/","/engineering/lab-evidence/support-ops-quality-lab/","/projects/ai-reliability-lab.html","/projects/mobility-demo.html","/projects/agentic-lab.html","/engineering/lab-evidence/reliability-expanded/","/engineering/lab-evidence/agentic-expanded/","/engineering/lab-evidence/mobility-expanded/","/evidence/","/engineering/lab-evidence/model-holdout/","/projects/meeting-notes-quality-lab.html","/engineering/lab-evidence/meeting-notes-quality-lab/","/automation/reports/native-full-initial/","/roles/work-samples/product-discovery/","/roles/work-samples/delivery-planning/output/","/projects/secure-saas-quality-gate.html","/engineering/lab-evidence/secure-saas-quality-gate/"):
                     errors=[]; page.on("pageerror",lambda exc:errors.append(str(exc)))
                     response=page.goto(base+route); assert response.status==200,route
                     assert page.locator("h1").count()==1,route
@@ -35,7 +35,7 @@ def main():
                 page.wait_for_function("document.querySelector('nav a[aria-current=location]')?.hash === '#experience'")
                 results.append({"viewport":width,"check":"scroll-driven experience navigation","status":"PASS"})
                 page.goto(base+"/roles/")
-                page.get_by_role("link",name="Explore profile →").first.click()
+                page.get_by_role("link",name="Explore profile →").nth(1).click()
                 assert page.url.endswith("/project-management/")
                 assert page.locator(".role-nav [aria-current=page]").count()==1
                 results.append({"viewport":width,"check":"role navigation and active tab","status":"PASS"})

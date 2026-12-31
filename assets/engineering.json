@@ -339,7 +339,7 @@
       "tag": "Defensive security QA \u00b7 API \u00b7 SQLite",
       "summary": "Local educational security regression for fictional tenants, roles, session boundaries, literal search, input/output validation and independent persisted state.",
       "repo": "https://github.com/saSaimon/secure-saas-quality-gate",
-      "status": "246/246 clean contracts passed locally; 8/8 controlled fault families detected; combined gate blocked",
+      "status": "246/246 clean contracts passed locally and hosted; 8/8 controlled fault families detected",
       "evidence": [
         [
           "Interactive 246-case report",
@@ -356,6 +356,10 @@
         [
           "Verification",
           "https://github.com/saSaimon/secure-saas-quality-gate/blob/main/evidence/verification.json"
+        ],
+        [
+          "Passing hosted defensive matrix CI",
+          "https://github.com/saSaimon/secure-saas-quality-gate/actions/runs/53055103602"
         ]
       ],
       "detail": "../projects/secure-saas-quality-gate.html",

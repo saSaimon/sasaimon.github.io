@@ -1,7 +1,7 @@
 {
   "scope": "local actual Chromium responsive navigation smoke",
-  "case_count": 102,
-  "passed": 102,
+  "case_count": 105,
+  "passed": 105,
   "cases": [
     {
       "viewport": 320,
@@ -15,6 +15,11 @@
     },
     {
       "viewport": 320,
+      "route": "/qa-leadership/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
       "route": "/project-management/",
       "status": "PASS"
     },
@@ -185,6 +190,11 @@
     },
     {
       "viewport": 390,
+      "route": "/qa-leadership/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
       "route": "/project-management/",
       "status": "PASS"
     },
@@ -351,6 +361,11 @@
     {
       "viewport": 1440,
       "route": "/roles/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/qa-leadership/",
       "status": "PASS"
     },
     {

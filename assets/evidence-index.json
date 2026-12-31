@@ -163,10 +163,10 @@
     "title": "Secure SaaS Quality Gate",
     "group": "Defensive security QA",
     "logical_cases": 246,
-    "result": "246/246 actual local clean cases; 8/8 controlled faults detected",
+    "result": "246/246 actual clean cases passed locally and hosted; 8/8 faults detected",
     "scope": "282 HTTP responses per phase; parameterized literal search and defensive controls; 202 combined fault failures. Educational sample, not professional security claim.",
     "report": "../engineering/lab-evidence/secure-saas-quality-gate/",
-    "ci": "https://github.com/saSaimon/secure-saas-quality-gate/actions",
+    "ci": "https://github.com/saSaimon/secure-saas-quality-gate/actions/runs/53055103602",
     "status": "Executed"
   }
 ]
