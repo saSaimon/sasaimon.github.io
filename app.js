@@ -28,3 +28,18 @@ function markSection(){
 }
 if(sections.length){window.addEventListener("scroll",markSection,{passive:true});window.addEventListener("resize",markSection);window.addEventListener("hashchange",()=>{const el=document.getElementById(location.hash.slice(1));if(el?.classList.contains("project-card")&&el.hidden){selected="All";search.value="";filter.value="All";update();el.scrollIntoView();}markSection();});if("ResizeObserver" in window)new ResizeObserver(markSection).observe(header);markSection();
 let prev=scrollY;setInterval(()=>{if(scrollY!==prev){prev=scrollY;markSection();}},120);}
+
+// Full-page certificate viewer. The original preview link also works without JS.
+const certDialog=document.querySelector("#certificate-dialog");
+if(certDialog&&typeof certDialog.showModal==="function"){
+ const title=document.querySelector("#certificate-dialog-title"),full=document.querySelector("#certificate-full-image"),original=document.querySelector("#certificate-open-original");
+ document.querySelectorAll(".cert-preview").forEach(a=>a.addEventListener("click",event=>{
+  if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();const img=a.querySelector("img");
+  title.textContent=img.alt.replace("Certificate preview for ","");
+  full.src=a.href;full.alt=img.alt;original.href=a.href;certDialog.showModal();
+ }));
+ document.querySelector("#close-certificate").addEventListener("click",()=>certDialog.close());
+ document.querySelector("#close-certificate-bottom").addEventListener("click",()=>certDialog.close());
+ certDialog.addEventListener("click",event=>{if(event.target===certDialog){const box=certDialog.getBoundingClientRect();if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)certDialog.close();}});
+}

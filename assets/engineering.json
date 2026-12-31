@@ -1,0 +1,107 @@
+{
+  "labs": [
+    {
+      "id": "ai-reliability-lab",
+      "title": "AI Reliability Lab",
+      "tag": "RAG · Agent reliability · API",
+      "summary": "Tenant-scoped retrieval, source precedence, citations, tool permissions, audit state and independent persistence checks.",
+      "repo": "https://github.com/saSaimon/ai-reliability-lab",
+      "status": "24/24 clean scenarios passed; 17/24 failed on faulty build; release blocked",
+      "evidence": [
+        [
+          "Interactive test report",
+          "../engineering/lab-evidence/"
+        ],
+        [
+          "Clean run JSON",
+          "https://github.com/saSaimon/ai-reliability-lab/blob/main/evidence/clean/report.json"
+        ],
+        [
+          "Fault-injection JSON",
+          "https://github.com/saSaimon/ai-reliability-lab/blob/main/evidence/mutated/report.json"
+        ],
+        [
+          "Local LLM results",
+          "https://github.com/saSaimon/ai-reliability-lab/blob/main/evidence/ollama-v2/model-report.json"
+        ],
+        [
+          "Passing CI (3.14 & 3.15)",
+          "https://github.com/saSaimon/ai-reliability-lab/actions/runs/53042681028"
+        ]
+      ],
+      "detail": "../projects/ai-reliability-lab.html",
+      "results": {
+        "Clean HTTP/SQLite scenarios passed": "24/24",
+        "Faulty build scenarios failed (gate blocked)": "17/24",
+        "Mutation families detected independently": "7/7",
+        "Qwen candidate exact-contract passes": "9/14"
+      },
+      "limitations": "11 framework regression tests passed. The real local Qwen2.5:1.5b baseline passed 3/14 structured RAG cases; the candidate prompt passed 9/14 on the same synthetic set (5 failures, zero transport errors). This is a prompt-regression experiment, not an independent benchmark, production quality claim or product sign-off."
+    },
+    {
+      "id": "agentic-qa-lab",
+      "title": "Agentic QA Lab",
+      "tag": "LLM evaluation · Policy guard · Python",
+      "summary": "Ticket-driven test orchestration, live HTTP/SQLite checks, local model evaluation and a release-risk dashboard.",
+      "repo": "https://github.com/saSaimon/agentic-qa-lab",
+      "status": "27 framework tests passed; 24 local API cases passed",
+      "evidence": [
+        [
+          "Executed reports",
+          "https://github.com/saSaimon/agentic-qa-lab/tree/main/evidence"
+        ],
+        [
+          "CI",
+          "https://github.com/saSaimon/agentic-qa-lab/actions/runs/52969431788"
+        ]
+      ],
+      "detail": "../projects/agentic-lab.html",
+      "image": "../assets/qa-dashboard.png"
+    },
+    {
+      "id": "mobility-orchestrator",
+      "title": "Mobility QA Orchestrator",
+      "tag": "Agent planning · API · State assertions",
+      "summary": "Fictional mobility system with ticket-to-test planning, authorization, idempotency and independent database validation.",
+      "repo": "https://github.com/saSaimon/qa-career-evidence/tree/main/mobility-orchestrator",
+      "status": "16 clean cases passed; 7 injected failures detected",
+      "evidence": [
+        [
+          "Executed reports",
+          "https://github.com/saSaimon/qa-career-evidence/tree/main/mobility-orchestrator/evidence"
+        ],
+        [
+          "CI",
+          "https://github.com/saSaimon/qa-career-evidence/actions/runs/52974175092"
+        ]
+      ],
+      "detail": "../projects/mobility-demo.html"
+    }
+  ],
+  "legacy": [
+    {
+      "title": "Python UI & API Automation",
+      "tag": "Python · Selenium · Pytest · API",
+      "summary": "Page objects, UI and API modules, test suites and a dedicated runner.",
+      "repo": "https://github.com/saSaimon/transmedia-test-automation-project"
+    },
+    {
+      "title": "Distributed Load Testing",
+      "tag": "Locust · Python · Docker",
+      "summary": "Load profiles, distributed execution, parameterization, response checks and Docker examples.",
+      "repo": "https://github.com/saSaimon/Load-Test"
+    },
+    {
+      "title": "Java Selenium Framework",
+      "tag": "Java · Selenium · JUnit · Maven",
+      "summary": "Browser automation source with Maven dependencies and JUnit test infrastructure.",
+      "repo": "https://github.com/saSaimon/java-selenium"
+    },
+    {
+      "title": "Cypress with TypeScript",
+      "tag": "Cypress · TypeScript",
+      "summary": "Existing Cypress project with TypeScript configuration and browser test examples.",
+      "repo": "https://github.com/saSaimon/Cypress-With-TypeScript"
+    }
+  ]
+}
