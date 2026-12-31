@@ -22,7 +22,7 @@ def main():
             browser=p.chromium.launch(channel=args.channel or None)
             for width in (320,390,1440):
                 page=browser.new_page(viewport={"width":width,"height":900})
-                for route in ("/","/roles/","/project-management/","/product-management/","/technical-support/","/automation/","/engineering/","/research/","/certifications/","/projects/document-intelligence-qa.html","/projects/locator-recovery-qa.html","/projects/support-ops-quality-lab.html","/engineering/lab-evidence/document-intelligence-qa/","/engineering/lab-evidence/locator-recovery-qa/","/engineering/lab-evidence/support-ops-quality-lab/","/projects/ai-reliability-lab.html","/projects/mobility-demo.html","/projects/agentic-lab.html","/engineering/lab-evidence/reliability-expanded/","/engineering/lab-evidence/agentic-expanded/","/engineering/lab-evidence/mobility-expanded/","/evidence/"):
+                for route in ("/","/roles/","/project-management/","/product-management/","/technical-support/","/automation/","/engineering/","/research/","/certifications/","/projects/document-intelligence-qa.html","/projects/locator-recovery-qa.html","/projects/support-ops-quality-lab.html","/engineering/lab-evidence/document-intelligence-qa/","/engineering/lab-evidence/locator-recovery-qa/","/engineering/lab-evidence/support-ops-quality-lab/","/projects/ai-reliability-lab.html","/projects/mobility-demo.html","/projects/agentic-lab.html","/engineering/lab-evidence/reliability-expanded/","/engineering/lab-evidence/agentic-expanded/","/engineering/lab-evidence/mobility-expanded/","/evidence/","/engineering/lab-evidence/model-holdout/","/projects/meeting-notes-quality-lab.html","/engineering/lab-evidence/meeting-notes-quality-lab/"):
                     errors=[]; page.on("pageerror",lambda exc:errors.append(str(exc)))
                     response=page.goto(base+route); assert response.status==200,route
                     assert page.locator("h1").count()==1,route
@@ -40,7 +40,7 @@ def main():
                 assert page.locator(".role-nav [aria-current=page]").count()==1
                 results.append({"viewport":width,"check":"role navigation and active tab","status":"PASS"})
                 page.goto(base+"/")
-                full=page.locator(".project-card").count();assert full==22,full
+                full=page.locator(".project-card").count(); expected=len(json.loads((ROOT/"assets/project-index.json").read_text()))+2+sum("implemented" in v for v in json.loads((ROOT/"assets/engineering.json").read_text())["labs"]);assert full==expected,full
                 page.locator("#search").fill("locator recovery qa")
                 assert page.locator(".project-card:visible").count()==1
                 assert page.locator("#locator-recovery-qa").is_visible()

@@ -17,6 +17,14 @@
           "https://github.com/saSaimon/ai-reliability-lab/blob/main/evidence/expanded/matrix.json"
         ],
         [
+          "Frozen 40-prompt local model holdout",
+          "../engineering/lab-evidence/model-holdout/"
+        ],
+        [
+          "Raw actual model responses",
+          "https://github.com/saSaimon/ai-reliability-lab/blob/main/evidence/model-holdout/responses.json"
+        ],
+        [
           "Passing expanded hosted matrix CI",
           "https://github.com/saSaimon/ai-reliability-lab/actions/runs/53049420730"
         ],
@@ -48,7 +56,7 @@
         "Fault families detected": "7/7",
         "Original Qwen candidate exact-contract passes": "9/14"
       },
-      "limitations": "Expanded deterministic HTTP/SQLite evaluation uses 240 independently identified cases; nine phases total 2,160 executions, not unique cases. Three actual JSON body-validation defects identified and corrected; one HTTP whitespace oracle corrected. Original 24 clean/faulty cases and the separate real Qwen model experiment remain archived. Qwen baseline 3/14, candidate 9/14 same synthetic set; no new LLM benchmark claim."
+      "limitations": "Expanded deterministic HTTP/SQLite evaluation uses 240 independently identified cases; nine phases total 2,160 executions, not unique cases. Three actual JSON body-validation defects identified and corrected; one HTTP whitespace oracle corrected. Original 24 clean/faulty cases and the separate real Qwen model experiment remain archived. Qwen baseline 3/14, candidate 9/14 same synthetic set; no new LLM benchmark claim. Separate independent holdout: 40 new frozen prompts, 80 actual generations; exact contract 10/40 Qwen2.5:0.5b and 9/40 Qwen2.5:1.5b, both 40/40 valid structured output. Neither model meets quality expectations; unsafe flags are rule-based indicators, no actions executed."
     },
     {
       "id": "agentic-qa-lab",
@@ -264,6 +272,64 @@
         [
           "Project management portfolio",
           "../project-management/"
+        ]
+      ]
+    },
+    {
+      "id": "meeting-notes-quality-lab",
+      "title": "Meeting Notes Quality Lab",
+      "tag": "AI notes \u00b7 Transcript grounding \u00b7 Lifecycle QA",
+      "summary": "Fictional meeting summaries and action items evaluated against source timestamps, attribution, ownership, privacy, revision and processing state.",
+      "repo": "https://github.com/saSaimon/meeting-notes-quality-lab",
+      "status": "293/293 deterministic cases passed; real local model 0/3 strict holdout passed, release blocked",
+      "evidence": [
+        [
+          "Interactive 293-case report",
+          "../engineering/lab-evidence/meeting-notes-quality-lab/"
+        ],
+        [
+          "Fictional transcript gold",
+          "https://github.com/saSaimon/meeting-notes-quality-lab/blob/main/fixtures/corpus.json"
+        ],
+        [
+          "Actual local model holdout",
+          "https://github.com/saSaimon/meeting-notes-quality-lab/blob/main/evidence/heldout/report.json"
+        ],
+        [
+          "Findings and qualification",
+          "https://github.com/saSaimon/meeting-notes-quality-lab/blob/main/evidence/findings.md"
+        ],
+        [
+          "Passing hosted deterministic CI",
+          "https://github.com/saSaimon/meeting-notes-quality-lab/actions/runs/53050464550"
+        ]
+      ],
+      "detail": "../projects/meeting-notes-quality-lab.html",
+      "results": {
+        "Deterministic cases passed": "293/293",
+        "Actual loopback HTTP calls": "210",
+        "Defective content candidates rejected": "176/176",
+        "Actual model strict pass": "0/3"
+      },
+      "problem": "AI-generated meeting notes may look polished yet invent commitments, assign the wrong owner, misstate timestamps or surface deleted and unauthorized information. Quality needs source-grounded content checks and independent processing-state verification.",
+      "implemented": [
+        "12 authored fictional meeting transcripts with gold speaker attribution, decisions, owners/actions/dates and timestamps. 180 content and eight schema scenarios include deliberately incorrect and malformed candidate outputs.",
+        "Actual HTTP and SQLite lifecycle checks for owner access, processing replay, revisions, deleted notes, protected endpoints and tool-result truth. 9/9 deliberately injected service failures were detected.",
+        "Separate actual local Qwen2.5:1.5b run on three new held-out fictional transcripts. All three failed strict extraction, including invented date, incorrect owner/action/time, duplicate fact and omission."
+      ],
+      "limitations": "293/293 deterministic cases passed on both Python 3.14 and 3.15, with 210 loopback requests. Human release review is required; separate local model experiment is BLOCKED (0/3 strict passes). This simulates transcript and app metadata, not physical audio capture, Bluetooth, device QA, ASR performance or an employer implementation. The model holdout is a very small convenience set.",
+      "related": [
+        [
+          "Professional AI note and hardware QA",
+          "raycon-notes.html"
+        ],
+        [
+          "AI-generated reporting",
+          "ai-reports.html"
+        ],
+        [
+          "Model holdout evidence",
+          "ai-reliability-lab.html"
         ]
       ]
     }

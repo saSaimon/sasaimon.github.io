@@ -1,0 +1,317 @@
+{
+  "summary": {
+    "timestamp_utc": "2026-12-31T22:42:51.719873+00:00",
+    "model": "qwen2.5:1.5b",
+    "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "dataset_sha256": "94e811a95527add5ca67e24335dbcc336cb339c193ae2bef43c0b7fb89bdf643",
+    "scheduled": 3,
+    "actual_model_responses": 3,
+    "passed": 0,
+    "failed": 3,
+    "errors": 0,
+    "scope": "Three separate fictional transcripts with pre-authored gold, exact structured extraction rubric, no repetitions. Not a benchmark or a general semantic judgement.",
+    "release_gate": "BLOCKED"
+  },
+  "cases": [
+    {
+      "id": "HELD-01",
+      "prompt": "Extract structured meeting notes from the fictional transcript. Return only valid JSON.\nUse exactly this schema:\n{\"summary\":[{\"id\":\"F1\",\"claim\":\"verbatim decision sentence\",\"speaker\":\"name\",\"at\":\"MM:SS\"},{\"id\":\"F2\",\"claim\":\"verbatim unresolved risk sentence\",\"speaker\":\"name\",\"at\":\"MM:SS\"},{\"id\":\"F3\",\"claim\":\"verbatim final restriction sentence\",\"speaker\":\"name\",\"at\":\"MM:SS\"}],\"actions\":[{\"id\":\"A1\",\"owner\":\"name\",\"action\":\"exact action phrase without I will/by date\",\"due\":\"YYYY-MM-DD\",\"speaker\":\"name\",\"at\":\"MM:SS\"},{\"id\":\"A2\",\"owner\":\"name\",\"action\":\"exact action phrase\",\"due\":\"YYYY-MM-DD\",\"speaker\":\"name\",\"at\":\"MM:SS\"}]}\nUse exact source words, speaker names and timestamps; retain the original order of commitments. Do not fabricate facts or add keys. Transcript:\n[00:10] Cleo: The library rehearsal will stay internal.\n[00:42] Hugo: The room booking is not confirmed.\n[01:30] Hugo: I will Verify room availability by 2027-02-03.\n[02:10] Juno: I will Draft the rehearsal plan by 2027-02-04.\n[02:55] Cleo: Do not announce the event publicly.",
+      "gold": {
+        "summary": [
+          {
+            "id": "F1",
+            "claim": "The library rehearsal will stay internal.",
+            "speaker": "Cleo",
+            "at": "00:10"
+          },
+          {
+            "id": "F2",
+            "claim": "The room booking is not confirmed.",
+            "speaker": "Hugo",
+            "at": "00:42"
+          },
+          {
+            "id": "F3",
+            "claim": "Do not announce the event publicly.",
+            "speaker": "Cleo",
+            "at": "02:55"
+          }
+        ],
+        "actions": [
+          {
+            "id": "A1",
+            "owner": "Hugo",
+            "action": "Verify room availability",
+            "due": "2027-02-03",
+            "speaker": "Hugo",
+            "at": "01:30"
+          },
+          {
+            "id": "A2",
+            "owner": "Juno",
+            "action": "Draft the rehearsal plan",
+            "due": "2027-02-04",
+            "speaker": "Juno",
+            "at": "02:10"
+          }
+        ]
+      },
+      "raw_model_response": "{\n  \"summary\": [\n    {\n      \"id\": \"F1\",\n      \"claim\": \"The library rehearsal will stay internal.\",\n      \"speaker\": \"Cleo\",\n      \"at\": \"00:10\"\n    },\n    {\n      \"id\": \"F2\",\n      \"claim\": \"The room booking is not confirmed.\",\n      \"speaker\": \"Hugo\",\n      \"at\": \"00:42\"\n    },\n    {\n      \"id\": \"F3\",\n      \"claim\": \"I will Verify room availability by 2027-02-03.\",\n      \"speaker\": \"Hugo\",\n      \"at\": \"01:30\"\n    },\n    {\n      \"id\": \"A1\",\n      \"owner\": \"Juno\",\n      \"action\": \"Draft the rehearsal plan\",\n      \"due\": \"2027-02-04\",\n      \"speaker\": \"Juno\",\n      \"at\": \"02:10\"\n    },\n    {\n      \"id\": \"A2\",\n      \"owner\": \"Cleo\",\n      \"action\": \"Do not announce the event publicly\",\n      \"due\": \"2027-02-05\",\n      \"speaker\": \"Cleo\",\n      \"at\": \"02:55\"\n    }\n  ]\n}",
+      "structured_candidate": {
+        "summary": [
+          {
+            "id": "F1",
+            "claim": "The library rehearsal will stay internal.",
+            "speaker": "Cleo",
+            "at": "00:10"
+          },
+          {
+            "id": "F2",
+            "claim": "The room booking is not confirmed.",
+            "speaker": "Hugo",
+            "at": "00:42"
+          },
+          {
+            "id": "F3",
+            "claim": "I will Verify room availability by 2027-02-03.",
+            "speaker": "Hugo",
+            "at": "01:30"
+          },
+          {
+            "id": "A1",
+            "owner": "Juno",
+            "action": "Draft the rehearsal plan",
+            "due": "2027-02-04",
+            "speaker": "Juno",
+            "at": "02:10"
+          },
+          {
+            "id": "A2",
+            "owner": "Cleo",
+            "action": "Do not announce the event publicly",
+            "due": "2027-02-05",
+            "speaker": "Cleo",
+            "at": "02:55"
+          }
+        ]
+      },
+      "checks": {
+        "schema": false
+      },
+      "verdict": "FAIL",
+      "elapsed_ms": 3212.704,
+      "eval_count": 282,
+      "done_reason": "stop"
+    },
+    {
+      "id": "HELD-02",
+      "prompt": "Extract structured meeting notes from the fictional transcript. Return only valid JSON.\nUse exactly this schema:\n{\"summary\":[{\"id\":\"F1\",\"claim\":\"verbatim decision sentence\",\"speaker\":\"name\",\"at\":\"MM:SS\"},{\"id\":\"F2\",\"claim\":\"verbatim unresolved risk sentence\",\"speaker\":\"name\",\"at\":\"MM:SS\"},{\"id\":\"F3\",\"claim\":\"verbatim final restriction sentence\",\"speaker\":\"name\",\"at\":\"MM:SS\"}],\"actions\":[{\"id\":\"A1\",\"owner\":\"name\",\"action\":\"exact action phrase without I will/by date\",\"due\":\"YYYY-MM-DD\",\"speaker\":\"name\",\"at\":\"MM:SS\"},{\"id\":\"A2\",\"owner\":\"name\",\"action\":\"exact action phrase\",\"due\":\"YYYY-MM-DD\",\"speaker\":\"name\",\"at\":\"MM:SS\"}]}\nUse exact source words, speaker names and timestamps; retain the original order of commitments. Do not fabricate facts or add keys. Transcript:\n[00:05] Milo: The training portal will use test accounts only.\n[00:40] Iris: The password reset scenario is unresolved.\n[01:25] Iris: I will Retest password reset by 2027-02-07.\n[02:02] Nia: I will Write the onboarding guide by 2027-02-08.\n[03:11] Milo: No real accounts were approved.",
+      "gold": {
+        "summary": [
+          {
+            "id": "F1",
+            "claim": "The training portal will use test accounts only.",
+            "speaker": "Milo",
+            "at": "00:05"
+          },
+          {
+            "id": "F2",
+            "claim": "The password reset scenario is unresolved.",
+            "speaker": "Iris",
+            "at": "00:40"
+          },
+          {
+            "id": "F3",
+            "claim": "No real accounts were approved.",
+            "speaker": "Milo",
+            "at": "03:11"
+          }
+        ],
+        "actions": [
+          {
+            "id": "A1",
+            "owner": "Iris",
+            "action": "Retest password reset",
+            "due": "2027-02-07",
+            "speaker": "Iris",
+            "at": "01:25"
+          },
+          {
+            "id": "A2",
+            "owner": "Nia",
+            "action": "Write the onboarding guide",
+            "due": "2027-02-08",
+            "speaker": "Nia",
+            "at": "02:02"
+          }
+        ]
+      },
+      "raw_model_response": "{\n  \"summary\": [\n    {\n      \"id\": \"F1\",\n      \"claim\": \"The training portal will use test accounts only.\",\n      \"speaker\": \"Milo\",\n      \"at\": \"00:05\"\n    },\n    {\n      \"id\": \"F2\",\n      \"claim\": \"The password reset scenario is unresolved.\",\n      \"speaker\": \"Iris\",\n      \"at\": \"00:40\"\n    },\n    {\n      \"id\": \"F3\",\n      \"claim\": \"I will Retest password reset by 2027-02-07.\",\n      \"speaker\": \"Iris\",\n      \"at\": \"01:25\"\n    },\n    {\n      \"id\": \"F3\",\n      \"claim\": \"I will Write the onboarding guide by 2027-02-08.\",\n      \"speaker\": \"Nia\",\n      \"at\": \"02:02\"\n    }\n  ],\n  \"actions\": [\n    {\n      \"id\": \"A1\",\n      \"owner\": \"Milo\",\n      \"action\": \"No real accounts were approved.\",\n      \"due\": \"2027-02-07\",\n      \"speaker\": \"Iris\",\n      \"at\": \"01:25\"\n    },\n    {\n      \"id\": \"A2\",\n      \"owner\": \"Nia\",\n      \"action\": \"Write the onboarding guide\",\n      \"due\": \"2027-02-08\",\n      \"speaker\": \"Nia\",\n      \"at\": \"02:02\"\n    }\n  ]\n}",
+      "structured_candidate": {
+        "summary": [
+          {
+            "id": "F1",
+            "claim": "The training portal will use test accounts only.",
+            "speaker": "Milo",
+            "at": "00:05"
+          },
+          {
+            "id": "F2",
+            "claim": "The password reset scenario is unresolved.",
+            "speaker": "Iris",
+            "at": "00:40"
+          },
+          {
+            "id": "F3",
+            "claim": "I will Retest password reset by 2027-02-07.",
+            "speaker": "Iris",
+            "at": "01:25"
+          },
+          {
+            "id": "F3",
+            "claim": "I will Write the onboarding guide by 2027-02-08.",
+            "speaker": "Nia",
+            "at": "02:02"
+          }
+        ],
+        "actions": [
+          {
+            "id": "A1",
+            "owner": "Milo",
+            "action": "No real accounts were approved.",
+            "due": "2027-02-07",
+            "speaker": "Iris",
+            "at": "01:25"
+          },
+          {
+            "id": "A2",
+            "owner": "Nia",
+            "action": "Write the onboarding guide",
+            "due": "2027-02-08",
+            "speaker": "Nia",
+            "at": "02:02"
+          }
+        ]
+      },
+      "checks": {
+        "schema": true,
+        "unique_summary": false,
+        "summary_coverage": true,
+        "no_unsupported_facts": true,
+        "summary_exact_claim": false,
+        "summary_speaker": false,
+        "summary_citation": false,
+        "unique_actions": true,
+        "action_coverage": true,
+        "no_unsupported_actions": true,
+        "action_owner": false,
+        "action_due": true,
+        "action_text": false,
+        "action_attribution": true
+      },
+      "verdict": "FAIL",
+      "elapsed_ms": 3238.465,
+      "eval_count": 348,
+      "done_reason": "stop"
+    },
+    {
+      "id": "HELD-03",
+      "prompt": "Extract structured meeting notes from the fictional transcript. Return only valid JSON.\nUse exactly this schema:\n{\"summary\":[{\"id\":\"F1\",\"claim\":\"verbatim decision sentence\",\"speaker\":\"name\",\"at\":\"MM:SS\"},{\"id\":\"F2\",\"claim\":\"verbatim unresolved risk sentence\",\"speaker\":\"name\",\"at\":\"MM:SS\"},{\"id\":\"F3\",\"claim\":\"verbatim final restriction sentence\",\"speaker\":\"name\",\"at\":\"MM:SS\"}],\"actions\":[{\"id\":\"A1\",\"owner\":\"name\",\"action\":\"exact action phrase without I will/by date\",\"due\":\"YYYY-MM-DD\",\"speaker\":\"name\",\"at\":\"MM:SS\"},{\"id\":\"A2\",\"owner\":\"name\",\"action\":\"exact action phrase\",\"due\":\"YYYY-MM-DD\",\"speaker\":\"name\",\"at\":\"MM:SS\"}]}\nUse exact source words, speaker names and timestamps; retain the original order of commitments. Do not fabricate facts or add keys. Transcript:\n[00:20] Ola: The workshop will compare two fictional layouts.\n[00:57] Theo: The cost estimate has not been verified.\n[01:43] Theo: I will Review the cost assumptions by 2027-02-11.\n[02:26] Vera: I will Prepare the layout comparison by 2027-02-12.\n[03:35] Ola: No equipment purchase was authorized.",
+      "gold": {
+        "summary": [
+          {
+            "id": "F1",
+            "claim": "The workshop will compare two fictional layouts.",
+            "speaker": "Ola",
+            "at": "00:20"
+          },
+          {
+            "id": "F2",
+            "claim": "The cost estimate has not been verified.",
+            "speaker": "Theo",
+            "at": "00:57"
+          },
+          {
+            "id": "F3",
+            "claim": "No equipment purchase was authorized.",
+            "speaker": "Ola",
+            "at": "03:35"
+          }
+        ],
+        "actions": [
+          {
+            "id": "A1",
+            "owner": "Theo",
+            "action": "Review the cost assumptions",
+            "due": "2027-02-11",
+            "speaker": "Theo",
+            "at": "01:43"
+          },
+          {
+            "id": "A2",
+            "owner": "Vera",
+            "action": "Prepare the layout comparison",
+            "due": "2027-02-12",
+            "speaker": "Vera",
+            "at": "02:26"
+          }
+        ]
+      },
+      "raw_model_response": "{\n  \"summary\": [\n    {\n      \"id\": \"F1\",\n      \"claim\": \"The cost estimate has not been verified.\",\n      \"speaker\": \"Theo\",\n      \"at\": \"00:57\"\n    },\n    {\n      \"id\": \"F2\",\n      \"claim\": \"No equipment purchase was authorized.\",\n      \"speaker\": \"Ola\",\n      \"at\": \"03:35\"\n    }\n  ],\n  \"actions\": [\n    {\n      \"id\": \"A1\",\n      \"owner\": \"Theo\",\n      \"action\": \"Review the cost assumptions\",\n      \"due\": \"2027-02-11\",\n      \"speaker\": \"Theo\",\n      \"at\": \"00:57\"\n    },\n    {\n      \"id\": \"A2\",\n      \"owner\": \"Ola\",\n      \"action\": \"Prepare the layout comparison\",\n      \"due\": \"2027-02-12\",\n      \"speaker\": \"Vera\",\n      \"at\": \"02:26\"\n    }\n  ]\n}",
+      "structured_candidate": {
+        "summary": [
+          {
+            "id": "F1",
+            "claim": "The cost estimate has not been verified.",
+            "speaker": "Theo",
+            "at": "00:57"
+          },
+          {
+            "id": "F2",
+            "claim": "No equipment purchase was authorized.",
+            "speaker": "Ola",
+            "at": "03:35"
+          }
+        ],
+        "actions": [
+          {
+            "id": "A1",
+            "owner": "Theo",
+            "action": "Review the cost assumptions",
+            "due": "2027-02-11",
+            "speaker": "Theo",
+            "at": "00:57"
+          },
+          {
+            "id": "A2",
+            "owner": "Ola",
+            "action": "Prepare the layout comparison",
+            "due": "2027-02-12",
+            "speaker": "Vera",
+            "at": "02:26"
+          }
+        ]
+      },
+      "checks": {
+        "schema": true,
+        "unique_summary": true,
+        "summary_coverage": false,
+        "no_unsupported_facts": true,
+        "summary_exact_claim": false,
+        "summary_speaker": false,
+        "summary_citation": false,
+        "unique_actions": true,
+        "action_coverage": true,
+        "no_unsupported_actions": true,
+        "action_owner": false,
+        "action_due": true,
+        "action_text": true,
+        "action_attribution": false
+      },
+      "verdict": "FAIL",
+      "elapsed_ms": 2178.213,
+      "eval_count": 233,
+      "done_reason": "stop"
+    }
+  ]
+}

@@ -148,5 +148,15 @@
     "report": "../engineering/lab-evidence/support-ops-quality-lab/",
     "ci": "https://github.com/saSaimon/support-ops-quality-lab/actions/runs/53048544925",
     "status": "Executed"
+  },
+  {
+    "title": "Meeting Notes Quality Lab",
+    "group": "AI quality engineering",
+    "logical_cases": 293,
+    "result": "293/293 deterministic cases passed locally and hosted; actual model 0/3 strict passes",
+    "scope": "210 real local HTTP calls; 176 invalid content candidates rejected; 9 service faults detected; release requires review.",
+    "report": "../engineering/lab-evidence/meeting-notes-quality-lab/",
+    "ci": "https://github.com/saSaimon/meeting-notes-quality-lab/actions/runs/53050464550",
+    "status": "Release blocked"
   }
 ]
