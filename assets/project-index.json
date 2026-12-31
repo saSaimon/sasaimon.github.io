@@ -1,0 +1,413 @@
+[
+  {
+    "id": "otoride",
+    "name": "OTORide",
+    "domain": "Shared mobility • IoT • SaaS",
+    "kind": "Professional project",
+    "tags": [
+      "Mobile & IoT",
+      "API & Web",
+      "AI quality",
+      "QA leadership"
+    ],
+    "monogram": "OT",
+    "theme": "mint",
+    "summary": "End-to-end quality across rider and operator apps, admin dashboard, backend, and connected vehicle integrations.",
+    "role": "Hands-on QA and quality engineering across multiple product surfaces.",
+    "challenge": "A white-label mobility platform combines mobile journeys, fleet operations, payment logic, location rules and physical devices.",
+    "work": [
+      "Validated rider/operator flows, dashboard workflows and back-end behavior across the product ecosystem.",
+      "Tested complex trip, payment, fleet, geofencing and AI-assisted workflows; covered positive, negative and edge cases.",
+      "Developed data-driven mobile automation and cross-surface regression verification using Python, ADB and assertions."
+    ],
+    "evidence": "Test design, automation, defect investigation and release evidence across mobile, web, API and IoT. Proprietary material is not included.",
+    "link": "https://otoride.co/",
+    "label": "Visit OTORide"
+  },
+  {
+    "id": "skootel",
+    "name": "Skootel",
+    "domain": "White-label scooter mobility",
+    "kind": "Professional project • OTORide client",
+    "tags": [
+      "Mobile & IoT",
+      "API & Web"
+    ],
+    "monogram": "SK",
+    "theme": "blue",
+    "summary": "QA for a white-label scooter service delivered through the OTORide platform.",
+    "role": "QA contribution through OTORide, not separate direct employment.",
+    "challenge": "A white-label deployment needs reliable rider workflows and consistency between the client-specific configuration and shared platform.",
+    "work": [
+      "Tested the client system through the OTORide product ecosystem.",
+      "Applied mobile and platform regression coverage to client-specific rider and vehicle workflows.",
+      "Investigated observed behavior and communicated quality findings with relevant teams."
+    ],
+    "evidence": "Cross-product and white-label compatibility testing; internal deployment details remain private.",
+    "link": "https://www.skootel.com/",
+    "label": "Visit Skootel"
+  },
+  {
+    "id": "raycon-notes",
+    "name": "Raycon Notes",
+    "domain": "AI consumer app • Mobile • Hardware",
+    "kind": "Professional project • Current work",
+    "tags": [
+      "Mobile & IoT",
+      "AI quality",
+      "QA leadership"
+    ],
+    "monogram": "RN",
+    "theme": "violet",
+    "summary": "AI note-taking, speech-to-text, recording hardware, Bluetooth/Wi-Fi transfer, mobile data integrity and firmware.",
+    "role": "iOS and Android QA for an AI-enabled companion application and physical Notetaker.",
+    "challenge": "Quality depends on audio capture, device-to-app transfer, cloud processing and accurate AI output across devices.",
+    "work": [
+      "Validated real-device recording and transfer flows, reconnect/retry behavior, firmware upgrades, and cross-platform regression.",
+      "Evaluated AI chat, recording summaries, notes, journals, takeaways, and data persistence.",
+      "Designed structured test coverage, reproduced defects, investigated discrepancies and tracked retests."
+    ],
+    "evidence": "Evidence-led mobile, hardware and AI testing, release readiness and defect verification. No private recordings, builds or defect IDs are shared.",
+    "link": "https://rayconglobal.com/products/raycon-ai-notetaker",
+    "label": "View Notetaker product",
+    "more": [
+      [
+        "iOS app",
+        "https://apps.apple.com/us/app/raycon-notes/id6756375627"
+      ],
+      [
+        "Android app",
+        "https://play.google.com/store/apps/details?id=com.raycon.flow"
+      ]
+    ]
+  },
+  {
+    "id": "raycon-tunes",
+    "name": "Raycon Tunes",
+    "domain": "Consumer audio • Bluetooth • Firmware",
+    "kind": "Professional project • Current work",
+    "tags": [
+      "Mobile & IoT"
+    ],
+    "monogram": "RT",
+    "theme": "rose",
+    "summary": "Quality for audio-device companion experiences and physical-device interoperability.",
+    "role": "Companion-app and connected audio hardware QA.",
+    "challenge": "Headphones and earbuds need consistent app connectivity, control behavior and firmware/device compatibility.",
+    "work": [
+      "Contributed to mobile and physical-device QA for the companion-app ecosystem.",
+      "Worked with multiple Raycon headphones and earbuds in hardware testing contexts.",
+      "Validated connectivity and firmware-related workflows where available; tracked build and device evidence."
+    ],
+    "evidence": "Hardware/software interoperability and cross-platform QA; customer device and unpublished build details excluded.",
+    "link": "https://play.google.com/store/apps/details?id=com.raycon.tunes",
+    "label": "Android app",
+    "more": [
+      [
+        "iOS app",
+        "https://apps.apple.com/us/app/raycon-tunes/id6760679739"
+      ]
+    ]
+  },
+  {
+    "id": "powerley",
+    "name": "Powerley",
+    "domain": "Energy management • AI • IoT",
+    "kind": "Professional project",
+    "tags": [
+      "Mobile & IoT",
+      "AI quality"
+    ],
+    "monogram": "PW",
+    "theme": "gold",
+    "summary": "Tested an AI-enabled energy management mobile app and physical PowerBridge hardware.",
+    "role": "Mobile and connected-device QA.",
+    "challenge": "Energy insights depend on reliable device data and a consistent experience between physical hardware and mobile software.",
+    "work": [
+      "Tested the AI-enabled energy app.",
+      "Performed hands-on testing of the connected PowerBridge hardware.",
+      "Validated software and hardware integration behavior and investigated observed failures."
+    ],
+    "evidence": "Physical-device validation and AI-enabled consumer product QA. Private engineering artifacts are not shared.",
+    "link": "https://powerley.com/",
+    "label": "Visit Powerley"
+  },
+  {
+    "id": "qvin",
+    "name": "Qvin",
+    "domain": "Clinical research • Healthcare SaaS",
+    "kind": "Professional project",
+    "tags": [
+      "Mobile & IoT",
+      "API & Web"
+    ],
+    "monogram": "QV",
+    "theme": "rose",
+    "summary": "Cross-platform quality across Android, iOS, iPad and dashboard for a clinical workflow system.",
+    "role": "Full-system functional and cross-platform QA.",
+    "challenge": "Clinical software requires consistent data and workflow behavior across multiple application surfaces.",
+    "work": [
+      "Tested Android and iOS apps, iPad experiences and dashboard functionality.",
+      "Validated end-to-end workflows and platform consistency.",
+      "Investigated system behavior and documented findings across different surfaces."
+    ],
+    "evidence": "Healthcare workflow quality and multi-device coverage; no clinical data, records or patient information is shown.",
+    "link": "https://qvin.com/",
+    "label": "Visit Qvin"
+  },
+  {
+    "id": "canvas8",
+    "name": "Canvas8",
+    "domain": "Consumer insights • Web platform",
+    "kind": "Professional project • via TulipTech",
+    "tags": [
+      "API & Web",
+      "QA leadership"
+    ],
+    "monogram": "C8",
+    "theme": "violet",
+    "summary": "Web platform testing for the consumer-insights experience.",
+    "role": "QA contribution while working with TulipTech.",
+    "challenge": "A research and insights platform requires functional reliability and clear user journeys.",
+    "work": [
+      "Tested the web platform as part of client QA work.",
+      "Applied functional test coverage and documented issues.",
+      "Supported quality verification and defect reporting in the team workflow."
+    ],
+    "evidence": "Client-facing web QA experience; detailed client test artifacts are not public.",
+    "link": "https://www.canvas8.com/sg",
+    "label": "Visit Canvas8"
+  },
+  {
+    "id": "wtvglobal",
+    "name": "WTVGlobal",
+    "domain": "Virtual events • Streaming • Web",
+    "kind": "Professional project • via TulipTech",
+    "tags": [
+      "API & Web",
+      "QA leadership"
+    ],
+    "monogram": "WTV",
+    "theme": "blue",
+    "summary": "Full-system testing for a technology platform supporting virtual meetings and events.",
+    "role": "Web and system QA contribution through TulipTech.",
+    "challenge": "Client experiences depend on reliable end-to-end application behavior.",
+    "work": [
+      "Tested the system and its user-facing workflows.",
+      "Applied functional and regression testing practices.",
+      "Reported reproducible quality issues and supported verification."
+    ],
+    "evidence": "Web and platform QA across client-facing technology. Internal project records remain confidential.",
+    "link": "https://wtvglobal.com/",
+    "label": "Visit WTVGlobal"
+  },
+  {
+    "id": "turing",
+    "name": "Turing engagements",
+    "domain": "Remote technology projects",
+    "kind": "Professional engagement",
+    "tags": [
+      "API & Web"
+    ],
+    "monogram": "TU",
+    "theme": "mint",
+    "summary": "Worked on distributed project engagements involving Alibaba and Meta through Turing.",
+    "role": "Project contributor through Turing; not direct employment by Alibaba or Meta.",
+    "challenge": "Distributed project work requires accurate interpretation of instructions and clear delivery evidence.",
+    "work": [
+      "Contributed to multiple projects through the Turing engagement channel.",
+      "Worked with project requirements and documented work within the assigned scope."
+    ],
+    "evidence": "Engagement history is user-confirmed. Client-specific tasks, datasets and output metrics are intentionally not represented.",
+    "link": "https://www.turing.com/",
+    "label": "Visit Turing"
+  },
+  {
+    "id": "orchestrator",
+    "name": "Autonomous QA orchestration",
+    "domain": "Agentic AI • QA automation",
+    "kind": "Professional case study • Anonymized",
+    "tags": [
+      "AI quality",
+      "Automation",
+      "QA leadership"
+    ],
+    "monogram": "AI",
+    "theme": "mint",
+    "summary": "Ticket-driven AI workflow connects knowledge, test planning, execution, verification and report generation.",
+    "role": "Designed a knowledge-base-driven autonomous QA orchestrator.",
+    "challenge": "Repeated ticket interpretation and static test scripting create manual overhead across complex, evolving products.",
+    "work": [
+      "Created structured knowledge context for the system under test and coordinated AI assistants with work-tracking and collaboration context.",
+      "Designed workflows to generate test cases, operate an Android emulator/ADB, execute and classify outcomes from available evidence.",
+      "Separated deterministic replay, failure investigation, review and reusable automation drafts from initial generation."
+    ],
+    "evidence": "A repeatable QA workflow from ticket to evidence. Original code, internal integration credentials, and company knowledge bases are withheld. The independent public lab demonstrates related ideas without company data."
+  },
+  {
+    "id": "ocr",
+    "name": "OCR model quality benchmarking",
+    "domain": "AI/ML evaluation • Document intelligence",
+    "kind": "Professional case study • Anonymized",
+    "tags": [
+      "AI quality",
+      "QA leadership"
+    ],
+    "monogram": "OCR",
+    "theme": "gold",
+    "summary": "Evaluated OCR outputs across model versions with character-level correctness and reference comparisons.",
+    "role": "QA lead involvement in model comparison and evaluation reporting.",
+    "challenge": "Model updates can improve some characters and degrade others; aggregate accuracy alone can hide specific failures.",
+    "work": [
+      "Reviewed or prepared comparative evidence for three model versions against a reference OCR baseline.",
+      "Analyzed per-character and file-level accuracy patterns, residual errors and improvement opportunities.",
+      "Presented findings to support model iteration and quality review."
+    ],
+    "evidence": "Model benchmarking and error analysis methodology. Private samples, client data and exact model scores are withheld."
+  },
+  {
+    "id": "ai-reports",
+    "name": "AI-generated reporting",
+    "domain": "Generative AI • Document output",
+    "kind": "Professional case study • Anonymized",
+    "tags": [
+      "AI quality",
+      "API & Web"
+    ],
+    "monogram": "AR",
+    "theme": "violet",
+    "summary": "Quality planning for AI-generated PDF and presentation outputs grounded in business data.",
+    "role": "AI product QA and evaluation design.",
+    "challenge": "Generated business reports must match source facts, format and audience expectations.",
+    "work": [
+      "Designed coverage for PDF/PPT generation, output formats, data grounding, and consistency.",
+      "Considered hallucination, invalid-input scenarios, sensitive data handling and error behavior.",
+      "Structured functional and nonfunctional validation priorities."
+    ],
+    "evidence": "Documented QA coverage design; planning is not represented as completed execution or production release approval."
+  },
+  {
+    "id": "vlm",
+    "name": "Multimodal AI platform",
+    "domain": "AI agents • Workflow evaluation",
+    "kind": "Professional case study • Anonymized",
+    "tags": [
+      "AI quality",
+      "QA leadership",
+      "Delivery"
+    ],
+    "monogram": "VL",
+    "theme": "blue",
+    "summary": "Risk-based QA work planning for AI chat, skills, tasks, executions and evaluations.",
+    "role": "QA planning and coverage design.",
+    "challenge": "AI platforms involve non-deterministic responses and multi-step execution state that need explicit test criteria.",
+    "work": [
+      "Designed a seven-day QA work plan spanning chat, skills, requests, executions, evaluations, authentication and cross-module workflows.",
+      "Specified prompt/response validation, data consistency, failure paths and performance considerations.",
+      "Planned regression, smoke and critical-path validation."
+    ],
+    "evidence": "Structured test planning and traceability. The source is a work plan, not a claim that every listed test was executed."
+  },
+  {
+    "id": "enterprise",
+    "name": "Enterprise workflow QA",
+    "domain": "Multi-tenant SaaS • Web • API",
+    "kind": "Professional case study • Anonymized",
+    "tags": [
+      "API & Web",
+      "Automation",
+      "QA leadership",
+      "Delivery"
+    ],
+    "monogram": "EW",
+    "theme": "mint",
+    "summary": "End-to-end automation and manual testing for enterprise administration, assignment, configuration and users workflows.",
+    "role": "Quality engineering and delivery evidence across enterprise workflows.",
+    "challenge": "Multi-tenant SaaS changes can affect dependent entities, permissions, integration and large seeded datasets.",
+    "work": [
+      "Validated browser and API behavior, data consistency, state changes, exports and cross-surface workflows.",
+      "Developed Playwright/TypeScript and API test coverage, triaged observed defects and maintained evidence-based handover reports.",
+      "Coordinated testing scope, blockers, retesting and clear release recommendations."
+    ],
+    "evidence": "Automation reports, independent test assertions, functional validation and QA handover; private company code and ticket records withheld."
+  },
+  {
+    "id": "performance",
+    "name": "Performance & volume engineering",
+    "domain": "Load • Stress • Soak • Volume",
+    "kind": "Professional case study • Anonymized",
+    "tags": [
+      "Automation",
+      "API & Web",
+      "QA leadership"
+    ],
+    "monogram": "PE",
+    "theme": "gold",
+    "summary": "Designed and executed API and application performance activities with workload and evidence safeguards.",
+    "role": "Performance QA planning, scripting, execution and reporting.",
+    "challenge": "Concurrency, data volume, latency and resource constraints need controlled measurement, not assumptions about capacity.",
+    "work": [
+      "Designed k6 test profiles for baseline, load, stress and volume activities with defined safeguards and test scope.",
+      "Reviewed HTTP failures, latency, checks, dropped work and workload constraints; separated measured outcomes from incomplete scope.",
+      "Prepared QA findings and handover material and identified cases requiring further verification."
+    ],
+    "evidence": "Performance framework work, evidence interpretation and limitations reporting. Confidential exact load results and infrastructure details are not shared."
+  },
+  {
+    "id": "case-management",
+    "name": "Configurable operations platform",
+    "domain": "Enterprise SaaS • Business workflows",
+    "kind": "Professional case study • Anonymized",
+    "tags": [
+      "API & Web",
+      "QA leadership",
+      "Delivery"
+    ],
+    "monogram": "CM",
+    "theme": "rose",
+    "summary": "Complex business workflow QA involving configuration, forms, document generation, calculations and cross-device validation.",
+    "role": "QA delivery and test-strategy contribution.",
+    "challenge": "Different customer configurations must preserve correct data, calculations and generated documents across a changing release scope.",
+    "work": [
+      "Worked across functional, end-to-end, configuration, data-mapping, print/PDF and regression coverage.",
+      "Coordinated quality evidence and project-level effort estimation, prioritization and status reporting.",
+      "Tracked unresolved or unverified scope rather than claiming full sign-off."
+    ],
+    "evidence": "QA leadership, effort planning and risk communication on configurable enterprise product workflows. No customer-specific content is shown."
+  },
+  {
+    "id": "agentic-lab",
+    "name": "Agentic QA Lab",
+    "domain": "Independent project • Python • CI",
+    "kind": "Independent portfolio project",
+    "tags": [
+      "AI quality",
+      "Automation",
+      "API & Web",
+      "QA leadership"
+    ],
+    "monogram": "LAB",
+    "theme": "mint",
+    "summary": "A runnable public demonstration of test orchestration, actual local API validation, LLM evaluation, risk triage and release decisions.",
+    "role": "Independent, AI-assisted clean-room project; not employer work.",
+    "challenge": "A portfolio needs inspectable evidence of method, actual results and honest release gates.",
+    "work": [
+      "Built a synthetic order-support system and loopback HTTP/SQLite service, deterministic oracle and local LLM evaluation.",
+      "Verified 27 framework tests on Python 3.14 and 3.15, 24/24 initial clean HTTP scenarios, and mutation detection; documented raw LLM failures instead of hiding them.",
+      "Created a local web dashboard for running suites and reading case evidence; verified GitHub Actions on both Python versions."
+    ],
+    "evidence": "Public code, architecture, case-level reports, policy guard fixtures, QA Lead release review and CI results. All data is synthetic.",
+    "link": "https://github.com/saSaimon/agentic-qa-lab",
+    "label": "Explore source code",
+    "more": [
+      [
+        "CI and artifacts",
+        "https://github.com/saSaimon/agentic-qa-lab/actions/runs/52969431788"
+      ],
+      [
+        "QA Lead release review",
+        "https://github.com/saSaimon/agentic-qa-lab/blob/main/docs/QA_LEAD_RELEASE_REVIEW.md"
+      ]
+    ]
+  }
+]
