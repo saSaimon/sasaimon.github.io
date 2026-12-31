@@ -16,18 +16,18 @@
       "primary_evidence_pass": 231,
       "primary_evidence_fail": 0,
       "primary_evidence_not_run": 0,
-      "source": "automation/reports/playwright-python-expanded/framework-summary.json",
-      "source_sha256": "9ad3ec14fa9a48245b99aa3ee1a311cf1ec819fd777b6cadad84a3f5705184a9",
+      "source": "automation/reports/race-regression/full-python-summary.json",
+      "source_sha256": "dffead6f96d2bfda532131dea7f670880cc054122a4bfaf469570f5e9d838833",
       "status": "PASS"
     },
     {
       "project": "Playwright TypeScript",
-      "logical_cases": 231,
-      "primary_evidence_pass": 231,
+      "logical_cases": 242,
+      "primary_evidence_pass": 242,
       "primary_evidence_fail": 0,
       "primary_evidence_not_run": 0,
-      "source": "automation/reports/playwright-typescript-expanded/framework-summary.json",
-      "source_sha256": "e0eb3cb760393c9773e5efb5d5c5c6a350891d051e3415855b571ad6bfa1fd77",
+      "source": "automation/reports/race-regression/full-typescript-summary.json",
+      "source_sha256": "ff5feb50cf7b514dc9973c6eea8a3afb74ad65865a9590167872990a7cc5f409",
       "status": "PASS"
     },
     {

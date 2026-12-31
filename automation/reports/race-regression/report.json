@@ -1,0 +1,232 @@
+{
+  "scope": "Independent fictional OrderFlow local browser regression, not real tenant or production testing",
+  "source_provenance": {
+    "before_commit": "95d1256d3ef45ee3d9cd69887957814257dc9a73",
+    "fixed_run": "Local uncommitted patch on that base; no hosted CI result claimed.",
+    "fixed_file_sha256": {
+      "app/app.js": "cad2652e766792b9c86085db905dd412e47c5b5a6dd19adbc08b290c88ed78a9",
+      "app/index.html": "e47a930d9e9b7bc4b1bcb121bb21a5f65d9ba8d3c1081ead79e2619c029ed635",
+      "suites/playwright-typescript/tests/race-regressions.spec.ts": "0bd6e78c4a8342bea101659fc1394db4ccaad965964da3a7343ee19c2a2283e8"
+    }
+  },
+  "full_post_fix_regressions": {
+    "typescript": {
+      "suite": "Playwright TypeScript",
+      "started_with_fresh_fixture": true,
+      "projects": [
+        "chromium-desktop"
+      ],
+      "finished_utc": "2026-12-31T23:40:04.141Z",
+      "total": 242,
+      "passed": 242,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "duration_ms": 42613.393000000004,
+      "exit_code": 0
+    },
+    "python": {
+      "suite": "Playwright Python",
+      "started_with_fresh_fixture": true,
+      "engine": "chromium",
+      "profile": "desktop",
+      "finished_utc": "2026-12-31T23:41:10.337952+00:00",
+      "exit_code": 0,
+      "total": 231,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 231
+    }
+  },
+  "before": {
+    "summary": {
+      "suite": "Playwright TypeScript",
+      "started_with_fresh_fixture": true,
+      "projects": [
+        "chromium-desktop"
+      ],
+      "finished_utc": "2026-12-31T23:37:48.439Z",
+      "total": 2,
+      "passed": 0,
+      "failed": 2,
+      "flaky": 0,
+      "skipped": 0,
+      "duration_ms": 1457.501,
+      "exit_code": 1
+    },
+    "cases": [
+      {
+        "name": "MQ-034 | Delayed Alpha response cannot render under Beta identity",
+        "status": "failed",
+        "duration_ms": 637,
+        "observations": {
+          "oldIds": [
+            "ORD-A-1002",
+            "ORD-A-1001"
+          ],
+          "betaIds": [
+            "ORD-B-1001"
+          ],
+          "shown": [
+            "ORD-A-1002",
+            "ORD-A-1001"
+          ],
+          "identity": "beta-manager"
+        },
+        "screenshots": [
+          "before-MQ-034-before-release.png",
+          "before-MQ-034-after-release.png"
+        ]
+      },
+      {
+        "name": "MQ-035 | Earlier processing response cannot overwrite latest shipped filter",
+        "status": "failed",
+        "duration_ms": 575,
+        "observations": {
+          "oldIds": [
+            "ORD-A-1002"
+          ],
+          "shippedIds": [
+            "ORD-A-1001"
+          ],
+          "shown": [
+            "ORD-A-1002"
+          ],
+          "selected": "shipped"
+        },
+        "screenshots": [
+          "before-MQ-035-before-release.png",
+          "before-MQ-035-after-release.png"
+        ]
+      }
+    ]
+  },
+  "fixed": {
+    "summary": {
+      "suite": "Playwright TypeScript",
+      "started_with_fresh_fixture": true,
+      "projects": [
+        "chromium-desktop"
+      ],
+      "finished_utc": "2026-12-31T23:39:08.170Z",
+      "total": 11,
+      "passed": 11,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "duration_ms": 3059.656,
+      "exit_code": 0
+    },
+    "cases": [
+      {
+        "name": "MQ-034 | Delayed Alpha response cannot render under Beta identity",
+        "status": "passed",
+        "duration_ms": 567,
+        "observations": {
+          "oldIds": [
+            "ORD-A-1002",
+            "ORD-A-1001"
+          ],
+          "betaIds": [
+            "ORD-B-1001"
+          ],
+          "shown": [
+            "ORD-B-1001"
+          ],
+          "identity": "beta-manager"
+        },
+        "screenshots": [
+          "fixed-MQ-034-before-release.png",
+          "fixed-MQ-034-after-release.png"
+        ]
+      },
+      {
+        "name": "MQ-035 | Earlier processing response cannot overwrite latest shipped filter",
+        "status": "passed",
+        "duration_ms": 508,
+        "observations": {
+          "oldIds": [
+            "ORD-A-1002"
+          ],
+          "shippedIds": [
+            "ORD-A-1001"
+          ],
+          "shown": [
+            "ORD-A-1001"
+          ],
+          "selected": "shipped"
+        },
+        "screenshots": [
+          "fixed-MQ-035-before-release.png",
+          "fixed-MQ-035-after-release.png"
+        ]
+      },
+      {
+        "name": "RACE-03 | Stale Alpha error cannot overwrite Beta session status or list",
+        "status": "passed",
+        "duration_ms": 335,
+        "observations": {},
+        "screenshots": []
+      },
+      {
+        "name": "RACE-04 | Stale earlier filter error cannot overwrite newer success",
+        "status": "passed",
+        "duration_ms": 350,
+        "observations": {},
+        "screenshots": []
+      },
+      {
+        "name": "RACE-05 | Logout invalidates held list, no hidden previous-tenant rows remain",
+        "status": "passed",
+        "duration_ms": 254,
+        "observations": {},
+        "screenshots": []
+      },
+      {
+        "name": "RACE-06 | Active failed list is distinct from empty success and clears stale rows",
+        "status": "passed",
+        "duration_ms": 345,
+        "observations": {},
+        "screenshots": []
+      },
+      {
+        "name": "RACE-07 | Delayed Alpha creation cannot change Beta UI but persisted Alpha write is retained",
+        "status": "passed",
+        "duration_ms": 371,
+        "observations": {},
+        "screenshots": []
+      },
+      {
+        "name": "RACE-08 | Same-account re-login invalidates prior session response",
+        "status": "passed",
+        "duration_ms": 321,
+        "observations": {},
+        "screenshots": []
+      },
+      {
+        "name": "RACE-09 | Delayed Alpha cancellation cannot overwrite Beta UI or authorization",
+        "status": "passed",
+        "duration_ms": 492,
+        "observations": {},
+        "screenshots": []
+      },
+      {
+        "name": "RACE-10 | Delayed creation preserves a filter applied after submission",
+        "status": "passed",
+        "duration_ms": 348,
+        "observations": {},
+        "screenshots": []
+      },
+      {
+        "name": "RACE-11 | Superseded response cannot clear the active loading state",
+        "status": "passed",
+        "duration_ms": 338,
+        "observations": {},
+        "screenshots": []
+      }
+    ]
+  },
+  "method": "Playwright route.fetch obtains actual isolated API response; deferred release controls deterministic delivery order. Two frames after body completion permit render. Stale-error cases deliberately inject synthetic 503.",
+  "patch": "Immutable session generation and list generation gate all success/error/finalization paths; explicit list loading/error state; stale mutation UI results ignored without pretending persisted writes were reversed."
+}

@@ -13,8 +13,8 @@ def check(title,path,extract):
  d,sha=load(path);design,passed,failed,not_run=extract(d)
  assert title in rows,(title,'not listed');assert design==rows[title]['logical_cases'],(title,design,rows[title]['logical_cases']);assert all(isinstance(n,int) and n>=0 for n in (design,passed,failed,not_run));assert design==passed+failed+not_run,(title,design,passed,failed,not_run)
  result.append({'project':title,'logical_cases':design,'primary_evidence_pass':passed,'primary_evidence_fail':failed,'primary_evidence_not_run':not_run,'source':path,'source_sha256':sha,'status':'PASS'})
-check('Playwright Python','automation/reports/playwright-python-expanded/framework-summary.json',lambda d:(d['total'],d['passed'],d['failed']+d['errors'],d['skipped']))
-check('Playwright TypeScript','automation/reports/playwright-typescript-expanded/framework-summary.json',lambda d:(d['total'],d['passed'],d['failed']+d['flaky'],d['skipped']))
+check('Playwright Python','automation/reports/race-regression/full-python-summary.json',lambda d:(d['total'],d['passed'],d['failed']+d['errors'],d['skipped']))
+check('Playwright TypeScript','automation/reports/race-regression/full-typescript-summary.json',lambda d:(d['total'],d['passed'],d['failed']+d['flaky'],d['skipped']))
 check('Selenium Grid','automation/reports/selenium-grid-expanded/verification.json',lambda d:(d['unique_design']+d['legacy_or_other'],d['all_pytest']['PASSED'],d['all_pytest']['FAILED'],d['all_pytest']['SKIPPED']))
 for title,slug in [('Appium + Selenium','appium-selenium'),('Playwright Mobile Walker','playwright-mobile-walker')]:
  check(title,'automation/reports/native-full-initial/aggregate.json',lambda d,slug=slug:(lambda x:(x['designed'],x['passed'],x['failed'],x['not_run']))(d['suite_summary'][slug]))

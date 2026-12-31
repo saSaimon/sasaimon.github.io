@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites id="" name="" tests="11" failures="0" skipped="0" errors="0" time="3.059656">
+<testsuite name="race-regressions.spec.ts" timestamp="2026-12-31T23:39:05.192Z" hostname="local-workstation" tests="11" failures="0" skipped="0" time="4.229" errors="0">
+<testcase name="MQ-034 | Delayed Alpha response cannot render under Beta identity" classname="race-regressions.spec.ts" time="0.567">
+<system-out>
+
+[[ATTACHMENT|artifacts/race-regressions-MQ-034-De-ad2f3--render-under-Beta-identity-chromium-desktop/attachments/MQ-034-before-release-2dfe7f38bfe9f15327ea9b897f9dbb154481d204.png]]
+
+[[ATTACHMENT|artifacts/race-regressions-MQ-034-De-ad2f3--render-under-Beta-identity-chromium-desktop/attachments/MQ-034-after-release-ca4ddd176bc38246a858656a01454e33ff9750fd.png]]
+
+</system-out>
+</testcase>
+<testcase name="MQ-035 | Earlier processing response cannot overwrite latest shipped filter" classname="race-regressions.spec.ts" time="0.508">
+<system-out>
+
+[[ATTACHMENT|artifacts/race-regressions-MQ-035-Ea-e0586-write-latest-shipped-filter-chromium-desktop/attachments/MQ-035-before-release-390e4d775bc773529d69a8b0ab561ca40cfc9989.png]]
+
+[[ATTACHMENT|artifacts/race-regressions-MQ-035-Ea-e0586-write-latest-shipped-filter-chromium-desktop/attachments/MQ-035-after-release-ad7106140e1c6eb100301038e8dad6738d8b4fe4.png]]
+
+</system-out>
+</testcase>
+<testcase name="RACE-03 | Stale Alpha error cannot overwrite Beta session status or list" classname="race-regressions.spec.ts" time="0.335">
+</testcase>
+<testcase name="RACE-04 | Stale earlier filter error cannot overwrite newer success" classname="race-regressions.spec.ts" time="0.35">
+</testcase>
+<testcase name="RACE-05 | Logout invalidates held list, no hidden previous-tenant rows remain" classname="race-regressions.spec.ts" time="0.254">
+</testcase>
+<testcase name="RACE-06 | Active failed list is distinct from empty success and clears stale rows" classname="race-regressions.spec.ts" time="0.345">
+</testcase>
+<testcase name="RACE-07 | Delayed Alpha creation cannot change Beta UI but persisted Alpha write is retained" classname="race-regressions.spec.ts" time="0.371">
+</testcase>
+<testcase name="RACE-08 | Same-account re-login invalidates prior session response" classname="race-regressions.spec.ts" time="0.321">
+</testcase>
+<testcase name="RACE-09 | Delayed Alpha cancellation cannot overwrite Beta UI or authorization" classname="race-regressions.spec.ts" time="0.492">
+</testcase>
+<testcase name="RACE-10 | Delayed creation preserves a filter applied after submission" classname="race-regressions.spec.ts" time="0.348">
+</testcase>
+<testcase name="RACE-11 | Superseded response cannot clear the active loading state" classname="race-regressions.spec.ts" time="0.338">
+</testcase>
+</testsuite>
+</testsuites>

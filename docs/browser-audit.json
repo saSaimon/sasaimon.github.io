@@ -1,7 +1,7 @@
 {
   "scope": "local actual Chromium responsive navigation smoke",
-  "case_count": 120,
-  "passed": 120,
+  "case_count": 123,
+  "passed": 123,
   "cases": [
     {
       "viewport": 320,
@@ -185,6 +185,11 @@
     },
     {
       "viewport": 320,
+      "route": "/automation/reports/race-regression/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -385,6 +390,11 @@
     },
     {
       "viewport": 390,
+      "route": "/automation/reports/race-regression/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -581,6 +591,11 @@
     {
       "viewport": 1440,
       "route": "/roles/work-samples/manual-qa/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/automation/reports/race-regression/",
       "status": "PASS"
     },
     {

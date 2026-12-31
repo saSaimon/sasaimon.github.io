@@ -3,8 +3,8 @@
     "title": "Playwright Python",
     "group": "Web automation",
     "logical_cases": 231,
-    "result": "924/924 hosted browser executions",
-    "scope": "Four browser/project combinations; 231 logical cases",
+    "result": "231/231 post-fix local Chrome; prior 924/924 hosted",
+    "scope": "Prior four browser/project combinations; new full local regression confirms UI correction. Latest hosted regression pending.",
     "report": "../automation/reports/playwright-python-expanded/",
     "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53048244969",
     "status": "Executed"
@@ -12,10 +12,10 @@
   {
     "title": "Playwright TypeScript",
     "group": "Web automation",
-    "logical_cases": 231,
-    "result": "924/924 hosted browser executions",
-    "scope": "Four browser/project combinations; 231 logical cases",
-    "report": "../automation/reports/playwright-typescript-expanded/",
+    "logical_cases": 242,
+    "result": "242/242 post-fix local Chrome incl. 11 race cases",
+    "scope": "Prior 231 cases: 924/924 hosted across browsers. The 2 actual before-fix failures and 11 post-fix passes are preserved; current hosted regression pending.",
+    "report": "../automation/reports/race-regression/",
     "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53048245007",
     "status": "Executed"
   },

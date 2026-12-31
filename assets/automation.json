@@ -8,8 +8,12 @@
       "tag": "Python \u00b7 Playwright \u00b7 pytest",
       "summary": "Page objects, browser workflows, API-backed assertions, role/tenant checks, and independent run reports.",
       "path": "suites/playwright-python",
-      "status": "231 unique logical cases; 924/924 expanded hosted browser executions passed (Chromium desktop/mobile, Firefox, WebKit)",
+      "status": "231/231 post-fix local Chromium regression passed; prior 924/924 hosted browser executions on original version; new hosted rerun pending.",
       "evidence": [
+        [
+          "Post-fix Python verification",
+          "reports/race-regression/full-python-summary.json"
+        ],
         [
           "Expanded interactive report",
           "reports/playwright-python-expanded/"
@@ -39,8 +43,12 @@
       "tag": "TypeScript \u00b7 Playwright Test",
       "summary": "Typed fixtures, browser and mobile viewport journeys, API reconciliation, reusable POM and trace reporting.",
       "path": "suites/playwright-typescript",
-      "status": "231 unique logical cases; 924/924 expanded hosted browser executions passed (Chromium desktop/mobile, Firefox, WebKit)",
+      "status": "242/242 post-fix local Chromium cases incl. 11 real race regressions; prior 231 logical cases had 924/924 hosted executions; new hosted run pending.",
       "evidence": [
+        [
+          "Actual UI defect before/after report",
+          "reports/race-regression/"
+        ],
         [
           "Expanded interactive report",
           "reports/playwright-typescript-expanded/"

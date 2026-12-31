@@ -1,0 +1,13 @@
+{
+  "suite": "Playwright Python",
+  "started_with_fresh_fixture": true,
+  "engine": "chromium",
+  "profile": "desktop",
+  "finished_utc": "2026-12-31T23:41:10.337952+00:00",
+  "exit_code": 0,
+  "total": 231,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": 231
+}

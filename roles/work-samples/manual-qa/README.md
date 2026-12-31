@@ -23,3 +23,7 @@ python3 build_report.py  # regenerates navigation from retained baseline evidenc
 ```
 
 Use a new output path for every retest so original failure evidence stays intact. The observation script is assistant-assisted reproducibility tooling, not 30 human manual tests. Read the actual [raw JSON](evidence/observations.json) and [initial raw JSON](evidence/initial-attempt/observations.json). The manual CSV includes preconditions, steps, expected, observed verdict, actual data and evidence. Designed cases without evidence remain NOT_RUN. Read [limitations and release policy](docs/TEST-PLAN.md) for honest scope.
+
+## Subsequent independent fix verification
+
+Source revision `8b6097be0d6e610398f6bae7385c098f73fb1aa1` in the public fictional OrderFlow repository independently reproduces both original failures before patching and records their repair. [Actual before/after regression evidence](https://github.com/saSaimon/orderflow-quality-platform/tree/main/suites/playwright-typescript/evidence/race-regression) shows 11/11 focused race checks passed after the fix, plus 242/242 TypeScript and 231/231 Python full local Chromium regressions. This original manual work sample remains a historical 28 PASS / 2 FAIL / 12 NOT_RUN baseline, not retroactively reclassified. No real employer issue or production security assessment is claimed.

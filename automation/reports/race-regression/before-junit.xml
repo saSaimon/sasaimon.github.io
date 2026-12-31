@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites id="" name="" tests="2" failures="2" skipped="0" errors="0" time="1.457501">
+<testsuite name="race-regressions.spec.ts" timestamp="2026-12-31T23:37:47.033Z" hostname="local-workstation" tests="2" failures="2" skipped="0" time="1.212" errors="0">
+<testcase name="MQ-034 | Delayed Alpha response cannot render under Beta identity" classname="race-regressions.spec.ts" time="0.637">
+<system-out>
+
+[[ATTACHMENT|artifacts/race-regressions-MQ-034-De-ad2f3--render-under-Beta-identity-chromium-desktop/attachments/MQ-034-before-release-98c17d95dd8e167f72c1b98f118e94a5bd6d27a8.png]]
+
+[[ATTACHMENT|artifacts/race-regressions-MQ-034-De-ad2f3--render-under-Beta-identity-chromium-desktop/attachments/MQ-034-after-release-5e83db3f3026ce3caaffd540a68534913156149a.png]]
+
+[[ATTACHMENT|artifacts/race-regressions-MQ-034-De-ad2f3--render-under-Beta-identity-chromium-desktop/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/race-regressions-MQ-034-De-ad2f3--render-under-Beta-identity-chromium-desktop/error-context.md]]
+
+[[ATTACHMENT|artifacts/race-regressions-MQ-034-De-ad2f3--render-under-Beta-identity-chromium-desktop/trace.zip]]
+
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+  [chromium-desktop] › race-regressions.spec.ts:52:1 › MQ-034 | Delayed Alpha response cannot render under Beta identity 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 2
+
+      Array [
+    -   "ORD-B-1001",
+    +   "ORD-A-1002",
+    +   "ORD-A-1001",
+      ]
+
+      64 |     const shown=await rowIds(page);
+      65 |     await info.attach('MQ-034-observation',{body:JSON.stringify({oldIds,betaIds,shown,identity:await by(page,'identity').innerText()},null,2),contentType:'application/json'});
+    &gt; 66 |     expect(shown).toEqual(betaIds);
+         |                   ^
+      67 |     expect(shown.some(id=&gt;oldIds.includes(id))).toBeFalsy();
+      68 |     await expect(by(page,'identity')).toHaveText('beta-manager');
+      69 |   }finally{hold.release();}
+        at $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-typescript/tests/race-regressions.spec.ts:66:19
+
+    attachment #1: MQ-034-before-release (image/png) ───────────────────────────────────────────────
+    ../runs/race-before-fix/artifacts/race-regressions-MQ-034-De-ad2f3--render-under-Beta-identity-chromium-desktop/attachments/MQ-034-before-release-98c17d95dd8e167f72c1b98f118e94a5bd6d27a8.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: MQ-034-after-release (image/png) ────────────────────────────────────────────────
+    ../runs/race-before-fix/artifacts/race-regressions-MQ-034-De-ad2f3--render-under-Beta-identity-chromium-desktop/attachments/MQ-034-after-release-5e83db3f3026ce3caaffd540a68534913156149a.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../runs/race-before-fix/artifacts/race-regressions-MQ-034-De-ad2f3--render-under-Beta-identity-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../runs/race-before-fix/artifacts/race-regressions-MQ-034-De-ad2f3--render-under-Beta-identity-chromium-desktop/error-context.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../runs/race-before-fix/artifacts/race-regressions-MQ-034-De-ad2f3--render-under-Beta-identity-chromium-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace ../runs/race-before-fix/artifacts/race-regressions-MQ-034-De-ad2f3--render-under-Beta-identity-chromium-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+</failure>
+</testcase>
+<testcase name="MQ-035 | Earlier processing response cannot overwrite latest shipped filter" classname="race-regressions.spec.ts" time="0.575">
+<system-out>
+
+[[ATTACHMENT|artifacts/race-regressions-MQ-035-Ea-e0586-write-latest-shipped-filter-chromium-desktop/attachments/MQ-035-before-release-1baa7429b139fa355bd0af804d181625d999bb15.png]]
+
+[[ATTACHMENT|artifacts/race-regressions-MQ-035-Ea-e0586-write-latest-shipped-filter-chromium-desktop/attachments/MQ-035-after-release-2a42028629c71523c223d56a7b7f2e021d5bda99.png]]
+
+[[ATTACHMENT|artifacts/race-regressions-MQ-035-Ea-e0586-write-latest-shipped-filter-chromium-desktop/test-failed-1.png]]
+
+[[ATTACHMENT|artifacts/race-regressions-MQ-035-Ea-e0586-write-latest-shipped-filter-chromium-desktop/error-context.md]]
+
+[[ATTACHMENT|artifacts/race-regressions-MQ-035-Ea-e0586-write-latest-shipped-filter-chromium-desktop/trace.zip]]
+
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+  [chromium-desktop] › race-regressions.spec.ts:71:1 › MQ-035 | Earlier processing response cannot overwrite latest shipped filter 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Array [
+    -   "ORD-A-1001",
+    +   "ORD-A-1002",
+      ]
+
+      84 |     await info.attach('MQ-035-observation',{body:JSON.stringify({oldIds,shippedIds,shown,selected:await by(page,'order-filter').inputValue()},null,2),contentType:'application/json'});
+      85 |     await expect(by(page,'order-filter')).toHaveValue('shipped');
+    &gt; 86 |     expect(shown).toEqual(shippedIds);
+         |                   ^
+      87 |     await expect(by(page,'order-status')).toHaveText('shipped');
+      88 |   }finally{hold.release();}
+      89 | });
+        at $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-typescript/tests/race-regressions.spec.ts:86:19
+
+    attachment #1: MQ-035-before-release (image/png) ───────────────────────────────────────────────
+    ../runs/race-before-fix/artifacts/race-regressions-MQ-035-Ea-e0586-write-latest-shipped-filter-chromium-desktop/attachments/MQ-035-before-release-1baa7429b139fa355bd0af804d181625d999bb15.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: MQ-035-after-release (image/png) ────────────────────────────────────────────────
+    ../runs/race-before-fix/artifacts/race-regressions-MQ-035-Ea-e0586-write-latest-shipped-filter-chromium-desktop/attachments/MQ-035-after-release-2a42028629c71523c223d56a7b7f2e021d5bda99.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../runs/race-before-fix/artifacts/race-regressions-MQ-035-Ea-e0586-write-latest-shipped-filter-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../runs/race-before-fix/artifacts/race-regressions-MQ-035-Ea-e0586-write-latest-shipped-filter-chromium-desktop/error-context.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../runs/race-before-fix/artifacts/race-regressions-MQ-035-Ea-e0586-write-latest-shipped-filter-chromium-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace ../runs/race-before-fix/artifacts/race-regressions-MQ-035-Ea-e0586-write-latest-shipped-filter-chromium-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

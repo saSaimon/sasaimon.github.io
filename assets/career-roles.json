@@ -184,7 +184,9 @@
         },
         "report": "../roles/work-samples/manual-qa/",
         "repo": "https://github.com/saSaimon/manual-qa-work-sample",
-        "note": "The actual two failures are controlled delayed-response UI races in the synthetic application (stale tenant rows and stale filter results); API authorization was independently verified, no confirmed employer or production vulnerability. Original evidence and one initial locator blocker are preserved. This is assistant-assisted independent demonstration, not historical human execution."
+        "note": "The actual two failures are controlled delayed-response UI races in the synthetic application (stale tenant rows and stale filter results); API authorization was independently verified, no confirmed employer or production vulnerability. Original evidence and one initial locator blocker are preserved. This is assistant-assisted independent demonstration, not historical human execution. Subsequent independent fix: both original failures reproduced before correction; 11/11 focused race tests passed after. TypeScript 242/242 and Python 231/231 post-fix local regressions passed. Original manual baseline verdicts remain unchanged.",
+        "secondary_report": "../automation/reports/race-regression/",
+        "secondary_label": "Actual defect fix and retest evidence"
       }
     },
     {
