@@ -1,9 +1,9 @@
 {
   "status": "PASS",
-  "indexable_pages": 35,
-  "canonical_urls": 35,
-  "sitemap_entries": 35,
-  "noindex_evidence_pages": 22,
+  "indexable_pages": 36,
+  "canonical_urls": 36,
+  "sitemap_entries": 36,
+  "noindex_evidence_pages": 23,
   "all_internal_links": "PASS",
   "profile_jsonld": "PASS",
   "unique_titles": "PASS",

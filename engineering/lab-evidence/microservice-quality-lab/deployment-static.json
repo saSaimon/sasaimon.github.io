@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-12-31T23:33:46Z",
+  "scope": "Ruby YAML parse and structural assertions only; no Docker, kubectl, kind or hosted execution.",
+  "checks": {
+    "three_compose_services": true,
+    "internal_network": true,
+    "no_host_ports": true,
+    "independent_volumes": true,
+    "readiness_checks": true,
+    "dependencies_wait_for_health": true,
+    "kube_dedicated_namespace": true,
+    "kube_three_disposable_service_pairs": true,
+    "kube_probes_and_local_image": true,
+    "hosted_compose_smoke_command": true
+  },
+  "gate": "PASS"
+}

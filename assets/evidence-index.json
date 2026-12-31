@@ -168,5 +168,15 @@
     "report": "../engineering/lab-evidence/secure-saas-quality-gate/",
     "ci": "https://github.com/saSaimon/secure-saas-quality-gate/actions/runs/53055103602",
     "status": "Executed"
+  },
+  {
+    "title": "Microservice Quality Lab",
+    "group": "API & integration",
+    "logical_cases": 225,
+    "result": "225/225 standalone cases passed locally and hosted; Docker Compose smoke 6/6",
+    "scope": "456 client HTTP steps per standalone run; separate 10-step Compose smoke. Disposable kind run pending.",
+    "report": "../engineering/lab-evidence/microservice-quality-lab/",
+    "ci": "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53056178211",
+    "status": "Executed"
   }
 ]

@@ -1,0 +1,228 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="Microservice logical integration matrix" tests="225" failures="0" errors="0" skipped="0">
+  <testcase classname="Authentication" name="MSQ-001 missing auth: list" time="0.003456" />
+  <testcase classname="Authentication" name="MSQ-002 missing auth: detail" time="0.000838" />
+  <testcase classname="Authentication" name="MSQ-003 missing auth: create" time="0.000896" />
+  <testcase classname="Authentication" name="MSQ-004 missing auth: cancel" time="0.000798" />
+  <testcase classname="Authentication" name="MSQ-005 unknown auth: list" time="0.0007830000000000001" />
+  <testcase classname="Authentication" name="MSQ-006 unknown auth: detail" time="0.000815" />
+  <testcase classname="Authentication" name="MSQ-007 unknown auth: create" time="0.000919" />
+  <testcase classname="Authentication" name="MSQ-008 unknown auth: cancel" time="0.0012909999999999998" />
+  <testcase classname="Authentication" name="MSQ-009 case mismatch auth: list" time="0.000723" />
+  <testcase classname="Authentication" name="MSQ-010 case mismatch auth: detail" time="0.000727" />
+  <testcase classname="Authentication" name="MSQ-011 case mismatch auth: create" time="0.0006919999999999999" />
+  <testcase classname="Authentication" name="MSQ-012 case mismatch auth: cancel" time="0.0006670000000000001" />
+  <testcase classname="Authentication" name="MSQ-013 wrong scheme auth: list" time="0.000652" />
+  <testcase classname="Authentication" name="MSQ-014 wrong scheme auth: detail" time="0.0006760000000000001" />
+  <testcase classname="Authentication" name="MSQ-015 wrong scheme auth: create" time="0.0008219999999999999" />
+  <testcase classname="Authentication" name="MSQ-016 wrong scheme auth: cancel" time="0.0007379999999999999" />
+  <testcase classname="Authentication" name="MSQ-017 wrong prefix auth: list" time="0.0006810000000000001" />
+  <testcase classname="Authentication" name="MSQ-018 wrong prefix auth: detail" time="0.000823" />
+  <testcase classname="Authentication" name="MSQ-019 wrong prefix auth: create" time="0.001759" />
+  <testcase classname="Authentication" name="MSQ-020 wrong prefix auth: cancel" time="0.000703" />
+  <testcase classname="Authorization" name="MSQ-021 alpha-manager reads own order" time="0.003508" />
+  <testcase classname="Authorization" name="MSQ-022 beta-manager cannot read alpha order" time="0.002675" />
+  <testcase classname="Authorization" name="MSQ-023 beta-manager tenant list hides alpha order" time="0.002715" />
+  <testcase classname="Authorization" name="MSQ-024 alpha-viewer reads own order" time="0.003702" />
+  <testcase classname="Authorization" name="MSQ-025 beta-viewer cannot read alpha order" time="0.002702" />
+  <testcase classname="Authorization" name="MSQ-026 beta-viewer tenant list hides alpha order" time="0.002657" />
+  <testcase classname="Authorization" name="MSQ-027 alpha viewer cannot create" time="0.000789" />
+  <testcase classname="Authorization" name="MSQ-028 alpha viewer cannot cancel own order" time="0.003184" />
+  <testcase classname="Authorization" name="MSQ-029 beta manager cannot cancel alpha order" time="0.0034609999999999997" />
+  <testcase classname="Authorization" name="MSQ-030 beta-manager reads own order" time="0.0026219999999999998" />
+  <testcase classname="Authorization" name="MSQ-031 alpha-manager cannot read beta order" time="0.002713" />
+  <testcase classname="Authorization" name="MSQ-032 alpha-manager tenant list hides beta order" time="0.002698" />
+  <testcase classname="Authorization" name="MSQ-033 beta-viewer reads own order" time="0.0028490000000000004" />
+  <testcase classname="Authorization" name="MSQ-034 alpha-viewer cannot read beta order" time="0.003078" />
+  <testcase classname="Authorization" name="MSQ-035 alpha-viewer tenant list hides beta order" time="0.003954" />
+  <testcase classname="Authorization" name="MSQ-036 beta viewer cannot create" time="0.0008010000000000001" />
+  <testcase classname="Authorization" name="MSQ-037 beta viewer cannot cancel own order" time="0.003241" />
+  <testcase classname="Authorization" name="MSQ-038 alpha manager cannot cancel beta order" time="0.0037519999999999997" />
+  <testcase classname="Quantity validation" name="MSQ-039 reject quantity -1" time="0.001427" />
+  <testcase classname="Quantity validation" name="MSQ-040 reject quantity 0" time="0.001469" />
+  <testcase classname="Quantity validation" name="MSQ-041 reject quantity 11" time="0.0012350000000000002" />
+  <testcase classname="Quantity validation" name="MSQ-042 reject quantity 100" time="0.001088" />
+  <testcase classname="Quantity validation" name="MSQ-043 reject quantity 1.5" time="0.0010960000000000002" />
+  <testcase classname="Quantity validation" name="MSQ-044 reject quantity 10.1" time="0.001168" />
+  <testcase classname="Quantity validation" name="MSQ-045 reject quantity '1'" time="0.001125" />
+  <testcase classname="Quantity validation" name="MSQ-046 reject quantity '10'" time="0.001132" />
+  <testcase classname="Quantity validation" name="MSQ-047 reject quantity ''" time="0.001095" />
+  <testcase classname="Quantity validation" name="MSQ-048 reject quantity None" time="0.0011339999999999998" />
+  <testcase classname="Quantity validation" name="MSQ-049 reject quantity True" time="0.001204" />
+  <testcase classname="Quantity validation" name="MSQ-050 reject quantity False" time="0.002117" />
+  <testcase classname="Quantity validation" name="MSQ-051 reject quantity []" time="0.0010969999999999999" />
+  <testcase classname="Quantity validation" name="MSQ-052 reject quantity {}" time="0.0010869999999999999" />
+  <testcase classname="Quantity validation" name="MSQ-053 reject quantity [1]" time="0.001085" />
+  <testcase classname="Customer validation" name="MSQ-054 reject customer '' length/type 0" time="0.0010500000000000002" />
+  <testcase classname="Customer validation" name="MSQ-055 reject customer ' ' length/type 1" time="0.0010940000000000001" />
+  <testcase classname="Customer validation" name="MSQ-056 reject customer '\t' length/type 1" time="0.0010789999999999999" />
+  <testcase classname="Customer validation" name="MSQ-057 reject customer '\n' length/type 1" time="0.0011020000000000001" />
+  <testcase classname="Customer validation" name="MSQ-058 reject customer 'XXXXXXXXXX' length/type 81" time="0.0011" />
+  <testcase classname="Customer validation" name="MSQ-059 reject customer 'XXXXXXXXXX' length/type 100" time="0.0010960000000000002" />
+  <testcase classname="Customer validation" name="MSQ-060 reject customer 'None' length/type NoneType" time="0.001074" />
+  <testcase classname="Customer validation" name="MSQ-061 reject customer '0' length/type int" time="0.001101" />
+  <testcase classname="Customer validation" name="MSQ-062 reject customer 'True' length/type bool" time="0.0010789999999999999" />
+  <testcase classname="Customer validation" name="MSQ-063 reject customer '[]' length/type list" time="0.001248" />
+  <testcase classname="Customer validation" name="MSQ-064 reject customer '{}' length/type dict" time="0.001083" />
+  <testcase classname="SKU validation" name="MSQ-065 reject SKU ''" time="0.001553" />
+  <testcase classname="SKU validation" name="MSQ-066 reject SKU 'lamp'" time="0.001431" />
+  <testcase classname="SKU validation" name="MSQ-067 reject SKU 'LAMP '" time="0.0025470000000000002" />
+  <testcase classname="SKU validation" name="MSQ-068 reject SKU ' UNKNOWN'" time="0.001444" />
+  <testcase classname="SKU validation" name="MSQ-069 reject SKU 'UNKNOWN'" time="0.00149" />
+  <testcase classname="SKU validation" name="MSQ-070 reject SKU None" time="0.0011200000000000001" />
+  <testcase classname="SKU validation" name="MSQ-071 reject SKU 2" time="0.001083" />
+  <testcase classname="SKU validation" name="MSQ-072 reject SKU True" time="0.001106" />
+  <testcase classname="SKU validation" name="MSQ-073 reject SKU []" time="0.001098" />
+  <testcase classname="SKU validation" name="MSQ-074 reject SKU {}" time="0.001116" />
+  <testcase classname="Body validation" name="MSQ-075 required sku missing" time="0.001183" />
+  <testcase classname="Body validation" name="MSQ-076 required quantity missing" time="0.001071" />
+  <testcase classname="Body validation" name="MSQ-077 required customer missing" time="0.0009599999999999999" />
+  <testcase classname="Body validation" name="MSQ-078 invalid JSON truncated" time="0.0008179999999999999" />
+  <testcase classname="Body validation" name="MSQ-079 invalid JSON array" time="0.000786" />
+  <testcase classname="Body validation" name="MSQ-080 invalid JSON null" time="0.000786" />
+  <testcase classname="Body validation" name="MSQ-081 invalid JSON bool" time="0.000776" />
+  <testcase classname="Body validation" name="MSQ-082 invalid JSON two documents" time="0.000824" />
+  <testcase classname="Body validation" name="MSQ-083 invalid JSON empty" time="0.000791" />
+  <testcase classname="Body validation" name="MSQ-084 invalid JSON invalid syntax" time="0.001714" />
+  <testcase classname="Body validation" name="MSQ-085 invalid JSON oversize" time="0.0008179999999999999" />
+  <testcase classname="Body validation" name="MSQ-086 unknown extra field" time="0.0011619999999999998" />
+  <testcase classname="Idempotency validation" name="MSQ-087 invalid key missing" time="0.001127" />
+  <testcase classname="Idempotency validation" name="MSQ-088 invalid key empty" time="0.0011020000000000001" />
+  <testcase classname="Idempotency validation" name="MSQ-089 invalid key space only" time="0.001119" />
+  <testcase classname="Idempotency validation" name="MSQ-090 invalid key 129 chars" time="0.001099" />
+  <testcase classname="Idempotency validation" name="MSQ-091 invalid key 256 chars" time="0.0011140000000000002" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-092 alpha LAMP quantity 1 reservation reconciled" time="0.0032040000000000003" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-093 alpha LAMP quantity 5 reservation reconciled" time="0.002873" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-094 alpha LAMP quantity 10 reservation reconciled" time="0.002794" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-095 alpha MUG quantity 1 reservation reconciled" time="0.002939" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-096 alpha MUG quantity 5 reservation reconciled" time="0.002885" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-097 alpha MUG quantity 10 reservation reconciled" time="0.002813" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-098 alpha CABLE quantity 1 reservation reconciled" time="0.003794" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-099 alpha CABLE quantity 5 reservation reconciled" time="0.0028020000000000002" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-100 alpha CABLE quantity 10 reservation reconciled" time="0.0027519999999999997" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-101 beta LAMP quantity 1 reservation reconciled" time="0.002883" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-102 beta LAMP quantity 5 reservation reconciled" time="0.0028290000000000004" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-103 beta LAMP quantity 10 reservation reconciled" time="0.002884" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-104 beta MUG quantity 1 reservation reconciled" time="0.00294" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-105 beta MUG quantity 5 reservation reconciled" time="0.002841" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-106 beta MUG quantity 10 reservation reconciled" time="0.002863" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-107 beta CABLE quantity 1 reservation reconciled" time="0.0028740000000000003" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-108 beta CABLE quantity 5 reservation reconciled" time="0.002818" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-109 beta CABLE quantity 10 reservation reconciled" time="0.0038669999999999998" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-110 customer one character" time="0.0029500000000000004" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-111 customer 80 characters" time="0.002917" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-112 customer normalized whitespaces" time="0.002972" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-113 customer Unicode" time="0.00294" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-114 customer apostrophe" time="0.002996" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-115 single char key" time="0.0029519999999999998" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-116 128 char key" time="0.002969" />
+  <testcase classname="Creation &amp; consistency" name="MSQ-117 trimmed key" time="0.0029140000000000004" />
+  <testcase classname="Idempotency" name="MSQ-118 alpha LAMP exact replay has no second stock decrement" time="0.003995" />
+  <testcase classname="Idempotency" name="MSQ-119 alpha MUG exact replay has no second stock decrement" time="0.005545" />
+  <testcase classname="Idempotency" name="MSQ-120 alpha CABLE exact replay has no second stock decrement" time="0.003875" />
+  <testcase classname="Idempotency" name="MSQ-121 alpha conflicting sku=MUG" time="0.003791" />
+  <testcase classname="Idempotency" name="MSQ-122 alpha conflicting quantity=1" time="0.0038929999999999998" />
+  <testcase classname="Idempotency" name="MSQ-123 alpha conflicting quantity=10" time="0.003888" />
+  <testcase classname="Idempotency" name="MSQ-124 alpha conflicting customer=Changed" time="0.003997" />
+  <testcase classname="Idempotency" name="MSQ-125 alpha normalized key/customer replay" time="0.0039049999999999996" />
+  <testcase classname="Idempotency" name="MSQ-126 alpha replay after cancellation returns current state" time="0.004834" />
+  <testcase classname="Idempotency" name="MSQ-127 beta LAMP exact replay has no second stock decrement" time="0.0049900000000000005" />
+  <testcase classname="Idempotency" name="MSQ-128 beta MUG exact replay has no second stock decrement" time="0.004027" />
+  <testcase classname="Idempotency" name="MSQ-129 beta CABLE exact replay has no second stock decrement" time="0.003946" />
+  <testcase classname="Idempotency" name="MSQ-130 beta conflicting sku=MUG" time="0.004021" />
+  <testcase classname="Idempotency" name="MSQ-131 beta conflicting quantity=1" time="0.004095" />
+  <testcase classname="Idempotency" name="MSQ-132 beta conflicting quantity=10" time="0.004117" />
+  <testcase classname="Idempotency" name="MSQ-133 beta conflicting customer=Changed" time="0.004025" />
+  <testcase classname="Idempotency" name="MSQ-134 beta normalized key/customer replay" time="0.004744" />
+  <testcase classname="Idempotency" name="MSQ-135 beta replay after cancellation returns current state" time="0.004795" />
+  <testcase classname="Idempotency" name="MSQ-136 LAMP same key isolated across tenants" time="0.005784" />
+  <testcase classname="Idempotency" name="MSQ-137 MUG same key isolated across tenants" time="0.005881" />
+  <testcase classname="Idempotency" name="MSQ-138 CABLE same key isolated across tenants" time="0.005884" />
+  <testcase classname="Cancellation" name="MSQ-139 alpha LAMP: release and read-back" time="0.0049299999999999995" />
+  <testcase classname="Cancellation" name="MSQ-140 alpha LAMP: repeat cancellation idempotency" time="0.0064800000000000005" />
+  <testcase classname="Cancellation" name="MSQ-141 alpha LAMP: dependency release failure, confirmed retry" time="0.006988" />
+  <testcase classname="Cancellation" name="MSQ-142 alpha MUG: release and read-back" time="0.005071" />
+  <testcase classname="Cancellation" name="MSQ-143 alpha MUG: repeat cancellation idempotency" time="0.006019" />
+  <testcase classname="Cancellation" name="MSQ-144 alpha MUG: dependency release failure, confirmed retry" time="0.006809999999999999" />
+  <testcase classname="Cancellation" name="MSQ-145 alpha CABLE: release and read-back" time="0.004958000000000001" />
+  <testcase classname="Cancellation" name="MSQ-146 alpha CABLE: repeat cancellation idempotency" time="0.006794" />
+  <testcase classname="Cancellation" name="MSQ-147 alpha CABLE: dependency release failure, confirmed retry" time="0.006984" />
+  <testcase classname="Cancellation" name="MSQ-148 alpha: rejected confirmation False" time="0.004345" />
+  <testcase classname="Cancellation" name="MSQ-149 alpha: rejected confirmation None" time="0.004239" />
+  <testcase classname="Cancellation" name="MSQ-150 alpha: rejected confirmation 1" time="0.004296" />
+  <testcase classname="Cancellation" name="MSQ-151 alpha: rejected confirmation 'true'" time="0.004258" />
+  <testcase classname="Cancellation" name="MSQ-152 alpha: rejected confirmation []" time="0.005026" />
+  <testcase classname="Cancellation" name="MSQ-153 alpha: rejected confirmation {}" time="0.004216" />
+  <testcase classname="Cancellation" name="MSQ-154 alpha: missing order" time="0.001617" />
+  <testcase classname="Cancellation" name="MSQ-155 beta LAMP: release and read-back" time="0.005157" />
+  <testcase classname="Cancellation" name="MSQ-156 beta LAMP: repeat cancellation idempotency" time="0.006183" />
+  <testcase classname="Cancellation" name="MSQ-157 beta LAMP: dependency release failure, confirmed retry" time="0.0070940000000000005" />
+  <testcase classname="Cancellation" name="MSQ-158 beta MUG: release and read-back" time="0.005968" />
+  <testcase classname="Cancellation" name="MSQ-159 beta MUG: repeat cancellation idempotency" time="0.0062569999999999995" />
+  <testcase classname="Cancellation" name="MSQ-160 beta MUG: dependency release failure, confirmed retry" time="0.00713" />
+  <testcase classname="Cancellation" name="MSQ-161 beta CABLE: release and read-back" time="0.005155" />
+  <testcase classname="Cancellation" name="MSQ-162 beta CABLE: repeat cancellation idempotency" time="0.006201" />
+  <testcase classname="Cancellation" name="MSQ-163 beta CABLE: dependency release failure, confirmed retry" time="0.007861" />
+  <testcase classname="Cancellation" name="MSQ-164 beta: rejected confirmation False" time="0.004441" />
+  <testcase classname="Cancellation" name="MSQ-165 beta: rejected confirmation None" time="0.004515" />
+  <testcase classname="Cancellation" name="MSQ-166 beta: rejected confirmation 1" time="0.004498" />
+  <testcase classname="Cancellation" name="MSQ-167 beta: rejected confirmation 'true'" time="0.004567" />
+  <testcase classname="Cancellation" name="MSQ-168 beta: rejected confirmation []" time="0.004625" />
+  <testcase classname="Cancellation" name="MSQ-169 beta: rejected confirmation {}" time="0.005197" />
+  <testcase classname="Cancellation" name="MSQ-170 beta: missing order" time="0.0017439999999999999" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-171 alpha LAMP: inventory_failure" time="0.0023599999999999997" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-172 alpha LAMP: inventory_timeout_before" time="0.36015600000000003" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-173 alpha LAMP: inventory_ambiguous" time="0.010074999999999999" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-174 alpha LAMP: inventory_timeout_after" time="0.362725" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-175 alpha LAMP: order_write_failure" time="0.009057" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-176 alpha MUG: inventory_failure" time="0.006078999999999999" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-177 alpha MUG: inventory_timeout_before" time="0.36145" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-178 alpha MUG: inventory_ambiguous" time="0.00932" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-179 alpha MUG: inventory_timeout_after" time="0.363828" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-180 alpha MUG: order_write_failure" time="0.011992000000000001" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-181 alpha: retry same key after inventory_failure" time="0.011495" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-182 alpha: retry same key after inventory_ambiguous" time="0.010745" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-183 alpha: retry same key after inventory_timeout_after" time="0.371772" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-184 alpha: retry same key after order_write_failure" time="0.014957000000000002" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-185 beta LAMP: inventory_failure" time="0.004946" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-186 beta LAMP: inventory_timeout_before" time="0.36216899999999996" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-187 beta LAMP: inventory_ambiguous" time="0.008186" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-188 beta LAMP: inventory_timeout_after" time="0.366261" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-189 beta LAMP: order_write_failure" time="0.009045" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-190 beta MUG: inventory_failure" time="0.0060279999999999995" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-191 beta MUG: inventory_timeout_before" time="0.361743" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-192 beta MUG: inventory_ambiguous" time="0.009688" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-193 beta MUG: inventory_timeout_after" time="0.363967" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-194 beta MUG: order_write_failure" time="0.009351000000000002" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-195 beta: retry same key after inventory_failure" time="0.012523999999999999" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-196 beta: retry same key after inventory_ambiguous" time="0.010959" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-197 beta: retry same key after inventory_timeout_after" time="0.374241" />
+  <testcase classname="Dependency &amp; compensation" name="MSQ-198 beta: retry same key after order_write_failure" time="0.014084" />
+  <testcase classname="Stock boundary" name="MSQ-199 alpha uses last two scarce units; beta out-of-stock; release restores" time="0.015611" />
+  <testcase classname="Stock boundary" name="MSQ-200 beta uses last two scarce units; alpha out-of-stock; release restores" time="0.012825" />
+  <testcase classname="Internal boundaries" name="MSQ-201 order /orders missing internal credential" time="0.001994" />
+  <testcase classname="Internal boundaries" name="MSQ-202 order /orders wrong internal credential" time="0.0019219999999999999" />
+  <testcase classname="Internal boundaries" name="MSQ-203 inventory /stock/LAMP missing internal credential" time="0.003161" />
+  <testcase classname="Internal boundaries" name="MSQ-204 inventory /stock/LAMP wrong internal credential" time="0.0018620000000000002" />
+  <testcase classname="Internal boundaries" name="MSQ-205 inventory /reservations/A-0000000000000000 missing internal credential" time="0.001824" />
+  <testcase classname="Internal boundaries" name="MSQ-206 inventory /reservations/A-0000000000000000 wrong internal credential" time="0.001908" />
+  <testcase classname="Health &amp; recovery" name="MSQ-207 gateway /health healthy" time="0.001835" />
+  <testcase classname="Health &amp; recovery" name="MSQ-208 gateway /ready healthy" time="0.002333" />
+  <testcase classname="Health &amp; recovery" name="MSQ-209 order /health healthy" time="0.001735" />
+  <testcase classname="Health &amp; recovery" name="MSQ-210 order /ready healthy" time="0.001994" />
+  <testcase classname="Health &amp; recovery" name="MSQ-211 inventory /health healthy" time="0.001799" />
+  <testcase classname="Health &amp; recovery" name="MSQ-212 inventory /ready healthy" time="0.001689" />
+  <testcase classname="Health &amp; recovery" name="MSQ-213 inventory stopped: gateway not ready, no write; restart recovers" time="0.060654000000000007" />
+  <testcase classname="Health &amp; recovery" name="MSQ-214 order stopped: gateway not ready, no write; restart recovers" time="0.054504" />
+  <testcase classname="Concurrency" name="MSQ-215 alpha: eight simultaneous same-key requests create one order/reservation" time="0.00626" />
+  <testcase classname="Concurrency" name="MSQ-216 beta: eight simultaneous same-key requests create one order/reservation" time="0.004543999999999999" />
+  <testcase classname="Concurrency" name="MSQ-217 two tenants compete for last two scarce units; exactly one succeeds" time="0.004954" />
+  <testcase classname="Mutation detection" name="MSQ-218 detect cross_tenant: cross_alpha" time="0.339549" />
+  <testcase classname="Mutation detection" name="MSQ-219 detect cross_tenant: cross_beta" time="0.35975999999999997" />
+  <testcase classname="Mutation detection" name="MSQ-220 detect skip_compensation: write_alpha" time="0.329698" />
+  <testcase classname="Mutation detection" name="MSQ-221 detect skip_compensation: write_beta" time="0.320411" />
+  <testcase classname="Mutation detection" name="MSQ-222 detect false_success: failure_alpha" time="0.323822" />
+  <testcase classname="Mutation detection" name="MSQ-223 detect false_success: failure_beta" time="0.31428100000000003" />
+  <testcase classname="Mutation detection" name="MSQ-224 detect cancel_without_release: cancel_alpha" time="0.320065" />
+  <testcase classname="Mutation detection" name="MSQ-225 detect cancel_without_release: cancel_beta" time="0.326709" />
+</testsuite>

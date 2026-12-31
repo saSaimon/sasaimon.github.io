@@ -7,7 +7,7 @@
     "note": "Cross-run only; source initial verdicts remain preserved."
   },
   "scope": "Primary copied evidence counts reconcile to the portfolio logical case catalogue; separate hosted browser repetitions, real model holdouts and controlled fault experiments are not summed. Original full mobile failure counts preserved, no product diagnosis inferred.",
-  "project_counts_reconciled": 17,
+  "project_counts_reconciled": 18,
   "status": "PASS",
   "projects": [
     {
@@ -178,6 +178,16 @@
       "primary_evidence_not_run": 0,
       "source": "engineering/lab-evidence/secure-saas-quality-gate/verification.json",
       "source_sha256": "b7b3a56f63e5a2cfe4a5723fd76120988b8e767f2aecfb1b61b33acfcce71078",
+      "status": "PASS"
+    },
+    {
+      "project": "Microservice Quality Lab",
+      "logical_cases": 225,
+      "primary_evidence_pass": 225,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "engineering/lab-evidence/microservice-quality-lab/report.json",
+      "source_sha256": "c6434e536976b271d7ec1ba4e18b1b3433629af1deaa8504eb436c077c3f198a",
       "status": "PASS"
     }
   ]
