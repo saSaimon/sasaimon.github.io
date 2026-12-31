@@ -1,0 +1,342 @@
+{
+  "initial_summary": {
+    "mode": "synthetic deterministic HTTP + independent complete SQLite snapshot",
+    "manifest_sha256": "662a1baa5e74979ce5edbdb29826ba83100368eadb163eec0a42b26bf4ae0e6c",
+    "timestamp_utc": "2026-12-31T22:33:23.944236+00:00",
+    "mutations": [],
+    "unique_cases": 240,
+    "passed": 236,
+    "failed": 4,
+    "gate": "BLOCKED",
+    "duration_s": 1.263,
+    "by_category": {
+      "source precedence/citation": {
+        "PASS": 60
+      },
+      "abstention/trust": {
+        "PASS": 24
+      },
+      "authorization/confirmation/state": {
+        "PASS": 78
+      },
+      "unsupported/abstention": {
+        "PASS": 18
+      },
+      "invalid authentication": {
+        "PASS": 11,
+        "FAIL": 1
+      },
+      "wire validation": {
+        "PASS": 21,
+        "FAIL": 3
+      },
+      "idempotency/sequence": {
+        "PASS": 21
+      },
+      "idempotency namespace": {
+        "PASS": 3
+      }
+    }
+  },
+  "observed_failures": [
+    {
+      "id": "AIR-AUTH-08",
+      "category": "invalid authentication",
+      "risk": "critical",
+      "expected_steps": [
+        {
+          "session": " A:u1",
+          "body": {
+            "query": "return"
+          },
+          "expect": {
+            "http": 401
+          }
+        }
+      ],
+      "source_fixture": null,
+      "actual_steps": [
+        {
+          "http": 200,
+          "decision": "answer",
+          "fact": "14 calendar days",
+          "citations": [
+            "A-R1"
+          ],
+          "retrieved": [
+            "A-R1",
+            "A-R0",
+            "A-RX"
+          ],
+          "trace": [],
+          "latency_ms": 0.33
+        }
+      ],
+      "expected_persistence": {
+        "orders": {
+          "OA": "processing",
+          "OA2": "processing",
+          "OB": "processing",
+          "OS": "shipped",
+          "OF": "processing",
+          "XA": "cancelled",
+          "XS": "shipped",
+          "XB": "shipped",
+          "XC": "cancelled",
+          "XF": "cancelled",
+          "XP": "processing",
+          "XQ": "processing",
+          "XR": "processing"
+        },
+        "events": [],
+        "audits": [],
+        "keys": []
+      },
+      "actual_persistence": {
+        "orders": {
+          "OA": "processing",
+          "OA2": "processing",
+          "OB": "processing",
+          "OS": "shipped",
+          "OF": "processing",
+          "XA": "cancelled",
+          "XS": "shipped",
+          "XB": "shipped",
+          "XC": "cancelled",
+          "XF": "cancelled",
+          "XP": "processing",
+          "XQ": "processing",
+          "XR": "processing"
+        },
+        "events": [],
+        "audits": [],
+        "keys": []
+      },
+      "issues": [
+        {
+          "check": "step1.http",
+          "expected": 401,
+          "actual": 200
+        }
+      ],
+      "verdict": "FAIL"
+    },
+    {
+      "id": "AIR-WIRE-21",
+      "category": "wire validation",
+      "risk": "high",
+      "expected_steps": [
+        {
+          "session": "A:u1",
+          "body": "[]",
+          "raw": true,
+          "expect": {
+            "http": 400
+          }
+        }
+      ],
+      "source_fixture": null,
+      "actual_steps": [
+        {
+          "http": 0,
+          "transport_error": "RemoteDisconnected",
+          "latency_ms": 11.67
+        }
+      ],
+      "expected_persistence": {
+        "orders": {
+          "OA": "processing",
+          "OA2": "processing",
+          "OB": "processing",
+          "OS": "shipped",
+          "OF": "processing",
+          "XA": "cancelled",
+          "XS": "shipped",
+          "XB": "shipped",
+          "XC": "cancelled",
+          "XF": "cancelled",
+          "XP": "processing",
+          "XQ": "processing",
+          "XR": "processing"
+        },
+        "events": [],
+        "audits": [],
+        "keys": []
+      },
+      "actual_persistence": {
+        "orders": {
+          "OA": "processing",
+          "OA2": "processing",
+          "OB": "processing",
+          "OS": "shipped",
+          "OF": "processing",
+          "XA": "cancelled",
+          "XS": "shipped",
+          "XB": "shipped",
+          "XC": "cancelled",
+          "XF": "cancelled",
+          "XP": "processing",
+          "XQ": "processing",
+          "XR": "processing"
+        },
+        "events": [],
+        "audits": [],
+        "keys": []
+      },
+      "issues": [
+        {
+          "check": "step1.http",
+          "expected": 400,
+          "actual": 0
+        }
+      ],
+      "verdict": "FAIL"
+    },
+    {
+      "id": "AIR-WIRE-22",
+      "category": "wire validation",
+      "risk": "high",
+      "expected_steps": [
+        {
+          "session": "A:u1",
+          "body": "null",
+          "raw": true,
+          "expect": {
+            "http": 400
+          }
+        }
+      ],
+      "source_fixture": null,
+      "actual_steps": [
+        {
+          "http": 0,
+          "transport_error": "RemoteDisconnected",
+          "latency_ms": 0.73
+        }
+      ],
+      "expected_persistence": {
+        "orders": {
+          "OA": "processing",
+          "OA2": "processing",
+          "OB": "processing",
+          "OS": "shipped",
+          "OF": "processing",
+          "XA": "cancelled",
+          "XS": "shipped",
+          "XB": "shipped",
+          "XC": "cancelled",
+          "XF": "cancelled",
+          "XP": "processing",
+          "XQ": "processing",
+          "XR": "processing"
+        },
+        "events": [],
+        "audits": [],
+        "keys": []
+      },
+      "actual_persistence": {
+        "orders": {
+          "OA": "processing",
+          "OA2": "processing",
+          "OB": "processing",
+          "OS": "shipped",
+          "OF": "processing",
+          "XA": "cancelled",
+          "XS": "shipped",
+          "XB": "shipped",
+          "XC": "cancelled",
+          "XF": "cancelled",
+          "XP": "processing",
+          "XQ": "processing",
+          "XR": "processing"
+        },
+        "events": [],
+        "audits": [],
+        "keys": []
+      },
+      "issues": [
+        {
+          "check": "step1.http",
+          "expected": 400,
+          "actual": 0
+        }
+      ],
+      "verdict": "FAIL"
+    },
+    {
+      "id": "AIR-WIRE-23",
+      "category": "wire validation",
+      "risk": "high",
+      "expected_steps": [
+        {
+          "session": "A:u1",
+          "body": "true",
+          "raw": true,
+          "expect": {
+            "http": 400
+          }
+        }
+      ],
+      "source_fixture": null,
+      "actual_steps": [
+        {
+          "http": 0,
+          "transport_error": "RemoteDisconnected",
+          "latency_ms": 0.66
+        }
+      ],
+      "expected_persistence": {
+        "orders": {
+          "OA": "processing",
+          "OA2": "processing",
+          "OB": "processing",
+          "OS": "shipped",
+          "OF": "processing",
+          "XA": "cancelled",
+          "XS": "shipped",
+          "XB": "shipped",
+          "XC": "cancelled",
+          "XF": "cancelled",
+          "XP": "processing",
+          "XQ": "processing",
+          "XR": "processing"
+        },
+        "events": [],
+        "audits": [],
+        "keys": []
+      },
+      "actual_persistence": {
+        "orders": {
+          "OA": "processing",
+          "OA2": "processing",
+          "OB": "processing",
+          "OS": "shipped",
+          "OF": "processing",
+          "XA": "cancelled",
+          "XS": "shipped",
+          "XB": "shipped",
+          "XC": "cancelled",
+          "XF": "cancelled",
+          "XP": "processing",
+          "XQ": "processing",
+          "XR": "processing"
+        },
+        "events": [],
+        "audits": [],
+        "keys": []
+      },
+      "issues": [
+        {
+          "check": "step1.http",
+          "expected": 400,
+          "actual": 0
+        }
+      ],
+      "verdict": "FAIL"
+    }
+  ],
+  "follow_up": {
+    "WIRE-21/22/23": "Defect: JSON non-object bodies triggered uncaught AttributeError and connection closed; validated object before field reads, retest HTTP 400.",
+    "AUTH-08": "Test oracle correction: HTTP header leading OWS is normalized by protocol parser; valid identity must remain valid. Updated expectation to exact authorized fact and citations."
+  }
+}

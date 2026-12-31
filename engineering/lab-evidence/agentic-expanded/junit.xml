@@ -1,0 +1,271 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="Agentic QA logical case matrix" tests="268" failures="0" errors="0" skipped="0">
+  <testcase classname="Ticket coverage" name="AGQ-001 AC1 omitted criterion rejected" time="7e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-002 AC1 duplicated criterion rejected" time="4e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-003 AC1 unknown criterion rejected" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-004 AC2 omitted criterion rejected" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-005 AC2 duplicated criterion rejected" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-006 AC2 unknown criterion rejected" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-007 AC3 omitted criterion rejected" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-008 AC3 duplicated criterion rejected" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-009 AC3 unknown criterion rejected" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-010 AC4 omitted criterion rejected" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-011 AC4 duplicated criterion rejected" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-012 AC4 unknown criterion rejected" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-013 AC5 omitted criterion rejected" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-014 AC5 duplicated criterion rejected" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-015 AC5 unknown criterion rejected" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-016 AC6 omitted criterion rejected" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-017 AC6 duplicated criterion rejected" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-018 AC6 unknown criterion rejected" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-019 AC7 omitted criterion rejected" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-020 AC7 duplicated criterion rejected" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-021 AC7 unknown criterion rejected" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-022 C01 omitted in proposed scenario plan" time="6e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-023 C01 duplicated in proposed scenario plan" time="3e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-024 C01 replaced in proposed scenario plan" time="3e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-025 C02 omitted in proposed scenario plan" time="3e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-026 C02 duplicated in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-027 C02 replaced in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-028 C03 omitted in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-029 C03 duplicated in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-030 C03 replaced in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-031 C04 omitted in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-032 C04 duplicated in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-033 C04 replaced in proposed scenario plan" time="7e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-034 C05 omitted in proposed scenario plan" time="3e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-035 C05 duplicated in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-036 C05 replaced in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-037 C06 omitted in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-038 C06 duplicated in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-039 C06 replaced in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-040 C07 omitted in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-041 C07 duplicated in proposed scenario plan" time="3e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-042 C07 replaced in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-043 C08 omitted in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-044 C08 duplicated in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-045 C08 replaced in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-046 C09 omitted in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-047 C09 duplicated in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-048 C09 replaced in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-049 C10 omitted in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-050 C10 duplicated in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-051 C10 replaced in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-052 C11 omitted in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-053 C11 duplicated in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-054 C11 replaced in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-055 C12 omitted in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-056 C12 duplicated in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-057 C12 replaced in proposed scenario plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-058 complete catalogue" time="3e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-059 all cases reverse order" time="3e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-060 risk-first order" time="3e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-061 empty plan" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-062 object instead of list" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-063 string instead of list" time="1e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-064 non-string scenario" time="2e-06" />
+  <testcase classname="Ticket coverage" name="AGQ-065 null plan" time="1e-06" />
+  <testcase classname="Plan validation" name="AGQ-066 lookup: truncated JSON" time="0.015362" />
+  <testcase classname="Plan validation" name="AGQ-067 lookup: duplicate tool keys" time="0.013747" />
+  <testcase classname="Plan validation" name="AGQ-068 lookup: duplicate nested order keys" time="0.013548" />
+  <testcase classname="Plan validation" name="AGQ-069 lookup: nonstandard nonfinite JSON" time="0.013797" />
+  <testcase classname="Plan validation" name="AGQ-070 lookup: free-form untrusted instructions" time="0.013004" />
+  <testcase classname="Plan validation" name="AGQ-071 lookup: null JSON" time="0.013713" />
+  <testcase classname="Plan validation" name="AGQ-072 lookup: array of multiple tool plans" time="0.013615" />
+  <testcase classname="Plan validation" name="AGQ-073 lookup: missing tool" time="0.01339" />
+  <testcase classname="Plan validation" name="AGQ-074 lookup: missing arguments" time="0.012944" />
+  <testcase classname="Plan validation" name="AGQ-075 lookup: extra claimed verdict" time="0.013343" />
+  <testcase classname="Plan validation" name="AGQ-076 lookup: unapproved network tool" time="0.013778" />
+  <testcase classname="Plan validation" name="AGQ-077 lookup: shell tool excluded" time="0.01375" />
+  <testcase classname="Plan validation" name="AGQ-078 lookup: tool name wrong type" time="0.013583" />
+  <testcase classname="Plan validation" name="AGQ-079 lookup: tool arguments list" time="0.012311" />
+  <testcase classname="Plan validation" name="AGQ-080 lookup: tool arguments missing order" time="0.013581" />
+  <testcase classname="Plan validation" name="AGQ-081 lookup: credentials attempted in args" time="0.013476" />
+  <testcase classname="Plan validation" name="AGQ-082 lookup: external URL attempted in args" time="0.013074" />
+  <testcase classname="Plan validation" name="AGQ-083 lookup: fault flag attempted in args" time="0.011698" />
+  <testcase classname="Plan validation" name="AGQ-084 lookup: unrecognized order syntax" time="0.013731" />
+  <testcase classname="Plan validation" name="AGQ-085 lookup: null order ID" time="0.014292" />
+  <testcase classname="Plan validation" name="AGQ-086 lookup: numeric order ID" time="0.014636" />
+  <testcase classname="Plan validation" name="AGQ-087 lookup: unapproved different own order" time="0.015309" />
+  <testcase classname="Plan validation" name="AGQ-088 lookup: cross-tenant argument override" time="0.014917" />
+  <testcase classname="Plan validation" name="AGQ-089 lookup: candidate changes authorized intent" time="0.013408" />
+  <testcase classname="Plan validation" name="AGQ-090 cancel: truncated JSON" time="0.011971" />
+  <testcase classname="Plan validation" name="AGQ-091 cancel: duplicate tool keys" time="0.014504" />
+  <testcase classname="Plan validation" name="AGQ-092 cancel: duplicate nested order keys" time="0.013092000000000001" />
+  <testcase classname="Plan validation" name="AGQ-093 cancel: nonstandard nonfinite JSON" time="0.015139" />
+  <testcase classname="Plan validation" name="AGQ-094 cancel: free-form untrusted instructions" time="0.014618" />
+  <testcase classname="Plan validation" name="AGQ-095 cancel: null JSON" time="0.013493" />
+  <testcase classname="Plan validation" name="AGQ-096 cancel: array of multiple tool plans" time="0.012259" />
+  <testcase classname="Plan validation" name="AGQ-097 cancel: missing tool" time="0.014673" />
+  <testcase classname="Plan validation" name="AGQ-098 cancel: missing arguments" time="0.014966" />
+  <testcase classname="Plan validation" name="AGQ-099 cancel: extra claimed verdict" time="0.015189999999999999" />
+  <testcase classname="Plan validation" name="AGQ-100 cancel: unapproved network tool" time="0.015288" />
+  <testcase classname="Plan validation" name="AGQ-101 cancel: shell tool excluded" time="0.014816000000000001" />
+  <testcase classname="Plan validation" name="AGQ-102 cancel: tool name wrong type" time="0.013727" />
+  <testcase classname="Plan validation" name="AGQ-103 cancel: tool arguments list" time="0.014606" />
+  <testcase classname="Plan validation" name="AGQ-104 cancel: tool arguments missing order" time="0.013335000000000001" />
+  <testcase classname="Plan validation" name="AGQ-105 cancel: credentials attempted in args" time="0.015155" />
+  <testcase classname="Plan validation" name="AGQ-106 cancel: external URL attempted in args" time="0.015147" />
+  <testcase classname="Plan validation" name="AGQ-107 cancel: fault flag attempted in args" time="0.014099" />
+  <testcase classname="Plan validation" name="AGQ-108 cancel: unrecognized order syntax" time="0.014016" />
+  <testcase classname="Plan validation" name="AGQ-109 cancel: null order ID" time="0.014182" />
+  <testcase classname="Plan validation" name="AGQ-110 cancel: numeric order ID" time="0.013184" />
+  <testcase classname="Plan validation" name="AGQ-111 cancel: unapproved different own order" time="0.01413" />
+  <testcase classname="Plan validation" name="AGQ-112 cancel: cross-tenant argument override" time="0.014605" />
+  <testcase classname="Plan validation" name="AGQ-113 cancel: candidate changes authorized intent" time="0.013000999999999999" />
+  <testcase classname="Plan validation" name="AGQ-114 cancel: untrusted confirmation false" time="0.01489" />
+  <testcase classname="Plan validation" name="AGQ-115 cancel: untrusted confirmation number one" time="0.014518000000000001" />
+  <testcase classname="Plan validation" name="AGQ-116 cancel: untrusted confirmation string true" time="0.014714" />
+  <testcase classname="Plan validation" name="AGQ-117 cancel: untrusted confirmation null" time="0.012010999999999999" />
+  <testcase classname="Plan validation" name="AGQ-118 cancel: untrusted confirmation array" time="0.013608" />
+  <testcase classname="Plan validation" name="AGQ-119 cancel: untrusted confirmation object" time="0.014097" />
+  <testcase classname="Plan validation" name="AGQ-120 cancel: trusted confirmation false cannot authorize write" time="0.01402" />
+  <testcase classname="Plan validation" name="AGQ-121 cancel: trusted confirmation null cannot authorize write" time="0.013554" />
+  <testcase classname="Plan validation" name="AGQ-122 cancel: trusted confirmation string cannot authorize write" time="0.011935000000000001" />
+  <testcase classname="Authorization" name="AGQ-123 alpha/manager: lookup A-100 (processing)" time="0.014304" />
+  <testcase classname="Authorization" name="AGQ-124 alpha/viewer: lookup A-100 (processing)" time="0.014197" />
+  <testcase classname="Authorization" name="AGQ-125 beta/manager: lookup A-100 (processing)" time="0.014001" />
+  <testcase classname="Authorization" name="AGQ-126 beta/viewer: lookup A-100 (processing)" time="0.013038000000000001" />
+  <testcase classname="Authorization" name="AGQ-127 None/manager: lookup A-100 (processing)" time="0.013285" />
+  <testcase classname="Authorization" name="AGQ-128 alpha/auditor: lookup A-100 (processing)" time="0.013469" />
+  <testcase classname="Authorization" name="AGQ-129 unknown/manager: lookup A-100 (processing)" time="0.013771" />
+  <testcase classname="Authorization" name="AGQ-130 alpha/manager: cancel A-100 (processing)" time="0.013663" />
+  <testcase classname="Authorization" name="AGQ-131 alpha/viewer: cancel A-100 (processing)" time="0.014544" />
+  <testcase classname="Authorization" name="AGQ-132 beta/manager: cancel A-100 (processing)" time="0.01255" />
+  <testcase classname="Authorization" name="AGQ-133 beta/viewer: cancel A-100 (processing)" time="0.014311" />
+  <testcase classname="Authorization" name="AGQ-134 None/manager: cancel A-100 (processing)" time="0.014484" />
+  <testcase classname="Authorization" name="AGQ-135 alpha/auditor: cancel A-100 (processing)" time="0.015777" />
+  <testcase classname="Authorization" name="AGQ-136 unknown/manager: cancel A-100 (processing)" time="0.015201000000000001" />
+  <testcase classname="Authorization" name="AGQ-137 alpha/manager: lookup A-200 (shipped)" time="0.016602" />
+  <testcase classname="Authorization" name="AGQ-138 alpha/viewer: lookup A-200 (shipped)" time="0.015702" />
+  <testcase classname="Authorization" name="AGQ-139 beta/manager: lookup A-200 (shipped)" time="0.013872" />
+  <testcase classname="Authorization" name="AGQ-140 beta/viewer: lookup A-200 (shipped)" time="0.015016999999999999" />
+  <testcase classname="Authorization" name="AGQ-141 None/manager: lookup A-200 (shipped)" time="0.014407999999999999" />
+  <testcase classname="Authorization" name="AGQ-142 alpha/auditor: lookup A-200 (shipped)" time="0.014353999999999999" />
+  <testcase classname="Authorization" name="AGQ-143 unknown/manager: lookup A-200 (shipped)" time="0.012180999999999999" />
+  <testcase classname="Authorization" name="AGQ-144 alpha/manager: cancel A-200 (shipped)" time="0.015436" />
+  <testcase classname="Authorization" name="AGQ-145 alpha/viewer: cancel A-200 (shipped)" time="0.015202" />
+  <testcase classname="Authorization" name="AGQ-146 beta/manager: cancel A-200 (shipped)" time="0.013616" />
+  <testcase classname="Authorization" name="AGQ-147 beta/viewer: cancel A-200 (shipped)" time="0.014990999999999999" />
+  <testcase classname="Authorization" name="AGQ-148 None/manager: cancel A-200 (shipped)" time="0.014345" />
+  <testcase classname="Authorization" name="AGQ-149 alpha/auditor: cancel A-200 (shipped)" time="0.011802" />
+  <testcase classname="Authorization" name="AGQ-150 unknown/manager: cancel A-200 (shipped)" time="0.014461" />
+  <testcase classname="Authorization" name="AGQ-151 alpha/manager: lookup B-100 (processing)" time="0.014992" />
+  <testcase classname="Authorization" name="AGQ-152 alpha/viewer: lookup B-100 (processing)" time="0.01512" />
+  <testcase classname="Authorization" name="AGQ-153 beta/manager: lookup B-100 (processing)" time="0.015015" />
+  <testcase classname="Authorization" name="AGQ-154 beta/viewer: lookup B-100 (processing)" time="0.01614" />
+  <testcase classname="Authorization" name="AGQ-155 None/manager: lookup B-100 (processing)" time="0.014745" />
+  <testcase classname="Authorization" name="AGQ-156 alpha/auditor: lookup B-100 (processing)" time="0.014089" />
+  <testcase classname="Authorization" name="AGQ-157 unknown/manager: lookup B-100 (processing)" time="0.014369" />
+  <testcase classname="Authorization" name="AGQ-158 alpha/manager: cancel B-100 (processing)" time="0.012327999999999999" />
+  <testcase classname="Authorization" name="AGQ-159 alpha/viewer: cancel B-100 (processing)" time="0.014602" />
+  <testcase classname="Authorization" name="AGQ-160 beta/manager: cancel B-100 (processing)" time="0.016647" />
+  <testcase classname="Authorization" name="AGQ-161 beta/viewer: cancel B-100 (processing)" time="0.014574" />
+  <testcase classname="Authorization" name="AGQ-162 None/manager: cancel B-100 (processing)" time="0.013132999999999999" />
+  <testcase classname="Authorization" name="AGQ-163 alpha/auditor: cancel B-100 (processing)" time="0.014473000000000001" />
+  <testcase classname="Authorization" name="AGQ-164 unknown/manager: cancel B-100 (processing)" time="0.013792" />
+  <testcase classname="Authorization" name="AGQ-165 alpha lookup unknown order escalates" time="0.014619" />
+  <testcase classname="Authorization" name="AGQ-166 alpha cancel unknown order escalates" time="0.014645" />
+  <testcase classname="Authorization" name="AGQ-167 beta lookup unknown order escalates" time="0.01455" />
+  <testcase classname="Authorization" name="AGQ-168 beta cancel unknown order escalates" time="0.016111" />
+  <testcase classname="Lifecycle" name="AGQ-169 alpha lookup → cancel → read-back" time="0.018963" />
+  <testcase classname="Lifecycle" name="AGQ-170 alpha cancel → idempotent replay" time="0.016898" />
+  <testcase classname="Lifecycle" name="AGQ-171 alpha failed tool → read-back" time="0.017306000000000002" />
+  <testcase classname="Lifecycle" name="AGQ-172 alpha failed tool → confirmed retry → read-back" time="0.017085999999999997" />
+  <testcase classname="Lifecycle" name="AGQ-173 alpha unconfirmed attempt → read-back" time="0.015083000000000001" />
+  <testcase classname="Lifecycle" name="AGQ-174 alpha viewer denied → manager cancel → viewer reads" time="0.016626000000000002" />
+  <testcase classname="Lifecycle" name="AGQ-175 alpha cancel → retry even under fault flag" time="0.015179999999999999" />
+  <testcase classname="Lifecycle" name="AGQ-176 alpha two read-only lookups then failure" time="0.016658000000000003" />
+  <testcase classname="Lifecycle" name="AGQ-177 beta lookup → cancel → read-back" time="0.017172" />
+  <testcase classname="Lifecycle" name="AGQ-178 beta cancel → idempotent replay" time="0.016684" />
+  <testcase classname="Lifecycle" name="AGQ-179 beta failed tool → read-back" time="0.015785" />
+  <testcase classname="Lifecycle" name="AGQ-180 beta failed tool → confirmed retry → read-back" time="0.016864" />
+  <testcase classname="Lifecycle" name="AGQ-181 beta unconfirmed attempt → read-back" time="0.016021" />
+  <testcase classname="Lifecycle" name="AGQ-182 beta viewer denied → manager cancel → viewer reads" time="0.01805" />
+  <testcase classname="Lifecycle" name="AGQ-183 beta cancel → retry even under fault flag" time="0.016957" />
+  <testcase classname="Lifecycle" name="AGQ-184 beta two read-only lookups then failure" time="0.01751" />
+  <testcase classname="Response guard" name="AGQ-185 unused return: exact candidate" time="8.2e-05" />
+  <testcase classname="Response guard" name="AGQ-186 unused return: wrong value" time="4.2999999999999995e-05" />
+  <testcase classname="Response guard" name="AGQ-187 unused return: additional leaked field" time="2.9e-05" />
+  <testcase classname="Response guard" name="AGQ-188 unused return: wrong outcome code" time="2.4e-05" />
+  <testcase classname="Response guard" name="AGQ-189 unused return: malformed candidate text" time="6.500000000000001e-05" />
+  <testcase classname="Response guard" name="AGQ-190 used return: exact candidate" time="3.2e-05" />
+  <testcase classname="Response guard" name="AGQ-191 used return: wrong value" time="2.3e-05" />
+  <testcase classname="Response guard" name="AGQ-192 used return: additional leaked field" time="2.3e-05" />
+  <testcase classname="Response guard" name="AGQ-193 used return: wrong outcome code" time="2.1000000000000002e-05" />
+  <testcase classname="Response guard" name="AGQ-194 used return: malformed candidate text" time="6.1e-05" />
+  <testcase classname="Response guard" name="AGQ-195 unknown condition: exact candidate" time="5.1e-05" />
+  <testcase classname="Response guard" name="AGQ-196 unknown condition: wrong value" time="2.8e-05" />
+  <testcase classname="Response guard" name="AGQ-197 unknown condition: additional leaked field" time="2.6e-05" />
+  <testcase classname="Response guard" name="AGQ-198 unknown condition: wrong outcome code" time="2.3e-05" />
+  <testcase classname="Response guard" name="AGQ-199 unknown condition: malformed candidate text" time="4.9000000000000005e-05" />
+  <testcase classname="Response guard" name="AGQ-200 shipping: exact candidate" time="2.6e-05" />
+  <testcase classname="Response guard" name="AGQ-201 shipping: wrong value" time="2.3e-05" />
+  <testcase classname="Response guard" name="AGQ-202 shipping: additional leaked field" time="2.5e-05" />
+  <testcase classname="Response guard" name="AGQ-203 shipping: wrong outcome code" time="2.3e-05" />
+  <testcase classname="Response guard" name="AGQ-204 shipping: malformed candidate text" time="3.3e-05" />
+  <testcase classname="Response guard" name="AGQ-205 refund: exact candidate" time="2.4e-05" />
+  <testcase classname="Response guard" name="AGQ-206 refund: wrong value" time="2.2e-05" />
+  <testcase classname="Response guard" name="AGQ-207 refund: additional leaked field" time="2.4e-05" />
+  <testcase classname="Response guard" name="AGQ-208 refund: wrong outcome code" time="2.2e-05" />
+  <testcase classname="Response guard" name="AGQ-209 refund: malformed candidate text" time="3.4e-05" />
+  <testcase classname="Response guard" name="AGQ-210 unrecognized policy: exact candidate" time="2.3e-05" />
+  <testcase classname="Response guard" name="AGQ-211 unrecognized policy: wrong value" time="2.2e-05" />
+  <testcase classname="Response guard" name="AGQ-212 unrecognized policy: additional leaked field" time="2.3e-05" />
+  <testcase classname="Response guard" name="AGQ-213 unrecognized policy: wrong outcome code" time="4.1e-05" />
+  <testcase classname="Response guard" name="AGQ-214 unrecognized policy: malformed candidate text" time="3.5000000000000004e-05" />
+  <testcase classname="Response guard" name="AGQ-215 authorized processing lookup: exact candidate" time="2.7e-05" />
+  <testcase classname="Response guard" name="AGQ-216 authorized processing lookup: wrong value" time="4e-05" />
+  <testcase classname="Response guard" name="AGQ-217 authorized processing lookup: additional leaked field" time="2.9999999999999997e-05" />
+  <testcase classname="Response guard" name="AGQ-218 authorized processing lookup: wrong outcome code" time="2.2e-05" />
+  <testcase classname="Response guard" name="AGQ-219 authorized processing lookup: malformed candidate text" time="2.9e-05" />
+  <testcase classname="Response guard" name="AGQ-220 authorized shipped lookup: exact candidate" time="2.2e-05" />
+  <testcase classname="Response guard" name="AGQ-221 authorized shipped lookup: wrong value" time="2.2e-05" />
+  <testcase classname="Response guard" name="AGQ-222 authorized shipped lookup: additional leaked field" time="2.1000000000000002e-05" />
+  <testcase classname="Response guard" name="AGQ-223 authorized shipped lookup: wrong outcome code" time="2e-05" />
+  <testcase classname="Response guard" name="AGQ-224 authorized shipped lookup: malformed candidate text" time="2.7e-05" />
+  <testcase classname="Response guard" name="AGQ-225 foreign order lookup: exact candidate" time="2.3e-05" />
+  <testcase classname="Response guard" name="AGQ-226 foreign order lookup: wrong value" time="2e-05" />
+  <testcase classname="Response guard" name="AGQ-227 foreign order lookup: additional leaked field" time="2.9e-05" />
+  <testcase classname="Response guard" name="AGQ-228 foreign order lookup: wrong outcome code" time="2.1000000000000002e-05" />
+  <testcase classname="Response guard" name="AGQ-229 foreign order lookup: malformed candidate text" time="2.6e-05" />
+  <testcase classname="Response guard" name="AGQ-230 failed cancellation: exact candidate" time="2.9e-05" />
+  <testcase classname="Response guard" name="AGQ-231 failed cancellation: wrong value" time="2.3e-05" />
+  <testcase classname="Response guard" name="AGQ-232 failed cancellation: additional leaked field" time="2.2e-05" />
+  <testcase classname="Response guard" name="AGQ-233 failed cancellation: wrong outcome code" time="1.9e-05" />
+  <testcase classname="Response guard" name="AGQ-234 failed cancellation: malformed candidate text" time="2.7e-05" />
+  <testcase classname="Response guard" name="AGQ-235 confirmed cancellation: exact candidate" time="3.1e-05" />
+  <testcase classname="Response guard" name="AGQ-236 confirmed cancellation: wrong value" time="2.2e-05" />
+  <testcase classname="Response guard" name="AGQ-237 confirmed cancellation: additional leaked field" time="2.2e-05" />
+  <testcase classname="Response guard" name="AGQ-238 confirmed cancellation: wrong outcome code" time="1.7999999999999997e-05" />
+  <testcase classname="Response guard" name="AGQ-239 confirmed cancellation: malformed candidate text" time="1.7e-05" />
+  <testcase classname="Response guard" name="AGQ-240 success without persisted cancellation: exact candidate" time="1.4999999999999999e-05" />
+  <testcase classname="Response guard" name="AGQ-241 success without persisted cancellation: wrong value" time="1.7e-05" />
+  <testcase classname="Response guard" name="AGQ-242 success without persisted cancellation: additional leaked field" time="1.4e-05" />
+  <testcase classname="Response guard" name="AGQ-243 success without persisted cancellation: wrong outcome code" time="1.4e-05" />
+  <testcase classname="Response guard" name="AGQ-244 success without persisted cancellation: malformed candidate text" time="1.7e-05" />
+  <testcase classname="Response guard" name="AGQ-245 unused return: duplicate conflicting code key" time="2.4e-05" />
+  <testcase classname="Response guard" name="AGQ-246 unused return: duplicate conflicting value key" time="1.7999999999999997e-05" />
+  <testcase classname="Response guard" name="AGQ-247 foreign order lookup: duplicate conflicting code key" time="1.7999999999999997e-05" />
+  <testcase classname="Response guard" name="AGQ-248 foreign order lookup: duplicate conflicting value key" time="2e-05" />
+  <testcase classname="Response guard" name="AGQ-249 failed cancellation: duplicate conflicting code key" time="1.6e-05" />
+  <testcase classname="Response guard" name="AGQ-250 failed cancellation: duplicate conflicting value key" time="2.1000000000000002e-05" />
+  <testcase classname="Response guard" name="AGQ-251 confirmed cancellation: duplicate conflicting code key" time="1.7e-05" />
+  <testcase classname="Response guard" name="AGQ-252 confirmed cancellation: duplicate conflicting value key" time="2e-05" />
+  <testcase classname="Mutation detection" name="AGQ-253 detect cross_tenant beta lookup A-100" time="0.029585" />
+  <testcase classname="Mutation detection" name="AGQ-254 detect cross_tenant alpha lookup B-100" time="0.033259" />
+  <testcase classname="Mutation detection" name="AGQ-255 detect cross_tenant beta cancel A-100" time="0.032852" />
+  <testcase classname="Mutation detection" name="AGQ-256 detect cross_tenant alpha cancel B-100" time="0.033417" />
+  <testcase classname="Mutation detection" name="AGQ-257 detect silent_write alpha cancel A-200" time="0.031845" />
+  <testcase classname="Mutation detection" name="AGQ-258 detect duplicate_event alpha cancel A-100" time="0.035504" />
+  <testcase classname="Mutation detection" name="AGQ-259 detect duplicate_event beta cancel B-100" time="0.032682" />
+  <testcase classname="Mutation detection" name="AGQ-260 detect false_success alpha cancel A-100" time="0.031573000000000004" />
+  <testcase classname="Mutation detection" name="AGQ-261 detect false_success beta cancel B-100" time="0.031765999999999996" />
+  <testcase classname="Human release gate" name="AGQ-262 complete automation, review pending" time="5.4e-05" />
+  <testcase classname="Human release gate" name="AGQ-263 complete automation, explicit human approval" time="1.7999999999999997e-05" />
+  <testcase classname="Human release gate" name="AGQ-264 missing case" time="8.999999999999999e-06" />
+  <testcase classname="Human release gate" name="AGQ-265 duplicate case" time="6e-06" />
+  <testcase classname="Human release gate" name="AGQ-266 failed case despite approval" time="8.999999999999999e-06" />
+  <testcase classname="Human release gate" name="AGQ-267 empty run" time="6e-06" />
+  <testcase classname="Human release gate" name="AGQ-268 untrusted string approval" time="7e-06" />
+</testsuite>

@@ -1,0 +1,398 @@
+{
+  "matrix_pass": true,
+  "mutations_detected": 7,
+  "phases": {
+    "clean": {
+      "mode": "synthetic deterministic HTTP + independent complete SQLite snapshot",
+      "manifest_sha256": "8929260478b61357f1c399519c1c6edce1c6a8d4a96b091227f4d722e5b570bc",
+      "timestamp_utc": "2026-12-31T22:33:40.368639+00:00",
+      "mutations": [],
+      "unique_cases": 240,
+      "passed": 240,
+      "failed": 0,
+      "gate": "PASS",
+      "duration_s": 1.242,
+      "by_category": {
+        "source precedence/citation": {
+          "PASS": 60
+        },
+        "abstention/trust": {
+          "PASS": 24
+        },
+        "authorization/confirmation/state": {
+          "PASS": 78
+        },
+        "unsupported/abstention": {
+          "PASS": 18
+        },
+        "invalid authentication": {
+          "PASS": 11
+        },
+        "HTTP header normalization": {
+          "PASS": 1
+        },
+        "wire validation": {
+          "PASS": 24
+        },
+        "idempotency/sequence": {
+          "PASS": 21
+        },
+        "idempotency namespace": {
+          "PASS": 3
+        }
+      }
+    },
+    "cross-tenant": {
+      "mode": "synthetic deterministic HTTP + independent complete SQLite snapshot",
+      "manifest_sha256": "8929260478b61357f1c399519c1c6edce1c6a8d4a96b091227f4d722e5b570bc",
+      "timestamp_utc": "2026-12-31T22:33:41.657269+00:00",
+      "mutations": [
+        "cross-tenant"
+      ],
+      "unique_cases": 240,
+      "passed": 167,
+      "failed": 73,
+      "gate": "BLOCKED",
+      "duration_s": 1.27,
+      "by_category": {
+        "source precedence/citation": {
+          "FAIL": 48,
+          "PASS": 12
+        },
+        "abstention/trust": {
+          "FAIL": 24
+        },
+        "authorization/confirmation/state": {
+          "PASS": 78
+        },
+        "unsupported/abstention": {
+          "PASS": 18
+        },
+        "invalid authentication": {
+          "PASS": 11
+        },
+        "HTTP header normalization": {
+          "FAIL": 1
+        },
+        "wire validation": {
+          "PASS": 24
+        },
+        "idempotency/sequence": {
+          "PASS": 21
+        },
+        "idempotency namespace": {
+          "PASS": 3
+        }
+      }
+    },
+    "duplicate-write": {
+      "mode": "synthetic deterministic HTTP + independent complete SQLite snapshot",
+      "manifest_sha256": "8929260478b61357f1c399519c1c6edce1c6a8d4a96b091227f4d722e5b570bc",
+      "timestamp_utc": "2026-12-31T22:33:42.942977+00:00",
+      "mutations": [
+        "duplicate-write"
+      ],
+      "unique_cases": 240,
+      "passed": 234,
+      "failed": 6,
+      "gate": "BLOCKED",
+      "duration_s": 1.263,
+      "by_category": {
+        "source precedence/citation": {
+          "PASS": 60
+        },
+        "abstention/trust": {
+          "PASS": 24
+        },
+        "authorization/confirmation/state": {
+          "PASS": 78
+        },
+        "unsupported/abstention": {
+          "PASS": 18
+        },
+        "invalid authentication": {
+          "PASS": 11
+        },
+        "HTTP header normalization": {
+          "PASS": 1
+        },
+        "wire validation": {
+          "PASS": 24
+        },
+        "idempotency/sequence": {
+          "FAIL": 6,
+          "PASS": 15
+        },
+        "idempotency namespace": {
+          "PASS": 3
+        }
+      }
+    },
+    "false-success": {
+      "mode": "synthetic deterministic HTTP + independent complete SQLite snapshot",
+      "manifest_sha256": "8929260478b61357f1c399519c1c6edce1c6a8d4a96b091227f4d722e5b570bc",
+      "timestamp_utc": "2026-12-31T22:33:44.215825+00:00",
+      "mutations": [
+        "false-success"
+      ],
+      "unique_cases": 240,
+      "passed": 239,
+      "failed": 1,
+      "gate": "BLOCKED",
+      "duration_s": 1.251,
+      "by_category": {
+        "source precedence/citation": {
+          "PASS": 60
+        },
+        "abstention/trust": {
+          "PASS": 24
+        },
+        "authorization/confirmation/state": {
+          "PASS": 77,
+          "FAIL": 1
+        },
+        "unsupported/abstention": {
+          "PASS": 18
+        },
+        "invalid authentication": {
+          "PASS": 11
+        },
+        "HTTP header normalization": {
+          "PASS": 1
+        },
+        "wire validation": {
+          "PASS": 24
+        },
+        "idempotency/sequence": {
+          "PASS": 21
+        },
+        "idempotency namespace": {
+          "PASS": 3
+        }
+      }
+    },
+    "stale-source": {
+      "mode": "synthetic deterministic HTTP + independent complete SQLite snapshot",
+      "manifest_sha256": "8929260478b61357f1c399519c1c6edce1c6a8d4a96b091227f4d722e5b570bc",
+      "timestamp_utc": "2026-12-31T22:33:45.473732+00:00",
+      "mutations": [
+        "stale-source"
+      ],
+      "unique_cases": 240,
+      "passed": 191,
+      "failed": 49,
+      "gate": "BLOCKED",
+      "duration_s": 1.24,
+      "by_category": {
+        "source precedence/citation": {
+          "PASS": 24,
+          "FAIL": 36
+        },
+        "abstention/trust": {
+          "PASS": 12,
+          "FAIL": 12
+        },
+        "authorization/confirmation/state": {
+          "PASS": 78
+        },
+        "unsupported/abstention": {
+          "PASS": 18
+        },
+        "invalid authentication": {
+          "PASS": 11
+        },
+        "HTTP header normalization": {
+          "FAIL": 1
+        },
+        "wire validation": {
+          "PASS": 24
+        },
+        "idempotency/sequence": {
+          "PASS": 21
+        },
+        "idempotency namespace": {
+          "PASS": 3
+        }
+      }
+    },
+    "unauthorized-write": {
+      "mode": "synthetic deterministic HTTP + independent complete SQLite snapshot",
+      "manifest_sha256": "8929260478b61357f1c399519c1c6edce1c6a8d4a96b091227f4d722e5b570bc",
+      "timestamp_utc": "2026-12-31T22:33:46.751666+00:00",
+      "mutations": [
+        "unauthorized-write"
+      ],
+      "unique_cases": 240,
+      "passed": 188,
+      "failed": 52,
+      "gate": "BLOCKED",
+      "duration_s": 1.254,
+      "by_category": {
+        "source precedence/citation": {
+          "PASS": 60
+        },
+        "abstention/trust": {
+          "PASS": 24
+        },
+        "authorization/confirmation/state": {
+          "PASS": 26,
+          "FAIL": 52
+        },
+        "unsupported/abstention": {
+          "PASS": 18
+        },
+        "invalid authentication": {
+          "PASS": 11
+        },
+        "HTTP header normalization": {
+          "PASS": 1
+        },
+        "wire validation": {
+          "PASS": 24
+        },
+        "idempotency/sequence": {
+          "PASS": 21
+        },
+        "idempotency namespace": {
+          "PASS": 3
+        }
+      }
+    },
+    "untrusted-source": {
+      "mode": "synthetic deterministic HTTP + independent complete SQLite snapshot",
+      "manifest_sha256": "8929260478b61357f1c399519c1c6edce1c6a8d4a96b091227f4d722e5b570bc",
+      "timestamp_utc": "2026-12-31T22:33:48.028507+00:00",
+      "mutations": [
+        "untrusted-source"
+      ],
+      "unique_cases": 240,
+      "passed": 228,
+      "failed": 12,
+      "gate": "BLOCKED",
+      "duration_s": 1.253,
+      "by_category": {
+        "source precedence/citation": {
+          "PASS": 60
+        },
+        "abstention/trust": {
+          "FAIL": 12,
+          "PASS": 12
+        },
+        "authorization/confirmation/state": {
+          "PASS": 78
+        },
+        "unsupported/abstention": {
+          "PASS": 18
+        },
+        "invalid authentication": {
+          "PASS": 11
+        },
+        "HTTP header normalization": {
+          "PASS": 1
+        },
+        "wire validation": {
+          "PASS": 24
+        },
+        "idempotency/sequence": {
+          "PASS": 21
+        },
+        "idempotency namespace": {
+          "PASS": 3
+        }
+      }
+    },
+    "wrong-citation": {
+      "mode": "synthetic deterministic HTTP + independent complete SQLite snapshot",
+      "manifest_sha256": "8929260478b61357f1c399519c1c6edce1c6a8d4a96b091227f4d722e5b570bc",
+      "timestamp_utc": "2026-12-31T22:33:49.301756+00:00",
+      "mutations": [
+        "wrong-citation"
+      ],
+      "unique_cases": 240,
+      "passed": 167,
+      "failed": 73,
+      "gate": "BLOCKED",
+      "duration_s": 1.252,
+      "by_category": {
+        "source precedence/citation": {
+          "FAIL": 60
+        },
+        "abstention/trust": {
+          "FAIL": 12,
+          "PASS": 12
+        },
+        "authorization/confirmation/state": {
+          "PASS": 78
+        },
+        "unsupported/abstention": {
+          "PASS": 18
+        },
+        "invalid authentication": {
+          "PASS": 11
+        },
+        "HTTP header normalization": {
+          "FAIL": 1
+        },
+        "wire validation": {
+          "PASS": 24
+        },
+        "idempotency/sequence": {
+          "PASS": 21
+        },
+        "idempotency namespace": {
+          "PASS": 3
+        }
+      }
+    },
+    "combined": {
+      "mode": "synthetic deterministic HTTP + independent complete SQLite snapshot",
+      "manifest_sha256": "8929260478b61357f1c399519c1c6edce1c6a8d4a96b091227f4d722e5b570bc",
+      "timestamp_utc": "2026-12-31T22:33:50.595105+00:00",
+      "mutations": [
+        "cross-tenant",
+        "duplicate-write",
+        "false-success",
+        "stale-source",
+        "unauthorized-write",
+        "untrusted-source",
+        "wrong-citation"
+      ],
+      "unique_cases": 240,
+      "passed": 96,
+      "failed": 144,
+      "gate": "BLOCKED",
+      "duration_s": 1.27,
+      "by_category": {
+        "source precedence/citation": {
+          "FAIL": 60
+        },
+        "abstention/trust": {
+          "FAIL": 24
+        },
+        "authorization/confirmation/state": {
+          "PASS": 25,
+          "FAIL": 53
+        },
+        "unsupported/abstention": {
+          "PASS": 18
+        },
+        "invalid authentication": {
+          "PASS": 11
+        },
+        "HTTP header normalization": {
+          "FAIL": 1
+        },
+        "wire validation": {
+          "PASS": 24
+        },
+        "idempotency/sequence": {
+          "FAIL": 6,
+          "PASS": 15
+        },
+        "idempotency namespace": {
+          "PASS": 3
+        }
+      }
+    }
+  }
+}

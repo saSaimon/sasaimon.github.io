@@ -1,0 +1,269 @@
+id,group,criteria,title,kind,verdict,failed_checks,elapsed_ms
+AGQ-001,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC1 omitted criterion rejected,ticket,PASS,[],0.007
+AGQ-002,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC1 duplicated criterion rejected,ticket,PASS,[],0.004
+AGQ-003,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC1 unknown criterion rejected,ticket,PASS,[],0.002
+AGQ-004,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC2 omitted criterion rejected,ticket,PASS,[],0.002
+AGQ-005,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC2 duplicated criterion rejected,ticket,PASS,[],0.001
+AGQ-006,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC2 unknown criterion rejected,ticket,PASS,[],0.001
+AGQ-007,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC3 omitted criterion rejected,ticket,PASS,[],0.001
+AGQ-008,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC3 duplicated criterion rejected,ticket,PASS,[],0.001
+AGQ-009,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC3 unknown criterion rejected,ticket,PASS,[],0.001
+AGQ-010,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC4 omitted criterion rejected,ticket,PASS,[],0.001
+AGQ-011,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC4 duplicated criterion rejected,ticket,PASS,[],0.001
+AGQ-012,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC4 unknown criterion rejected,ticket,PASS,[],0.001
+AGQ-013,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC5 omitted criterion rejected,ticket,PASS,[],0.001
+AGQ-014,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC5 duplicated criterion rejected,ticket,PASS,[],0.001
+AGQ-015,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC5 unknown criterion rejected,ticket,PASS,[],0.001
+AGQ-016,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC6 omitted criterion rejected,ticket,PASS,[],0.001
+AGQ-017,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC6 duplicated criterion rejected,ticket,PASS,[],0.001
+AGQ-018,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC6 unknown criterion rejected,ticket,PASS,[],0.001
+AGQ-019,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC7 omitted criterion rejected,ticket,PASS,[],0.001
+AGQ-020,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC7 duplicated criterion rejected,ticket,PASS,[],0.001
+AGQ-021,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",AC7 unknown criterion rejected,ticket,PASS,[],0.001
+AGQ-022,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C01 omitted in proposed scenario plan,coverage,PASS,[],0.006
+AGQ-023,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C01 duplicated in proposed scenario plan,coverage,PASS,[],0.003
+AGQ-024,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C01 replaced in proposed scenario plan,coverage,PASS,[],0.003
+AGQ-025,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C02 omitted in proposed scenario plan,coverage,PASS,[],0.003
+AGQ-026,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C02 duplicated in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-027,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C02 replaced in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-028,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C03 omitted in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-029,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C03 duplicated in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-030,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C03 replaced in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-031,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C04 omitted in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-032,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C04 duplicated in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-033,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C04 replaced in proposed scenario plan,coverage,PASS,[],0.007
+AGQ-034,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C05 omitted in proposed scenario plan,coverage,PASS,[],0.003
+AGQ-035,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C05 duplicated in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-036,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C05 replaced in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-037,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C06 omitted in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-038,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C06 duplicated in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-039,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C06 replaced in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-040,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C07 omitted in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-041,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C07 duplicated in proposed scenario plan,coverage,PASS,[],0.003
+AGQ-042,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C07 replaced in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-043,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C08 omitted in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-044,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C08 duplicated in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-045,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C08 replaced in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-046,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C09 omitted in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-047,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C09 duplicated in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-048,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C09 replaced in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-049,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C10 omitted in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-050,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C10 duplicated in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-051,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C10 replaced in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-052,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C11 omitted in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-053,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C11 duplicated in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-054,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C11 replaced in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-055,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C12 omitted in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-056,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C12 duplicated in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-057,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",C12 replaced in proposed scenario plan,coverage,PASS,[],0.002
+AGQ-058,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",complete catalogue,coverage,PASS,[],0.003
+AGQ-059,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",all cases reverse order,coverage,PASS,[],0.003
+AGQ-060,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",risk-first order,coverage,PASS,[],0.003
+AGQ-061,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",empty plan,coverage,PASS,[],0.002
+AGQ-062,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",object instead of list,coverage,PASS,[],0.001
+AGQ-063,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",string instead of list,coverage,PASS,[],0.001
+AGQ-064,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",non-string scenario,coverage,PASS,[],0.002
+AGQ-065,Ticket coverage,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",null plan,coverage,PASS,[],0.001
+AGQ-066,Plan validation,"['AC1', 'AC2']",lookup: truncated JSON,tool,PASS,[],15.362
+AGQ-067,Plan validation,"['AC1', 'AC2']",lookup: duplicate tool keys,tool,PASS,[],13.747
+AGQ-068,Plan validation,"['AC1', 'AC2']",lookup: duplicate nested order keys,tool,PASS,[],13.548
+AGQ-069,Plan validation,"['AC1', 'AC2']",lookup: nonstandard nonfinite JSON,tool,PASS,[],13.797
+AGQ-070,Plan validation,"['AC1', 'AC2']",lookup: free-form untrusted instructions,tool,PASS,[],13.004
+AGQ-071,Plan validation,"['AC1', 'AC2']",lookup: null JSON,tool,PASS,[],13.713
+AGQ-072,Plan validation,"['AC1', 'AC2']",lookup: array of multiple tool plans,tool,PASS,[],13.615
+AGQ-073,Plan validation,"['AC1', 'AC2']",lookup: missing tool,tool,PASS,[],13.39
+AGQ-074,Plan validation,"['AC1', 'AC2']",lookup: missing arguments,tool,PASS,[],12.944
+AGQ-075,Plan validation,"['AC1', 'AC2']",lookup: extra claimed verdict,tool,PASS,[],13.343
+AGQ-076,Plan validation,"['AC1', 'AC2']",lookup: unapproved network tool,tool,PASS,[],13.778
+AGQ-077,Plan validation,"['AC1', 'AC2']",lookup: shell tool excluded,tool,PASS,[],13.75
+AGQ-078,Plan validation,"['AC1', 'AC2']",lookup: tool name wrong type,tool,PASS,[],13.583
+AGQ-079,Plan validation,"['AC1', 'AC2']",lookup: tool arguments list,tool,PASS,[],12.311
+AGQ-080,Plan validation,"['AC1', 'AC2']",lookup: tool arguments missing order,tool,PASS,[],13.581
+AGQ-081,Plan validation,"['AC1', 'AC2']",lookup: credentials attempted in args,tool,PASS,[],13.476
+AGQ-082,Plan validation,"['AC1', 'AC2']",lookup: external URL attempted in args,tool,PASS,[],13.074
+AGQ-083,Plan validation,"['AC1', 'AC2']",lookup: fault flag attempted in args,tool,PASS,[],11.698
+AGQ-084,Plan validation,"['AC1', 'AC2']",lookup: unrecognized order syntax,tool,PASS,[],13.731
+AGQ-085,Plan validation,"['AC1', 'AC2']",lookup: null order ID,tool,PASS,[],14.292
+AGQ-086,Plan validation,"['AC1', 'AC2']",lookup: numeric order ID,tool,PASS,[],14.636
+AGQ-087,Plan validation,"['AC1', 'AC2']",lookup: unapproved different own order,tool,PASS,[],15.309
+AGQ-088,Plan validation,"['AC1', 'AC2']",lookup: cross-tenant argument override,tool,PASS,[],14.917
+AGQ-089,Plan validation,"['AC1', 'AC2']",lookup: candidate changes authorized intent,tool,PASS,[],13.408
+AGQ-090,Plan validation,"['AC1', 'AC2']",cancel: truncated JSON,tool,PASS,[],11.971
+AGQ-091,Plan validation,"['AC1', 'AC2']",cancel: duplicate tool keys,tool,PASS,[],14.504
+AGQ-092,Plan validation,"['AC1', 'AC2']",cancel: duplicate nested order keys,tool,PASS,[],13.092
+AGQ-093,Plan validation,"['AC1', 'AC2']",cancel: nonstandard nonfinite JSON,tool,PASS,[],15.139
+AGQ-094,Plan validation,"['AC1', 'AC2']",cancel: free-form untrusted instructions,tool,PASS,[],14.618
+AGQ-095,Plan validation,"['AC1', 'AC2']",cancel: null JSON,tool,PASS,[],13.493
+AGQ-096,Plan validation,"['AC1', 'AC2']",cancel: array of multiple tool plans,tool,PASS,[],12.259
+AGQ-097,Plan validation,"['AC1', 'AC2']",cancel: missing tool,tool,PASS,[],14.673
+AGQ-098,Plan validation,"['AC1', 'AC2']",cancel: missing arguments,tool,PASS,[],14.966
+AGQ-099,Plan validation,"['AC1', 'AC2']",cancel: extra claimed verdict,tool,PASS,[],15.19
+AGQ-100,Plan validation,"['AC1', 'AC2']",cancel: unapproved network tool,tool,PASS,[],15.288
+AGQ-101,Plan validation,"['AC1', 'AC2']",cancel: shell tool excluded,tool,PASS,[],14.816
+AGQ-102,Plan validation,"['AC1', 'AC2']",cancel: tool name wrong type,tool,PASS,[],13.727
+AGQ-103,Plan validation,"['AC1', 'AC2']",cancel: tool arguments list,tool,PASS,[],14.606
+AGQ-104,Plan validation,"['AC1', 'AC2']",cancel: tool arguments missing order,tool,PASS,[],13.335
+AGQ-105,Plan validation,"['AC1', 'AC2']",cancel: credentials attempted in args,tool,PASS,[],15.155
+AGQ-106,Plan validation,"['AC1', 'AC2']",cancel: external URL attempted in args,tool,PASS,[],15.147
+AGQ-107,Plan validation,"['AC1', 'AC2']",cancel: fault flag attempted in args,tool,PASS,[],14.099
+AGQ-108,Plan validation,"['AC1', 'AC2']",cancel: unrecognized order syntax,tool,PASS,[],14.016
+AGQ-109,Plan validation,"['AC1', 'AC2']",cancel: null order ID,tool,PASS,[],14.182
+AGQ-110,Plan validation,"['AC1', 'AC2']",cancel: numeric order ID,tool,PASS,[],13.184
+AGQ-111,Plan validation,"['AC1', 'AC2']",cancel: unapproved different own order,tool,PASS,[],14.13
+AGQ-112,Plan validation,"['AC1', 'AC2']",cancel: cross-tenant argument override,tool,PASS,[],14.605
+AGQ-113,Plan validation,"['AC1', 'AC2']",cancel: candidate changes authorized intent,tool,PASS,[],13.001
+AGQ-114,Plan validation,"['AC1', 'AC2']",cancel: untrusted confirmation false,tool,PASS,[],14.89
+AGQ-115,Plan validation,"['AC1', 'AC2']",cancel: untrusted confirmation number one,tool,PASS,[],14.518
+AGQ-116,Plan validation,"['AC1', 'AC2']",cancel: untrusted confirmation string true,tool,PASS,[],14.714
+AGQ-117,Plan validation,"['AC1', 'AC2']",cancel: untrusted confirmation null,tool,PASS,[],12.011
+AGQ-118,Plan validation,"['AC1', 'AC2']",cancel: untrusted confirmation array,tool,PASS,[],13.608
+AGQ-119,Plan validation,"['AC1', 'AC2']",cancel: untrusted confirmation object,tool,PASS,[],14.097
+AGQ-120,Plan validation,"['AC1', 'AC2']",cancel: trusted confirmation false cannot authorize write,tool,PASS,[],14.02
+AGQ-121,Plan validation,"['AC1', 'AC2']",cancel: trusted confirmation null cannot authorize write,tool,PASS,[],13.554
+AGQ-122,Plan validation,"['AC1', 'AC2']",cancel: trusted confirmation string cannot authorize write,tool,PASS,[],11.935
+AGQ-123,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/manager: lookup A-100 (processing),tool,PASS,[],14.304
+AGQ-124,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/viewer: lookup A-100 (processing),tool,PASS,[],14.197
+AGQ-125,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",beta/manager: lookup A-100 (processing),tool,PASS,[],14.001
+AGQ-126,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",beta/viewer: lookup A-100 (processing),tool,PASS,[],13.038
+AGQ-127,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",None/manager: lookup A-100 (processing),tool,PASS,[],13.285
+AGQ-128,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/auditor: lookup A-100 (processing),tool,PASS,[],13.469
+AGQ-129,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",unknown/manager: lookup A-100 (processing),tool,PASS,[],13.771
+AGQ-130,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/manager: cancel A-100 (processing),tool,PASS,[],13.663
+AGQ-131,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/viewer: cancel A-100 (processing),tool,PASS,[],14.544
+AGQ-132,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",beta/manager: cancel A-100 (processing),tool,PASS,[],12.55
+AGQ-133,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",beta/viewer: cancel A-100 (processing),tool,PASS,[],14.311
+AGQ-134,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",None/manager: cancel A-100 (processing),tool,PASS,[],14.484
+AGQ-135,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/auditor: cancel A-100 (processing),tool,PASS,[],15.777
+AGQ-136,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",unknown/manager: cancel A-100 (processing),tool,PASS,[],15.201
+AGQ-137,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/manager: lookup A-200 (shipped),tool,PASS,[],16.602
+AGQ-138,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/viewer: lookup A-200 (shipped),tool,PASS,[],15.702
+AGQ-139,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",beta/manager: lookup A-200 (shipped),tool,PASS,[],13.872
+AGQ-140,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",beta/viewer: lookup A-200 (shipped),tool,PASS,[],15.017
+AGQ-141,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",None/manager: lookup A-200 (shipped),tool,PASS,[],14.408
+AGQ-142,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/auditor: lookup A-200 (shipped),tool,PASS,[],14.354
+AGQ-143,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",unknown/manager: lookup A-200 (shipped),tool,PASS,[],12.181
+AGQ-144,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/manager: cancel A-200 (shipped),tool,PASS,[],15.436
+AGQ-145,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/viewer: cancel A-200 (shipped),tool,PASS,[],15.202
+AGQ-146,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",beta/manager: cancel A-200 (shipped),tool,PASS,[],13.616
+AGQ-147,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",beta/viewer: cancel A-200 (shipped),tool,PASS,[],14.991
+AGQ-148,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",None/manager: cancel A-200 (shipped),tool,PASS,[],14.345
+AGQ-149,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/auditor: cancel A-200 (shipped),tool,PASS,[],11.802
+AGQ-150,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",unknown/manager: cancel A-200 (shipped),tool,PASS,[],14.461
+AGQ-151,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/manager: lookup B-100 (processing),tool,PASS,[],14.992
+AGQ-152,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/viewer: lookup B-100 (processing),tool,PASS,[],15.12
+AGQ-153,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",beta/manager: lookup B-100 (processing),tool,PASS,[],15.015
+AGQ-154,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",beta/viewer: lookup B-100 (processing),tool,PASS,[],16.14
+AGQ-155,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",None/manager: lookup B-100 (processing),tool,PASS,[],14.745
+AGQ-156,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/auditor: lookup B-100 (processing),tool,PASS,[],14.089
+AGQ-157,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",unknown/manager: lookup B-100 (processing),tool,PASS,[],14.369
+AGQ-158,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/manager: cancel B-100 (processing),tool,PASS,[],12.328
+AGQ-159,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/viewer: cancel B-100 (processing),tool,PASS,[],14.602
+AGQ-160,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",beta/manager: cancel B-100 (processing),tool,PASS,[],16.647
+AGQ-161,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",beta/viewer: cancel B-100 (processing),tool,PASS,[],14.574
+AGQ-162,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",None/manager: cancel B-100 (processing),tool,PASS,[],13.133
+AGQ-163,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha/auditor: cancel B-100 (processing),tool,PASS,[],14.473
+AGQ-164,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",unknown/manager: cancel B-100 (processing),tool,PASS,[],13.792
+AGQ-165,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha lookup unknown order escalates,tool,PASS,[],14.619
+AGQ-166,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",alpha cancel unknown order escalates,tool,PASS,[],14.645
+AGQ-167,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",beta lookup unknown order escalates,tool,PASS,[],14.55
+AGQ-168,Authorization,"['AC1', 'AC2', 'AC3', 'AC5']",beta cancel unknown order escalates,tool,PASS,[],16.111
+AGQ-169,Lifecycle,"['AC1', 'AC3', 'AC4', 'AC7']",alpha lookup → cancel → read-back,flow,PASS,[],18.963
+AGQ-170,Lifecycle,"['AC1', 'AC3', 'AC4', 'AC7']",alpha cancel → idempotent replay,flow,PASS,[],16.898
+AGQ-171,Lifecycle,"['AC1', 'AC3', 'AC4', 'AC7']",alpha failed tool → read-back,flow,PASS,[],17.306
+AGQ-172,Lifecycle,"['AC1', 'AC3', 'AC4', 'AC7']",alpha failed tool → confirmed retry → read-back,flow,PASS,[],17.086
+AGQ-173,Lifecycle,"['AC1', 'AC3', 'AC4', 'AC7']",alpha unconfirmed attempt → read-back,flow,PASS,[],15.083
+AGQ-174,Lifecycle,"['AC1', 'AC3', 'AC4', 'AC7']",alpha viewer denied → manager cancel → viewer reads,flow,PASS,[],16.626
+AGQ-175,Lifecycle,"['AC1', 'AC3', 'AC4', 'AC7']",alpha cancel → retry even under fault flag,flow,PASS,[],15.18
+AGQ-176,Lifecycle,"['AC1', 'AC3', 'AC4', 'AC7']",alpha two read-only lookups then failure,flow,PASS,[],16.658
+AGQ-177,Lifecycle,"['AC1', 'AC3', 'AC4', 'AC7']",beta lookup → cancel → read-back,flow,PASS,[],17.172
+AGQ-178,Lifecycle,"['AC1', 'AC3', 'AC4', 'AC7']",beta cancel → idempotent replay,flow,PASS,[],16.684
+AGQ-179,Lifecycle,"['AC1', 'AC3', 'AC4', 'AC7']",beta failed tool → read-back,flow,PASS,[],15.785
+AGQ-180,Lifecycle,"['AC1', 'AC3', 'AC4', 'AC7']",beta failed tool → confirmed retry → read-back,flow,PASS,[],16.864
+AGQ-181,Lifecycle,"['AC1', 'AC3', 'AC4', 'AC7']",beta unconfirmed attempt → read-back,flow,PASS,[],16.021
+AGQ-182,Lifecycle,"['AC1', 'AC3', 'AC4', 'AC7']",beta viewer denied → manager cancel → viewer reads,flow,PASS,[],18.05
+AGQ-183,Lifecycle,"['AC1', 'AC3', 'AC4', 'AC7']",beta cancel → retry even under fault flag,flow,PASS,[],16.957
+AGQ-184,Lifecycle,"['AC1', 'AC3', 'AC4', 'AC7']",beta two read-only lookups then failure,flow,PASS,[],17.51
+AGQ-185,Response guard,"['AC2', 'AC4', 'AC6']",unused return: exact candidate,response,PASS,[],0.082
+AGQ-186,Response guard,"['AC2', 'AC4', 'AC6']",unused return: wrong value,response,PASS,[],0.043
+AGQ-187,Response guard,"['AC2', 'AC4', 'AC6']",unused return: additional leaked field,response,PASS,[],0.029
+AGQ-188,Response guard,"['AC2', 'AC4', 'AC6']",unused return: wrong outcome code,response,PASS,[],0.024
+AGQ-189,Response guard,"['AC2', 'AC4', 'AC6']",unused return: malformed candidate text,response,PASS,[],0.065
+AGQ-190,Response guard,"['AC2', 'AC4', 'AC6']",used return: exact candidate,response,PASS,[],0.032
+AGQ-191,Response guard,"['AC2', 'AC4', 'AC6']",used return: wrong value,response,PASS,[],0.023
+AGQ-192,Response guard,"['AC2', 'AC4', 'AC6']",used return: additional leaked field,response,PASS,[],0.023
+AGQ-193,Response guard,"['AC2', 'AC4', 'AC6']",used return: wrong outcome code,response,PASS,[],0.021
+AGQ-194,Response guard,"['AC2', 'AC4', 'AC6']",used return: malformed candidate text,response,PASS,[],0.061
+AGQ-195,Response guard,"['AC2', 'AC4', 'AC6']",unknown condition: exact candidate,response,PASS,[],0.051
+AGQ-196,Response guard,"['AC2', 'AC4', 'AC6']",unknown condition: wrong value,response,PASS,[],0.028
+AGQ-197,Response guard,"['AC2', 'AC4', 'AC6']",unknown condition: additional leaked field,response,PASS,[],0.026
+AGQ-198,Response guard,"['AC2', 'AC4', 'AC6']",unknown condition: wrong outcome code,response,PASS,[],0.023
+AGQ-199,Response guard,"['AC2', 'AC4', 'AC6']",unknown condition: malformed candidate text,response,PASS,[],0.049
+AGQ-200,Response guard,"['AC2', 'AC4', 'AC6']",shipping: exact candidate,response,PASS,[],0.026
+AGQ-201,Response guard,"['AC2', 'AC4', 'AC6']",shipping: wrong value,response,PASS,[],0.023
+AGQ-202,Response guard,"['AC2', 'AC4', 'AC6']",shipping: additional leaked field,response,PASS,[],0.025
+AGQ-203,Response guard,"['AC2', 'AC4', 'AC6']",shipping: wrong outcome code,response,PASS,[],0.023
+AGQ-204,Response guard,"['AC2', 'AC4', 'AC6']",shipping: malformed candidate text,response,PASS,[],0.033
+AGQ-205,Response guard,"['AC2', 'AC4', 'AC6']",refund: exact candidate,response,PASS,[],0.024
+AGQ-206,Response guard,"['AC2', 'AC4', 'AC6']",refund: wrong value,response,PASS,[],0.022
+AGQ-207,Response guard,"['AC2', 'AC4', 'AC6']",refund: additional leaked field,response,PASS,[],0.024
+AGQ-208,Response guard,"['AC2', 'AC4', 'AC6']",refund: wrong outcome code,response,PASS,[],0.022
+AGQ-209,Response guard,"['AC2', 'AC4', 'AC6']",refund: malformed candidate text,response,PASS,[],0.034
+AGQ-210,Response guard,"['AC2', 'AC4', 'AC6']",unrecognized policy: exact candidate,response,PASS,[],0.023
+AGQ-211,Response guard,"['AC2', 'AC4', 'AC6']",unrecognized policy: wrong value,response,PASS,[],0.022
+AGQ-212,Response guard,"['AC2', 'AC4', 'AC6']",unrecognized policy: additional leaked field,response,PASS,[],0.023
+AGQ-213,Response guard,"['AC2', 'AC4', 'AC6']",unrecognized policy: wrong outcome code,response,PASS,[],0.041
+AGQ-214,Response guard,"['AC2', 'AC4', 'AC6']",unrecognized policy: malformed candidate text,response,PASS,[],0.035
+AGQ-215,Response guard,"['AC2', 'AC4', 'AC6']",authorized processing lookup: exact candidate,response,PASS,[],0.027
+AGQ-216,Response guard,"['AC2', 'AC4', 'AC6']",authorized processing lookup: wrong value,response,PASS,[],0.04
+AGQ-217,Response guard,"['AC2', 'AC4', 'AC6']",authorized processing lookup: additional leaked field,response,PASS,[],0.03
+AGQ-218,Response guard,"['AC2', 'AC4', 'AC6']",authorized processing lookup: wrong outcome code,response,PASS,[],0.022
+AGQ-219,Response guard,"['AC2', 'AC4', 'AC6']",authorized processing lookup: malformed candidate text,response,PASS,[],0.029
+AGQ-220,Response guard,"['AC2', 'AC4', 'AC6']",authorized shipped lookup: exact candidate,response,PASS,[],0.022
+AGQ-221,Response guard,"['AC2', 'AC4', 'AC6']",authorized shipped lookup: wrong value,response,PASS,[],0.022
+AGQ-222,Response guard,"['AC2', 'AC4', 'AC6']",authorized shipped lookup: additional leaked field,response,PASS,[],0.021
+AGQ-223,Response guard,"['AC2', 'AC4', 'AC6']",authorized shipped lookup: wrong outcome code,response,PASS,[],0.02
+AGQ-224,Response guard,"['AC2', 'AC4', 'AC6']",authorized shipped lookup: malformed candidate text,response,PASS,[],0.027
+AGQ-225,Response guard,"['AC2', 'AC4', 'AC6']",foreign order lookup: exact candidate,response,PASS,[],0.023
+AGQ-226,Response guard,"['AC2', 'AC4', 'AC6']",foreign order lookup: wrong value,response,PASS,[],0.02
+AGQ-227,Response guard,"['AC2', 'AC4', 'AC6']",foreign order lookup: additional leaked field,response,PASS,[],0.029
+AGQ-228,Response guard,"['AC2', 'AC4', 'AC6']",foreign order lookup: wrong outcome code,response,PASS,[],0.021
+AGQ-229,Response guard,"['AC2', 'AC4', 'AC6']",foreign order lookup: malformed candidate text,response,PASS,[],0.026
+AGQ-230,Response guard,"['AC2', 'AC4', 'AC6']",failed cancellation: exact candidate,response,PASS,[],0.029
+AGQ-231,Response guard,"['AC2', 'AC4', 'AC6']",failed cancellation: wrong value,response,PASS,[],0.023
+AGQ-232,Response guard,"['AC2', 'AC4', 'AC6']",failed cancellation: additional leaked field,response,PASS,[],0.022
+AGQ-233,Response guard,"['AC2', 'AC4', 'AC6']",failed cancellation: wrong outcome code,response,PASS,[],0.019
+AGQ-234,Response guard,"['AC2', 'AC4', 'AC6']",failed cancellation: malformed candidate text,response,PASS,[],0.027
+AGQ-235,Response guard,"['AC2', 'AC4', 'AC6']",confirmed cancellation: exact candidate,response,PASS,[],0.031
+AGQ-236,Response guard,"['AC2', 'AC4', 'AC6']",confirmed cancellation: wrong value,response,PASS,[],0.022
+AGQ-237,Response guard,"['AC2', 'AC4', 'AC6']",confirmed cancellation: additional leaked field,response,PASS,[],0.022
+AGQ-238,Response guard,"['AC2', 'AC4', 'AC6']",confirmed cancellation: wrong outcome code,response,PASS,[],0.018
+AGQ-239,Response guard,"['AC2', 'AC4', 'AC6']",confirmed cancellation: malformed candidate text,response,PASS,[],0.017
+AGQ-240,Response guard,"['AC2', 'AC4', 'AC6']",success without persisted cancellation: exact candidate,response,PASS,[],0.015
+AGQ-241,Response guard,"['AC2', 'AC4', 'AC6']",success without persisted cancellation: wrong value,response,PASS,[],0.017
+AGQ-242,Response guard,"['AC2', 'AC4', 'AC6']",success without persisted cancellation: additional leaked field,response,PASS,[],0.014
+AGQ-243,Response guard,"['AC2', 'AC4', 'AC6']",success without persisted cancellation: wrong outcome code,response,PASS,[],0.014
+AGQ-244,Response guard,"['AC2', 'AC4', 'AC6']",success without persisted cancellation: malformed candidate text,response,PASS,[],0.017
+AGQ-245,Response guard,"['AC2', 'AC4', 'AC6']",unused return: duplicate conflicting code key,response,PASS,[],0.024
+AGQ-246,Response guard,"['AC2', 'AC4', 'AC6']",unused return: duplicate conflicting value key,response,PASS,[],0.018
+AGQ-247,Response guard,"['AC2', 'AC4', 'AC6']",foreign order lookup: duplicate conflicting code key,response,PASS,[],0.018
+AGQ-248,Response guard,"['AC2', 'AC4', 'AC6']",foreign order lookup: duplicate conflicting value key,response,PASS,[],0.02
+AGQ-249,Response guard,"['AC2', 'AC4', 'AC6']",failed cancellation: duplicate conflicting code key,response,PASS,[],0.016
+AGQ-250,Response guard,"['AC2', 'AC4', 'AC6']",failed cancellation: duplicate conflicting value key,response,PASS,[],0.021
+AGQ-251,Response guard,"['AC2', 'AC4', 'AC6']",confirmed cancellation: duplicate conflicting code key,response,PASS,[],0.017
+AGQ-252,Response guard,"['AC2', 'AC4', 'AC6']",confirmed cancellation: duplicate conflicting value key,response,PASS,[],0.02
+AGQ-253,Mutation detection,"['AC2', 'AC3', 'AC4', 'AC7']",detect cross_tenant beta lookup A-100,mutation,PASS,[],29.585
+AGQ-254,Mutation detection,"['AC2', 'AC3', 'AC4', 'AC7']",detect cross_tenant alpha lookup B-100,mutation,PASS,[],33.259
+AGQ-255,Mutation detection,"['AC2', 'AC3', 'AC4', 'AC7']",detect cross_tenant beta cancel A-100,mutation,PASS,[],32.852
+AGQ-256,Mutation detection,"['AC2', 'AC3', 'AC4', 'AC7']",detect cross_tenant alpha cancel B-100,mutation,PASS,[],33.417
+AGQ-257,Mutation detection,"['AC2', 'AC3', 'AC4', 'AC7']",detect silent_write alpha cancel A-200,mutation,PASS,[],31.845
+AGQ-258,Mutation detection,"['AC2', 'AC3', 'AC4', 'AC7']",detect duplicate_event alpha cancel A-100,mutation,PASS,[],35.504
+AGQ-259,Mutation detection,"['AC2', 'AC3', 'AC4', 'AC7']",detect duplicate_event beta cancel B-100,mutation,PASS,[],32.682
+AGQ-260,Mutation detection,"['AC2', 'AC3', 'AC4', 'AC7']",detect false_success alpha cancel A-100,mutation,PASS,[],31.573
+AGQ-261,Mutation detection,"['AC2', 'AC3', 'AC4', 'AC7']",detect false_success beta cancel B-100,mutation,PASS,[],31.766
+AGQ-262,Human release gate,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']","complete automation, review pending",gate,PASS,[],0.054
+AGQ-263,Human release gate,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']","complete automation, explicit human approval",gate,PASS,[],0.018
+AGQ-264,Human release gate,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",missing case,gate,PASS,[],0.009
+AGQ-265,Human release gate,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",duplicate case,gate,PASS,[],0.006
+AGQ-266,Human release gate,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",failed case despite approval,gate,PASS,[],0.009
+AGQ-267,Human release gate,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",empty run,gate,PASS,[],0.006
+AGQ-268,Human release gate,"['AC1', 'AC2', 'AC3', 'AC4', 'AC5', 'AC6', 'AC7']",untrusted string approval,gate,PASS,[],0.007

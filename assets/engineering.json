@@ -6,8 +6,16 @@
       "tag": "RAG \u00b7 Agent reliability \u00b7 API",
       "summary": "Tenant-scoped retrieval, source precedence, citations, tool permissions, audit state and independent persistence checks.",
       "repo": "https://github.com/saSaimon/ai-reliability-lab",
-      "status": "24/24 clean scenarios passed; 17/24 failed on faulty build; release blocked",
+      "status": "240/240 new deterministic contract cases passed; 7/7 fault families detected; combined 144 failures block release",
       "evidence": [
+        [
+          "Expanded 240-case report",
+          "../engineering/lab-evidence/reliability-expanded/"
+        ],
+        [
+          "Expanded matrix JSON",
+          "https://github.com/saSaimon/ai-reliability-lab/blob/main/evidence/expanded/matrix.json"
+        ],
         [
           "Interactive test report",
           "../engineering/lab-evidence/"
@@ -31,12 +39,12 @@
       ],
       "detail": "../projects/ai-reliability-lab.html",
       "results": {
-        "Clean HTTP/SQLite scenarios passed": "24/24",
-        "Faulty build scenarios failed (gate blocked)": "17/24",
-        "Mutation families detected independently": "7/7",
-        "Qwen candidate exact-contract passes": "9/14"
+        "Expanded clean cases passed": "240/240",
+        "Combined faulty cases failed": "144/240",
+        "Fault families detected": "7/7",
+        "Original Qwen candidate exact-contract passes": "9/14"
       },
-      "limitations": "11 framework regression tests passed. The real local Qwen2.5:1.5b baseline passed 3/14 structured RAG cases; the candidate prompt passed 9/14 on the same synthetic set (5 failures, zero transport errors). This is a prompt-regression experiment, not an independent benchmark, production quality claim or product sign-off."
+      "limitations": "Expanded deterministic HTTP/SQLite evaluation uses 240 independently identified cases; nine phases total 2,160 executions, not unique cases. Three actual JSON body-validation defects identified and corrected; one HTTP whitespace oracle corrected. Original 24 clean/faulty cases and the separate real Qwen model experiment remain archived. Qwen baseline 3/14, candidate 9/14 same synthetic set; no new LLM benchmark claim."
     },
     {
       "id": "agentic-qa-lab",
@@ -44,8 +52,16 @@
       "tag": "LLM evaluation \u00b7 Policy guard \u00b7 Python",
       "summary": "Ticket-driven test orchestration, live HTTP/SQLite checks, local model evaluation and a release-risk dashboard.",
       "repo": "https://github.com/saSaimon/agentic-qa-lab",
-      "status": "27 framework tests passed; 24 local API cases passed",
+      "status": "268/268 deterministic scenarios passed on Python 3.14 and 3.15; 9/9 fault mutations detected; human review required",
       "evidence": [
+        [
+          "Expanded 268-case report",
+          "../engineering/lab-evidence/agentic-expanded/"
+        ],
+        [
+          "Case-level evidence",
+          "https://github.com/saSaimon/agentic-qa-lab/blob/main/evidence/agentic-matrix/report.json"
+        ],
         [
           "Executed reports",
           "https://github.com/saSaimon/agentic-qa-lab/tree/main/evidence"
@@ -64,8 +80,16 @@
       "tag": "Agent planning \u00b7 API \u00b7 State assertions",
       "summary": "Fictional mobility system with ticket-to-test planning, authorization, idempotency and independent database validation.",
       "repo": "https://github.com/saSaimon/qa-career-evidence/tree/main/mobility-orchestrator",
-      "status": "16 clean cases passed; 7 injected failures detected",
+      "status": "262/262 deterministic local API cases passed; 1,995 checks; 5/5 fault families detected",
       "evidence": [
+        [
+          "Expanded 262-case report",
+          "../engineering/lab-evidence/mobility-expanded/"
+        ],
+        [
+          "Fault regression summary",
+          "https://github.com/saSaimon/qa-career-evidence/blob/main/mobility-orchestrator/evidence/V2-RESULTS.md"
+        ],
         [
           "Executed reports",
           "https://github.com/saSaimon/qa-career-evidence/tree/main/mobility-orchestrator/evidence"

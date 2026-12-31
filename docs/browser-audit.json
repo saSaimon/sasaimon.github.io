@@ -1,7 +1,7 @@
 {
   "scope": "local actual Chromium responsive navigation smoke",
-  "case_count": 57,
-  "passed": 57,
+  "case_count": 75,
+  "passed": 75,
   "cases": [
     {
       "viewport": 320,
@@ -80,6 +80,36 @@
     },
     {
       "viewport": 320,
+      "route": "/projects/ai-reliability-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/projects/mobility-demo.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/projects/agentic-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/engineering/lab-evidence/reliability-expanded/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/engineering/lab-evidence/agentic-expanded/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/engineering/lab-evidence/mobility-expanded/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -175,6 +205,36 @@
     },
     {
       "viewport": 390,
+      "route": "/projects/ai-reliability-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/projects/mobility-demo.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/projects/agentic-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/engineering/lab-evidence/reliability-expanded/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/engineering/lab-evidence/agentic-expanded/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/engineering/lab-evidence/mobility-expanded/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -266,6 +326,36 @@
     {
       "viewport": 1440,
       "route": "/engineering/lab-evidence/support-ops-quality-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/projects/ai-reliability-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/projects/mobility-demo.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/projects/agentic-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/engineering/lab-evidence/reliability-expanded/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/engineering/lab-evidence/agentic-expanded/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/engineering/lab-evidence/mobility-expanded/",
       "status": "PASS"
     },
     {
