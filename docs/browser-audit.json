@@ -1,7 +1,7 @@
 {
   "scope": "local actual Chromium responsive navigation smoke",
-  "case_count": 75,
-  "passed": 75,
+  "case_count": 78,
+  "passed": 78,
   "cases": [
     {
       "viewport": 320,
@@ -110,6 +110,11 @@
     },
     {
       "viewport": 320,
+      "route": "/evidence/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -235,6 +240,11 @@
     },
     {
       "viewport": 390,
+      "route": "/evidence/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -356,6 +366,11 @@
     {
       "viewport": 1440,
       "route": "/engineering/lab-evidence/mobility-expanded/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/evidence/",
       "status": "PASS"
     },
     {

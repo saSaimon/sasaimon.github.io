@@ -17,6 +17,10 @@
           "https://github.com/saSaimon/ai-reliability-lab/blob/main/evidence/expanded/matrix.json"
         ],
         [
+          "Passing expanded hosted matrix CI",
+          "https://github.com/saSaimon/ai-reliability-lab/actions/runs/53049420730"
+        ],
+        [
           "Interactive test report",
           "../engineering/lab-evidence/"
         ],
@@ -63,6 +67,10 @@
           "https://github.com/saSaimon/agentic-qa-lab/blob/main/evidence/agentic-matrix/report.json"
         ],
         [
+          "Passing expanded hosted matrix CI",
+          "https://github.com/saSaimon/agentic-qa-lab/actions/runs/53049644210"
+        ],
+        [
           "Executed reports",
           "https://github.com/saSaimon/agentic-qa-lab/tree/main/evidence"
         ],
@@ -89,6 +97,10 @@
         [
           "Fault regression summary",
           "https://github.com/saSaimon/qa-career-evidence/blob/main/mobility-orchestrator/evidence/V2-RESULTS.md"
+        ],
+        [
+          "Passing expanded hosted matrix CI",
+          "https://github.com/saSaimon/qa-career-evidence/actions/runs/53049432488"
         ],
         [
           "Executed reports",

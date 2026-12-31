@@ -70,11 +70,15 @@
       "tag": "Python \u00b7 Selenium \u00b7 Grid \u00b7 AI",
       "summary": "Explicit waits, page objects, remote Grid parallel execution, screenshots and advisory AI failure triage.",
       "path": "suites/selenium-grid",
-      "status": "251/251 logical cases passed on local Chrome with two workers; prior 14/14 hosted Chrome/Firefox Grid passed",
+      "status": "251 unique logical cases; 502/502 expanded hosted Grid browser executions passed (Chrome + Firefox)",
       "evidence": [
         [
           "Expanded interactive report",
           "reports/selenium-grid-expanded/"
+        ],
+        [
+          "Passing expanded hosted Grid CI",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53048244939"
         ],
         [
           "Expanded case evidence",
@@ -110,6 +114,10 @@
         [
           "Passing expanded hosted CI",
           "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53048245029"
+        ],
+        [
+          "Full 219-case hosted shard workflow",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53049470830"
         ],
         [
           "Risk inventory",
@@ -151,6 +159,10 @@
           "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53048245029"
         ],
         [
+          "Full 219-case hosted shard workflow",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53049470830"
+        ],
+        [
           "Risk inventory",
           "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-mobile-walker/risk-manifest.json"
         ],
@@ -175,7 +187,7 @@
       "tag": "TypeScript \u00b7 Playwright \u00b7 Maestro",
       "summary": "Browser-created order verified and cancelled through a native mobile flow, reconciled through API and browser.",
       "path": "suites/playwright-maestro",
-      "status": "216 new runnable cases; 18/18 local web/API passed. Expanded native CI encountered Pixel Launcher ANR before matrix; remediation rerun pending.",
+      "status": "216 new logical cases; 18/18 hosted web/API and 4/4 selected native passed after Android readiness fix; 194 native not yet run",
       "evidence": [
         [
           "Case inventory",
@@ -186,7 +198,7 @@
           "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-maestro/evidence/hosted-53048245065-failure.json"
         ],
         [
-          "Corrected hosted rerun",
+          "Passing corrected hosted CI",
           "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53049213282"
         ],
         [

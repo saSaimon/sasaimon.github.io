@@ -1,0 +1,152 @@
+[
+  {
+    "title": "Playwright Python",
+    "group": "Web automation",
+    "logical_cases": 231,
+    "result": "924/924 hosted browser executions",
+    "scope": "Four browser/project combinations; 231 logical cases",
+    "report": "../automation/reports/playwright-python-expanded/",
+    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53048244969",
+    "status": "Executed"
+  },
+  {
+    "title": "Playwright TypeScript",
+    "group": "Web automation",
+    "logical_cases": 231,
+    "result": "924/924 hosted browser executions",
+    "scope": "Four browser/project combinations; 231 logical cases",
+    "report": "../automation/reports/playwright-typescript-expanded/",
+    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53048245007",
+    "status": "Executed"
+  },
+  {
+    "title": "Selenium Grid",
+    "group": "Web automation",
+    "logical_cases": 251,
+    "result": "502/502 hosted remote browser executions",
+    "scope": "Chrome and Firefox; 244 expanded IDs + seven legacy cases",
+    "report": "../automation/reports/selenium-grid-expanded/",
+    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53048244939",
+    "status": "Executed"
+  },
+  {
+    "title": "Appium + Selenium",
+    "group": "Mobile automation",
+    "logical_cases": 219,
+    "result": "13/13 selected cases passed hosted",
+    "scope": "Mixed native/browser/API subset; 206 expanded cases not yet run on device. Full matrix underway.",
+    "report": "../automation/#appium-selenium",
+    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53049470830",
+    "status": "Partial"
+  },
+  {
+    "title": "Playwright Mobile Walker",
+    "group": "Mobile automation",
+    "logical_cases": 219,
+    "result": "13/13 selected cases passed hosted",
+    "scope": "Mixed native/browser/API subset; 206 expanded cases not yet run on device. Full matrix underway.",
+    "report": "../automation/#playwright-mobile-walker",
+    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53049470830",
+    "status": "Partial"
+  },
+  {
+    "title": "Playwright + Maestro",
+    "group": "Mobile automation",
+    "logical_cases": 216,
+    "result": "18/18 hosted web/API + 4/4 selected native passed",
+    "scope": "194 expanded native cases remain unexecuted. Legacy native smoke passed after diagnosed Android readiness issue.",
+    "report": "../automation/#playwright-maestro",
+    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53049213282",
+    "status": "Partial"
+  },
+  {
+    "title": "REST API automation",
+    "group": "API & performance",
+    "logical_cases": 249,
+    "result": "249/249 hosted cases passed",
+    "scope": "Separate local Python 3.14 and 3.15 runs; database reconciliation",
+    "report": "../automation/reports/api-automation-expanded/",
+    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53048245015",
+    "status": "Executed"
+  },
+  {
+    "title": "Postman / Newman",
+    "group": "API & performance",
+    "logical_cases": 249,
+    "result": "249/249 hosted cases passed",
+    "scope": "Real collection workflows; local 450 HTTP steps and 1,350 assertions",
+    "report": "../automation/reports/postman-newman-expanded/",
+    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53048245015",
+    "status": "Executed"
+  },
+  {
+    "title": "k6 Contract & Performance",
+    "group": "API & performance",
+    "logical_cases": 278,
+    "result": "278/278 hosted functional contracts passed",
+    "scope": "Not 278 load profiles; four prior bounded local load profiles separately verified",
+    "report": "../automation/reports/k6-performance-expanded/",
+    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53048245048",
+    "status": "Executed"
+  },
+  {
+    "title": "AI Reliability Lab",
+    "group": "AI quality engineering",
+    "logical_cases": 240,
+    "result": "240/240 clean cases passed; 7/7 fault types detected",
+    "scope": "Deterministic actual HTTP/SQLite; combined 144 failures block release; earlier model evidence separate",
+    "report": "../engineering/lab-evidence/reliability-expanded/",
+    "ci": "https://github.com/saSaimon/ai-reliability-lab/actions/runs/53049420730",
+    "status": "Executed"
+  },
+  {
+    "title": "Agentic QA Lab",
+    "group": "AI quality engineering",
+    "logical_cases": 268,
+    "result": "268/268 hosted logical cases passed",
+    "scope": "Both Python versions; deterministic contracts; human review required",
+    "report": "../engineering/lab-evidence/agentic-expanded/",
+    "ci": "https://github.com/saSaimon/agentic-qa-lab/actions/runs/53049644210",
+    "status": "Executed"
+  },
+  {
+    "title": "Mobility QA Orchestrator",
+    "group": "AI quality engineering",
+    "logical_cases": 262,
+    "result": "262/262 clean cases passed; five fault types detected",
+    "scope": "Actual HTTP/SQLite; combined 62 failed cases block release; prior local Ollama separate",
+    "report": "../engineering/lab-evidence/mobility-expanded/",
+    "ci": "https://github.com/saSaimon/qa-career-evidence/actions/runs/53049432488",
+    "status": "Executed"
+  },
+  {
+    "title": "Document Intelligence QA",
+    "group": "AI quality engineering",
+    "logical_cases": 216,
+    "result": "183/216 baseline, 202/216 candidate replay",
+    "scope": "Real local Apple Vision OCR. 14 strict failures remain; no production sign-off",
+    "report": "../engineering/lab-evidence/document-intelligence-qa/",
+    "ci": "https://github.com/saSaimon/document-intelligence-qa/actions/runs/53048602999",
+    "status": "Release blocked"
+  },
+  {
+    "title": "Locator Recovery QA",
+    "group": "AI quality engineering",
+    "logical_cases": 260,
+    "result": "260/260 actual Chrome tests passed locally and hosted",
+    "scope": "Deterministic safe recovery; 208 abstentions, zero unintended persisted effects",
+    "report": "../engineering/lab-evidence/locator-recovery-qa/",
+    "ci": "https://github.com/saSaimon/locator-recovery-qa/actions/runs/53048621440",
+    "status": "Executed"
+  },
+  {
+    "title": "SupportOps Quality Lab",
+    "group": "Delivery & support",
+    "logical_cases": 223,
+    "result": "223/223 contract tests and 7/7 HTTP checks passed",
+    "scope": "Deterministic incident triage, SLA and prioritization; illustrative release NO_GO",
+    "report": "../engineering/lab-evidence/support-ops-quality-lab/",
+    "ci": "https://github.com/saSaimon/support-ops-quality-lab/actions/runs/53048544925",
+    "status": "Executed"
+  }
+]
