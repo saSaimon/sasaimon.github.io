@@ -1,0 +1,58 @@
+{
+  "publications": [
+    {
+      "year": 2025,
+      "category": "Renewable energy",
+      "title": "Optimizing solar cells: a comparative study of delafossite HTLs with CsPbI3 and CsSnI3 for enhanced stability and efficiency",
+      "venue": "Journal of Ovonic Research · 21(3), 319–333",
+      "role": "Co-author",
+      "summary": "Comparative modeling of perovskite solar cells using copper-based hole transport materials.",
+      "url": "https://doi.org/10.15251/JOR.2025.213.319",
+      "source": "https://dspace.aiub.edu/jspui/handle/123456789/2787"
+    },
+    {
+      "year": 2024,
+      "category": "Semiconductor design",
+      "title": "Optimization of a CNTFET Based SRAM Cell Parameters",
+      "venue": "Seybold Report Journal · 19(3), 5–25",
+      "role": "First author",
+      "summary": "Simulation-based parameter optimization for SRAM cell stability, writability and power.",
+      "url": "https://seybold-report.com/index.php/ismailhaque-2/",
+      "source": "https://www.researchgate.net/publication/378679169_Optimization_of_a_CNTFET_Based_SRAM_Cell_Parameters"
+    },
+    {
+      "year": 2023,
+      "category": "Machine learning",
+      "title": "An Integrated Approach of MCDM Methods and Machine Learning Algorithms for Employees' Churn Prediction",
+      "venue": "IEEE ICREST 2023",
+      "role": "Co-author",
+      "summary": "Combines multi-criteria decision methods with machine-learning models for employee churn prediction.",
+      "url": "https://doi.org/10.1109/ICREST57604.2023.10070079",
+      "source": "https://www.researchgate.net/publication/379874434_An-Integrated-Approach-of-MCDM-Methods-and-Machine-Learning-Algorithms-for-Employees-Churn-Predictionpdf"
+    },
+    {
+      "year": 2021,
+      "category": "Power systems",
+      "title": "Demand Side Management in a model house for better load profile in the perspective of Bangladesh",
+      "venue": "IEEE ICEEICT 2021",
+      "role": "Co-author",
+      "summary": "Simulation of energy-efficient loads, dynamic load control and load shifting in a model household.",
+      "url": "https://doi.org/10.1109/ICEEICT53905.2021.9667840",
+      "source": "https://pure.kfupm.edu.sa/en/publications/demand-side-management-in-a-model-house-for-better-load-profile-i/"
+    }
+  ],
+  "certificates": [
+    {"id":"agent-skills","title":"Introduction to agent skills","issuer":"Anthropic","type":"Course completion","group":"Professional","date":""},
+    {"id":"claude-101","title":"Claude 101","issuer":"Anthropic","type":"Course completion","group":"Professional","date":""},
+    {"id":"claude-cowork","title":"Introduction to Claude Cowork","issuer":"Anthropic","type":"Course completion","group":"Professional","date":""},
+    {"id":"subagents","title":"Introduction to subagents","issuer":"Anthropic","type":"Course completion","group":"Professional","date":""},
+    {"id":"software-testing","title":"Introduction to Software Testing","issuer":"University of Minnesota · Coursera","type":"Course certificate","group":"Professional","date":"9 Apr 2022","verify":"https://www.coursera.org/account/accomplishments/verify/QW5AE7WPD7JC"},
+    {"id":"tulip-appreciation","title":"Outstanding Contribution · Q3 2023","issuer":"Tulip Tech","type":"Certificate of appreciation","group":"Awards & service","date":"13 Sep 2023"},
+    {"id":"predictive-control","title":"Multistep Model Predictive Control for Power Electronics & Electrical Drives","issuer":"IIUC IEEE Student Branch","type":"Seminar participation","group":"Academic","date":"11 Dec 2019"},
+    {"id":"iciset-2018","title":"International Conference on Innovations in Science, Engineering and Technology (ICISET 2018)","issuer":"IIUC · IEEE Bangladesh Section (technical co-sponsor)","type":"Conference participation","group":"Academic","date":"27–28 Oct 2018"},
+    {"id":"solar-photovoltaic","title":"Solar Photovoltaic Energy in 100% Cleaner Energy World Vision by 2050","issuer":"EEE Club · IIUC","type":"Workshop participation","group":"Academic","date":"6 Jan 2018"},
+    {"id":"assistant-secretary","title":"Assistant Secretary (Public) · EEE Club","issuer":"EEE Club · IIUC","type":"Volunteer service recognition","group":"Awards & service","date":"Autumn 2017–Spring 2018"},
+    {"id":"football-secretary","title":"7th Niaz Memorial Football Tournament · Assistant Secretary","issuer":"EEE Club · IIUC","type":"Volunteer service recognition","group":"Awards & service","date":"19 Sep 2019"},
+    {"id":"football-referee","title":"7th Niaz Memorial Football Tournament · Referee","issuer":"EEE Club · IIUC","type":"Volunteer service recognition","group":"Awards & service","date":"19 Sep 2019"}
+  ]
+}

@@ -1,7 +1,15 @@
-# Sadiqul Alam Saimon — Professional portfolio
+# Sadiqul Alam Saimon — portfolio
 
-Visit: https://sasaimon.github.io/
+Public site: https://sasaimon.github.io/
 
-Static career portfolio with selected, sanitized professional case studies and an independent demonstration. Professional project references do not imply direct employment with every brand. No employer source, customer data, or internal records are included.
+- Home: professional projects, 18 individually linkable case studies, experience and skills.
+- Research: four distinct published papers with DOI/publisher links, Scholar and ResearchGate profiles, academic background and teaching.
+- Certifications: twelve supplied certificates and awards; public images are cropped/redacted previews, not original documents.
 
-This site is deployed directly from the main branch with GitHub Pages.
+Build the static pages from the reviewed project and academic data:
+
+```sh
+python3.15 scripts/build_portfolio.py
+```
+
+Design direction: warm ivory, espresso, and amber inspired by [the supplied Behance reference](https://www.behance.net/gallery/250727421/Personal-Portfolio-Website-UIUX-Design-Figma). Original implementation; no reference imagery or template code reproduced. Professional evidence and independent synthetic demos remain distinct.
