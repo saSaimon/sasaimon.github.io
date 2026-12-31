@@ -1,0 +1,125 @@
+{
+  "checks": {
+    "gateway_ready": true,
+    "created": true,
+    "idempotent": true,
+    "reservation": true,
+    "tenant_isolation": true,
+    "cancel_release": true
+  },
+  "trace": [
+    {
+      "method": "GET",
+      "path": "/ready",
+      "status": 200,
+      "body": {
+        "code": "READY"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/stock/LAMP",
+      "status": 200,
+      "body": {
+        "sku": "LAMP",
+        "initial": 1000,
+        "available": 1000
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/orders",
+      "status": 201,
+      "body": {
+        "id": "A-9396cd2473319162",
+        "tenant": "alpha",
+        "key": "compose-f028a4e5816a4928ad8032e7c89c2803",
+        "sku": "LAMP",
+        "quantity": 2,
+        "customer": "Compose smoke",
+        "status": "processing"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/orders",
+      "status": 200,
+      "body": {
+        "id": "A-9396cd2473319162",
+        "tenant": "alpha",
+        "key": "compose-f028a4e5816a4928ad8032e7c89c2803",
+        "sku": "LAMP",
+        "quantity": 2,
+        "customer": "Compose smoke",
+        "status": "processing"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/reservations/A-9396cd2473319162",
+      "status": 200,
+      "body": {
+        "id": "A-9396cd2473319162",
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "qty": 2,
+        "state": "active"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/stock/LAMP",
+      "status": 200,
+      "body": {
+        "sku": "LAMP",
+        "initial": 1000,
+        "available": 998
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/orders/A-9396cd2473319162",
+      "status": 404,
+      "body": {
+        "code": "NOT_FOUND"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/orders/A-9396cd2473319162/cancel",
+      "status": 200,
+      "body": {
+        "id": "A-9396cd2473319162",
+        "tenant": "alpha",
+        "key": "compose-f028a4e5816a4928ad8032e7c89c2803",
+        "sku": "LAMP",
+        "quantity": 2,
+        "customer": "Compose smoke",
+        "status": "cancelled"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/stock/LAMP",
+      "status": 200,
+      "body": {
+        "sku": "LAMP",
+        "initial": 1000,
+        "available": 1000
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/reservations/A-9396cd2473319162",
+      "status": 200,
+      "body": {
+        "id": "A-9396cd2473319162",
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "qty": 2,
+        "state": "released"
+      }
+    }
+  ],
+  "gate": "PASS"
+}

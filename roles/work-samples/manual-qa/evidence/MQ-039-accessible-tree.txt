@@ -1,0 +1,85 @@
+- banner:
+  - heading "OrderFlow QA Platform" [level=1]
+  - text: alpha-manager
+  - button "Sign out"
+- main:
+  - paragraph: Independent local test application
+  - heading "Order management" [level=2]
+  - paragraph: Inspect, create and cancel orders in an isolated fictional tenant. All records and accounts are synthetic.
+  - status: Signed in
+  - heading "Create an order" [level=3]
+  - text: Product
+  - combobox "Product":
+    - option "Desk Lamp" [selected]
+    - option "Travel Mug"
+    - option "USB Cable"
+  - text: Quantity
+  - spinbutton "Quantity": "1"
+  - text: Customer
+  - textbox "Customer":
+    - /placeholder: Synthetic customer
+  - button "Create order"
+  - heading "Orders" [level=3]
+  - text: Status
+  - combobox "Status":
+    - option "All statuses" [selected]
+    - option "Processing"
+    - option "Shipped"
+    - option "Cancelled"
+  - text: Search
+  - searchbox "Search"
+  - button "Apply filter"
+  - table:
+    - rowgroup:
+      - row "Order Product Customer Total Status Action":
+        - columnheader "Order"
+        - columnheader "Product"
+        - columnheader "Customer"
+        - columnheader "Total"
+        - columnheader "Status"
+        - columnheader "Action"
+    - rowgroup:
+      - row "ORD-A-EE0C4D1A3645 Travel Mug Pagination fixture 5 30.00 processing Cancel":
+        - cell "ORD-A-EE0C4D1A3645"
+        - cell "Travel Mug"
+        - cell "Pagination fixture 5"
+        - cell "30.00"
+        - cell "processing"
+        - cell "Cancel":
+          - button "Cancel"
+      - row "ORD-A-59A61D47AAD2 Travel Mug Pagination fixture 4 30.00 processing Cancel":
+        - cell "ORD-A-59A61D47AAD2"
+        - cell "Travel Mug"
+        - cell "Pagination fixture 4"
+        - cell "30.00"
+        - cell "processing"
+        - cell "Cancel":
+          - button "Cancel"
+      - row "ORD-A-0A79D04D4526 Travel Mug Pagination fixture 3 30.00 processing Cancel":
+        - cell "ORD-A-0A79D04D4526"
+        - cell "Travel Mug"
+        - cell "Pagination fixture 3"
+        - cell "30.00"
+        - cell "processing"
+        - cell "Cancel":
+          - button "Cancel"
+      - row "ORD-A-3F03FBCF9968 Travel Mug Pagination fixture 2 30.00 processing Cancel":
+        - cell "ORD-A-3F03FBCF9968"
+        - cell "Travel Mug"
+        - cell "Pagination fixture 2"
+        - cell "30.00"
+        - cell "processing"
+        - cell "Cancel":
+          - button "Cancel"
+      - row "ORD-A-54D8DB9624F3 Travel Mug Pagination fixture 1 30.00 processing Cancel":
+        - cell "ORD-A-54D8DB9624F3"
+        - cell "Travel Mug"
+        - cell "Pagination fixture 1"
+        - cell "30.00"
+        - cell "processing"
+        - cell "Cancel":
+          - button "Cancel"
+  - button "Previous" [disabled]
+  - text: Page 1 of 3 (12 orders)
+  - button "Next"
+- contentinfo: OrderFlow · Fictional data · Local QA environment

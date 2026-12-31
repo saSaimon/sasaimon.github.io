@@ -393,7 +393,7 @@
       "tag": "Gateway \u00b7 HTTP integration \u00b7 distributed state",
       "summary": "Independent three-service QA fixture with inventory, order and gateway processes, separate SQLite stores, concurrent idempotency, failure compensation and recovery.",
       "repo": "https://github.com/saSaimon/microservice-quality-lab",
-      "status": "225/225 standalone integration cases passed locally and hosted; actual Docker Compose smoke 6/6; separate kind run pending",
+      "status": "225/225 standalone cases passed; actual hosted Docker Compose and disposable Kubernetes smoke each 6/6",
       "evidence": [
         [
           "Interactive 225-case report",
@@ -424,8 +424,16 @@
           "https://github.com/saSaimon/microservice-quality-lab/blob/main/evidence/deployment-static.json"
         ],
         [
-          "Disposable Kubernetes smoke (running)",
+          "Passing disposable Kubernetes CI",
           "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53056401874"
+        ],
+        [
+          "Actual Kubernetes in-pod smoke JSON",
+          "../engineering/lab-evidence/microservice-quality-lab/hosted-kind-53056401874.json"
+        ],
+        [
+          "Kubernetes readiness evidence",
+          "../engineering/lab-evidence/microservice-quality-lab/hosted-kind-53056401874-ready.txt"
         ]
       ],
       "detail": "../projects/microservice-quality-lab.html",
@@ -434,15 +442,16 @@
         "Actual client-facing HTTP calls": "456",
         "Controlled fault families detected": "8/8",
         "Deployment static checks": "10/10",
-        "Hosted Compose smoke": "6/6"
+        "Hosted Compose smoke": "6/6",
+        "Hosted Kubernetes smoke": "6/6"
       },
       "problem": "A gateway can report success while downstream stock and order state disagree. A distributed workflow needs independent service-state checks, retry identity, lost-response recovery and explicit failure semantics.",
       "implemented": [
         "Three real separate local HTTP subprocesses: gateway, orders and inventory; orders and inventory own separate SQLite stores. Independently reconciled stock balances, active reservation ownership and order alignment.",
         "Actual local dependency stop/restart, timeout before and after commit, controlled compensation on ambiguous responses, failed writes, concurrent eight-request same-key probes and competing final-stock requests.",
-        "Scoped Docker Compose services, health checks, independent volumes and internal network. Hosted in-container service DNS smoke actually passed 6/6 checks, 10 HTTP steps. Separate single-replica learning Kubernetes manifest with ClusterIP and probes; hosted kind smoke pending."
+        "Scoped Docker Compose services and a single-replica disposable kind Kubernetes cluster. Both hosted in-network smoke runs passed 6/6 distinct checks and 10 HTTP steps each, verifying health, create, replay, stock reservation, tenant isolation and cancellation/release."
       ],
-      "limitations": "225/225 standalone cases passed on Python 3.14 and 3.15 locally and in hosted CI, 456 client-facing HTTP steps per run. Actual Compose smoke 6/6 is a separate narrow deployment test, not the full matrix in Docker. Kubernetes smoke is pending; static checks do not establish deployment success. Educational synthetic sample, not a production distributed transaction, SLA, professional Kubernetes credential or employer system.",
+      "limitations": "225/225 standalone cases passed on Python 3.14 and 3.15 locally and hosted, 456 client-facing HTTP steps per run. Actual Docker Compose and isolated kind Kubernetes smokes are separate 6/6 tests with 10 requests each, not the full 225 cases in a cluster. Three deployments observed ready; disposable cluster deleted. Educational synthetic sample, not production deployment, prior Kubernetes employment, distributed transaction or SLA.",
       "related": [
         [
           "Automation evidence",

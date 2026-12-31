@@ -20,7 +20,7 @@ Full-stack automation portfolio: https://sasaimon.github.io/automation/ — nine
 
 Role-specific portfolios: [Project Management & Scrum](https://sasaimon.github.io/project-management/), [Product Management & Ownership](https://sasaimon.github.io/product-management/), and [Technical Support Engineering](https://sasaimon.github.io/technical-support/). Source-grounded career summaries are separate from illustrative downloadable work samples.
 
-SEO: canonical pages, unique metadata, Person/ProfilePage structured data, Open Graph previews, robots.txt, sitemap.xml and direct professional-profile links. Ranking, indexing and hiring are not guaranteed. Validate the generated site with `python3 scripts/audit_seo.py`. The local [browser smoke audit](docs/browser-audit.json) verifies 114 actual Chromium checks at 320, 390 and 1440px, including scroll navigation and role links (`python scripts/check_browser.py` with Playwright and Chrome installed).
+SEO: canonical pages, unique metadata, Person/ProfilePage structured data, Open Graph previews, robots.txt, sitemap.xml and direct professional-profile links. Ranking, indexing and hiring are not guaranteed. Validate the generated site with `python3 scripts/audit_seo.py`. The local [browser smoke audit](docs/browser-audit.json) verifies 120 actual Chromium checks at 320, 390 and 1440px, including scroll navigation and role links (`python scripts/check_browser.py` with Playwright and Chrome installed).
 
 Expanded automation: the nine framework suites contain 216–278 logical cases each; direct interactive reports distinguish actual local execution, prior hosted CI, and unexecuted native cases. Shared scenarios are not additive as globally unique business risks.
 
@@ -42,4 +42,6 @@ Role work samples now include [Stock Signal delivery planning](https://sasaimon.
 
 [Walker targeted retest reconciliation](https://sasaimon.github.io/automation/reports/walker-retest/): 109/109 selected AOSP retests passed, exact disjoint IDs matching the initial 54 FAIL and 55 NOT_RUN. With the original 110 passes, all 219 unique IDs have a recorded pass across two environments/runs; not a single complete clean matrix. Source verdicts remain preserved.
 
-[Microservice Quality Lab](https://sasaimon.github.io/projects/microservice-quality-lab.html): 225/225 standalone integration cases on both Python versions and actual hosted Docker Compose smoke 6/6. Separate disposable Kubernetes smoke is pending; this is an independent learning project, not past Kubernetes employment.
+[Microservice Quality Lab](https://sasaimon.github.io/projects/microservice-quality-lab.html): 225/225 standalone integration cases on both Python versions and actual hosted Docker Compose smoke 6/6. Separate disposable Kubernetes smoke also passed 6/6; this is an independent learning project, not past Kubernetes employment.
+
+[Manual QA and exploratory profile](https://sasaimon.github.io/manual-qa/) includes 42 designed cases, 30 actual assistant-assisted observations (28 pass, two genuine synthetic UI race failures, 12 not run), original raw evidence, and test plan/defect reports. These are not employer records or human-authored execution claims. The independent microservice lab now also has a successful separate disposable kind smoke (6/6 with 10 actual HTTP steps); no prior work or full Kubernetes matrix claim.

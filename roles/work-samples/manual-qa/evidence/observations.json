@@ -1,0 +1,752 @@
+{
+  "timestamp_utc": "2026-12-31T23:36:48.549317+00:00",
+  "scope": "Independent fictional OrderFlow app, fresh synthetic DB, assistant-assisted browser/API observations; no human-authored employer work",
+  "source_commit": "95d1256d3ef45ee3d9cd69887957814257dc9a73",
+  "browser": "Chromium headless local dedicated context",
+  "designed": 42,
+  "attempted": 30,
+  "passed": 28,
+  "failed": 2,
+  "blocked": 0,
+  "not_run": 12,
+  "cases": [
+    {
+      "id": "MQ-001",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Account selector/sign-in visible; workspace and orders hidden",
+      "evidence": [],
+      "actual": {
+        "login_visible": true,
+        "workspace_hidden": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-002",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Identity alpha-manager; only alpha seed orders visible",
+      "evidence": [
+        "MQ-002.png"
+      ],
+      "actual": {
+        "identity": "alpha-manager",
+        "rows": [
+          {
+            "id": "ORD-A-1002",
+            "status": "processing",
+            "customer": "Alpha Seed Processing",
+            "total": "30.00"
+          },
+          {
+            "id": "ORD-A-1001",
+            "status": "shipped",
+            "customer": "Alpha Seed Shipped",
+            "total": "25.00"
+          }
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-003",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Identity beta-manager and beta orders only; alpha rows absent",
+      "evidence": [
+        "MQ-003.png"
+      ],
+      "actual": {
+        "identity": "beta-manager",
+        "rows": [
+          {
+            "id": "ORD-B-1001",
+            "status": "processing",
+            "customer": "Beta Seed Processing",
+            "total": "8.00"
+          }
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-004",
+      "method": "not executed",
+      "expected": "No stale order data exposed before sign-in; fresh account selection",
+      "verdict": "NOT_RUN",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "MQ-005",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Both 401, no order data",
+      "evidence": [],
+      "actual": {
+        "missing": [
+          401,
+          {
+            "error": "Authentication required"
+          }
+        ],
+        "invalid": [
+          401,
+          {
+            "error": "Authentication required"
+          }
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-006",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Create and cancel controls hidden; read access remains",
+      "evidence": [
+        "MQ-006.png"
+      ],
+      "actual": {
+        "create_hidden": true,
+        "cancel_controls": 0,
+        "read_rows": [
+          {
+            "id": "ORD-A-1002",
+            "status": "processing",
+            "customer": "Alpha Seed Processing",
+            "total": "30.00"
+          },
+          {
+            "id": "ORD-A-1001",
+            "status": "shipped",
+            "customer": "Alpha Seed Shipped",
+            "total": "25.00"
+          }
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-007",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "HTTP 403; tenant count unchanged",
+      "evidence": [],
+      "actual": {
+        "status": 403,
+        "before": 2,
+        "after": 2,
+        "error": {
+          "error": "Manager role required"
+        }
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-008",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "HTTP 403; processing unchanged",
+      "evidence": [],
+      "actual": {
+        "status": 403,
+        "actual_order_status": "processing"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-009",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "404; no foreign order fields",
+      "evidence": [],
+      "actual": {
+        "status": 404,
+        "body": {
+          "error": "Order not found"
+        }
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-010",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "404; no alpha events",
+      "evidence": [],
+      "actual": {
+        "status": 404,
+        "body": {
+          "error": "Order not found"
+        }
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-011",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "404; beta order remains processing",
+      "evidence": [],
+      "actual": {
+        "status": 404,
+        "actual_beta_status": "processing"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-012",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Empty result, no alpha customer data",
+      "evidence": [],
+      "actual": {
+        "empty_state": true,
+        "rows": []
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-013",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "New processing order; total 25.00; customer preserved; event created",
+      "evidence": [
+        "MQ-013.png"
+      ],
+      "actual": {
+        "id": "ORD-A-29B474AB6ADC",
+        "stored": {
+          "id": "ORD-A-29B474AB6ADC",
+          "tenant": "alpha",
+          "customer": "Manual QA min",
+          "sku": "LAMP",
+          "product": "Desk Lamp",
+          "quantity": 1,
+          "total_cents": 2500,
+          "status": "processing"
+        },
+        "events": [
+          {
+            "order_id": "ORD-A-29B474AB6ADC",
+            "event": "created",
+            "tenant": "alpha"
+          }
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-014",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "New processing; total 80.00; correct tenant and quantity",
+      "evidence": [],
+      "actual": {
+        "id": "ORD-B-8319B65D0DC7",
+        "stored": {
+          "id": "ORD-B-8319B65D0DC7",
+          "tenant": "beta",
+          "customer": "Manual QA max",
+          "sku": "CABLE",
+          "product": "USB Cable",
+          "quantity": 10,
+          "total_cents": 8000,
+          "status": "processing"
+        },
+        "events": [
+          {
+            "order_id": "ORD-B-8319B65D0DC7",
+            "event": "created",
+            "tenant": "beta"
+          }
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-015",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Stored trimmed customer; total 30.00",
+      "evidence": [],
+      "actual": {
+        "id": "ORD-A-49B8A2BE1771",
+        "stored": {
+          "id": "ORD-A-49B8A2BE1771",
+          "tenant": "alpha",
+          "customer": "Trimmed customer",
+          "sku": "MUG",
+          "product": "Travel Mug",
+          "quantity": 2,
+          "total_cents": 3000,
+          "status": "processing"
+        },
+        "events": [
+          {
+            "order_id": "ORD-A-49B8A2BE1771",
+            "event": "created",
+            "tenant": "alpha"
+          }
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-016",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Validation error; no order created",
+      "evidence": [],
+      "actual": {
+        "message": "Valid product, quantity (1–10), customer and Idempotency-Key required",
+        "before": 4,
+        "after": 4
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-017",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Error; no change",
+      "evidence": [],
+      "actual": {
+        "message": "Valid product, quantity (1–10), customer and Idempotency-Key required",
+        "before": 4,
+        "after": 4
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-018",
+      "method": "not executed",
+      "expected": "Error, no order",
+      "verdict": "NOT_RUN",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "MQ-019",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Error; no order",
+      "evidence": [
+        "MQ-019.png"
+      ],
+      "actual": {
+        "message": "Valid product, quantity (1–10), customer and Idempotency-Key required",
+        "before": 4,
+        "after": 4
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-020",
+      "method": "not executed",
+      "expected": "Exactly 120 valid characters accepted",
+      "verdict": "NOT_RUN",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "MQ-021",
+      "method": "not executed",
+      "expected": "HTTP 400; no order",
+      "verdict": "NOT_RUN",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "MQ-022",
+      "method": "not executed",
+      "expected": "First 201; second 200; same order; one created event",
+      "verdict": "NOT_RUN",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "MQ-023",
+      "method": "not executed",
+      "expected": "409; original unchanged",
+      "verdict": "NOT_RUN",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "MQ-024",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Processing; no cancellation event",
+      "evidence": [],
+      "actual": {
+        "id": "ORD-A-BCE8AB3F991A",
+        "status": "processing",
+        "events": [
+          "created"
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-025",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Cancelled; one cancellation event; Cancel action gone",
+      "evidence": [
+        "MQ-025.png"
+      ],
+      "actual": {
+        "id": "ORD-A-13FB98816788",
+        "status": "cancelled",
+        "events": [
+          "created",
+          "cancelled"
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-026",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "No Cancel UI; API 409; state shipped",
+      "evidence": [],
+      "actual": {
+        "status": 409,
+        "cancel_control": 0,
+        "body": {
+          "error": "Only processing orders may be cancelled"
+        }
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-027",
+      "method": "not executed",
+      "expected": "409; no duplicate event",
+      "verdict": "NOT_RUN",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "MQ-028",
+      "method": "not executed",
+      "expected": "400; processing unchanged",
+      "verdict": "NOT_RUN",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "MQ-029",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Every rendered row is processing",
+      "evidence": [],
+      "actual": {
+        "rows": [
+          {
+            "id": "ORD-A-BCE8AB3F991A",
+            "status": "processing",
+            "customer": "MQ-024 fixture",
+            "total": "30.00"
+          },
+          {
+            "id": "ORD-A-49B8A2BE1771",
+            "status": "processing",
+            "customer": "Trimmed customer",
+            "total": "30.00"
+          },
+          {
+            "id": "ORD-A-29B474AB6ADC",
+            "status": "processing",
+            "customer": "Manual QA min",
+            "total": "25.00"
+          },
+          {
+            "id": "ORD-A-1002",
+            "status": "processing",
+            "customer": "Alpha Seed Processing",
+            "total": "30.00"
+          }
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-030",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "No rows; empty state present",
+      "evidence": [
+        "MQ-030.png"
+      ],
+      "actual": {
+        "empty_state": true,
+        "rows": []
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-031",
+      "method": "not executed",
+      "expected": "Same product matches; exact order IDs same",
+      "verdict": "NOT_RUN",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "MQ-032",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Max 5/page, disjoint pages and stable previous IDs",
+      "evidence": [],
+      "actual": {
+        "page1": [
+          "ORD-A-EE0C4D1A3645",
+          "ORD-A-59A61D47AAD2",
+          "ORD-A-0A79D04D4526",
+          "ORD-A-3F03FBCF9968",
+          "ORD-A-54D8DB9624F3"
+        ],
+        "page2": [
+          "ORD-A-A99808F4029C",
+          "ORD-A-13FB98816788",
+          "ORD-A-BCE8AB3F991A",
+          "ORD-A-49B8A2BE1771",
+          "ORD-A-29B474AB6ADC"
+        ],
+        "previous_page_stable": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-033",
+      "method": "not executed",
+      "expected": "Page 1, previous disabled; results match filter",
+      "verdict": "NOT_RUN",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "MQ-034",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Identity beta; only beta rows remain after alpha response",
+      "evidence": [
+        "MQ-034-before-release.png",
+        "MQ-034-after-release.png"
+      ],
+      "actual": {
+        "before_release": [
+          {
+            "id": "ORD-B-8319B65D0DC7",
+            "status": "processing",
+            "customer": "Manual QA max",
+            "total": "80.00"
+          },
+          {
+            "id": "ORD-B-1001",
+            "status": "processing",
+            "customer": "Beta Seed Processing",
+            "total": "8.00"
+          }
+        ],
+        "after_release": [
+          {
+            "id": "ORD-A-EE0C4D1A3645",
+            "status": "processing",
+            "customer": "Pagination fixture 5",
+            "total": "30.00"
+          },
+          {
+            "id": "ORD-A-59A61D47AAD2",
+            "status": "processing",
+            "customer": "Pagination fixture 4",
+            "total": "30.00"
+          },
+          {
+            "id": "ORD-A-0A79D04D4526",
+            "status": "processing",
+            "customer": "Pagination fixture 3",
+            "total": "30.00"
+          },
+          {
+            "id": "ORD-A-3F03FBCF9968",
+            "status": "processing",
+            "customer": "Pagination fixture 2",
+            "total": "30.00"
+          },
+          {
+            "id": "ORD-A-54D8DB9624F3",
+            "status": "processing",
+            "customer": "Pagination fixture 1",
+            "total": "30.00"
+          }
+        ],
+        "identity_or_filter_before": "beta-manager",
+        "identity_or_filter_after": "beta-manager",
+        "controlled_network_trace": [
+          {
+            "event": "held real local response",
+            "status": 200,
+            "path": "/api/orders?status=all&search=&page=1&limit=5",
+            "tenant_token": "alpha-manager"
+          },
+          {
+            "event": "released earlier response"
+          }
+        ],
+        "observed_defect": true,
+        "independent_beta_read_of_foreign_order": [
+          404,
+          {
+            "error": "Order not found"
+          }
+        ]
+      },
+      "verdict": "FAIL",
+      "classification": "confirmed synthetic product behavior under controlled response delay"
+    },
+    {
+      "id": "MQ-035",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Selected shipped and displayed shipped rows remain consistent",
+      "evidence": [
+        "MQ-035-before-release.png",
+        "MQ-035-after-release.png"
+      ],
+      "actual": {
+        "before_release": [
+          {
+            "id": "ORD-A-1001",
+            "status": "shipped",
+            "customer": "Alpha Seed Shipped",
+            "total": "25.00"
+          }
+        ],
+        "after_release": [
+          {
+            "id": "ORD-A-EE0C4D1A3645",
+            "status": "processing",
+            "customer": "Pagination fixture 5",
+            "total": "30.00"
+          },
+          {
+            "id": "ORD-A-59A61D47AAD2",
+            "status": "processing",
+            "customer": "Pagination fixture 4",
+            "total": "30.00"
+          },
+          {
+            "id": "ORD-A-0A79D04D4526",
+            "status": "processing",
+            "customer": "Pagination fixture 3",
+            "total": "30.00"
+          },
+          {
+            "id": "ORD-A-3F03FBCF9968",
+            "status": "processing",
+            "customer": "Pagination fixture 2",
+            "total": "30.00"
+          },
+          {
+            "id": "ORD-A-54D8DB9624F3",
+            "status": "processing",
+            "customer": "Pagination fixture 1",
+            "total": "30.00"
+          }
+        ],
+        "identity_or_filter_before": "shipped",
+        "identity_or_filter_after": "shipped",
+        "controlled_network_trace": [
+          {
+            "event": "held real local response",
+            "status": 200,
+            "path": "/api/orders?status=processing&search=&page=1&limit=5",
+            "tenant_token": "alpha-manager"
+          },
+          {
+            "event": "released earlier response"
+          }
+        ],
+        "observed_defect": true
+      },
+      "verdict": "FAIL",
+      "classification": "confirmed synthetic product behavior under controlled response delay"
+    },
+    {
+      "id": "MQ-036",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Error shown; normal rows return on retry",
+      "evidence": [],
+      "actual": {
+        "controlled_failure": "Synthetic transient service unavailable",
+        "rows_after_retry": [
+          {
+            "id": "ORD-A-1001",
+            "status": "shipped",
+            "customer": "Alpha Seed Shipped",
+            "total": "25.00"
+          }
+        ],
+        "message_after_retry": "Synthetic transient service unavailable"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-037",
+      "method": "not executed",
+      "expected": "Exploratory: document actual duplicates and requirement gap; no pass/fail without agreed UI de-duplication requirement",
+      "verdict": "NOT_RUN",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "MQ-038",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Visible focus; sign-in achievable without pointer",
+      "evidence": [],
+      "actual": {
+        "tab_order": [
+          "account",
+          "login"
+        ],
+        "identity": "alpha-manager"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-039",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Each form field has meaningful name",
+      "evidence": [
+        "MQ-039-accessible-tree.txt"
+      ],
+      "actual": {
+        "Product": 1,
+        "Quantity": 1,
+        "Customer": 1,
+        "Status": 1,
+        "Search": 1,
+        "aria_snapshot": "- banner:\n  - heading \"OrderFlow QA Platform\" [level=1]\n  - text: alpha-manager\n  - button \"Sign out\"\n- main:\n  - paragraph: Independent local test application\n  - heading \"Order management\" [level=2]\n  - paragraph: Inspect, create and cancel orders in an isolated fictional tenant. All records and accounts are synthetic.\n  - status: Signed in\n  - heading \"Create an order\" [level=3]\n  - text: Product\n  - combobox \"Product\":\n    - option \"Desk Lamp\" [selected]\n    - option \"Travel Mug\"\n    - option \"USB Cable\"\n  - text: Quantity\n  - spinbutton \"Quantity\": \"1\"\n  - text: Customer\n  - textbox \"Customer\":\n    - /placeholder: Synthetic customer\n  - button \"Create order\"\n  - heading \"Orders\" [level=3]\n  - text: Status\n  - combobox \"Status\":\n    - option \"All statuses\" [selected]\n    - option \"Processing\"\n    - option \"Shipped\"\n    - option \"Cancelled\"\n  - text: Search\n  - searchbox \"Search\"\n  - button \"Apply filter\"\n  - table:\n    - rowgroup:\n      - row \"Order Product Customer Total Status Action\":\n        - columnheader \"Order\"\n        - columnheader \"Product\"\n        - columnheader \"Customer\"\n        - columnheader \"Total\"\n        - columnheader \"Status\"\n        - columnheader \"Action\"\n    - rowgroup:\n      - row \"ORD-A-EE0C4D1A3645 Travel Mug Pagination fixture 5 30.00 processing Cancel\":\n        - cell \"ORD-A-EE0C4D1A3645\"\n        - cell \"Travel Mug\"\n        - cell \"Pagination fixture 5\"\n        - cell \"30.00\"\n        - cell \"processing\"\n        - cell \"Cancel\":\n          - button \"Cancel\"\n      - row \"ORD-A-59A61D47AAD2 Travel Mug Pagination fixture 4 30.00 processing Cancel\":\n        - cell \"ORD-A-59A61D47AAD2\"\n        - cell \"Travel Mug\"\n        - cell \"Pagination fixture 4\"\n        - cell \"30.00\"\n        - cell \"processing\"\n        - cell \"Cancel\":\n          - button \"Cancel\"\n      - row \"ORD-A-0A79D04D4526 Travel Mug Pagination fixture 3 30.00 processing Cancel\":\n        - cell \"ORD-A-0A79D04D4526\"\n        - cell \"Travel Mug\"\n        - cell \"Pagination fixture 3\"\n        - cell \"30.00\"\n        - cell \"processing\"\n        - cell \"Cancel\":\n          - button \"Cancel\"\n      - row \"ORD-A-3F03FBCF9968 Travel Mug Pagination fixture 2 30.00 processing Cancel\":\n        - cell \"ORD-A-3F03FBCF9968\"\n        - cell \"Travel Mug\"\n        - cell \"Pagination fixture 2\"\n        - cell \"30.00\"\n        - cell \"processing\"\n        - cell \"Cancel\":\n          - button \"Cancel\"\n      - row \"ORD-A-54D8DB9624F3 Travel Mug Pagination fixture 1 30.00 processing Cancel\":\n        - cell \"ORD-A-54D8DB9624F3\"\n        - cell \"Travel Mug\"\n        - cell \"Pagination fixture 1\"\n        - cell \"30.00\"\n        - cell \"processing\"\n        - cell \"Cancel\":\n          - button \"Cancel\"\n  - button \"Previous\" [disabled]\n  - text: Page 1 of 3 (12 orders)\n  - button \"Next\"\n- contentinfo: OrderFlow · Fictional data · Local QA environment"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-040",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "No document-wide horizontal overflow; table is internally scrollable",
+      "evidence": [
+        "MQ-040.png"
+      ],
+      "actual": {
+        "screen": 390,
+        "document": 390,
+        "table": 657,
+        "tableViewport": 330
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-041",
+      "method": "assistant-assisted actual browser/API observation",
+      "expected": "Error text exposed via status live region; not color-only",
+      "evidence": [
+        "MQ-041.png"
+      ],
+      "actual": {
+        "role": "status",
+        "live": "polite",
+        "message": "Valid product, quantity (1–10), customer and Idempotency-Key required"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "MQ-042",
+      "method": "not executed",
+      "expected": "Same functional contract; visual differences logged separately",
+      "verdict": "NOT_RUN",
+      "actual": null,
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Risk / charter,Test intention,Sample check,Evidence expectation
+Identity switch,Observe old results during a role/tenant transition,Hold first response; sign into other synthetic account; compare visible identity and list,Two screenshots and exact response timing; distinguish UI from API authorization
+Filter concurrency,Find a mismatched latest selected filter and stale response,"Delay earlier filter, complete later filter, release earlier response",Latest visible selection and record IDs must agree
+Functional boundaries,Verify form constraints and quantities,"Try blank, invalid, boundary and valid values",Expected validation and independent state comparison
+Role access,Exercise manager vs viewer and tenant scope,Switch identities; test blocked and allowed reads and writes,"Role and tenant evidence, API status and visible controls"
+Accessibility and usability,"Inspect focus, meaningful controls, empty/loading/error states","Keyboard navigation, mobile widths, screen-reader labels",Actual observation and named blocker where environment/tool limits
+Release decision,Summarize observed and remaining coverage,"Distinguish PASS, FAIL, BLOCKED, NOT_RUN and regression pending",NO_GO if critical unresolved scope; no inflated pass rate

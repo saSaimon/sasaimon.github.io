@@ -1,0 +1,43 @@
+﻿requirement,case_id,priority,case_title,verdict,evidence
+AUTH-01,MQ-001,P1,Signed-out entry,PASS,
+AUTH-01,MQ-002,P1,Alpha manager sign-in,PASS,evidence/MQ-002.png
+AUTH-02,MQ-003,P0,Alpha to beta switch,PASS,evidence/MQ-003.png
+AUTH-01,MQ-004,P1,Refresh session boundary,NOT_RUN,
+AUTH-02,MQ-005,P0,Missing/invalid API token,PASS,
+AUTH-03,MQ-006,P0,Viewer cannot create/cancel UI,PASS,evidence/MQ-006.png
+AUTH-03,MQ-007,P0,Viewer direct create denied,PASS,
+AUTH-03,MQ-008,P0,Viewer direct cancel denied,PASS,
+AUTH-02,MQ-009,P0,Foreign order detail denied,PASS,
+AUTH-02,MQ-010,P0,Foreign audit denied,PASS,
+AUTH-02,MQ-011,P0,Foreign cancel denied,PASS,
+AUTH-02,MQ-012,P0,Foreign order search,PASS,
+ORDER-01,MQ-013,P1,Create LAMP order minimum,PASS,evidence/MQ-013.png
+ORDER-01,MQ-014,P1,Create CABLE quantity maximum,PASS,
+ORDER-01,MQ-015,P1,Trim customer whitespace,PASS,
+ORDER-02,MQ-016,P1,Reject quantity 0,PASS,
+ORDER-02,MQ-017,P1,Reject quantity 11,PASS,
+ORDER-02,MQ-018,P1,Reject fractional quantity,NOT_RUN,
+ORDER-02,MQ-019,P1,Reject blank customer,PASS,evidence/MQ-019.png
+ORDER-02,MQ-020,P1,Accept customer boundary 120,NOT_RUN,
+ORDER-02,MQ-021,P1,Reject API customer length 121,NOT_RUN,
+ORDER-03,MQ-022,P1,Identical key replay,NOT_RUN,
+ORDER-03,MQ-023,P1,Conflicting key payload,NOT_RUN,
+CANCEL-01,MQ-024,P1,Dismiss confirmation,PASS,
+CANCEL-01,MQ-025,P1,Confirm cancellation,PASS,evidence/MQ-025.png
+CANCEL-02,MQ-026,P1,Shipped order cannot cancel,PASS,
+CANCEL-02,MQ-027,P1,Cancelled repeat denied,NOT_RUN,
+CANCEL-01,MQ-028,P1,Cancel without confirmation,NOT_RUN,
+LIST-01,MQ-029,P1,Filter processing,PASS,
+LIST-01,MQ-030,P1,Search no match,PASS,evidence/MQ-030.png
+LIST-01,MQ-031,P2,Search by product case,NOT_RUN,
+LIST-02,MQ-032,P2,Five rows per page,PASS,
+LIST-02,MQ-033,P2,Filter resets page,NOT_RUN,
+RES-01,MQ-034,P0,Late alpha request after beta sign-in,FAIL,evidence/MQ-034-before-release.png; evidence/MQ-034-after-release.png
+RES-02,MQ-035,P1,Filter response arrives out of order,FAIL,evidence/MQ-035-before-release.png; evidence/MQ-035-after-release.png
+RES-03,MQ-036,P1,Recover from transient listing failure,PASS,
+RES-04,MQ-037,P2,Rapid create double activation,NOT_RUN,
+UX-01,MQ-038,P2,Keyboard login flow,PASS,
+UX-01,MQ-039,P2,Accessible form labels,PASS,evidence/MQ-039-accessible-tree.txt
+UX-02,MQ-040,P2,390px phone layout,PASS,evidence/MQ-040.png
+UX-01,MQ-041,P2,Live status update,PASS,evidence/MQ-041.png
+UX-03,MQ-042,P2,Cross-browser exploration,NOT_RUN,

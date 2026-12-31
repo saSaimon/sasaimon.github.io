@@ -1,7 +1,7 @@
 {
   "scope": "local actual Chromium responsive navigation smoke",
-  "case_count": 114,
-  "passed": 114,
+  "case_count": 120,
+  "passed": 120,
   "cases": [
     {
       "viewport": 320,
@@ -20,6 +20,11 @@
     },
     {
       "viewport": 320,
+      "route": "/manual-qa/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
       "route": "/project-management/",
       "status": "PASS"
     },
@@ -171,6 +176,11 @@
     {
       "viewport": 320,
       "route": "/engineering/lab-evidence/microservice-quality-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/roles/work-samples/manual-qa/",
       "status": "PASS"
     },
     {
@@ -210,6 +220,11 @@
     },
     {
       "viewport": 390,
+      "route": "/manual-qa/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
       "route": "/project-management/",
       "status": "PASS"
     },
@@ -361,6 +376,11 @@
     {
       "viewport": 390,
       "route": "/engineering/lab-evidence/microservice-quality-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/roles/work-samples/manual-qa/",
       "status": "PASS"
     },
     {
@@ -400,6 +420,11 @@
     },
     {
       "viewport": 1440,
+      "route": "/manual-qa/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
       "route": "/project-management/",
       "status": "PASS"
     },
@@ -551,6 +576,11 @@
     {
       "viewport": 1440,
       "route": "/engineering/lab-evidence/microservice-quality-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/roles/work-samples/manual-qa/",
       "status": "PASS"
     },
     {

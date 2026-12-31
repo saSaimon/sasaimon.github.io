@@ -95,6 +95,99 @@
       }
     },
     {
+      "slug": "manual-qa",
+      "title": "Manual QA & Exploratory Testing",
+      "seo": "Senior Manual QA Engineer & Functional Testing Portfolio",
+      "description": "Manual, exploratory and functional quality assurance for mobile, web, API, connected devices and complex software workflows.",
+      "positioning": "Evidence-led manual QA across native mobile, web and connected products, with exploratory testing, risk-based regression, defect investigation, and clear release evaluation.",
+      "strengths": [
+        "Exploratory & risk-based testing",
+        "Manual functional and regression coverage",
+        "Android, iOS, iPad and web",
+        "API and data-state validation",
+        "IoT and hardware interaction",
+        "Defect reproduction and evidence"
+      ],
+      "cases": [
+        {
+          "title": "Mobility platform functional and IoT QA",
+          "context": "OTORide \u00b7 Skootel white-label experience",
+          "problem": "Ensure rider, operator and dashboard state remains consistent through ride, device and service-area workflows.",
+          "contribution": "Worked as active QA across the applications, dashboard, IoT backend and associated product surfaces, including the Skootel white-label system.",
+          "outcome": "Real product experience confirmed by Saimon; original employer logs and customer data withheld. Independent synthetic mobility demonstrations remain separate.",
+          "evidence": "User-confirmed professional product scope.",
+          "links": [
+            [
+              "OTORide professional case",
+              "../projects/otoride.html"
+            ],
+            [
+              "Skootel professional case",
+              "../projects/skootel.html"
+            ]
+          ]
+        },
+        {
+          "title": "Mobile AI notes and connected device QA",
+          "context": "Raycon \u00b7 AI NoteTaker and Tunes",
+          "problem": "Validate app state, hardware interaction, generated AI content, and cross-platform regression under realistic usage.",
+          "contribution": "Manual and exploratory QA across AI note workflows, recording and device-connected experiences, plus companion Tunes product. Used reproducible evidence to investigate behavior differences.",
+          "outcome": "Professional scope is grounded in actual work; no confidential issue IDs, recordings, customer traces or release metrics disclosed.",
+          "evidence": "User-confirmed product experience. Separate fictional note lab illustrates related methods.",
+          "links": [
+            [
+              "AI NoteTaker case",
+              "../projects/raycon-notes.html"
+            ],
+            [
+              "Tunes case",
+              "../projects/raycon-tunes.html"
+            ],
+            [
+              "Independent notes quality lab",
+              "../projects/meeting-notes-quality-lab.html"
+            ]
+          ]
+        },
+        {
+          "title": "Functional QA across regulated and business platforms",
+          "context": "Qvin \u00b7 Canvas8 \u00b7 WTV Global",
+          "problem": "Cover heterogeneous client applications without relying solely on automated checks.",
+          "contribution": "Tested Qvin across Android, iOS, iPad and dashboard; performed QA for Canvas8 and WTV Global systems. Prioritized functional behavior, negative paths, UI evidence and cross-platform consistency.",
+          "outcome": "User-confirmed product coverage; no unsupported case counts, outcomes, or claims of ownership.",
+          "evidence": "Professional product scopes supplied by Saimon.",
+          "links": [
+            [
+              "Qvin case",
+              "../projects/qvin.html"
+            ],
+            [
+              "Canvas8 case",
+              "../projects/canvas8.html"
+            ],
+            [
+              "WTV Global case",
+              "../projects/wtvglobal.html"
+            ]
+          ]
+        }
+      ],
+      "sample": "manual-qa-charter",
+      "lab": {
+        "title": "OrderFlow Manual QA Work Sample",
+        "summary": "Independent fictional order management test plan, exploratory charters, 42 designed tests, traceability, formal bug reports and actual assistant-assisted browser/API observations against a pinned synthetic baseline.",
+        "metrics": {
+          "Designed cases": "42",
+          "Actual observations": "30",
+          "Observed pass/fail": "28 P \u00b7 2 F",
+          "Not run": "12"
+        },
+        "report": "../roles/work-samples/manual-qa/",
+        "repo": "https://github.com/saSaimon/manual-qa-work-sample",
+        "note": "The actual two failures are controlled delayed-response UI races in the synthetic application (stale tenant rows and stale filter results); API authorization was independently verified, no confirmed employer or production vulnerability. Original evidence and one initial locator blocker are preserved. This is assistant-assisted independent demonstration, not historical human execution."
+      }
+    },
+    {
       "slug": "project-management",
       "title": "Project Management & Scrum",
       "seo": "Project Manager & Scrum Master Portfolio",

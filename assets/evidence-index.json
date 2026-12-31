@@ -173,8 +173,8 @@
     "title": "Microservice Quality Lab",
     "group": "API & integration",
     "logical_cases": 225,
-    "result": "225/225 standalone cases passed locally and hosted; Docker Compose smoke 6/6",
-    "scope": "456 client HTTP steps per standalone run; separate 10-step Compose smoke. Disposable kind run pending.",
+    "result": "225/225 standalone cases passed; Compose + kind each 6/6",
+    "scope": "456 HTTP steps standalone. Two separate actual hosted in-network smoke runs with 10 HTTP steps each; not a full container/cluster matrix.",
     "report": "../engineering/lab-evidence/microservice-quality-lab/",
     "ci": "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53056178211",
     "status": "Executed"

@@ -1,0 +1,14 @@
+NAME                        READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS   IMAGES                           SELECTOR
+deployment.apps/gateway     1/1     1            1           4s    gateway      microservice-quality-lab:local   app=gateway
+deployment.apps/inventory   1/1     1            1           4s    inventory    microservice-quality-lab:local   app=inventory
+deployment.apps/order       1/1     1            1           4s    order        microservice-quality-lab:local   app=order
+
+NAME                            READY   STATUS    RESTARTS   AGE   IP           NODE                               NOMINATED NODE   READINESS GATES
+pod/gateway-65bf4b4f4c-9lttk    1/1     Running   0          4s    10.244.0.7   microservice-qa-ci-control-plane   <none>           <none>
+pod/inventory-9d5c74f7b-s56x7   1/1     Running   0          4s    10.244.0.5   microservice-qa-ci-control-plane   <none>           <none>
+pod/order-76ff778559-bk4jh      1/1     Running   0          4s    10.244.0.6   microservice-qa-ci-control-plane   <none>           <none>
+
+NAME                TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE   SELECTOR
+service/gateway     ClusterIP   10.96.44.42     <none>        8853/TCP   4s    app=gateway
+service/inventory   ClusterIP   10.96.197.189   <none>        8851/TCP   4s    app=inventory
+service/order       ClusterIP   10.96.189.48    <none>        8852/TCP   4s    app=order
