@@ -105,8 +105,12 @@
       "tag": "Android \u00b7 Appium \u00b7 Selenium",
       "summary": "Native mobile interaction paired with browser and independent API verification of the same order lifecycle.",
       "path": "suites/appium-selenium",
-      "status": "219 runnable risk cases; 13/13 selected mixed native/browser/API cases passed hosted; 206 not run on device; earlier 4/4 baseline",
+      "status": "219/219 full hosted mixed native/browser/API risk cases passed, four isolated shards",
       "evidence": [
+        [
+          "Full native initial run aggregate",
+          "reports/native-full-initial/"
+        ],
         [
           "Expanded validation",
           "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/appium-selenium/evidence/expanded-validation.json"
@@ -148,8 +152,12 @@
       "tag": "Python \u00b7 Appium \u00b7 YAML \u00b7 Playwright",
       "summary": "Declarative mobile steps, accessibility locators and web-to-mobile state verification using a clean-room Walker.",
       "path": "suites/playwright-mobile-walker",
-      "status": "219 runnable risk cases; 13/13 selected mixed native/browser/API cases passed hosted; 206 not run on device; earlier 3/3 baseline",
+      "status": "First full hosted attempt: 110 PASS, 54 source FAIL from launcher ANR, 55 NOT_RUN from ADB offline. Targeted retest pending.",
       "evidence": [
+        [
+          "Full native initial run aggregate",
+          "reports/native-full-initial/"
+        ],
         [
           "Expanded validation",
           "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-mobile-walker/evidence/expanded-validation.json"
@@ -189,6 +197,10 @@
       "path": "suites/playwright-maestro",
       "status": "216 new logical cases; 18/18 hosted web/API and 4/4 selected native passed after Android readiness fix; 194 native not yet run",
       "evidence": [
+        [
+          "Full native campaign (running)",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53054415080"
+        ],
         [
           "Case inventory",
           "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-maestro/evidence/matrix-inventory.csv"

@@ -33,19 +33,19 @@
     "title": "Appium + Selenium",
     "group": "Mobile automation",
     "logical_cases": 219,
-    "result": "13/13 selected cases passed hosted",
-    "scope": "Mixed native/browser/API subset; 206 expanded cases not yet run on device. Full matrix underway.",
-    "report": "../automation/#appium-selenium",
+    "result": "219/219 full hosted cases passed",
+    "scope": "Four isolated shards; mixed native/browser/API risk cases.",
+    "report": "../automation/reports/native-full-initial/",
     "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53049470830",
-    "status": "Partial"
+    "status": "Executed"
   },
   {
     "title": "Playwright Mobile Walker",
     "group": "Mobile automation",
     "logical_cases": 219,
-    "result": "13/13 selected cases passed hosted",
-    "scope": "Mixed native/browser/API subset; 206 expanded cases not yet run on device. Full matrix underway.",
-    "report": "../automation/#playwright-mobile-walker",
+    "result": "110 PASS \u00b7 54 source FAIL \u00b7 55 NOT_RUN",
+    "scope": "Original source verdicts preserved: one 55-case ADB-offline setup shard, and 54 launcher-ANR native identity timeouts. Affected native identity assertions were blocked; some API fixture steps passed.",
+    "report": "../automation/reports/native-full-initial/",
     "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53049470830",
     "status": "Partial"
   },
@@ -54,9 +54,9 @@
     "group": "Mobile automation",
     "logical_cases": 216,
     "result": "18/18 hosted web/API + 4/4 selected native passed",
-    "scope": "194 expanded native cases remain unexecuted. Legacy native smoke passed after diagnosed Android readiness issue.",
+    "scope": "194 expanded native cases unexecuted in corrected subset. Full 198-case hosted matrix now running.",
     "report": "../automation/#playwright-maestro",
-    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53049213282",
+    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53054415080",
     "status": "Partial"
   },
   {

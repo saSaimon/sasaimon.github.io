@@ -1,0 +1,1428 @@
+﻿suite,shard,id,verdict,source_verdict,duration_ms,error
+appium-selenium,0,AS-RISK-001,PASS,PASS,8730,
+appium-selenium,0,AS-RISK-005,PASS,PASS,8486,
+appium-selenium,0,AS-RISK-009,PASS,PASS,7730,
+appium-selenium,0,AS-RISK-013,PASS,PASS,8507,
+appium-selenium,0,AS-RISK-017,PASS,PASS,9941,
+appium-selenium,0,AS-RISK-021,PASS,PASS,8956,
+appium-selenium,0,AS-RISK-025,PASS,PASS,7775,
+appium-selenium,0,AS-RISK-029,PASS,PASS,8583,
+appium-selenium,0,AS-RISK-033,PASS,PASS,7901,
+appium-selenium,0,AS-RISK-037,PASS,PASS,7688,
+appium-selenium,0,AS-RISK-041,PASS,PASS,8392,
+appium-selenium,0,AS-RISK-045,PASS,PASS,8077,
+appium-selenium,0,AS-RISK-049,PASS,PASS,7955,
+appium-selenium,0,AS-RISK-053,PASS,PASS,8364,
+appium-selenium,0,AS-RISK-057,PASS,PASS,8455,
+appium-selenium,0,AS-RISK-061,PASS,PASS,5627,
+appium-selenium,0,AS-RISK-065,PASS,PASS,6644,
+appium-selenium,0,AS-RISK-069,PASS,PASS,8415,
+appium-selenium,0,AS-RISK-073,PASS,PASS,10147,
+appium-selenium,0,AS-RISK-077,PASS,PASS,7859,
+appium-selenium,0,AS-RISK-081,PASS,PASS,7491,
+appium-selenium,0,AS-RISK-085,PASS,PASS,8385,
+appium-selenium,0,AS-RISK-089,PASS,PASS,6354,
+appium-selenium,0,AS-RISK-093,PASS,PASS,4803,
+appium-selenium,0,AS-RISK-097,PASS,PASS,5061,
+appium-selenium,0,AS-RISK-101,PASS,PASS,5815,
+appium-selenium,0,AS-RISK-105,PASS,PASS,4292,
+appium-selenium,0,AS-RISK-109,PASS,PASS,4221,
+appium-selenium,0,AS-RISK-113,PASS,PASS,5987,
+appium-selenium,0,AS-RISK-117,PASS,PASS,5412,
+appium-selenium,0,AS-RISK-121,PASS,PASS,5796,
+appium-selenium,0,AS-RISK-125,PASS,PASS,2772,
+appium-selenium,0,AS-RISK-129,PASS,PASS,4035,
+appium-selenium,0,AS-RISK-133,PASS,PASS,2708,
+appium-selenium,0,AS-RISK-137,PASS,PASS,3645,
+appium-selenium,0,AS-RISK-141,PASS,PASS,2175,
+appium-selenium,0,AS-RISK-145,PASS,PASS,3651,
+appium-selenium,0,AS-RISK-149,PASS,PASS,2132,
+appium-selenium,0,AS-RISK-153,PASS,PASS,4174,
+appium-selenium,0,AS-RISK-157,PASS,PASS,1809,
+appium-selenium,0,AS-RISK-161,PASS,PASS,2706,
+appium-selenium,0,AS-RISK-165,PASS,PASS,2711,
+appium-selenium,0,AS-RISK-169,PASS,PASS,3286,
+appium-selenium,0,AS-RISK-173,PASS,PASS,2726,
+appium-selenium,0,AS-RISK-177,PASS,PASS,2813,
+appium-selenium,0,AS-RISK-181,PASS,PASS,2824,
+appium-selenium,0,AS-RISK-185,PASS,PASS,2395,
+appium-selenium,0,AS-RISK-189,PASS,PASS,2821,
+appium-selenium,0,AS-RISK-193,PASS,PASS,2817,
+appium-selenium,0,AS-RISK-197,PASS,PASS,2969,
+appium-selenium,0,AS-RISK-201,PASS,PASS,2356,
+appium-selenium,0,AS-RISK-205,PASS,PASS,2821,
+appium-selenium,0,AS-RISK-209,PASS,PASS,6793,
+appium-selenium,0,AS-RISK-213,PASS,PASS,3238,
+appium-selenium,0,AS-RISK-217,PASS,PASS,4573,
+appium-selenium,1,AS-RISK-002,PASS,PASS,9017,
+appium-selenium,1,AS-RISK-006,PASS,PASS,8401,
+appium-selenium,1,AS-RISK-010,PASS,PASS,9122,
+appium-selenium,1,AS-RISK-014,PASS,PASS,7201,
+appium-selenium,1,AS-RISK-018,PASS,PASS,8169,
+appium-selenium,1,AS-RISK-022,PASS,PASS,8196,
+appium-selenium,1,AS-RISK-026,PASS,PASS,7322,
+appium-selenium,1,AS-RISK-030,PASS,PASS,7754,
+appium-selenium,1,AS-RISK-034,PASS,PASS,7758,
+appium-selenium,1,AS-RISK-038,PASS,PASS,7861,
+appium-selenium,1,AS-RISK-042,PASS,PASS,8340,
+appium-selenium,1,AS-RISK-046,PASS,PASS,8212,
+appium-selenium,1,AS-RISK-050,PASS,PASS,7831,
+appium-selenium,1,AS-RISK-054,PASS,PASS,8330,
+appium-selenium,1,AS-RISK-058,PASS,PASS,8324,
+appium-selenium,1,AS-RISK-062,PASS,PASS,7167,
+appium-selenium,1,AS-RISK-066,PASS,PASS,6209,
+appium-selenium,1,AS-RISK-070,PASS,PASS,8755,
+appium-selenium,1,AS-RISK-074,PASS,PASS,6275,
+appium-selenium,1,AS-RISK-078,PASS,PASS,7487,
+appium-selenium,1,AS-RISK-082,PASS,PASS,7776,
+appium-selenium,1,AS-RISK-086,PASS,PASS,7827,
+appium-selenium,1,AS-RISK-090,PASS,PASS,4617,
+appium-selenium,1,AS-RISK-094,PASS,PASS,5645,
+appium-selenium,1,AS-RISK-098,PASS,PASS,2769,
+appium-selenium,1,AS-RISK-102,PASS,PASS,4625,
+appium-selenium,1,AS-RISK-106,PASS,PASS,5768,
+appium-selenium,1,AS-RISK-110,PASS,PASS,2868,
+appium-selenium,1,AS-RISK-114,PASS,PASS,5284,
+appium-selenium,1,AS-RISK-118,PASS,PASS,5879,
+appium-selenium,1,AS-RISK-122,PASS,PASS,2660,
+appium-selenium,1,AS-RISK-126,PASS,PASS,2874,
+appium-selenium,1,AS-RISK-130,PASS,PASS,5502,
+appium-selenium,1,AS-RISK-134,PASS,PASS,3252,
+appium-selenium,1,AS-RISK-138,PASS,PASS,5406,
+appium-selenium,1,AS-RISK-142,PASS,PASS,2559,
+appium-selenium,1,AS-RISK-146,PASS,PASS,5709,
+appium-selenium,1,AS-RISK-150,PASS,PASS,2759,
+appium-selenium,1,AS-RISK-154,PASS,PASS,6216,
+appium-selenium,1,AS-RISK-158,PASS,PASS,2683,
+appium-selenium,1,AS-RISK-162,PASS,PASS,2734,
+appium-selenium,1,AS-RISK-166,PASS,PASS,2780,
+appium-selenium,1,AS-RISK-170,PASS,PASS,2666,
+appium-selenium,1,AS-RISK-174,PASS,PASS,2431,
+appium-selenium,1,AS-RISK-178,PASS,PASS,3442,
+appium-selenium,1,AS-RISK-182,PASS,PASS,2790,
+appium-selenium,1,AS-RISK-186,PASS,PASS,2774,
+appium-selenium,1,AS-RISK-190,PASS,PASS,3028,
+appium-selenium,1,AS-RISK-194,PASS,PASS,3323,
+appium-selenium,1,AS-RISK-198,PASS,PASS,2757,
+appium-selenium,1,AS-RISK-202,PASS,PASS,3208,
+appium-selenium,1,AS-RISK-206,PASS,PASS,2837,
+appium-selenium,1,AS-RISK-210,PASS,PASS,3369,
+appium-selenium,1,AS-RISK-214,PASS,PASS,3348,
+appium-selenium,1,AS-RISK-218,PASS,PASS,2775,
+appium-selenium,2,AS-RISK-003,PASS,PASS,8066,
+appium-selenium,2,AS-RISK-007,PASS,PASS,8689,
+appium-selenium,2,AS-RISK-011,PASS,PASS,10505,
+appium-selenium,2,AS-RISK-015,PASS,PASS,8080,
+appium-selenium,2,AS-RISK-019,PASS,PASS,8220,
+appium-selenium,2,AS-RISK-023,PASS,PASS,8062,
+appium-selenium,2,AS-RISK-027,PASS,PASS,6577,
+appium-selenium,2,AS-RISK-031,PASS,PASS,9118,
+appium-selenium,2,AS-RISK-035,PASS,PASS,9068,
+appium-selenium,2,AS-RISK-039,PASS,PASS,8463,
+appium-selenium,2,AS-RISK-043,PASS,PASS,7814,
+appium-selenium,2,AS-RISK-047,PASS,PASS,8227,
+appium-selenium,2,AS-RISK-051,PASS,PASS,8542,
+appium-selenium,2,AS-RISK-055,PASS,PASS,8934,
+appium-selenium,2,AS-RISK-059,PASS,PASS,8029,
+appium-selenium,2,AS-RISK-063,PASS,PASS,7804,
+appium-selenium,2,AS-RISK-067,PASS,PASS,7833,
+appium-selenium,2,AS-RISK-071,PASS,PASS,8372,
+appium-selenium,2,AS-RISK-075,PASS,PASS,8647,
+appium-selenium,2,AS-RISK-079,PASS,PASS,6913,
+appium-selenium,2,AS-RISK-083,PASS,PASS,9200,
+appium-selenium,2,AS-RISK-087,PASS,PASS,5456,
+appium-selenium,2,AS-RISK-091,PASS,PASS,5260,
+appium-selenium,2,AS-RISK-095,PASS,PASS,5989,
+appium-selenium,2,AS-RISK-099,PASS,PASS,4887,
+appium-selenium,2,AS-RISK-103,PASS,PASS,4692,
+appium-selenium,2,AS-RISK-107,PASS,PASS,6543,
+appium-selenium,2,AS-RISK-111,PASS,PASS,5005,
+appium-selenium,2,AS-RISK-115,PASS,PASS,4817,
+appium-selenium,2,AS-RISK-119,PASS,PASS,5029,
+appium-selenium,2,AS-RISK-123,PASS,PASS,3371,
+appium-selenium,2,AS-RISK-127,PASS,PASS,3434,
+appium-selenium,2,AS-RISK-131,PASS,PASS,2846,
+appium-selenium,2,AS-RISK-135,PASS,PASS,3031,
+appium-selenium,2,AS-RISK-139,PASS,PASS,2855,
+appium-selenium,2,AS-RISK-143,PASS,PASS,3596,
+appium-selenium,2,AS-RISK-147,PASS,PASS,2470,
+appium-selenium,2,AS-RISK-151,PASS,PASS,3612,
+appium-selenium,2,AS-RISK-155,PASS,PASS,2753,
+appium-selenium,2,AS-RISK-159,PASS,PASS,2547,
+appium-selenium,2,AS-RISK-163,PASS,PASS,2788,
+appium-selenium,2,AS-RISK-167,PASS,PASS,3317,
+appium-selenium,2,AS-RISK-171,PASS,PASS,3168,
+appium-selenium,2,AS-RISK-175,PASS,PASS,3348,
+appium-selenium,2,AS-RISK-179,PASS,PASS,2901,
+appium-selenium,2,AS-RISK-183,PASS,PASS,3490,
+appium-selenium,2,AS-RISK-187,PASS,PASS,2959,
+appium-selenium,2,AS-RISK-191,PASS,PASS,3438,
+appium-selenium,2,AS-RISK-195,PASS,PASS,2920,
+appium-selenium,2,AS-RISK-199,PASS,PASS,3290,
+appium-selenium,2,AS-RISK-203,PASS,PASS,5727,
+appium-selenium,2,AS-RISK-207,PASS,PASS,2887,
+appium-selenium,2,AS-RISK-211,PASS,PASS,3601,
+appium-selenium,2,AS-RISK-215,PASS,PASS,2882,
+appium-selenium,2,AS-RISK-219,PASS,PASS,3625,
+appium-selenium,3,AS-RISK-004,PASS,PASS,6817,
+appium-selenium,3,AS-RISK-008,PASS,PASS,7896,
+appium-selenium,3,AS-RISK-012,PASS,PASS,11496,
+appium-selenium,3,AS-RISK-016,PASS,PASS,8614,
+appium-selenium,3,AS-RISK-020,PASS,PASS,8327,
+appium-selenium,3,AS-RISK-024,PASS,PASS,7740,
+appium-selenium,3,AS-RISK-028,PASS,PASS,8124,
+appium-selenium,3,AS-RISK-032,PASS,PASS,7370,
+appium-selenium,3,AS-RISK-036,PASS,PASS,6919,
+appium-selenium,3,AS-RISK-040,PASS,PASS,7435,
+appium-selenium,3,AS-RISK-044,PASS,PASS,8173,
+appium-selenium,3,AS-RISK-048,PASS,PASS,8366,
+appium-selenium,3,AS-RISK-052,PASS,PASS,7849,
+appium-selenium,3,AS-RISK-056,PASS,PASS,8609,
+appium-selenium,3,AS-RISK-060,PASS,PASS,7944,
+appium-selenium,3,AS-RISK-064,PASS,PASS,7169,
+appium-selenium,3,AS-RISK-068,PASS,PASS,7800,
+appium-selenium,3,AS-RISK-072,PASS,PASS,7985,
+appium-selenium,3,AS-RISK-076,PASS,PASS,7363,
+appium-selenium,3,AS-RISK-080,PASS,PASS,7373,
+appium-selenium,3,AS-RISK-084,PASS,PASS,8339,
+appium-selenium,3,AS-RISK-088,PASS,PASS,5176,
+appium-selenium,3,AS-RISK-092,PASS,PASS,3083,
+appium-selenium,3,AS-RISK-096,PASS,PASS,4609,
+appium-selenium,3,AS-RISK-100,PASS,PASS,5186,
+appium-selenium,3,AS-RISK-104,PASS,PASS,2781,
+appium-selenium,3,AS-RISK-108,PASS,PASS,4257,
+appium-selenium,3,AS-RISK-112,PASS,PASS,5289,
+appium-selenium,3,AS-RISK-116,PASS,PASS,2909,
+appium-selenium,3,AS-RISK-120,PASS,PASS,4761,
+appium-selenium,3,AS-RISK-124,PASS,PASS,2682,
+appium-selenium,3,AS-RISK-128,PASS,PASS,2798,
+appium-selenium,3,AS-RISK-132,PASS,PASS,2774,
+appium-selenium,3,AS-RISK-136,PASS,PASS,3486,
+appium-selenium,3,AS-RISK-140,PASS,PASS,2852,
+appium-selenium,3,AS-RISK-144,PASS,PASS,2921,
+appium-selenium,3,AS-RISK-148,PASS,PASS,2619,
+appium-selenium,3,AS-RISK-152,PASS,PASS,2909,
+appium-selenium,3,AS-RISK-156,PASS,PASS,2580,
+appium-selenium,3,AS-RISK-160,PASS,PASS,2993,
+appium-selenium,3,AS-RISK-164,PASS,PASS,2186,
+appium-selenium,3,AS-RISK-168,PASS,PASS,3240,
+appium-selenium,3,AS-RISK-172,PASS,PASS,2826,
+appium-selenium,3,AS-RISK-176,PASS,PASS,3247,
+appium-selenium,3,AS-RISK-180,PASS,PASS,2843,
+appium-selenium,3,AS-RISK-184,PASS,PASS,2765,
+appium-selenium,3,AS-RISK-188,PASS,PASS,2376,
+appium-selenium,3,AS-RISK-192,PASS,PASS,2790,
+appium-selenium,3,AS-RISK-196,PASS,PASS,2784,
+appium-selenium,3,AS-RISK-200,PASS,PASS,2679,
+appium-selenium,3,AS-RISK-204,PASS,PASS,2697,
+appium-selenium,3,AS-RISK-208,PASS,PASS,3360,
+appium-selenium,3,AS-RISK-212,PASS,PASS,4114,
+appium-selenium,3,AS-RISK-216,PASS,PASS,2938,
+playwright-mobile-walker,0,PW-RISK-001,PASS,PASS,7296,
+playwright-mobile-walker,0,PW-RISK-005,PASS,PASS,7061,
+playwright-mobile-walker,0,PW-RISK-009,PASS,PASS,7101,
+playwright-mobile-walker,0,PW-RISK-013,PASS,PASS,8099,
+playwright-mobile-walker,0,PW-RISK-017,PASS,PASS,10464,
+playwright-mobile-walker,0,PW-RISK-021,PASS,PASS,7338,
+playwright-mobile-walker,0,PW-RISK-025,PASS,PASS,6525,
+playwright-mobile-walker,0,PW-RISK-029,PASS,PASS,6986,
+playwright-mobile-walker,0,PW-RISK-033,PASS,PASS,7012,
+playwright-mobile-walker,0,PW-RISK-037,PASS,PASS,7300,
+playwright-mobile-walker,0,PW-RISK-041,PASS,PASS,7499,
+playwright-mobile-walker,0,PW-RISK-045,PASS,PASS,7936,
+playwright-mobile-walker,0,PW-RISK-049,PASS,PASS,8264,
+playwright-mobile-walker,0,PW-RISK-053,PASS,PASS,8267,
+playwright-mobile-walker,0,PW-RISK-057,PASS,PASS,8216,
+playwright-mobile-walker,0,PW-RISK-061,PASS,PASS,6182,
+playwright-mobile-walker,0,PW-RISK-065,PASS,PASS,7000,
+playwright-mobile-walker,0,PW-RISK-069,PASS,PASS,7600,
+playwright-mobile-walker,0,PW-RISK-073,PASS,PASS,7132,
+playwright-mobile-walker,0,PW-RISK-077,PASS,PASS,8001,
+playwright-mobile-walker,0,PW-RISK-081,PASS,PASS,7866,
+playwright-mobile-walker,0,PW-RISK-085,PASS,PASS,7750,
+playwright-mobile-walker,0,PW-RISK-089,PASS,PASS,5139,
+playwright-mobile-walker,0,PW-RISK-093,PASS,PASS,4042,
+playwright-mobile-walker,0,PW-RISK-097,PASS,PASS,4420,
+playwright-mobile-walker,0,PW-RISK-101,PASS,PASS,6632,
+playwright-mobile-walker,0,PW-RISK-105,PASS,PASS,4381,
+playwright-mobile-walker,0,PW-RISK-109,PASS,PASS,4019,
+playwright-mobile-walker,0,PW-RISK-113,PASS,PASS,5304,
+playwright-mobile-walker,0,PW-RISK-117,PASS,PASS,4194,
+playwright-mobile-walker,0,PW-RISK-121,PASS,PASS,3985,
+playwright-mobile-walker,0,PW-RISK-125,PASS,PASS,2584,
+playwright-mobile-walker,0,PW-RISK-129,PASS,PASS,3262,
+playwright-mobile-walker,0,PW-RISK-133,PASS,PASS,2002,
+playwright-mobile-walker,0,PW-RISK-137,PASS,PASS,3397,
+playwright-mobile-walker,0,PW-RISK-141,PASS,PASS,2057,
+playwright-mobile-walker,0,PW-RISK-145,PASS,PASS,3710,
+playwright-mobile-walker,0,PW-RISK-149,PASS,PASS,2104,
+playwright-mobile-walker,0,PW-RISK-153,PASS,PASS,3463,
+playwright-mobile-walker,0,PW-RISK-157,PASS,PASS,1655,
+playwright-mobile-walker,0,PW-RISK-161,PASS,PASS,2667,
+playwright-mobile-walker,0,PW-RISK-165,PASS,PASS,2599,
+playwright-mobile-walker,0,PW-RISK-169,PASS,PASS,2587,
+playwright-mobile-walker,0,PW-RISK-173,PASS,PASS,2245,
+playwright-mobile-walker,0,PW-RISK-177,PASS,PASS,2751,
+playwright-mobile-walker,0,PW-RISK-181,PASS,PASS,2700,
+playwright-mobile-walker,0,PW-RISK-185,PASS,PASS,2251,
+playwright-mobile-walker,0,PW-RISK-189,PASS,PASS,2567,
+playwright-mobile-walker,0,PW-RISK-193,PASS,PASS,2767,
+playwright-mobile-walker,0,PW-RISK-197,PASS,PASS,3131,
+playwright-mobile-walker,0,PW-RISK-201,PASS,PASS,2581,
+playwright-mobile-walker,0,PW-RISK-205,PASS,PASS,2634,
+playwright-mobile-walker,0,PW-RISK-209,PASS,PASS,4432,
+playwright-mobile-walker,0,PW-RISK-213,PASS,PASS,2814,
+playwright-mobile-walker,0,PW-RISK-217,PASS,PASS,2284,
+playwright-mobile-walker,1,PW-RISK-002,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-006,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-010,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-014,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-018,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-022,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-026,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-030,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-034,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-038,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-042,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-046,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-050,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-054,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-058,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-062,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-066,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-070,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-074,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-078,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-082,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-086,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-090,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-094,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-098,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-102,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-106,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-110,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-114,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-118,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-122,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-126,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-130,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-134,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-138,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-142,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-146,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-150,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-154,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-158,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-162,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-166,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-170,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-174,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-178,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-182,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-186,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-190,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-194,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-198,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-202,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-206,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-210,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-214,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,1,PW-RISK-218,NOT_RUN,NOT_EXECUTED,,"WebDriverException: Message: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+Stacktrace:
+UnknownError: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at getResponseForW3CError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/errors.js:666:36)
+    at buildErrorResponse (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:305:12)
+    at asyncHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:107:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async newSessionHandler (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/node_modules/@appium/base-driver/build/lib/protocol/route-handler.js:120:20)
+The above error is caused by
+Error: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell settings delete global hidden_api_policy_pre_p_apps \; settings delete global hidden_api_policy_p_apps \; settings delete global hidden_api_policy \;' exited with code 1'; Command output: adb: device offline
+
+    at createExecError (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:131:26)
+    at ChildProcess.<anonymous> (file:///home/runner/work/orderflow-quality-platform/orderflow-quality-platform/suites/appium-selenium/.tools/appium-home/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/lib/exec.js:81:24)
+    at ChildProcess.emit (node:events:514:20)
+    at maybeClose (node:internal/child_process:1157:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"
+playwright-mobile-walker,2,PW-RISK-003,PASS,PASS,7414,
+playwright-mobile-walker,2,PW-RISK-007,PASS,PASS,8756,
+playwright-mobile-walker,2,PW-RISK-011,PASS,PASS,11181,
+playwright-mobile-walker,2,PW-RISK-015,PASS,PASS,7202,
+playwright-mobile-walker,2,PW-RISK-019,PASS,PASS,8164,
+playwright-mobile-walker,2,PW-RISK-023,PASS,PASS,7065,
+playwright-mobile-walker,2,PW-RISK-027,PASS,PASS,6816,
+playwright-mobile-walker,2,PW-RISK-031,PASS,PASS,7415,
+playwright-mobile-walker,2,PW-RISK-035,PASS,PASS,7151,
+playwright-mobile-walker,2,PW-RISK-039,PASS,PASS,7715,
+playwright-mobile-walker,2,PW-RISK-043,PASS,PASS,7716,
+playwright-mobile-walker,2,PW-RISK-047,PASS,PASS,7783,
+playwright-mobile-walker,2,PW-RISK-051,PASS,PASS,8217,
+playwright-mobile-walker,2,PW-RISK-055,PASS,PASS,7849,
+playwright-mobile-walker,2,PW-RISK-059,PASS,PASS,8217,
+playwright-mobile-walker,2,PW-RISK-063,PASS,PASS,7583,
+playwright-mobile-walker,2,PW-RISK-067,PASS,PASS,7116,
+playwright-mobile-walker,2,PW-RISK-071,PASS,PASS,8369,
+playwright-mobile-walker,2,PW-RISK-075,PASS,PASS,7732,
+playwright-mobile-walker,2,PW-RISK-079,PASS,PASS,6698,
+playwright-mobile-walker,2,PW-RISK-083,PASS,PASS,8299,
+playwright-mobile-walker,2,PW-RISK-087,PASS,PASS,4482,
+playwright-mobile-walker,2,PW-RISK-091,PASS,PASS,3904,
+playwright-mobile-walker,2,PW-RISK-095,PASS,PASS,5084,
+playwright-mobile-walker,2,PW-RISK-099,PASS,PASS,4028,
+playwright-mobile-walker,2,PW-RISK-103,PASS,PASS,3902,
+playwright-mobile-walker,2,PW-RISK-107,PASS,PASS,5174,
+playwright-mobile-walker,2,PW-RISK-111,PASS,PASS,4122,
+playwright-mobile-walker,2,PW-RISK-115,PASS,PASS,4020,
+playwright-mobile-walker,2,PW-RISK-119,PASS,PASS,5230,
+playwright-mobile-walker,2,PW-RISK-123,PASS,PASS,2570,
+playwright-mobile-walker,2,PW-RISK-127,PASS,PASS,2681,
+playwright-mobile-walker,2,PW-RISK-131,PASS,PASS,2667,
+playwright-mobile-walker,2,PW-RISK-135,PASS,PASS,2776,
+playwright-mobile-walker,2,PW-RISK-139,PASS,PASS,2709,
+playwright-mobile-walker,2,PW-RISK-143,PASS,PASS,2342,
+playwright-mobile-walker,2,PW-RISK-147,PASS,PASS,2724,
+playwright-mobile-walker,2,PW-RISK-151,PASS,PASS,2726,
+playwright-mobile-walker,2,PW-RISK-155,PASS,PASS,2592,
+playwright-mobile-walker,2,PW-RISK-159,PASS,PASS,2599,
+playwright-mobile-walker,2,PW-RISK-163,PASS,PASS,3233,
+playwright-mobile-walker,2,PW-RISK-167,PASS,PASS,2583,
+playwright-mobile-walker,2,PW-RISK-171,PASS,PASS,2467,
+playwright-mobile-walker,2,PW-RISK-175,PASS,PASS,2549,
+playwright-mobile-walker,2,PW-RISK-179,PASS,PASS,2434,
+playwright-mobile-walker,2,PW-RISK-183,PASS,PASS,2633,
+playwright-mobile-walker,2,PW-RISK-187,PASS,PASS,2683,
+playwright-mobile-walker,2,PW-RISK-191,PASS,PASS,2669,
+playwright-mobile-walker,2,PW-RISK-195,PASS,PASS,2797,
+playwright-mobile-walker,2,PW-RISK-199,PASS,PASS,2315,
+playwright-mobile-walker,2,PW-RISK-203,PASS,PASS,5302,
+playwright-mobile-walker,2,PW-RISK-207,PASS,PASS,2667,
+playwright-mobile-walker,2,PW-RISK-211,PASS,PASS,2645,
+playwright-mobile-walker,2,PW-RISK-215,PASS,PASS,3066,
+playwright-mobile-walker,2,PW-RISK-219,PASS,PASS,2751,
+playwright-mobile-walker,3,PW-RISK-004,FAIL,FAIL,18772,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-008,FAIL,FAIL,18459,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-012,FAIL,FAIL,18579,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-016,FAIL,FAIL,18272,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-020,FAIL,FAIL,18565,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-024,FAIL,FAIL,18535,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-028,FAIL,FAIL,18357,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-032,FAIL,FAIL,18373,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-036,FAIL,FAIL,18278,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-040,FAIL,FAIL,18238,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-044,FAIL,FAIL,18526,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-048,FAIL,FAIL,18532,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-052,FAIL,FAIL,18352,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-056,FAIL,FAIL,18514,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-060,FAIL,FAIL,18534,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-064,FAIL,FAIL,18502,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-068,FAIL,FAIL,18666,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-072,FAIL,FAIL,18495,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-076,FAIL,FAIL,18499,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-080,FAIL,FAIL,18466,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-084,FAIL,FAIL,18516,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-088,FAIL,FAIL,18331,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-092,FAIL,FAIL,18572,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-096,FAIL,FAIL,18551,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-100,FAIL,FAIL,18526,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-104,FAIL,FAIL,18350,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-108,FAIL,FAIL,18535,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-112,FAIL,FAIL,18512,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-116,FAIL,FAIL,18450,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-120,FAIL,FAIL,18216,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-124,FAIL,FAIL,18426,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-128,FAIL,FAIL,18522,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-132,FAIL,FAIL,18500,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-136,FAIL,FAIL,18541,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-140,FAIL,FAIL,18515,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-144,FAIL,FAIL,18363,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-148,FAIL,FAIL,18511,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-152,FAIL,FAIL,18550,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-156,FAIL,FAIL,18382,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-160,FAIL,FAIL,18515,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-164,FAIL,FAIL,18523,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-168,FAIL,FAIL,18509,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-172,FAIL,FAIL,18409,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-176,FAIL,FAIL,18514,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-180,FAIL,FAIL,18609,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-184,FAIL,FAIL,18565,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-188,FAIL,FAIL,18505,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-192,FAIL,FAIL,18508,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-196,FAIL,FAIL,18391,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-200,FAIL,FAIL,18408,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-204,FAIL,FAIL,18505,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-208,FAIL,FAIL,18535,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-212,FAIL,FAIL,19125,"TimeoutException: Message: 
+"
+playwright-mobile-walker,3,PW-RISK-216,FAIL,FAIL,18501,"TimeoutException: Message: 
+"

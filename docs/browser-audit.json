@@ -1,7 +1,7 @@
 {
   "scope": "local actual Chromium responsive navigation smoke",
-  "case_count": 87,
-  "passed": 87,
+  "case_count": 90,
+  "passed": 90,
   "cases": [
     {
       "viewport": 320,
@@ -130,6 +130,11 @@
     },
     {
       "viewport": 320,
+      "route": "/automation/reports/native-full-initial/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -275,6 +280,11 @@
     },
     {
       "viewport": 390,
+      "route": "/automation/reports/native-full-initial/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -416,6 +426,11 @@
     {
       "viewport": 1440,
       "route": "/engineering/lab-evidence/meeting-notes-quality-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/automation/reports/native-full-initial/",
       "status": "PASS"
     },
     {

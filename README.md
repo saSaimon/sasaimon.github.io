@@ -20,7 +20,7 @@ Full-stack automation portfolio: https://sasaimon.github.io/automation/ — nine
 
 Role-specific portfolios: [Project Management & Scrum](https://sasaimon.github.io/project-management/), [Product Management & Ownership](https://sasaimon.github.io/product-management/), and [Technical Support Engineering](https://sasaimon.github.io/technical-support/). Source-grounded career summaries are separate from illustrative downloadable work samples.
 
-SEO: canonical pages, unique metadata, Person/ProfilePage structured data, Open Graph previews, robots.txt, sitemap.xml and direct professional-profile links. Ranking, indexing and hiring are not guaranteed. Validate the generated site with `python3 scripts/audit_seo.py`. The local [browser smoke audit](docs/browser-audit.json) verifies 87 actual Chromium checks at 320, 390 and 1440px, including scroll navigation and role links (`python scripts/check_browser.py` with Playwright and Chrome installed).
+SEO: canonical pages, unique metadata, Person/ProfilePage structured data, Open Graph previews, robots.txt, sitemap.xml and direct professional-profile links. Ranking, indexing and hiring are not guaranteed. Validate the generated site with `python3 scripts/audit_seo.py`. The local [browser smoke audit](docs/browser-audit.json) verifies 90 actual Chromium checks at 320, 390 and 1440px, including scroll navigation and role links (`python scripts/check_browser.py` with Playwright and Chrome installed).
 
 Expanded automation: the nine framework suites contain 216–278 logical cases each; direct interactive reports distinguish actual local execution, prior hosted CI, and unexecuted native cases. Shared scenarios are not additive as globally unique business risks.
 
@@ -29,3 +29,5 @@ Independent case studies and evidence dashboards: [Document Intelligence QA](htt
 [Execution evidence directory](https://sasaimon.github.io/evidence/) gives a compact view of actual tests, partial native coverage and release gates for 16 projects.
 
 [Frozen model holdout](https://sasaimon.github.io/engineering/lab-evidence/model-holdout/) compares two genuine local models without tuning; both remain below quality expectations. [Meeting Notes Quality Lab](https://sasaimon.github.io/projects/meeting-notes-quality-lab.html) adds 293 deterministic content/lifecycle checks and a separate 3-case actual local model experiment.
+
+[First full native aggregate](https://sasaimon.github.io/automation/reports/native-full-initial/) retains all 438 hosted case IDs: Appium 219/219 passed; Walker 110 passed, 54 source fail and 55 not run, with emulator infrastructure diagnosis and targeted retest pending.
