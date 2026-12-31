@@ -1,0 +1,598 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites id="" name="" tests="44" failures="0" skipped="0" errors="11" time="18.442095000000002">
+<testsuite name="orders.spec.ts" timestamp="2026-12-31T21:57:53.484Z" hostname="chromium-desktop" tests="11" failures="0" skipped="0" time="4.365" errors="0">
+<testcase name="TS-01 | Manager sign-in displays seeded order and shipped action restriction" classname="orders.spec.ts" time="0.462">
+</testcase>
+<testcase name="TS-02 | UI-created order reconciles computed backend amount and audit" classname="orders.spec.ts" time="0.543">
+<system-out>
+
+[[ATTACHMENT|artifacts/orders-TS-02-UI-created-or-a11ea-ed-backend-amount-and-audit-chromium-desktop/attachments/Created-order-synthetic-browser-evidence--8b62747f29562b6b261f7d3258505b7618ebc889.png]]
+
+</system-out>
+</testcase>
+<testcase name="TS-03 | Confirmed cancel writes, dismissed cancel does not" classname="orders.spec.ts" time="0.424">
+</testcase>
+<testcase name="TS-04 | Viewer has read permission only; unauthorized writes leave state intact" classname="orders.spec.ts" time="0.319">
+</testcase>
+<testcase name="TS-05 | Tenant boundaries survive account switch and direct API lookup" classname="orders.spec.ts" time="0.521">
+</testcase>
+<testcase name="TS-06 | Status and text filtering reconcile with API result set" classname="orders.spec.ts" time="0.385">
+</testcase>
+<testcase name="TS-07 | Empty search can recover to original record without reload" classname="orders.spec.ts" time="0.325">
+</testcase>
+<testcase name="TS-08 | Pagination aligns with backend ordering; boundary transitions" classname="orders.spec.ts" time="0.423">
+</testcase>
+<testcase name="TS-09 | Duplicate request creates one visible order; conflicting payload rejected" classname="orders.spec.ts" time="0.288">
+</testcase>
+<testcase name="TS-10 | Invalid quantities and unconfirmed cancellation leave system unchanged" classname="orders.spec.ts" time="0.33">
+</testcase>
+<testcase name="TS-11 | Invalid browser form produces feedback, correction creates one order" classname="orders.spec.ts" time="0.345">
+</testcase>
+</testsuite>
+<testsuite name="orders.spec.ts" timestamp="2026-12-31T21:57:53.484Z" hostname="chromium-mobile" tests="11" failures="0" skipped="0" time="4.964" errors="0">
+<testcase name="TS-01 | Manager sign-in displays seeded order and shipped action restriction" classname="orders.spec.ts" time="0.473">
+</testcase>
+<testcase name="TS-02 | UI-created order reconciles computed backend amount and audit" classname="orders.spec.ts" time="0.589">
+<system-out>
+
+[[ATTACHMENT|artifacts/orders-TS-02-UI-created-or-a11ea-ed-backend-amount-and-audit-chromium-mobile/attachments/Created-order-synthetic-browser-evidence--98a3bf3f6e47fc9c5a7ef91367a982c433a77440.png]]
+
+</system-out>
+</testcase>
+<testcase name="TS-03 | Confirmed cancel writes, dismissed cancel does not" classname="orders.spec.ts" time="0.499">
+</testcase>
+<testcase name="TS-04 | Viewer has read permission only; unauthorized writes leave state intact" classname="orders.spec.ts" time="0.427">
+</testcase>
+<testcase name="TS-05 | Tenant boundaries survive account switch and direct API lookup" classname="orders.spec.ts" time="0.613">
+</testcase>
+<testcase name="TS-06 | Status and text filtering reconcile with API result set" classname="orders.spec.ts" time="0.375">
+</testcase>
+<testcase name="TS-07 | Empty search can recover to original record without reload" classname="orders.spec.ts" time="0.38">
+</testcase>
+<testcase name="TS-08 | Pagination aligns with backend ordering; boundary transitions" classname="orders.spec.ts" time="0.473">
+</testcase>
+<testcase name="TS-09 | Duplicate request creates one visible order; conflicting payload rejected" classname="orders.spec.ts" time="0.331">
+</testcase>
+<testcase name="TS-10 | Invalid quantities and unconfirmed cancellation leave system unchanged" classname="orders.spec.ts" time="0.387">
+</testcase>
+<testcase name="TS-11 | Invalid browser form produces feedback, correction creates one order" classname="orders.spec.ts" time="0.417">
+</testcase>
+</testsuite>
+<testsuite name="orders.spec.ts" timestamp="2026-12-31T21:57:53.484Z" hostname="firefox-desktop" tests="11" failures="0" skipped="0" time="0.005" errors="11">
+<testcase name="TS-01 | Manager sign-in displays seeded order and shipped action restriction" classname="orders.spec.ts" time="0">
+<system-out>
+
+[[ATTACHMENT|artifacts/orders-TS-01-Manager-sign--0f729--shipped-action-restriction-firefox-desktop/error-context.md]]
+
+[[ATTACHMENT|artifacts/orders-TS-01-Manager-sign--0f729--shipped-action-restriction-firefox-desktop/trace.zip]]
+
+</system-out>
+<error message="browserType.launch: Failed to launch the browser process." type="Error">
+  [firefox-desktop] › orders.spec.ts:19:1 › TS-01 | Manager sign-in displays seeded order and shipped action restriction
+
+    Error: browserType.launch: Failed to launch the browser process.
+    Browser logs:
+
+    &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+    &lt;launched&gt; pid=20704
+    [pid=20704][err] *** You are running in headless mode.
+    [pid=20704][err] Could not find profile folder.
+    [pid=20704] &lt;process did exit: exitCode=1, signal=null&gt;
+    [pid=20704] starting temporary directories cleanup
+    Call log:
+      - &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+      - &lt;launched&gt; pid=20704
+      - [pid=20704][err] *** You are running in headless mode.
+      - [pid=20704][err] Could not find profile folder.
+      - [pid=20704] &lt;process did exit: exitCode=1, signal=null&gt;
+      - [pid=20704] starting temporary directories cleanup
+      - [pid=20704] &lt;gracefully close start&gt;
+      - [pid=20704] &lt;kill&gt;
+      - [pid=20704] &lt;skipped force kill spawnedProcess.killed=false processClosed=true&gt;
+      - [pid=20704] finished temporary directories cleanup
+      - [pid=20704] &lt;gracefully close end&gt;
+
+
+    Error Context: ../evidence/local-run/artifacts/orders-TS-01-Manager-sign--0f729--shipped-action-restriction-firefox-desktop/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../evidence/local-run/artifacts/orders-TS-01-Manager-sign--0f729--shipped-action-restriction-firefox-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace ../evidence/local-run/artifacts/orders-TS-01-Manager-sign--0f729--shipped-action-restriction-firefox-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+</error>
+</testcase>
+<testcase name="TS-02 | UI-created order reconciles computed backend amount and audit" classname="orders.spec.ts" time="0">
+<system-out>
+
+[[ATTACHMENT|artifacts/orders-TS-02-UI-created-or-a11ea-ed-backend-amount-and-audit-firefox-desktop/error-context.md]]
+
+[[ATTACHMENT|artifacts/orders-TS-02-UI-created-or-a11ea-ed-backend-amount-and-audit-firefox-desktop/trace.zip]]
+
+</system-out>
+<error message="browserType.launch: Failed to launch the browser process." type="Error">
+  [firefox-desktop] › orders.spec.ts:28:1 › TS-02 | UI-created order reconciles computed backend amount and audit
+
+    Error: browserType.launch: Failed to launch the browser process.
+    Browser logs:
+
+    &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+    &lt;launched&gt; pid=20706
+    [pid=20706][err] *** You are running in headless mode.
+    [pid=20706][err] Could not find profile folder.
+    [pid=20706] &lt;process did exit: exitCode=1, signal=null&gt;
+    [pid=20706] starting temporary directories cleanup
+    Call log:
+      - &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+      - &lt;launched&gt; pid=20706
+      - [pid=20706][err] *** You are running in headless mode.
+      - [pid=20706][err] Could not find profile folder.
+      - [pid=20706] &lt;process did exit: exitCode=1, signal=null&gt;
+      - [pid=20706] starting temporary directories cleanup
+      - [pid=20706] &lt;gracefully close start&gt;
+      - [pid=20706] &lt;kill&gt;
+      - [pid=20706] &lt;skipped force kill spawnedProcess.killed=false processClosed=true&gt;
+      - [pid=20706] finished temporary directories cleanup
+      - [pid=20706] &lt;gracefully close end&gt;
+
+
+    Error Context: ../evidence/local-run/artifacts/orders-TS-02-UI-created-or-a11ea-ed-backend-amount-and-audit-firefox-desktop/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../evidence/local-run/artifacts/orders-TS-02-UI-created-or-a11ea-ed-backend-amount-and-audit-firefox-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace ../evidence/local-run/artifacts/orders-TS-02-UI-created-or-a11ea-ed-backend-amount-and-audit-firefox-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+</error>
+</testcase>
+<testcase name="TS-03 | Confirmed cancel writes, dismissed cancel does not" classname="orders.spec.ts" time="0">
+<system-out>
+
+[[ATTACHMENT|artifacts/orders-TS-03-Confirmed-can-fa9dd-s-dismissed-cancel-does-not-firefox-desktop/error-context.md]]
+
+[[ATTACHMENT|artifacts/orders-TS-03-Confirmed-can-fa9dd-s-dismissed-cancel-does-not-firefox-desktop/trace.zip]]
+
+</system-out>
+<error message="browserType.launch: Failed to launch the browser process." type="Error">
+  [firefox-desktop] › orders.spec.ts:44:1 › TS-03 | Confirmed cancel writes, dismissed cancel does not
+
+    Error: browserType.launch: Failed to launch the browser process.
+    Browser logs:
+
+    &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+    &lt;launched&gt; pid=20775
+    [pid=20775][err] *** You are running in headless mode.
+    [pid=20775][err] Could not find profile folder.
+    [pid=20775] &lt;process did exit: exitCode=1, signal=null&gt;
+    [pid=20775] starting temporary directories cleanup
+    Call log:
+      - &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+      - &lt;launched&gt; pid=20775
+      - [pid=20775][err] *** You are running in headless mode.
+      - [pid=20775][err] Could not find profile folder.
+      - [pid=20775] &lt;process did exit: exitCode=1, signal=null&gt;
+      - [pid=20775] starting temporary directories cleanup
+      - [pid=20775] &lt;gracefully close start&gt;
+      - [pid=20775] &lt;kill&gt;
+      - [pid=20775] &lt;skipped force kill spawnedProcess.killed=false processClosed=true&gt;
+      - [pid=20775] finished temporary directories cleanup
+      - [pid=20775] &lt;gracefully close end&gt;
+
+
+    Error Context: ../evidence/local-run/artifacts/orders-TS-03-Confirmed-can-fa9dd-s-dismissed-cancel-does-not-firefox-desktop/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../evidence/local-run/artifacts/orders-TS-03-Confirmed-can-fa9dd-s-dismissed-cancel-does-not-firefox-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace ../evidence/local-run/artifacts/orders-TS-03-Confirmed-can-fa9dd-s-dismissed-cancel-does-not-firefox-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+</error>
+</testcase>
+<testcase name="TS-04 | Viewer has read permission only; unauthorized writes leave state intact" classname="orders.spec.ts" time="0">
+<system-out>
+
+[[ATTACHMENT|artifacts/orders-TS-04-Viewer-has-re-8a7b1-d-writes-leave-state-intact-firefox-desktop/error-context.md]]
+
+[[ATTACHMENT|artifacts/orders-TS-04-Viewer-has-re-8a7b1-d-writes-leave-state-intact-firefox-desktop/trace.zip]]
+
+</system-out>
+<error message="browserType.launch: Failed to launch the browser process." type="Error">
+  [firefox-desktop] › orders.spec.ts:60:1 › TS-04 | Viewer has read permission only; unauthorized writes leave state intact
+
+    Error: browserType.launch: Failed to launch the browser process.
+    Browser logs:
+
+    &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+    &lt;launched&gt; pid=20776
+    [pid=20776][err] *** You are running in headless mode.
+    [pid=20776][err] Could not find profile folder.
+    [pid=20776] &lt;process did exit: exitCode=1, signal=null&gt;
+    [pid=20776] starting temporary directories cleanup
+    Call log:
+      - &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+      - &lt;launched&gt; pid=20776
+      - [pid=20776][err] *** You are running in headless mode.
+      - [pid=20776][err] Could not find profile folder.
+      - [pid=20776] &lt;process did exit: exitCode=1, signal=null&gt;
+      - [pid=20776] starting temporary directories cleanup
+      - [pid=20776] &lt;gracefully close start&gt;
+      - [pid=20776] &lt;kill&gt;
+      - [pid=20776] &lt;skipped force kill spawnedProcess.killed=false processClosed=true&gt;
+      - [pid=20776] finished temporary directories cleanup
+      - [pid=20776] &lt;gracefully close end&gt;
+
+
+    Error Context: ../evidence/local-run/artifacts/orders-TS-04-Viewer-has-re-8a7b1-d-writes-leave-state-intact-firefox-desktop/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../evidence/local-run/artifacts/orders-TS-04-Viewer-has-re-8a7b1-d-writes-leave-state-intact-firefox-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace ../evidence/local-run/artifacts/orders-TS-04-Viewer-has-re-8a7b1-d-writes-leave-state-intact-firefox-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+</error>
+</testcase>
+<testcase name="TS-05 | Tenant boundaries survive account switch and direct API lookup" classname="orders.spec.ts" time="0">
+<system-out>
+
+[[ATTACHMENT|artifacts/orders-TS-05-Tenant-bounda-afb23-witch-and-direct-API-lookup-firefox-desktop/error-context.md]]
+
+[[ATTACHMENT|artifacts/orders-TS-05-Tenant-bounda-afb23-witch-and-direct-API-lookup-firefox-desktop/trace.zip]]
+
+</system-out>
+<error message="browserType.launch: Failed to launch the browser process." type="Error">
+  [firefox-desktop] › orders.spec.ts:75:1 › TS-05 | Tenant boundaries survive account switch and direct API lookup
+
+    Error: browserType.launch: Failed to launch the browser process.
+    Browser logs:
+
+    &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+    &lt;launched&gt; pid=20786
+    [pid=20786][err] *** You are running in headless mode.
+    [pid=20786][err] Could not find profile folder.
+    [pid=20786] &lt;process did exit: exitCode=1, signal=null&gt;
+    [pid=20786] starting temporary directories cleanup
+    Call log:
+      - &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+      - &lt;launched&gt; pid=20786
+      - [pid=20786][err] *** You are running in headless mode.
+      - [pid=20786][err] Could not find profile folder.
+      - [pid=20786] &lt;process did exit: exitCode=1, signal=null&gt;
+      - [pid=20786] starting temporary directories cleanup
+      - [pid=20786] &lt;gracefully close start&gt;
+      - [pid=20786] &lt;kill&gt;
+      - [pid=20786] &lt;skipped force kill spawnedProcess.killed=false processClosed=true&gt;
+      - [pid=20786] finished temporary directories cleanup
+      - [pid=20786] &lt;gracefully close end&gt;
+
+
+    Error Context: ../evidence/local-run/artifacts/orders-TS-05-Tenant-bounda-afb23-witch-and-direct-API-lookup-firefox-desktop/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../evidence/local-run/artifacts/orders-TS-05-Tenant-bounda-afb23-witch-and-direct-API-lookup-firefox-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace ../evidence/local-run/artifacts/orders-TS-05-Tenant-bounda-afb23-witch-and-direct-API-lookup-firefox-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+</error>
+</testcase>
+<testcase name="TS-06 | Status and text filtering reconcile with API result set" classname="orders.spec.ts" time="0.001">
+<system-out>
+
+[[ATTACHMENT|artifacts/orders-TS-06-Status-and-te-6f187-concile-with-API-result-set-firefox-desktop/error-context.md]]
+
+[[ATTACHMENT|artifacts/orders-TS-06-Status-and-te-6f187-concile-with-API-result-set-firefox-desktop/trace.zip]]
+
+</system-out>
+<error message="browserType.launch: Failed to launch the browser process." type="Error">
+  [firefox-desktop] › orders.spec.ts:93:1 › TS-06 | Status and text filtering reconcile with API result set
+
+    Error: browserType.launch: Failed to launch the browser process.
+    Browser logs:
+
+    &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+    &lt;launched&gt; pid=20787
+    [pid=20787][err] *** You are running in headless mode.
+    [pid=20787][err] Could not find profile folder.
+    [pid=20787] &lt;process did exit: exitCode=1, signal=null&gt;
+    [pid=20787] starting temporary directories cleanup
+    Call log:
+      - &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+      - &lt;launched&gt; pid=20787
+      - [pid=20787][err] *** You are running in headless mode.
+      - [pid=20787][err] Could not find profile folder.
+      - [pid=20787] &lt;process did exit: exitCode=1, signal=null&gt;
+      - [pid=20787] starting temporary directories cleanup
+      - [pid=20787] &lt;gracefully close start&gt;
+      - [pid=20787] &lt;kill&gt;
+      - [pid=20787] &lt;skipped force kill spawnedProcess.killed=false processClosed=true&gt;
+      - [pid=20787] finished temporary directories cleanup
+      - [pid=20787] &lt;gracefully close end&gt;
+
+
+    Error Context: ../evidence/local-run/artifacts/orders-TS-06-Status-and-te-6f187-concile-with-API-result-set-firefox-desktop/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../evidence/local-run/artifacts/orders-TS-06-Status-and-te-6f187-concile-with-API-result-set-firefox-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace ../evidence/local-run/artifacts/orders-TS-06-Status-and-te-6f187-concile-with-API-result-set-firefox-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+</error>
+</testcase>
+<testcase name="TS-07 | Empty search can recover to original record without reload" classname="orders.spec.ts" time="0.001">
+<system-out>
+
+[[ATTACHMENT|artifacts/orders-TS-07-Empty-search--620e4-ginal-record-without-reload-firefox-desktop/error-context.md]]
+
+[[ATTACHMENT|artifacts/orders-TS-07-Empty-search--620e4-ginal-record-without-reload-firefox-desktop/trace.zip]]
+
+</system-out>
+<error message="browserType.launch: Failed to launch the browser process." type="Error">
+  [firefox-desktop] › orders.spec.ts:109:1 › TS-07 | Empty search can recover to original record without reload
+
+    Error: browserType.launch: Failed to launch the browser process.
+    Browser logs:
+
+    &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+    &lt;launched&gt; pid=20820
+    [pid=20820][err] *** You are running in headless mode.
+    [pid=20820][err] Could not find profile folder.
+    [pid=20820] &lt;process did exit: exitCode=1, signal=null&gt;
+    [pid=20820] starting temporary directories cleanup
+    Call log:
+      - &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+      - &lt;launched&gt; pid=20820
+      - [pid=20820][err] *** You are running in headless mode.
+      - [pid=20820][err] Could not find profile folder.
+      - [pid=20820] &lt;process did exit: exitCode=1, signal=null&gt;
+      - [pid=20820] starting temporary directories cleanup
+      - [pid=20820] &lt;gracefully close start&gt;
+      - [pid=20820] &lt;kill&gt;
+      - [pid=20820] &lt;skipped force kill spawnedProcess.killed=false processClosed=true&gt;
+      - [pid=20820] finished temporary directories cleanup
+      - [pid=20820] &lt;gracefully close end&gt;
+
+
+    Error Context: ../evidence/local-run/artifacts/orders-TS-07-Empty-search--620e4-ginal-record-without-reload-firefox-desktop/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../evidence/local-run/artifacts/orders-TS-07-Empty-search--620e4-ginal-record-without-reload-firefox-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace ../evidence/local-run/artifacts/orders-TS-07-Empty-search--620e4-ginal-record-without-reload-firefox-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+</error>
+</testcase>
+<testcase name="TS-08 | Pagination aligns with backend ordering; boundary transitions" classname="orders.spec.ts" time="0">
+<system-out>
+
+[[ATTACHMENT|artifacts/orders-TS-08-Pagination-al-b5b53-dering-boundary-transitions-firefox-desktop/error-context.md]]
+
+[[ATTACHMENT|artifacts/orders-TS-08-Pagination-al-b5b53-dering-boundary-transitions-firefox-desktop/trace.zip]]
+
+</system-out>
+<error message="browserType.launch: Failed to launch the browser process." type="Error">
+  [firefox-desktop] › orders.spec.ts:119:1 › TS-08 | Pagination aligns with backend ordering; boundary transitions
+
+    Error: browserType.launch: Failed to launch the browser process.
+    Browser logs:
+
+    &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+    &lt;launched&gt; pid=20822
+    [pid=20822][err] *** You are running in headless mode.
+    [pid=20822][err] Could not find profile folder.
+    [pid=20822] &lt;process did exit: exitCode=1, signal=null&gt;
+    [pid=20822] starting temporary directories cleanup
+    Call log:
+      - &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+      - &lt;launched&gt; pid=20822
+      - [pid=20822][err] *** You are running in headless mode.
+      - [pid=20822][err] Could not find profile folder.
+      - [pid=20822] &lt;process did exit: exitCode=1, signal=null&gt;
+      - [pid=20822] starting temporary directories cleanup
+      - [pid=20822] &lt;gracefully close start&gt;
+      - [pid=20822] &lt;kill&gt;
+      - [pid=20822] &lt;skipped force kill spawnedProcess.killed=false processClosed=true&gt;
+      - [pid=20822] finished temporary directories cleanup
+      - [pid=20822] &lt;gracefully close end&gt;
+
+
+    Error Context: ../evidence/local-run/artifacts/orders-TS-08-Pagination-al-b5b53-dering-boundary-transitions-firefox-desktop/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../evidence/local-run/artifacts/orders-TS-08-Pagination-al-b5b53-dering-boundary-transitions-firefox-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace ../evidence/local-run/artifacts/orders-TS-08-Pagination-al-b5b53-dering-boundary-transitions-firefox-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+</error>
+</testcase>
+<testcase name="TS-09 | Duplicate request creates one visible order; conflicting payload rejected" classname="orders.spec.ts" time="0.001">
+<system-out>
+
+[[ATTACHMENT|artifacts/orders-TS-09-Duplicate-req-7e4a5-onflicting-payload-rejected-firefox-desktop/error-context.md]]
+
+[[ATTACHMENT|artifacts/orders-TS-09-Duplicate-req-7e4a5-onflicting-payload-rejected-firefox-desktop/trace.zip]]
+
+</system-out>
+<error message="browserType.launch: Failed to launch the browser process." type="Error">
+  [firefox-desktop] › orders.spec.ts:140:1 › TS-09 | Duplicate request creates one visible order; conflicting payload rejected
+
+    Error: browserType.launch: Failed to launch the browser process.
+    Browser logs:
+
+    &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+    &lt;launched&gt; pid=20844
+    [pid=20844][err] *** You are running in headless mode.
+    [pid=20844][err] Could not find profile folder.
+    [pid=20844] &lt;process did exit: exitCode=1, signal=null&gt;
+    [pid=20844] starting temporary directories cleanup
+    Call log:
+      - &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+      - &lt;launched&gt; pid=20844
+      - [pid=20844][err] *** You are running in headless mode.
+      - [pid=20844][err] Could not find profile folder.
+      - [pid=20844] &lt;process did exit: exitCode=1, signal=null&gt;
+      - [pid=20844] starting temporary directories cleanup
+      - [pid=20844] &lt;gracefully close start&gt;
+      - [pid=20844] &lt;kill&gt;
+      - [pid=20844] &lt;skipped force kill spawnedProcess.killed=false processClosed=true&gt;
+      - [pid=20844] finished temporary directories cleanup
+      - [pid=20844] &lt;gracefully close end&gt;
+
+
+    Error Context: ../evidence/local-run/artifacts/orders-TS-09-Duplicate-req-7e4a5-onflicting-payload-rejected-firefox-desktop/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../evidence/local-run/artifacts/orders-TS-09-Duplicate-req-7e4a5-onflicting-payload-rejected-firefox-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace ../evidence/local-run/artifacts/orders-TS-09-Duplicate-req-7e4a5-onflicting-payload-rejected-firefox-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+</error>
+</testcase>
+<testcase name="TS-10 | Invalid quantities and unconfirmed cancellation leave system unchanged" classname="orders.spec.ts" time="0.002">
+<system-out>
+
+[[ATTACHMENT|artifacts/orders-TS-10-Invalid-quant-489bf-tion-leave-system-unchanged-firefox-desktop/error-context.md]]
+
+[[ATTACHMENT|artifacts/orders-TS-10-Invalid-quant-489bf-tion-leave-system-unchanged-firefox-desktop/trace.zip]]
+
+</system-out>
+<error message="browserType.launch: Failed to launch the browser process." type="Error">
+  [firefox-desktop] › orders.spec.ts:157:1 › TS-10 | Invalid quantities and unconfirmed cancellation leave system unchanged
+
+    Error: browserType.launch: Failed to launch the browser process.
+    Browser logs:
+
+    &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+    &lt;launched&gt; pid=20845
+    [pid=20845][err] *** You are running in headless mode.
+    [pid=20845][err] Could not find profile folder.
+    [pid=20845] &lt;process did exit: exitCode=1, signal=null&gt;
+    [pid=20845] starting temporary directories cleanup
+    Call log:
+      - &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+      - &lt;launched&gt; pid=20845
+      - [pid=20845][err] *** You are running in headless mode.
+      - [pid=20845][err] Could not find profile folder.
+      - [pid=20845] &lt;process did exit: exitCode=1, signal=null&gt;
+      - [pid=20845] starting temporary directories cleanup
+      - [pid=20845] &lt;gracefully close start&gt;
+      - [pid=20845] &lt;kill&gt;
+      - [pid=20845] &lt;skipped force kill spawnedProcess.killed=false processClosed=true&gt;
+      - [pid=20845] finished temporary directories cleanup
+      - [pid=20845] &lt;gracefully close end&gt;
+
+
+    Error Context: ../evidence/local-run/artifacts/orders-TS-10-Invalid-quant-489bf-tion-leave-system-unchanged-firefox-desktop/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../evidence/local-run/artifacts/orders-TS-10-Invalid-quant-489bf-tion-leave-system-unchanged-firefox-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace ../evidence/local-run/artifacts/orders-TS-10-Invalid-quant-489bf-tion-leave-system-unchanged-firefox-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+</error>
+</testcase>
+<testcase name="TS-11 | Invalid browser form produces feedback, correction creates one order" classname="orders.spec.ts" time="0">
+<system-out>
+
+[[ATTACHMENT|artifacts/orders-TS-11-Invalid-brows-03ef5-orrection-creates-one-order-firefox-desktop/error-context.md]]
+
+[[ATTACHMENT|artifacts/orders-TS-11-Invalid-brows-03ef5-orrection-creates-one-order-firefox-desktop/trace.zip]]
+
+</system-out>
+<error message="browserType.launch: Failed to launch the browser process." type="Error">
+  [firefox-desktop] › orders.spec.ts:173:1 › TS-11 | Invalid browser form produces feedback, correction creates one order
+
+    Error: browserType.launch: Failed to launch the browser process.
+    Browser logs:
+
+    &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+    &lt;launched&gt; pid=20848
+    [pid=20848][err] *** You are running in headless mode.
+    [pid=20848][err] Could not find profile folder.
+    [pid=20848] &lt;process did exit: exitCode=1, signal=null&gt;
+    [pid=20848] starting temporary directories cleanup
+    Call log:
+      - &lt;launching&gt; $HOME/Desktop/QA-Portfolio/orderflow-quality-platform/suites/playwright-python/.pw-browsers/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile $TEMP/profile -juggler-pipe -silent
+      - &lt;launched&gt; pid=20848
+      - [pid=20848][err] *** You are running in headless mode.
+      - [pid=20848][err] Could not find profile folder.
+      - [pid=20848] &lt;process did exit: exitCode=1, signal=null&gt;
+      - [pid=20848] starting temporary directories cleanup
+      - [pid=20848] &lt;gracefully close start&gt;
+      - [pid=20848] &lt;kill&gt;
+      - [pid=20848] &lt;skipped force kill spawnedProcess.killed=false processClosed=true&gt;
+      - [pid=20848] finished temporary directories cleanup
+      - [pid=20848] &lt;gracefully close end&gt;
+
+
+    Error Context: ../evidence/local-run/artifacts/orders-TS-11-Invalid-brows-03ef5-orrection-creates-one-order-firefox-desktop/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../evidence/local-run/artifacts/orders-TS-11-Invalid-brows-03ef5-orrection-creates-one-order-firefox-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace ../evidence/local-run/artifacts/orders-TS-11-Invalid-brows-03ef5-orrection-creates-one-order-firefox-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+</error>
+</testcase>
+</testsuite>
+<testsuite name="orders.spec.ts" timestamp="2026-12-31T21:57:53.484Z" hostname="webkit-desktop" tests="11" failures="0" skipped="0" time="7.972" errors="0">
+<testcase name="TS-01 | Manager sign-in displays seeded order and shipped action restriction" classname="orders.spec.ts" time="1.997">
+</testcase>
+<testcase name="TS-02 | UI-created order reconciles computed backend amount and audit" classname="orders.spec.ts" time="2.072">
+<system-out>
+
+[[ATTACHMENT|artifacts/orders-TS-02-UI-created-or-a11ea-ed-backend-amount-and-audit-webkit-desktop/attachments/Created-order-synthetic-browser-evidence--359cf6e5babf796106481f983fd87304a33ca364.png]]
+
+</system-out>
+</testcase>
+<testcase name="TS-03 | Confirmed cancel writes, dismissed cancel does not" classname="orders.spec.ts" time="0.497">
+</testcase>
+<testcase name="TS-04 | Viewer has read permission only; unauthorized writes leave state intact" classname="orders.spec.ts" time="0.348">
+</testcase>
+<testcase name="TS-05 | Tenant boundaries survive account switch and direct API lookup" classname="orders.spec.ts" time="0.569">
+</testcase>
+<testcase name="TS-06 | Status and text filtering reconcile with API result set" classname="orders.spec.ts" time="0.418">
+</testcase>
+<testcase name="TS-07 | Empty search can recover to original record without reload" classname="orders.spec.ts" time="0.361">
+</testcase>
+<testcase name="TS-08 | Pagination aligns with backend ordering; boundary transitions" classname="orders.spec.ts" time="0.466">
+</testcase>
+<testcase name="TS-09 | Duplicate request creates one visible order; conflicting payload rejected" classname="orders.spec.ts" time="0.352">
+</testcase>
+<testcase name="TS-10 | Invalid quantities and unconfirmed cancellation leave system unchanged" classname="orders.spec.ts" time="0.422">
+</testcase>
+<testcase name="TS-11 | Invalid browser form produces feedback, correction creates one order" classname="orders.spec.ts" time="0.47">
+</testcase>
+</testsuite>
+</testsuites>

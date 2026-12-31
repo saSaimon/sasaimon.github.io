@@ -1,0 +1,439 @@
+{
+  "suite": "Playwright Python",
+  "scope": "Fictional OrderFlow loopback service, independent browser/API assessment",
+  "browser_versions": {
+    "chromium_channel": "Google Chrome 159.0.8154.113",
+    "playwright": "1.66.1",
+    "webkit": "27.2",
+    "firefox": "162.0.1 (launch blocked locally)"
+  },
+  "scheduled": 44,
+  "passed": 33,
+  "blocked_setup": 11,
+  "failed_checks": 0,
+  "other_errors": 0,
+  "skipped": 0,
+  "by_project": {
+    "chromium-desktop": {
+      "PASS": 11
+    },
+    "chromium-mobile": {
+      "PASS": 11
+    },
+    "firefox-desktop": {
+      "BLOCKED_SETUP": 11
+    },
+    "webkit-desktop": {
+      "PASS": 11
+    }
+  },
+  "framework_runs": [
+    {
+      "run": "local-run",
+      "engine": "chromium",
+      "suite": "Playwright Python",
+      "started_with_fresh_fixture": true,
+      "profile": "both",
+      "finished_utc": "2026-12-31T21:57:50.094338+00:00",
+      "exit_code": 0,
+      "total": 22,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 22
+    },
+    {
+      "run": "firefox-local",
+      "engine": "firefox",
+      "suite": "Playwright Python",
+      "started_with_fresh_fixture": true,
+      "profile": "desktop",
+      "finished_utc": "2026-12-31T21:58:24.496771+00:00",
+      "exit_code": 1,
+      "total": 11,
+      "failed": 0,
+      "errors": 11,
+      "skipped": 0,
+      "passed": 0
+    },
+    {
+      "run": "webkit-local",
+      "engine": "webkit",
+      "suite": "Playwright Python",
+      "started_with_fresh_fixture": true,
+      "profile": "desktop",
+      "finished_utc": "2026-12-31T21:59:12.324646+00:00",
+      "exit_code": 0,
+      "total": 11,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 11
+    }
+  ],
+  "cases": [
+    {
+      "project": "chromium-desktop",
+      "case": "test_manager_login_seed_order",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.899,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "test_manager_login_seed_order",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.413,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "test_switch_tenant_and_logout",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.495,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "test_switch_tenant_and_logout",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.415,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "test_create_order_ui_and_independent_api",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.287,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "test_create_order_ui_and_independent_api",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.311,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "test_cancel_dismiss_then_confirm_and_event_audit",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.386,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "test_cancel_dismiss_then_confirm_and_event_audit",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.387,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "test_viewer_cannot_write_ui_or_api",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.235,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "test_viewer_cannot_write_ui_or_api",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.229,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "test_status_filter_and_combined_search",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.282,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "test_status_filter_and_combined_search",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.282,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "test_empty_search_and_recovery",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.287,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "test_empty_search_and_recovery",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.285,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "test_pagination_matches_api_and_no_duplicate_rows",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.341,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "test_pagination_matches_api_and_no_duplicate_rows",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.334,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "test_idempotent_api_creation_visible_once_in_ui",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.233,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "test_idempotent_api_creation_visible_once_in_ui",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.251,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "test_illegal_shipped_cancellation_no_ui_control_or_state_change",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.235,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "test_illegal_shipped_cancellation_no_ui_control_or_state_change",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.231,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "test_invalid_quantity_feedback_and_corrected_browser_creation",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.278,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "test_invalid_quantity_feedback_and_corrected_browser_creation",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.475,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "test_manager_login_seed_order",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.616,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "test_switch_tenant_and_logout",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.0,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "test_create_order_ui_and_independent_api",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.0,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "test_cancel_dismiss_then_confirm_and_event_audit",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.0,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "test_viewer_cannot_write_ui_or_api",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.0,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "test_status_filter_and_combined_search",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.0,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "test_empty_search_and_recovery",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.0,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "test_pagination_matches_api_and_no_duplicate_rows",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.0,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "test_idempotent_api_creation_visible_once_in_ui",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.0,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "test_illegal_shipped_cancellation_no_ui_control_or_state_change",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.0,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "test_invalid_quantity_feedback_and_corrected_browser_creation",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.004,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "test_manager_login_seed_order",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 1.169,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "test_switch_tenant_and_logout",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.436,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "test_create_order_ui_and_independent_api",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.289,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "test_cancel_dismiss_then_confirm_and_event_audit",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.397,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "test_viewer_cannot_write_ui_or_api",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.253,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "test_status_filter_and_combined_search",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.292,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "test_empty_search_and_recovery",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.291,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "test_pagination_matches_api_and_no_duplicate_rows",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.343,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "test_idempotent_api_creation_visible_once_in_ui",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.244,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "test_illegal_shipped_cancellation_no_ui_control_or_state_change",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.239,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "test_invalid_quantity_feedback_and_corrected_browser_creation",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.316,
+      "detail": "Executed against independent local API and browser fixture"
+    }
+  ],
+  "notes": [
+    "Fixture is synthetic and does not represent customer or production testing.",
+    "Browser startup failures are not application assertion failures; no Firefox cases executed.",
+    "Original framework reports remain in the local run folders; public XML is sanitized for machine-specific paths/hostname only.",
+    "Mobile projects use touch and viewport emulation, not a native phone."
+  ],
+  "screenshots": [
+    "chromium-created-order-desktop.png",
+    "chromium-created-order-mobile.png",
+    "webkit-created-order-desktop.png"
+  ]
+}

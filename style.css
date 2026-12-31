@@ -159,3 +159,13 @@ h1,h2,h3,p{letter-spacing:normal}
 @media(max-width:640px){.hero h1{font-size:39px;line-height:1.06}.hero .role{font-size:16px;font-weight:500;line-height:1.35}.hero-facts .fact-main strong{font-size:36px}.hero-facts .fact-grid strong{font-size:26px}.hero-facts{gap:8px}.hero-facts .fact-label{font-size:10px}.portfolio-paths{margin-bottom:16px}.route-hero h1{font-size:40px}.route-hero>p:not(.eyebrow){font-size:15px}.cert-preview img{height:220px}.cert-dialog-header{padding:10px 12px}.cert-dialog-header h2{font-size:15px}.cert-dialog-footer{padding:9px 12px}.cert-dialog-footer .button{font-size:12px}.cert-dialog-body{padding:4px}}
 @media(min-width:1020px){.lab-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.lab-card{padding:17px}.lab-card h3{font-size:20px}}
 @media(max-width:640px){.portfolio-paths{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.path-card{align-items:flex-start;display:flex;flex-direction:column;gap:4px;padding:9px;min-height:68px}.path-card .path-icon{display:none}.path-card small{display:none}.path-card strong{font-size:12px;line-height:1.25}.path-card b{font-size:16px;line-height:1}.path-card>span:nth-child(2){flex:1}.ai-featured .section-head .quiet-link{white-space:normal}.hero-facts .fact-main strong{font-size:34px}}
+.platform-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:26px;align-items:center}
+.platform-intro h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:35px}
+.platform-intro p:not(.eyebrow){font-size:15px;color:var(--muted)}
+.platform-preview{display:block;min-width:0;border:1px solid var(--line);border-radius:10px;background:#fff;border:1px solid var(--line);overflow:hidden}
+.platform-preview img{width:100%;height:auto;display:block}
+.platform-preview span{display:block;font-size:12px;color:var(--accent);padding:9px 12px}
+.automation-grid .lab-card:first-child{border-top:1px solid var(--line)}
+.automation-grid .lab-card:target{outline:2px solid var(--gold-deep);outline-offset:3px}
+@media(min-width:761px) and (max-width:930px){.header nav{gap:3px}.header nav a{font-size:11px;padding:0 4px}}
+@media(max-width:760px){.platform-intro{grid-template-columns:1fr;gap:13px}.platform-intro h2{font-size:30px}}

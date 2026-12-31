@@ -1,0 +1,417 @@
+{
+  "suite": "Playwright TypeScript",
+  "scope": "Fictional OrderFlow loopback service, independent browser/API assessment",
+  "browser_versions": {
+    "chromium_channel": "Google Chrome 159.0.8154.113",
+    "playwright": "1.66.1",
+    "webkit": "27.2",
+    "firefox": "162.0.1 (launch blocked locally)"
+  },
+  "scheduled": 44,
+  "passed": 33,
+  "blocked_setup": 11,
+  "failed_checks": 0,
+  "other_errors": 0,
+  "skipped": 0,
+  "by_project": {
+    "chromium-desktop": {
+      "PASS": 11
+    },
+    "chromium-mobile": {
+      "PASS": 11
+    },
+    "firefox-desktop": {
+      "BLOCKED_SETUP": 11
+    },
+    "webkit-desktop": {
+      "PASS": 11
+    }
+  },
+  "framework_runs": [
+    {
+      "run": "local-run",
+      "engine": "all-projects",
+      "suite": "Playwright TypeScript",
+      "started_with_fresh_fixture": true,
+      "projects": [
+        "chromium-desktop",
+        "chromium-mobile",
+        "firefox-desktop",
+        "webkit-desktop"
+      ],
+      "finished_utc": "2026-12-31T21:58:11.951Z",
+      "total": 44,
+      "passed": 33,
+      "failed": 11,
+      "flaky": 0,
+      "skipped": 0,
+      "duration_ms": 18442.095,
+      "exit_code": 1
+    }
+  ],
+  "cases": [
+    {
+      "project": "chromium-desktop",
+      "case": "TS-01 | Manager sign-in displays seeded order and shipped action restriction",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.462,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "TS-02 | UI-created order reconciles computed backend amount and audit",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.543,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "TS-03 | Confirmed cancel writes, dismissed cancel does not",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.424,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "TS-04 | Viewer has read permission only; unauthorized writes leave state intact",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.319,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "TS-05 | Tenant boundaries survive account switch and direct API lookup",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.521,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "TS-06 | Status and text filtering reconcile with API result set",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.385,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "TS-07 | Empty search can recover to original record without reload",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.325,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "TS-08 | Pagination aligns with backend ordering; boundary transitions",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.423,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "TS-09 | Duplicate request creates one visible order; conflicting payload rejected",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.288,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "TS-10 | Invalid quantities and unconfirmed cancellation leave system unchanged",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.33,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-desktop",
+      "case": "TS-11 | Invalid browser form produces feedback, correction creates one order",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.345,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "TS-01 | Manager sign-in displays seeded order and shipped action restriction",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.473,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "TS-02 | UI-created order reconciles computed backend amount and audit",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.589,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "TS-03 | Confirmed cancel writes, dismissed cancel does not",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.499,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "TS-04 | Viewer has read permission only; unauthorized writes leave state intact",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.427,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "TS-05 | Tenant boundaries survive account switch and direct API lookup",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.613,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "TS-06 | Status and text filtering reconcile with API result set",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.375,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "TS-07 | Empty search can recover to original record without reload",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.38,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "TS-08 | Pagination aligns with backend ordering; boundary transitions",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.473,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "TS-09 | Duplicate request creates one visible order; conflicting payload rejected",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.331,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "TS-10 | Invalid quantities and unconfirmed cancellation leave system unchanged",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.387,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "chromium-mobile",
+      "case": "TS-11 | Invalid browser form produces feedback, correction creates one order",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.417,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "TS-01 | Manager sign-in displays seeded order and shipped action restriction",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.0,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "TS-02 | UI-created order reconciles computed backend amount and audit",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.0,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "TS-03 | Confirmed cancel writes, dismissed cancel does not",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.0,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "TS-04 | Viewer has read permission only; unauthorized writes leave state intact",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.0,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "TS-05 | Tenant boundaries survive account switch and direct API lookup",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.0,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "TS-06 | Status and text filtering reconcile with API result set",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.001,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "TS-07 | Empty search can recover to original record without reload",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.001,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "TS-08 | Pagination aligns with backend ordering; boundary transitions",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.0,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "TS-09 | Duplicate request creates one visible order; conflicting payload rejected",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.001,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "TS-10 | Invalid quantities and unconfirmed cancellation leave system unchanged",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.002,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "firefox-desktop",
+      "case": "TS-11 | Invalid browser form produces feedback, correction creates one order",
+      "status": "BLOCKED_SETUP",
+      "framework_status": "ERROR",
+      "duration_sec": 0.0,
+      "detail": "Official Firefox build failed before browser context creation: Could not find profile folder."
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "TS-01 | Manager sign-in displays seeded order and shipped action restriction",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 1.997,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "TS-02 | UI-created order reconciles computed backend amount and audit",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 2.072,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "TS-03 | Confirmed cancel writes, dismissed cancel does not",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.497,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "TS-04 | Viewer has read permission only; unauthorized writes leave state intact",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.348,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "TS-05 | Tenant boundaries survive account switch and direct API lookup",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.569,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "TS-06 | Status and text filtering reconcile with API result set",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.418,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "TS-07 | Empty search can recover to original record without reload",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.361,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "TS-08 | Pagination aligns with backend ordering; boundary transitions",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.466,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "TS-09 | Duplicate request creates one visible order; conflicting payload rejected",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.352,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "TS-10 | Invalid quantities and unconfirmed cancellation leave system unchanged",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.422,
+      "detail": "Executed against independent local API and browser fixture"
+    },
+    {
+      "project": "webkit-desktop",
+      "case": "TS-11 | Invalid browser form produces feedback, correction creates one order",
+      "status": "PASS",
+      "framework_status": "PASS",
+      "duration_sec": 0.47,
+      "detail": "Executed against independent local API and browser fixture"
+    }
+  ],
+  "notes": [
+    "Fixture is synthetic and does not represent customer or production testing.",
+    "Browser startup failures are not application assertion failures; no Firefox cases executed.",
+    "Original framework reports remain in the local run folders; public XML is sanitized for machine-specific paths/hostname only.",
+    "Mobile projects use touch and viewport emulation, not a native phone."
+  ],
+  "screenshots": [
+    "chromium-desktop-created-order.png",
+    "chromium-mobile-created-order.png",
+    "webkit-desktop-created-order.png"
+  ]
+}
