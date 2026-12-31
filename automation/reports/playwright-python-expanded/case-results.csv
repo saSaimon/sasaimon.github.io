@@ -1,0 +1,232 @@
+﻿case_id,category,parameters,framework_name,status,duration_seconds
+test_manager_login_seed_order[desktop],original-regression,{},test_manager_login_seed_order[desktop],PASSED,0.666
+test_switch_tenant_and_logout[desktop],original-regression,{},test_switch_tenant_and_logout[desktop],PASSED,0.407
+test_create_order_ui_and_independent_api[desktop],original-regression,{},test_create_order_ui_and_independent_api[desktop],PASSED,0.298
+test_cancel_dismiss_then_confirm_and_event_audit[desktop],original-regression,{},test_cancel_dismiss_then_confirm_and_event_audit[desktop],PASSED,0.407
+test_viewer_cannot_write_ui_or_api[desktop],original-regression,{},test_viewer_cannot_write_ui_or_api[desktop],PASSED,0.232
+test_status_filter_and_combined_search[desktop],original-regression,{},test_status_filter_and_combined_search[desktop],PASSED,0.276
+test_empty_search_and_recovery[desktop],original-regression,{},test_empty_search_and_recovery[desktop],PASSED,0.284
+test_pagination_matches_api_and_no_duplicate_rows[desktop],original-regression,{},test_pagination_matches_api_and_no_duplicate_rows[desktop],PASSED,0.35
+test_idempotent_api_creation_visible_once_in_ui[desktop],original-regression,{},test_idempotent_api_creation_visible_once_in_ui[desktop],PASSED,0.215
+test_illegal_shipped_cancellation_no_ui_control_or_state_change[desktop],original-regression,{},test_illegal_shipped_cancellation_no_ui_control_or_state_change[desktop],PASSED,0.217
+test_invalid_quantity_feedback_and_corrected_browser_creation[desktop],original-regression,{},test_invalid_quantity_feedback_and_corrected_browser_creation[desktop],PASSED,0.287
+OF-001,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 1}",test_risk_case[desktop-OF-001-create-quantity],PASSED,0.248
+OF-002,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 2}",test_risk_case[desktop-OF-002-create-quantity],PASSED,0.233
+OF-003,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 3}",test_risk_case[desktop-OF-003-create-quantity],PASSED,0.233
+OF-004,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 4}",test_risk_case[desktop-OF-004-create-quantity],PASSED,0.246
+OF-005,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 5}",test_risk_case[desktop-OF-005-create-quantity],PASSED,0.239
+OF-006,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 6}",test_risk_case[desktop-OF-006-create-quantity],PASSED,0.242
+OF-007,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 7}",test_risk_case[desktop-OF-007-create-quantity],PASSED,0.236
+OF-008,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 8}",test_risk_case[desktop-OF-008-create-quantity],PASSED,0.237
+OF-009,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 9}",test_risk_case[desktop-OF-009-create-quantity],PASSED,0.242
+OF-010,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 10}",test_risk_case[desktop-OF-010-create-quantity],PASSED,0.248
+OF-011,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 1}",test_risk_case[desktop-OF-011-create-quantity],PASSED,0.239
+OF-012,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 2}",test_risk_case[desktop-OF-012-create-quantity],PASSED,0.227
+OF-013,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 3}",test_risk_case[desktop-OF-013-create-quantity],PASSED,0.237
+OF-014,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 4}",test_risk_case[desktop-OF-014-create-quantity],PASSED,0.216
+OF-015,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 5}",test_risk_case[desktop-OF-015-create-quantity],PASSED,0.215
+OF-016,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 6}",test_risk_case[desktop-OF-016-create-quantity],PASSED,0.233
+OF-017,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 7}",test_risk_case[desktop-OF-017-create-quantity],PASSED,0.233
+OF-018,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 8}",test_risk_case[desktop-OF-018-create-quantity],PASSED,0.24
+OF-019,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 9}",test_risk_case[desktop-OF-019-create-quantity],PASSED,0.245
+OF-020,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 10}",test_risk_case[desktop-OF-020-create-quantity],PASSED,0.243
+OF-021,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 1}",test_risk_case[desktop-OF-021-create-quantity],PASSED,0.236
+OF-022,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 2}",test_risk_case[desktop-OF-022-create-quantity],PASSED,0.245
+OF-023,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 3}",test_risk_case[desktop-OF-023-create-quantity],PASSED,0.236
+OF-024,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 4}",test_risk_case[desktop-OF-024-create-quantity],PASSED,0.226
+OF-025,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 5}",test_risk_case[desktop-OF-025-create-quantity],PASSED,0.216
+OF-026,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 6}",test_risk_case[desktop-OF-026-create-quantity],PASSED,0.238
+OF-027,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 7}",test_risk_case[desktop-OF-027-create-quantity],PASSED,0.235
+OF-028,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 8}",test_risk_case[desktop-OF-028-create-quantity],PASSED,0.243
+OF-029,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 9}",test_risk_case[desktop-OF-029-create-quantity],PASSED,0.24
+OF-030,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 10}",test_risk_case[desktop-OF-030-create-quantity],PASSED,0.242
+OF-031,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 1}",test_risk_case[desktop-OF-031-create-quantity],PASSED,0.247
+OF-032,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 2}",test_risk_case[desktop-OF-032-create-quantity],PASSED,0.243
+OF-033,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 3}",test_risk_case[desktop-OF-033-create-quantity],PASSED,0.241
+OF-034,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 4}",test_risk_case[desktop-OF-034-create-quantity],PASSED,0.24
+OF-035,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 5}",test_risk_case[desktop-OF-035-create-quantity],PASSED,0.224
+OF-036,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 6}",test_risk_case[desktop-OF-036-create-quantity],PASSED,0.238
+OF-037,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 7}",test_risk_case[desktop-OF-037-create-quantity],PASSED,0.235
+OF-038,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 8}",test_risk_case[desktop-OF-038-create-quantity],PASSED,0.242
+OF-039,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 9}",test_risk_case[desktop-OF-039-create-quantity],PASSED,0.238
+OF-040,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 10}",test_risk_case[desktop-OF-040-create-quantity],PASSED,0.226
+OF-041,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 1}",test_risk_case[desktop-OF-041-create-quantity],PASSED,0.235
+OF-042,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 2}",test_risk_case[desktop-OF-042-create-quantity],PASSED,0.239
+OF-043,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 3}",test_risk_case[desktop-OF-043-create-quantity],PASSED,0.241
+OF-044,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 4}",test_risk_case[desktop-OF-044-create-quantity],PASSED,0.238
+OF-045,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 5}",test_risk_case[desktop-OF-045-create-quantity],PASSED,0.232
+OF-046,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 6}",test_risk_case[desktop-OF-046-create-quantity],PASSED,0.219
+OF-047,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 7}",test_risk_case[desktop-OF-047-create-quantity],PASSED,0.242
+OF-048,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 8}",test_risk_case[desktop-OF-048-create-quantity],PASSED,0.241
+OF-049,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 9}",test_risk_case[desktop-OF-049-create-quantity],PASSED,0.224
+OF-050,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 10}",test_risk_case[desktop-OF-050-create-quantity],PASSED,0.238
+OF-051,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 1}",test_risk_case[desktop-OF-051-create-quantity],PASSED,0.236
+OF-052,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 2}",test_risk_case[desktop-OF-052-create-quantity],PASSED,0.224
+OF-053,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 3}",test_risk_case[desktop-OF-053-create-quantity],PASSED,0.242
+OF-054,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 4}",test_risk_case[desktop-OF-054-create-quantity],PASSED,0.223
+OF-055,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 5}",test_risk_case[desktop-OF-055-create-quantity],PASSED,0.242
+OF-056,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 6}",test_risk_case[desktop-OF-056-create-quantity],PASSED,0.241
+OF-057,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 7}",test_risk_case[desktop-OF-057-create-quantity],PASSED,0.238
+OF-058,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 8}",test_risk_case[desktop-OF-058-create-quantity],PASSED,0.233
+OF-059,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 9}",test_risk_case[desktop-OF-059-create-quantity],PASSED,0.233
+OF-060,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 10}",test_risk_case[desktop-OF-060-create-quantity],PASSED,0.235
+OF-061,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": ""-1""}",test_risk_case[desktop-OF-061-invalid-quantity],PASSED,0.276
+OF-062,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": ""0""}",test_risk_case[desktop-OF-062-invalid-quantity],PASSED,0.289
+OF-063,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": ""11""}",test_risk_case[desktop-OF-063-invalid-quantity],PASSED,0.299
+OF-064,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": ""1.5""}",test_risk_case[desktop-OF-064-invalid-quantity],PASSED,0.305
+OF-065,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": """"}",test_risk_case[desktop-OF-065-invalid-quantity],PASSED,0.293
+OF-066,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": ""-1""}",test_risk_case[desktop-OF-066-invalid-quantity],PASSED,0.276
+OF-067,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": ""0""}",test_risk_case[desktop-OF-067-invalid-quantity],PASSED,0.288
+OF-068,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": ""11""}",test_risk_case[desktop-OF-068-invalid-quantity],PASSED,0.302
+OF-069,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": ""1.5""}",test_risk_case[desktop-OF-069-invalid-quantity],PASSED,0.289
+OF-070,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": """"}",test_risk_case[desktop-OF-070-invalid-quantity],PASSED,0.315
+OF-071,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": ""-1""}",test_risk_case[desktop-OF-071-invalid-quantity],PASSED,0.269
+OF-072,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": ""0""}",test_risk_case[desktop-OF-072-invalid-quantity],PASSED,0.307
+OF-073,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": ""11""}",test_risk_case[desktop-OF-073-invalid-quantity],PASSED,0.35
+OF-074,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": ""1.5""}",test_risk_case[desktop-OF-074-invalid-quantity],PASSED,0.295
+OF-075,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": """"}",test_risk_case[desktop-OF-075-invalid-quantity],PASSED,0.284
+OF-076,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": ""-1""}",test_risk_case[desktop-OF-076-invalid-quantity],PASSED,0.29
+OF-077,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": ""0""}",test_risk_case[desktop-OF-077-invalid-quantity],PASSED,0.271
+OF-078,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": ""11""}",test_risk_case[desktop-OF-078-invalid-quantity],PASSED,0.287
+OF-079,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": ""1.5""}",test_risk_case[desktop-OF-079-invalid-quantity],PASSED,0.292
+OF-080,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": """"}",test_risk_case[desktop-OF-080-invalid-quantity],PASSED,0.288
+OF-081,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": ""-1""}",test_risk_case[desktop-OF-081-invalid-quantity],PASSED,0.283
+OF-082,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": ""0""}",test_risk_case[desktop-OF-082-invalid-quantity],PASSED,0.3
+OF-083,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": ""11""}",test_risk_case[desktop-OF-083-invalid-quantity],PASSED,0.281
+OF-084,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": ""1.5""}",test_risk_case[desktop-OF-084-invalid-quantity],PASSED,0.267
+OF-085,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": """"}",test_risk_case[desktop-OF-085-invalid-quantity],PASSED,0.283
+OF-086,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": ""-1""}",test_risk_case[desktop-OF-086-invalid-quantity],PASSED,0.279
+OF-087,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": ""0""}",test_risk_case[desktop-OF-087-invalid-quantity],PASSED,0.266
+OF-088,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": ""11""}",test_risk_case[desktop-OF-088-invalid-quantity],PASSED,0.295
+OF-089,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": ""1.5""}",test_risk_case[desktop-OF-089-invalid-quantity],PASSED,0.29
+OF-090,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": """"}",test_risk_case[desktop-OF-090-invalid-quantity],PASSED,0.289
+OF-091,customer-validation,"{""tenant"": ""alpha"", ""kind"": ""one-character""}",test_risk_case[desktop-OF-091-customer-validation],PASSED,0.225
+OF-092,customer-validation,"{""tenant"": ""alpha"", ""kind"": ""max-120""}",test_risk_case[desktop-OF-092-customer-validation],PASSED,0.243
+OF-093,customer-validation,"{""tenant"": ""alpha"", ""kind"": ""trim-spaces""}",test_risk_case[desktop-OF-093-customer-validation],PASSED,0.236
+OF-094,customer-validation,"{""tenant"": ""alpha"", ""kind"": ""unicode""}",test_risk_case[desktop-OF-094-customer-validation],PASSED,0.236
+OF-095,customer-validation,"{""tenant"": ""alpha"", ""kind"": ""blank""}",test_risk_case[desktop-OF-095-customer-validation],PASSED,0.288
+OF-096,customer-validation,"{""tenant"": ""alpha"", ""kind"": ""spaces-only""}",test_risk_case[desktop-OF-096-customer-validation],PASSED,0.279
+OF-097,customer-validation,"{""tenant"": ""beta"", ""kind"": ""one-character""}",test_risk_case[desktop-OF-097-customer-validation],PASSED,0.24
+OF-098,customer-validation,"{""tenant"": ""beta"", ""kind"": ""max-120""}",test_risk_case[desktop-OF-098-customer-validation],PASSED,0.239
+OF-099,customer-validation,"{""tenant"": ""beta"", ""kind"": ""trim-spaces""}",test_risk_case[desktop-OF-099-customer-validation],PASSED,0.241
+OF-100,customer-validation,"{""tenant"": ""beta"", ""kind"": ""unicode""}",test_risk_case[desktop-OF-100-customer-validation],PASSED,0.254
+OF-101,customer-validation,"{""tenant"": ""beta"", ""kind"": ""blank""}",test_risk_case[desktop-OF-101-customer-validation],PASSED,0.278
+OF-102,customer-validation,"{""tenant"": ""beta"", ""kind"": ""spaces-only""}",test_risk_case[desktop-OF-102-customer-validation],PASSED,0.29
+OF-103,search,"{""tenant"": ""alpha"", ""role"": ""manager"", ""kind"": ""customer-exact""}",test_risk_case[desktop-OF-103-search],PASSED,0.252
+OF-104,search,"{""tenant"": ""alpha"", ""role"": ""manager"", ""kind"": ""customer-partial""}",test_risk_case[desktop-OF-104-search],PASSED,0.306
+OF-105,search,"{""tenant"": ""alpha"", ""role"": ""manager"", ""kind"": ""customer-upcase""}",test_risk_case[desktop-OF-105-search],PASSED,0.276
+OF-106,search,"{""tenant"": ""alpha"", ""role"": ""manager"", ""kind"": ""customer-lowcase""}",test_risk_case[desktop-OF-106-search],PASSED,0.245
+OF-107,search,"{""tenant"": ""alpha"", ""role"": ""manager"", ""kind"": ""customer-trimmed""}",test_risk_case[desktop-OF-107-search],PASSED,0.248
+OF-108,search,"{""tenant"": ""alpha"", ""role"": ""manager"", ""kind"": ""id-exact""}",test_risk_case[desktop-OF-108-search],PASSED,0.256
+OF-109,search,"{""tenant"": ""alpha"", ""role"": ""manager"", ""kind"": ""id-partial""}",test_risk_case[desktop-OF-109-search],PASSED,0.237
+OF-110,search,"{""tenant"": ""alpha"", ""role"": ""manager"", ""kind"": ""no-match""}",test_risk_case[desktop-OF-110-search],PASSED,0.251
+OF-111,search,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""kind"": ""customer-exact""}",test_risk_case[desktop-OF-111-search],PASSED,0.266
+OF-112,search,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""kind"": ""customer-partial""}",test_risk_case[desktop-OF-112-search],PASSED,0.259
+OF-113,search,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""kind"": ""customer-upcase""}",test_risk_case[desktop-OF-113-search],PASSED,0.255
+OF-114,search,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""kind"": ""customer-lowcase""}",test_risk_case[desktop-OF-114-search],PASSED,0.291
+OF-115,search,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""kind"": ""customer-trimmed""}",test_risk_case[desktop-OF-115-search],PASSED,0.244
+OF-116,search,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""kind"": ""id-exact""}",test_risk_case[desktop-OF-116-search],PASSED,0.255
+OF-117,search,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""kind"": ""id-partial""}",test_risk_case[desktop-OF-117-search],PASSED,0.26
+OF-118,search,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""kind"": ""no-match""}",test_risk_case[desktop-OF-118-search],PASSED,0.232
+OF-119,search,"{""tenant"": ""beta"", ""role"": ""manager"", ""kind"": ""customer-exact""}",test_risk_case[desktop-OF-119-search],PASSED,0.261
+OF-120,search,"{""tenant"": ""beta"", ""role"": ""manager"", ""kind"": ""customer-partial""}",test_risk_case[desktop-OF-120-search],PASSED,0.267
+OF-121,search,"{""tenant"": ""beta"", ""role"": ""manager"", ""kind"": ""customer-upcase""}",test_risk_case[desktop-OF-121-search],PASSED,0.265
+OF-122,search,"{""tenant"": ""beta"", ""role"": ""manager"", ""kind"": ""customer-lowcase""}",test_risk_case[desktop-OF-122-search],PASSED,0.289
+OF-123,search,"{""tenant"": ""beta"", ""role"": ""manager"", ""kind"": ""customer-trimmed""}",test_risk_case[desktop-OF-123-search],PASSED,0.251
+OF-124,search,"{""tenant"": ""beta"", ""role"": ""manager"", ""kind"": ""id-exact""}",test_risk_case[desktop-OF-124-search],PASSED,0.265
+OF-125,search,"{""tenant"": ""beta"", ""role"": ""manager"", ""kind"": ""id-partial""}",test_risk_case[desktop-OF-125-search],PASSED,0.25
+OF-126,search,"{""tenant"": ""beta"", ""role"": ""manager"", ""kind"": ""no-match""}",test_risk_case[desktop-OF-126-search],PASSED,0.231
+OF-127,search,"{""tenant"": ""beta"", ""role"": ""viewer"", ""kind"": ""customer-exact""}",test_risk_case[desktop-OF-127-search],PASSED,0.256
+OF-128,search,"{""tenant"": ""beta"", ""role"": ""viewer"", ""kind"": ""customer-partial""}",test_risk_case[desktop-OF-128-search],PASSED,0.261
+OF-129,search,"{""tenant"": ""beta"", ""role"": ""viewer"", ""kind"": ""customer-upcase""}",test_risk_case[desktop-OF-129-search],PASSED,0.261
+OF-130,search,"{""tenant"": ""beta"", ""role"": ""viewer"", ""kind"": ""customer-lowcase""}",test_risk_case[desktop-OF-130-search],PASSED,0.257
+OF-131,search,"{""tenant"": ""beta"", ""role"": ""viewer"", ""kind"": ""customer-trimmed""}",test_risk_case[desktop-OF-131-search],PASSED,0.271
+OF-132,search,"{""tenant"": ""beta"", ""role"": ""viewer"", ""kind"": ""id-exact""}",test_risk_case[desktop-OF-132-search],PASSED,0.282
+OF-133,search,"{""tenant"": ""beta"", ""role"": ""viewer"", ""kind"": ""id-partial""}",test_risk_case[desktop-OF-133-search],PASSED,0.276
+OF-134,search,"{""tenant"": ""beta"", ""role"": ""viewer"", ""kind"": ""no-match""}",test_risk_case[desktop-OF-134-search],PASSED,0.245
+OF-135,role-state,"{""tenant"": ""alpha"", ""role"": ""manager"", ""sku"": ""LAMP"", ""state"": ""processing""}",test_risk_case[desktop-OF-135-role-state],PASSED,0.261
+OF-136,role-state,"{""tenant"": ""alpha"", ""role"": ""manager"", ""sku"": ""LAMP"", ""state"": ""cancelled""}",test_risk_case[desktop-OF-136-role-state],PASSED,0.279
+OF-137,role-state,"{""tenant"": ""alpha"", ""role"": ""manager"", ""sku"": ""MUG"", ""state"": ""processing""}",test_risk_case[desktop-OF-137-role-state],PASSED,0.225
+OF-138,role-state,"{""tenant"": ""alpha"", ""role"": ""manager"", ""sku"": ""MUG"", ""state"": ""cancelled""}",test_risk_case[desktop-OF-138-role-state],PASSED,0.257
+OF-139,role-state,"{""tenant"": ""alpha"", ""role"": ""manager"", ""sku"": ""CABLE"", ""state"": ""processing""}",test_risk_case[desktop-OF-139-role-state],PASSED,0.256
+OF-140,role-state,"{""tenant"": ""alpha"", ""role"": ""manager"", ""sku"": ""CABLE"", ""state"": ""cancelled""}",test_risk_case[desktop-OF-140-role-state],PASSED,0.242
+OF-141,role-state,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""sku"": ""LAMP"", ""state"": ""processing""}",test_risk_case[desktop-OF-141-role-state],PASSED,0.259
+OF-142,role-state,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""sku"": ""LAMP"", ""state"": ""cancelled""}",test_risk_case[desktop-OF-142-role-state],PASSED,0.24
+OF-143,role-state,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""sku"": ""MUG"", ""state"": ""processing""}",test_risk_case[desktop-OF-143-role-state],PASSED,0.27
+OF-144,role-state,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""sku"": ""MUG"", ""state"": ""cancelled""}",test_risk_case[desktop-OF-144-role-state],PASSED,0.259
+OF-145,role-state,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""sku"": ""CABLE"", ""state"": ""processing""}",test_risk_case[desktop-OF-145-role-state],PASSED,0.263
+OF-146,role-state,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""sku"": ""CABLE"", ""state"": ""cancelled""}",test_risk_case[desktop-OF-146-role-state],PASSED,0.259
+OF-147,role-state,"{""tenant"": ""beta"", ""role"": ""manager"", ""sku"": ""LAMP"", ""state"": ""processing""}",test_risk_case[desktop-OF-147-role-state],PASSED,0.288
+OF-148,role-state,"{""tenant"": ""beta"", ""role"": ""manager"", ""sku"": ""LAMP"", ""state"": ""cancelled""}",test_risk_case[desktop-OF-148-role-state],PASSED,0.245
+OF-149,role-state,"{""tenant"": ""beta"", ""role"": ""manager"", ""sku"": ""MUG"", ""state"": ""processing""}",test_risk_case[desktop-OF-149-role-state],PASSED,0.315
+OF-150,role-state,"{""tenant"": ""beta"", ""role"": ""manager"", ""sku"": ""MUG"", ""state"": ""cancelled""}",test_risk_case[desktop-OF-150-role-state],PASSED,0.264
+OF-151,role-state,"{""tenant"": ""beta"", ""role"": ""manager"", ""sku"": ""CABLE"", ""state"": ""processing""}",test_risk_case[desktop-OF-151-role-state],PASSED,0.271
+OF-152,role-state,"{""tenant"": ""beta"", ""role"": ""manager"", ""sku"": ""CABLE"", ""state"": ""cancelled""}",test_risk_case[desktop-OF-152-role-state],PASSED,0.296
+OF-153,role-state,"{""tenant"": ""beta"", ""role"": ""viewer"", ""sku"": ""LAMP"", ""state"": ""processing""}",test_risk_case[desktop-OF-153-role-state],PASSED,0.234
+OF-154,role-state,"{""tenant"": ""beta"", ""role"": ""viewer"", ""sku"": ""LAMP"", ""state"": ""cancelled""}",test_risk_case[desktop-OF-154-role-state],PASSED,0.264
+OF-155,role-state,"{""tenant"": ""beta"", ""role"": ""viewer"", ""sku"": ""MUG"", ""state"": ""processing""}",test_risk_case[desktop-OF-155-role-state],PASSED,0.267
+OF-156,role-state,"{""tenant"": ""beta"", ""role"": ""viewer"", ""sku"": ""MUG"", ""state"": ""cancelled""}",test_risk_case[desktop-OF-156-role-state],PASSED,0.226
+OF-157,role-state,"{""tenant"": ""beta"", ""role"": ""viewer"", ""sku"": ""CABLE"", ""state"": ""processing""}",test_risk_case[desktop-OF-157-role-state],PASSED,0.224
+OF-158,role-state,"{""tenant"": ""beta"", ""role"": ""viewer"", ""sku"": ""CABLE"", ""state"": ""cancelled""}",test_risk_case[desktop-OF-158-role-state],PASSED,0.222
+OF-159,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""kind"": ""confirm""}",test_risk_case[desktop-OF-159-cancel-lifecycle],PASSED,0.312
+OF-160,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""kind"": ""dismiss-confirm""}",test_risk_case[desktop-OF-160-cancel-lifecycle],PASSED,0.394
+OF-161,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""kind"": ""filter-abandons""}",test_risk_case[desktop-OF-161-cancel-lifecycle],PASSED,0.416
+OF-162,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""kind"": ""logout-abandons""}",test_risk_case[desktop-OF-162-cancel-lifecycle],PASSED,0.515
+OF-163,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""kind"": ""confirm""}",test_risk_case[desktop-OF-163-cancel-lifecycle],PASSED,0.344
+OF-164,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""kind"": ""dismiss-confirm""}",test_risk_case[desktop-OF-164-cancel-lifecycle],PASSED,0.378
+OF-165,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""kind"": ""filter-abandons""}",test_risk_case[desktop-OF-165-cancel-lifecycle],PASSED,0.394
+OF-166,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""kind"": ""logout-abandons""}",test_risk_case[desktop-OF-166-cancel-lifecycle],PASSED,0.516
+OF-167,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""kind"": ""confirm""}",test_risk_case[desktop-OF-167-cancel-lifecycle],PASSED,0.331
+OF-168,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""kind"": ""dismiss-confirm""}",test_risk_case[desktop-OF-168-cancel-lifecycle],PASSED,0.383
+OF-169,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""kind"": ""filter-abandons""}",test_risk_case[desktop-OF-169-cancel-lifecycle],PASSED,0.415
+OF-170,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""kind"": ""logout-abandons""}",test_risk_case[desktop-OF-170-cancel-lifecycle],PASSED,0.491
+OF-171,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""kind"": ""confirm""}",test_risk_case[desktop-OF-171-cancel-lifecycle],PASSED,0.324
+OF-172,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""kind"": ""dismiss-confirm""}",test_risk_case[desktop-OF-172-cancel-lifecycle],PASSED,0.392
+OF-173,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""kind"": ""filter-abandons""}",test_risk_case[desktop-OF-173-cancel-lifecycle],PASSED,0.398
+OF-174,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""kind"": ""logout-abandons""}",test_risk_case[desktop-OF-174-cancel-lifecycle],PASSED,0.501
+OF-175,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""kind"": ""confirm""}",test_risk_case[desktop-OF-175-cancel-lifecycle],PASSED,0.313
+OF-176,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""kind"": ""dismiss-confirm""}",test_risk_case[desktop-OF-176-cancel-lifecycle],PASSED,0.37
+OF-177,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""kind"": ""filter-abandons""}",test_risk_case[desktop-OF-177-cancel-lifecycle],PASSED,0.396
+OF-178,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""kind"": ""logout-abandons""}",test_risk_case[desktop-OF-178-cancel-lifecycle],PASSED,0.492
+OF-179,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""kind"": ""confirm""}",test_risk_case[desktop-OF-179-cancel-lifecycle],PASSED,0.332
+OF-180,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""kind"": ""dismiss-confirm""}",test_risk_case[desktop-OF-180-cancel-lifecycle],PASSED,0.403
+OF-181,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""kind"": ""filter-abandons""}",test_risk_case[desktop-OF-181-cancel-lifecycle],PASSED,0.42
+OF-182,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""kind"": ""logout-abandons""}",test_risk_case[desktop-OF-182-cancel-lifecycle],PASSED,0.492
+OF-183,pagination,"{""tenant"": ""alpha"", ""role"": ""manager"", ""count"": 0}",test_risk_case[desktop-OF-183-pagination],PASSED,0.239
+OF-184,pagination,"{""tenant"": ""alpha"", ""role"": ""manager"", ""count"": 1}",test_risk_case[desktop-OF-184-pagination],PASSED,0.217
+OF-185,pagination,"{""tenant"": ""alpha"", ""role"": ""manager"", ""count"": 5}",test_risk_case[desktop-OF-185-pagination],PASSED,0.234
+OF-186,pagination,"{""tenant"": ""alpha"", ""role"": ""manager"", ""count"": 6}",test_risk_case[desktop-OF-186-pagination],PASSED,0.316
+OF-187,pagination,"{""tenant"": ""alpha"", ""role"": ""manager"", ""count"": 11}",test_risk_case[desktop-OF-187-pagination],PASSED,0.38
+OF-188,pagination,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""count"": 0}",test_risk_case[desktop-OF-188-pagination],PASSED,0.216
+OF-189,pagination,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""count"": 1}",test_risk_case[desktop-OF-189-pagination],PASSED,0.217
+OF-190,pagination,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""count"": 5}",test_risk_case[desktop-OF-190-pagination],PASSED,0.234
+OF-191,pagination,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""count"": 6}",test_risk_case[desktop-OF-191-pagination],PASSED,0.331
+OF-192,pagination,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""count"": 11}",test_risk_case[desktop-OF-192-pagination],PASSED,0.382
+OF-193,pagination,"{""tenant"": ""beta"", ""role"": ""manager"", ""count"": 0}",test_risk_case[desktop-OF-193-pagination],PASSED,0.233
+OF-194,pagination,"{""tenant"": ""beta"", ""role"": ""manager"", ""count"": 1}",test_risk_case[desktop-OF-194-pagination],PASSED,0.215
+OF-195,pagination,"{""tenant"": ""beta"", ""role"": ""manager"", ""count"": 5}",test_risk_case[desktop-OF-195-pagination],PASSED,0.239
+OF-196,pagination,"{""tenant"": ""beta"", ""role"": ""manager"", ""count"": 6}",test_risk_case[desktop-OF-196-pagination],PASSED,0.338
+OF-197,pagination,"{""tenant"": ""beta"", ""role"": ""manager"", ""count"": 11}",test_risk_case[desktop-OF-197-pagination],PASSED,0.416
+OF-198,pagination,"{""tenant"": ""beta"", ""role"": ""viewer"", ""count"": 0}",test_risk_case[desktop-OF-198-pagination],PASSED,0.239
+OF-199,pagination,"{""tenant"": ""beta"", ""role"": ""viewer"", ""count"": 1}",test_risk_case[desktop-OF-199-pagination],PASSED,0.213
+OF-200,pagination,"{""tenant"": ""beta"", ""role"": ""viewer"", ""count"": 5}",test_risk_case[desktop-OF-200-pagination],PASSED,0.237
+OF-201,pagination,"{""tenant"": ""beta"", ""role"": ""viewer"", ""count"": 6}",test_risk_case[desktop-OF-201-pagination],PASSED,0.333
+OF-202,pagination,"{""tenant"": ""beta"", ""role"": ""viewer"", ""count"": 11}",test_risk_case[desktop-OF-202-pagination],PASSED,0.4
+OF-203,idempotency,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""kind"": ""replay""}",test_risk_case[desktop-OF-203-idempotency],PASSED,0.235
+OF-204,idempotency,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""kind"": ""payload-conflict""}",test_risk_case[desktop-OF-204-idempotency],PASSED,0.224
+OF-205,idempotency,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""kind"": ""other-tenant-key""}",test_risk_case[desktop-OF-205-idempotency],PASSED,0.24
+OF-206,idempotency,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""kind"": ""replay""}",test_risk_case[desktop-OF-206-idempotency],PASSED,0.231
+OF-207,idempotency,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""kind"": ""payload-conflict""}",test_risk_case[desktop-OF-207-idempotency],PASSED,0.232
+OF-208,idempotency,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""kind"": ""other-tenant-key""}",test_risk_case[desktop-OF-208-idempotency],PASSED,0.243
+OF-209,idempotency,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""kind"": ""replay""}",test_risk_case[desktop-OF-209-idempotency],PASSED,0.259
+OF-210,idempotency,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""kind"": ""payload-conflict""}",test_risk_case[desktop-OF-210-idempotency],PASSED,0.247
+OF-211,idempotency,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""kind"": ""other-tenant-key""}",test_risk_case[desktop-OF-211-idempotency],PASSED,0.233
+OF-212,idempotency,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""kind"": ""replay""}",test_risk_case[desktop-OF-212-idempotency],PASSED,0.229
+OF-213,idempotency,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""kind"": ""payload-conflict""}",test_risk_case[desktop-OF-213-idempotency],PASSED,0.218
+OF-214,idempotency,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""kind"": ""other-tenant-key""}",test_risk_case[desktop-OF-214-idempotency],PASSED,0.244
+OF-215,idempotency,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""kind"": ""replay""}",test_risk_case[desktop-OF-215-idempotency],PASSED,0.265
+OF-216,idempotency,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""kind"": ""payload-conflict""}",test_risk_case[desktop-OF-216-idempotency],PASSED,0.268
+OF-217,idempotency,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""kind"": ""other-tenant-key""}",test_risk_case[desktop-OF-217-idempotency],PASSED,0.24
+OF-218,idempotency,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""kind"": ""replay""}",test_risk_case[desktop-OF-218-idempotency],PASSED,0.229
+OF-219,idempotency,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""kind"": ""payload-conflict""}",test_risk_case[desktop-OF-219-idempotency],PASSED,0.217
+OF-220,idempotency,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""kind"": ""other-tenant-key""}",test_risk_case[desktop-OF-220-idempotency],PASSED,0.426

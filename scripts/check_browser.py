@@ -1,0 +1,46 @@
+"""Browser smoke checks for the published portfolio, using a loopback server."""
+import argparse
+import json
+import threading
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+class Handler(SimpleHTTPRequestHandler):
+    def log_message(self, *args): pass
+
+def main():
+    parser=argparse.ArgumentParser(); parser.add_argument("--channel",default="chrome"); args=parser.parse_args()
+    http=ThreadingHTTPServer(("127.0.0.1",0),partial(Handler,directory=str(ROOT)))
+    threading.Thread(target=http.serve_forever,daemon=True).start()
+    base=f"http://127.0.0.1:{http.server_address[1]}"
+    results=[]
+    try:
+        with sync_playwright() as p:
+            browser=p.chromium.launch(channel=args.channel or None)
+            for width in (320,390,1440):
+                page=browser.new_page(viewport={"width":width,"height":900})
+                for route in ("/","/roles/","/project-management/","/product-management/","/technical-support/","/automation/","/engineering/","/research/","/certifications/"):
+                    errors=[]; page.on("pageerror",lambda exc:errors.append(str(exc)))
+                    response=page.goto(base+route); assert response.status==200,route
+                    assert page.locator("h1").count()==1,route
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"),(width,route,page.evaluate("document.documentElement.scrollWidth"))
+                    assert not errors,(route,errors)
+                    results.append({"viewport":width,"route":route,"status":"PASS"})
+                page.goto(base+"/")
+                page.locator("#experience").scroll_into_view_if_needed()
+                page.evaluate("document.querySelector('#experience').scrollIntoView({block:'start',behavior:'instant'})")
+                page.wait_for_function("document.querySelector('nav a[aria-current=location]')?.hash === '#experience'")
+                results.append({"viewport":width,"check":"scroll-driven experience navigation","status":"PASS"})
+                page.goto(base+"/roles/")
+                page.get_by_role("link",name="Explore profile →").first.click()
+                assert page.url.endswith("/project-management/")
+                assert page.locator(".role-nav [aria-current=page]").count()==1
+                results.append({"viewport":width,"check":"role navigation and active tab","status":"PASS"})
+                page.close()
+            browser.close()
+    finally: http.shutdown();http.server_close()
+    print(json.dumps({"scope":"local actual Chromium responsive navigation smoke","case_count":len(results),"passed":len(results),"cases":results},indent=2))
+if __name__=="__main__":main()

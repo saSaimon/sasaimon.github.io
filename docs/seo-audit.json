@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "indexable_pages": 28,
+  "canonical_urls": 28,
+  "sitemap_entries": 28,
+  "noindex_evidence_pages": 9,
+  "all_internal_links": "PASS",
+  "profile_jsonld": "PASS",
+  "unique_titles": "PASS",
+  "social_preview": "1200x630",
+  "ranking_or_indexing_claim": "None"
+}

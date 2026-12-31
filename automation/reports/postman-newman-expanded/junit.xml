@@ -1,0 +1,252 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="OrderFlow logical Newman cases" tests="249" failures="0" errors="0" skipped="0">
+  <testcase classname="Authentication" name="OF-001 missing header: catalog denied" />
+  <testcase classname="Authentication" name="OF-002 missing header: list denied" />
+  <testcase classname="Authentication" name="OF-003 missing header: detail denied" />
+  <testcase classname="Authentication" name="OF-004 missing header: audit denied" />
+  <testcase classname="Authentication" name="OF-005 missing header: create denied" />
+  <testcase classname="Authentication" name="OF-006 unknown token: catalog denied" />
+  <testcase classname="Authentication" name="OF-007 unknown token: list denied" />
+  <testcase classname="Authentication" name="OF-008 unknown token: detail denied" />
+  <testcase classname="Authentication" name="OF-009 unknown token: audit denied" />
+  <testcase classname="Authentication" name="OF-010 unknown token: create denied" />
+  <testcase classname="Authentication" name="OF-011 wrong case: catalog denied" />
+  <testcase classname="Authentication" name="OF-012 wrong case: list denied" />
+  <testcase classname="Authentication" name="OF-013 wrong case: detail denied" />
+  <testcase classname="Authentication" name="OF-014 wrong case: audit denied" />
+  <testcase classname="Authentication" name="OF-015 wrong case: create denied" />
+  <testcase classname="Authentication" name="OF-016 wrong scheme: catalog denied" />
+  <testcase classname="Authentication" name="OF-017 wrong scheme: list denied" />
+  <testcase classname="Authentication" name="OF-018 wrong scheme: detail denied" />
+  <testcase classname="Authentication" name="OF-019 wrong scheme: audit denied" />
+  <testcase classname="Authentication" name="OF-020 wrong scheme: create denied" />
+  <testcase classname="Authentication" name="OF-021 wrong prefix: catalog denied" />
+  <testcase classname="Authentication" name="OF-022 wrong prefix: list denied" />
+  <testcase classname="Authentication" name="OF-023 wrong prefix: detail denied" />
+  <testcase classname="Authentication" name="OF-024 wrong prefix: audit denied" />
+  <testcase classname="Authentication" name="OF-025 wrong prefix: create denied" />
+  <testcase classname="Authorization" name="OF-026 alpha-manager reads own order" />
+  <testcase classname="Authorization" name="OF-027 alpha-manager own audit scoped" />
+  <testcase classname="Authorization" name="OF-028 alpha-manager foreign detail hidden" />
+  <testcase classname="Authorization" name="OF-029 alpha-manager foreign events hidden" />
+  <testcase classname="Authorization" name="OF-030 alpha-manager searches foreign exact ID" />
+  <testcase classname="Authorization" name="OF-031 alpha-manager own list newest-page scoped" />
+  <testcase classname="Authorization" name="OF-032 alpha-viewer reads own order" />
+  <testcase classname="Authorization" name="OF-033 alpha-viewer own audit scoped" />
+  <testcase classname="Authorization" name="OF-034 alpha-viewer foreign detail hidden" />
+  <testcase classname="Authorization" name="OF-035 alpha-viewer foreign events hidden" />
+  <testcase classname="Authorization" name="OF-036 alpha-viewer searches foreign exact ID" />
+  <testcase classname="Authorization" name="OF-037 alpha-viewer own list newest-page scoped" />
+  <testcase classname="Authorization" name="OF-038 alpha viewer create forbidden" />
+  <testcase classname="Authorization" name="OF-039 alpha viewer cannot cancel own processing seed" />
+  <testcase classname="Authorization" name="OF-040 alpha manager cannot cancel foreign order" />
+  <testcase classname="Authorization" name="OF-041 beta-manager reads own order" />
+  <testcase classname="Authorization" name="OF-042 beta-manager own audit scoped" />
+  <testcase classname="Authorization" name="OF-043 beta-manager foreign detail hidden" />
+  <testcase classname="Authorization" name="OF-044 beta-manager foreign events hidden" />
+  <testcase classname="Authorization" name="OF-045 beta-manager searches foreign exact ID" />
+  <testcase classname="Authorization" name="OF-046 beta-manager own list newest-page scoped" />
+  <testcase classname="Authorization" name="OF-047 beta-viewer reads own order" />
+  <testcase classname="Authorization" name="OF-048 beta-viewer own audit scoped" />
+  <testcase classname="Authorization" name="OF-049 beta-viewer foreign detail hidden" />
+  <testcase classname="Authorization" name="OF-050 beta-viewer foreign events hidden" />
+  <testcase classname="Authorization" name="OF-051 beta-viewer searches foreign exact ID" />
+  <testcase classname="Authorization" name="OF-052 beta-viewer own list newest-page scoped" />
+  <testcase classname="Authorization" name="OF-053 beta viewer create forbidden" />
+  <testcase classname="Authorization" name="OF-054 beta viewer cannot cancel own processing seed" />
+  <testcase classname="Authorization" name="OF-055 beta manager cannot cancel foreign order" />
+  <testcase classname="Quantity validation" name="OF-056 quantity rejects -10" />
+  <testcase classname="Quantity validation" name="OF-057 quantity rejects -1" />
+  <testcase classname="Quantity validation" name="OF-058 quantity rejects 0" />
+  <testcase classname="Quantity validation" name="OF-059 quantity rejects 11" />
+  <testcase classname="Quantity validation" name="OF-060 quantity rejects 100" />
+  <testcase classname="Quantity validation" name="OF-061 quantity rejects 1.5" />
+  <testcase classname="Quantity validation" name="OF-062 quantity rejects 10.1" />
+  <testcase classname="Quantity validation" name="OF-063 quantity rejects '1'" />
+  <testcase classname="Quantity validation" name="OF-064 quantity rejects '10'" />
+  <testcase classname="Quantity validation" name="OF-065 quantity rejects ''" />
+  <testcase classname="Quantity validation" name="OF-066 quantity rejects None" />
+  <testcase classname="Quantity validation" name="OF-067 quantity rejects True" />
+  <testcase classname="Quantity validation" name="OF-068 quantity rejects False" />
+  <testcase classname="Quantity validation" name="OF-069 quantity rejects []" />
+  <testcase classname="Quantity validation" name="OF-070 quantity rejects {}" />
+  <testcase classname="Quantity validation" name="OF-071 quantity rejects [1]" />
+  <testcase classname="Quantity validation" name="OF-072 quantity rejects {'v': 1}" />
+  <testcase classname="Customer validation" name="OF-073 customer rejects '' (length 0)" />
+  <testcase classname="Customer validation" name="OF-074 customer rejects ' ' (length 1)" />
+  <testcase classname="Customer validation" name="OF-075 customer rejects '\t' (length 1)" />
+  <testcase classname="Customer validation" name="OF-076 customer rejects '\n' (length 1)" />
+  <testcase classname="Customer validation" name="OF-077 customer rejects '                         (length 121)" />
+  <testcase classname="Customer validation" name="OF-078 customer rejects 'AAAAAAAAAAAAAAAAAAAAAAAA (length 121)" />
+  <testcase classname="Customer validation" name="OF-079 customer rejects 'AAAAAAAAAAAAAAAAAAAAAAAA (length 122)" />
+  <testcase classname="Customer validation" name="OF-080 customer rejects None (length NoneType)" />
+  <testcase classname="Customer validation" name="OF-081 customer rejects 0 (length int)" />
+  <testcase classname="Customer validation" name="OF-082 customer rejects True (length bool)" />
+  <testcase classname="Customer validation" name="OF-083 customer rejects [] (length list)" />
+  <testcase classname="Customer validation" name="OF-084 customer rejects {} (length dict)" />
+  <testcase classname="Customer validation" name="OF-085 customer rejects ['name'] (length list)" />
+  <testcase classname="SKU validation" name="OF-086 sku rejects ''" />
+  <testcase classname="SKU validation" name="OF-087 sku rejects 'lamp'" />
+  <testcase classname="SKU validation" name="OF-088 sku rejects 'Lamp'" />
+  <testcase classname="SKU validation" name="OF-089 sku rejects 'LAMP '" />
+  <testcase classname="SKU validation" name="OF-090 sku rejects ' LAMP'" />
+  <testcase classname="SKU validation" name="OF-091 sku rejects 'UNKNOWN'" />
+  <testcase classname="SKU validation" name="OF-092 sku rejects None" />
+  <testcase classname="SKU validation" name="OF-093 sku rejects 123" />
+  <testcase classname="SKU validation" name="OF-094 sku rejects False" />
+  <testcase classname="SKU validation" name="OF-095 sku rejects []" />
+  <testcase classname="SKU validation" name="OF-096 sku rejects {}" />
+  <testcase classname="SKU validation" name="OF-097 sku rejects ['LAMP']" />
+  <testcase classname="Body validation" name="OF-098 required sku missing" />
+  <testcase classname="Body validation" name="OF-099 required quantity missing" />
+  <testcase classname="Body validation" name="OF-100 required customer missing" />
+  <testcase classname="Body validation" name="OF-101 invalid JSON: empty" />
+  <testcase classname="Body validation" name="OF-102 invalid JSON: truncated" />
+  <testcase classname="Body validation" name="OF-103 invalid JSON: trailing comma" />
+  <testcase classname="Body validation" name="OF-104 invalid JSON: array" />
+  <testcase classname="Body validation" name="OF-105 invalid JSON: null" />
+  <testcase classname="Body validation" name="OF-106 invalid JSON: boolean" />
+  <testcase classname="Body validation" name="OF-107 invalid JSON: number" />
+  <testcase classname="Body validation" name="OF-108 invalid JSON: string" />
+  <testcase classname="Body validation" name="OF-109 invalid JSON: invalid token" />
+  <testcase classname="Body validation" name="OF-110 invalid JSON: two objects" />
+  <testcase classname="Body validation" name="OF-111 invalid JSON: oversize" />
+  <testcase classname="Idempotency validation" name="OF-112 idempotency key missing" />
+  <testcase classname="Idempotency validation" name="OF-113 idempotency key empty" />
+  <testcase classname="Idempotency validation" name="OF-114 idempotency key whitespace" />
+  <testcase classname="Idempotency validation" name="OF-115 idempotency key 129 chars" />
+  <testcase classname="Idempotency validation" name="OF-116 idempotency key 256 chars" />
+  <testcase classname="Creation" name="OF-117 alpha LAMP quantity 1: total, read, event" />
+  <testcase classname="Creation" name="OF-118 alpha LAMP quantity 5: total, read, event" />
+  <testcase classname="Creation" name="OF-119 alpha LAMP quantity 10: total, read, event" />
+  <testcase classname="Creation" name="OF-120 alpha MUG quantity 1: total, read, event" />
+  <testcase classname="Creation" name="OF-121 alpha MUG quantity 5: total, read, event" />
+  <testcase classname="Creation" name="OF-122 alpha MUG quantity 10: total, read, event" />
+  <testcase classname="Creation" name="OF-123 alpha CABLE quantity 1: total, read, event" />
+  <testcase classname="Creation" name="OF-124 alpha CABLE quantity 5: total, read, event" />
+  <testcase classname="Creation" name="OF-125 alpha CABLE quantity 10: total, read, event" />
+  <testcase classname="Creation" name="OF-126 beta LAMP quantity 1: total, read, event" />
+  <testcase classname="Creation" name="OF-127 beta LAMP quantity 5: total, read, event" />
+  <testcase classname="Creation" name="OF-128 beta LAMP quantity 10: total, read, event" />
+  <testcase classname="Creation" name="OF-129 beta MUG quantity 1: total, read, event" />
+  <testcase classname="Creation" name="OF-130 beta MUG quantity 5: total, read, event" />
+  <testcase classname="Creation" name="OF-131 beta MUG quantity 10: total, read, event" />
+  <testcase classname="Creation" name="OF-132 beta CABLE quantity 1: total, read, event" />
+  <testcase classname="Creation" name="OF-133 beta CABLE quantity 5: total, read, event" />
+  <testcase classname="Creation" name="OF-134 beta CABLE quantity 10: total, read, event" />
+  <testcase classname="Creation" name="OF-135 customer length 1 stored normalized" />
+  <testcase classname="Creation" name="OF-136 customer length 120 stored normalized" />
+  <testcase classname="Creation" name="OF-137 customer outer whitespace stored normalized" />
+  <testcase classname="Creation" name="OF-138 customer Unicode stored normalized" />
+  <testcase classname="Creation" name="OF-139 customer apostrophe stored normalized" />
+  <testcase classname="Creation" name="OF-140 customer hyphen stored normalized" />
+  <testcase classname="Creation" name="OF-141 valid key length 1" />
+  <testcase classname="Creation" name="OF-142 valid key length 128" />
+  <testcase classname="Creation" name="OF-143 valid key trim normalization" />
+  <testcase classname="Idempotency" name="OF-144 alpha changed sku='MUG' conflicts" />
+  <testcase classname="Idempotency" name="OF-145 alpha changed quantity=1 conflicts" />
+  <testcase classname="Idempotency" name="OF-146 alpha changed quantity=10 conflicts" />
+  <testcase classname="Idempotency" name="OF-147 alpha changed customer='Changed-$case' conflicts" />
+  <testcase classname="Idempotency" name="OF-148 alpha same LAMP order replay preserves identity" />
+  <testcase classname="Idempotency" name="OF-149 alpha same MUG order replay preserves identity" />
+  <testcase classname="Idempotency" name="OF-150 alpha same CABLE order replay preserves identity" />
+  <testcase classname="Idempotency" name="OF-151 alpha normalized whitespace replay" />
+  <testcase classname="Idempotency" name="OF-152 beta changed sku='MUG' conflicts" />
+  <testcase classname="Idempotency" name="OF-153 beta changed quantity=1 conflicts" />
+  <testcase classname="Idempotency" name="OF-154 beta changed quantity=10 conflicts" />
+  <testcase classname="Idempotency" name="OF-155 beta changed customer='Changed-$case' conflicts" />
+  <testcase classname="Idempotency" name="OF-156 beta same LAMP order replay preserves identity" />
+  <testcase classname="Idempotency" name="OF-157 beta same MUG order replay preserves identity" />
+  <testcase classname="Idempotency" name="OF-158 beta same CABLE order replay preserves identity" />
+  <testcase classname="Idempotency" name="OF-159 beta normalized whitespace replay" />
+  <testcase classname="Idempotency" name="OF-160 same key independent across tenants LAMP" />
+  <testcase classname="Idempotency" name="OF-161 same key independent across tenants MUG" />
+  <testcase classname="Idempotency" name="OF-162 same key independent across tenants CABLE" />
+  <testcase classname="Idempotency" name="OF-163 replay cancelled order returns updated current state" />
+  <testcase classname="Cancellation" name="OF-164 alpha: confirmation false rejected" />
+  <testcase classname="Cancellation" name="OF-165 alpha: confirmation null rejected" />
+  <testcase classname="Cancellation" name="OF-166 alpha: confirmation integer 1 rejected" />
+  <testcase classname="Cancellation" name="OF-167 alpha: confirmation string true rejected" />
+  <testcase classname="Cancellation" name="OF-168 alpha: confirmation empty string rejected" />
+  <testcase classname="Cancellation" name="OF-169 alpha: confirmation list rejected" />
+  <testcase classname="Cancellation" name="OF-170 alpha: confirmation object rejected" />
+  <testcase classname="Cancellation" name="OF-171 alpha: missing confirmation rejected" />
+  <testcase classname="Cancellation" name="OF-172 alpha: malformed cancel body rejected" />
+  <testcase classname="Cancellation" name="OF-173 alpha LAMP: cancellation, persisted state, ordered audit" />
+  <testcase classname="Cancellation" name="OF-174 alpha MUG: cancellation, persisted state, ordered audit" />
+  <testcase classname="Cancellation" name="OF-175 alpha CABLE: cancellation, persisted state, ordered audit" />
+  <testcase classname="Cancellation" name="OF-176 alpha double cancel rejects and no duplicate audit" />
+  <testcase classname="Cancellation" name="OF-177 alpha viewer cannot cancel created order" />
+  <testcase classname="Cancellation" name="OF-178 alpha missing order cancellation" />
+  <testcase classname="Cancellation" name="OF-179 beta: confirmation false rejected" />
+  <testcase classname="Cancellation" name="OF-180 beta: confirmation null rejected" />
+  <testcase classname="Cancellation" name="OF-181 beta: confirmation integer 1 rejected" />
+  <testcase classname="Cancellation" name="OF-182 beta: confirmation string true rejected" />
+  <testcase classname="Cancellation" name="OF-183 beta: confirmation empty string rejected" />
+  <testcase classname="Cancellation" name="OF-184 beta: confirmation list rejected" />
+  <testcase classname="Cancellation" name="OF-185 beta: confirmation object rejected" />
+  <testcase classname="Cancellation" name="OF-186 beta: missing confirmation rejected" />
+  <testcase classname="Cancellation" name="OF-187 beta: malformed cancel body rejected" />
+  <testcase classname="Cancellation" name="OF-188 beta LAMP: cancellation, persisted state, ordered audit" />
+  <testcase classname="Cancellation" name="OF-189 beta MUG: cancellation, persisted state, ordered audit" />
+  <testcase classname="Cancellation" name="OF-190 beta CABLE: cancellation, persisted state, ordered audit" />
+  <testcase classname="Cancellation" name="OF-191 beta double cancel rejects and no duplicate audit" />
+  <testcase classname="Cancellation" name="OF-192 beta viewer cannot cancel created order" />
+  <testcase classname="Cancellation" name="OF-193 beta missing order cancellation" />
+  <testcase classname="Cancellation" name="OF-194 shipped seed cannot cancel" />
+  <testcase classname="Query validation" name="OF-195 invalid page='0'" />
+  <testcase classname="Query validation" name="OF-196 invalid page='-1'" />
+  <testcase classname="Query validation" name="OF-197 invalid page='1.5'" />
+  <testcase classname="Query validation" name="OF-198 invalid page='x'" />
+  <testcase classname="Query validation" name="OF-199 invalid page=''" />
+  <testcase classname="Query validation" name="OF-200 invalid limit='0'" />
+  <testcase classname="Query validation" name="OF-201 invalid limit='-1'" />
+  <testcase classname="Query validation" name="OF-202 invalid limit='51'" />
+  <testcase classname="Query validation" name="OF-203 invalid limit='100'" />
+  <testcase classname="Query validation" name="OF-204 invalid limit='1.5'" />
+  <testcase classname="Query validation" name="OF-205 invalid limit='x'" />
+  <testcase classname="Query validation" name="OF-206 invalid limit=''" />
+  <testcase classname="Query validation" name="OF-207 invalid status='pending'" />
+  <testcase classname="Query validation" name="OF-208 invalid status='PROCESSING'" />
+  <testcase classname="Query validation" name="OF-209 invalid status='processing '" />
+  <testcase classname="Query validation" name="OF-210 invalid status='deleted'" />
+  <testcase classname="Query validation" name="OF-211 invalid status='unknown'" />
+  <testcase classname="Query validation" name="OF-212 invalid search='AAAAAAAAAAAAAAAAAAAAAAAAA'" />
+  <testcase classname="Query validation" name="OF-213 invalid search='BBBBBBBBBBBBBBBBBBBBBBBBB'" />
+  <testcase classname="Search" name="OF-214 alpha search expression 'Alpha Seed'" />
+  <testcase classname="Search" name="OF-215 alpha search expression 'alpha seed'" />
+  <testcase classname="Search" name="OF-216 alpha search expression 'ALPHA SEED'" />
+  <testcase classname="Search" name="OF-217 alpha search expression ' Alpha Seed '" />
+  <testcase classname="Search" name="OF-218 alpha seed filter all" />
+  <testcase classname="Search" name="OF-219 alpha seed filter processing" />
+  <testcase classname="Search" name="OF-220 alpha seed filter shipped" />
+  <testcase classname="Search" name="OF-221 alpha seed filter cancelled" />
+  <testcase classname="Pagination" name="OF-222 alpha seed page=1, limit=1" />
+  <testcase classname="Pagination" name="OF-223 alpha seed page=2, limit=1" />
+  <testcase classname="Pagination" name="OF-224 alpha seed page=3, limit=1" />
+  <testcase classname="Pagination" name="OF-225 alpha seed page=1, limit=2" />
+  <testcase classname="Pagination" name="OF-226 alpha seed page=1, limit=50" />
+  <testcase classname="Pagination" name="OF-227 alpha seed page=2, limit=50" />
+  <testcase classname="Search" name="OF-228 beta search expression 'Beta Seed'" />
+  <testcase classname="Search" name="OF-229 beta search expression 'beta seed'" />
+  <testcase classname="Search" name="OF-230 beta search expression 'BETA SEED'" />
+  <testcase classname="Search" name="OF-231 beta search expression ' Beta Seed '" />
+  <testcase classname="Search" name="OF-232 beta seed filter all" />
+  <testcase classname="Search" name="OF-233 beta seed filter processing" />
+  <testcase classname="Search" name="OF-234 beta seed filter shipped" />
+  <testcase classname="Search" name="OF-235 beta seed filter cancelled" />
+  <testcase classname="Pagination" name="OF-236 beta seed page=1, limit=1" />
+  <testcase classname="Pagination" name="OF-237 beta seed page=2, limit=1" />
+  <testcase classname="Pagination" name="OF-238 beta seed page=3, limit=1" />
+  <testcase classname="Pagination" name="OF-239 beta seed page=1, limit=2" />
+  <testcase classname="Pagination" name="OF-240 beta seed page=1, limit=50" />
+  <testcase classname="Pagination" name="OF-241 beta seed page=2, limit=50" />
+  <testcase classname="Search" name="OF-242 query product name contains known matching seed" />
+  <testcase classname="Search" name="OF-243 query partial product contains known matching seed" />
+  <testcase classname="Search" name="OF-244 query ID exact contains known matching seed" />
+  <testcase classname="Search" name="OF-245 query ID partial contains known matching seed" />
+  <testcase classname="Search" name="OF-246 quote is literal, no matching fixture" />
+  <testcase classname="Search" name="OF-247 SQL-looking literal is literal, no matching fixture" />
+  <testcase classname="Search" name="OF-248 wildcard percent is literal, no matching fixture" />
+  <testcase classname="Search" name="OF-249 underscore is literal, no matching fixture" />
+</testsuite>

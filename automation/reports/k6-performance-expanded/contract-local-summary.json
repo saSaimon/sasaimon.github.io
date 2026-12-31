@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "timestamp_utc": "2026-12-31T22:19:46.619951+00:00",
+  "scope": "Sequential data-driven functional contract cases executed by k6 on one fresh synthetic loopback fixture; not load-test scenario count or production capacity.",
+  "matrix_sha256": "8a31dee563f8a2b7429634f1fa50ee3015430cd447e72d57016d2e3e9e7d7ab0",
+  "declared_cases": 278,
+  "case_verdicts": {
+    "PASS": 278,
+    "FAIL": 0,
+    "NOT_RUN": 0,
+    "INVALID": 0
+  },
+  "case_requests": 338,
+  "http_requests_including_preflight": 341,
+  "case_assertions": 1115,
+  "k6_checks_passed": 1115,
+  "k6_checks_failed": 0,
+  "http_p95_ms": 3.122,
+  "unexpected_http_failure_rate": 0,
+  "database_checks_passed": 48,
+  "database_checks_failed": 0,
+  "case_log_integrity": {
+    "gate": "PASS",
+    "unknown_ids": [],
+    "duplicate_ids": {},
+    "parse_errors": 0,
+    "k6_summary_reconciled": true
+  },
+  "categories": {
+    "authentication": {
+      "PASS": 32,
+      "FAIL": 0,
+      "NOT_RUN": 0,
+      "INVALID": 0
+    },
+    "catalog": {
+      "PASS": 5,
+      "FAIL": 0,
+      "NOT_RUN": 0,
+      "INVALID": 0
+    },
+    "visibility": {
+      "PASS": 32,
+      "FAIL": 0,
+      "NOT_RUN": 0,
+      "INVALID": 0
+    },
+    "status_filter": {
+      "PASS": 20,
+      "FAIL": 0,
+      "NOT_RUN": 0,
+      "INVALID": 0
+    },
+    "search": {
+      "PASS": 40,
+      "FAIL": 0,
+      "NOT_RUN": 0,
+      "INVALID": 0
+    },
+    "combined_filter": {
+      "PASS": 16,
+      "FAIL": 0,
+      "NOT_RUN": 0,
+      "INVALID": 0
+    },
+    "pagination": {
+      "PASS": 24,
+      "FAIL": 0,
+      "NOT_RUN": 0,
+      "INVALID": 0
+    },
+    "query_validation": {
+      "PASS": 26,
+      "FAIL": 0,
+      "NOT_RUN": 0,
+      "INVALID": 0
+    },
+    "create_validation": {
+      "PASS": 54,
+      "FAIL": 0,
+      "NOT_RUN": 0,
+      "INVALID": 0
+    },
+    "role_denial": {
+      "PASS": 6,
+      "FAIL": 0,
+      "NOT_RUN": 0,
+      "INVALID": 0
+    },
+    "cancel_validation": {
+      "PASS": 15,
+      "FAIL": 0,
+      "NOT_RUN": 0,
+      "INVALID": 0
+    },
+    "lifecycle": {
+      "PASS": 8,
+      "FAIL": 0,
+      "NOT_RUN": 0,
+      "INVALID": 0
+    }
+  },
+  "k6_exit_code": 0,
+  "k6_gate": "PASS",
+  "database_gate": "PASS",
+  "gate": "PASS"
+}

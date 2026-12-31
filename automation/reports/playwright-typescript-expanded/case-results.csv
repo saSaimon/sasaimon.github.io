@@ -1,0 +1,232 @@
+﻿case_id,category,parameters,framework_name,status,duration_seconds
+TS-01 | Manager sign-in displays seeded order and shipped action restriction,original-regression,{},TS-01 | Manager sign-in displays seeded order and shipped action restriction,PASSED,0.397
+TS-02 | UI-created order reconciles computed backend amount and audit,original-regression,{},TS-02 | UI-created order reconciles computed backend amount and audit,PASSED,0.476
+"TS-03 | Confirmed cancel writes, dismissed cancel does not",original-regression,{},"TS-03 | Confirmed cancel writes, dismissed cancel does not",PASSED,0.438
+TS-04 | Viewer has read permission only; unauthorized writes leave state intact,original-regression,{},TS-04 | Viewer has read permission only; unauthorized writes leave state intact,PASSED,0.293
+TS-05 | Tenant boundaries survive account switch and direct API lookup,original-regression,{},TS-05 | Tenant boundaries survive account switch and direct API lookup,PASSED,0.488
+TS-06 | Status and text filtering reconcile with API result set,original-regression,{},TS-06 | Status and text filtering reconcile with API result set,PASSED,0.356
+TS-07 | Empty search can recover to original record without reload,original-regression,{},TS-07 | Empty search can recover to original record without reload,PASSED,0.324
+TS-08 | Pagination aligns with backend ordering; boundary transitions,original-regression,{},TS-08 | Pagination aligns with backend ordering; boundary transitions,PASSED,0.387
+TS-09 | Duplicate request creates one visible order; conflicting payload rejected,original-regression,{},TS-09 | Duplicate request creates one visible order; conflicting payload rejected,PASSED,0.301
+TS-10 | Invalid quantities and unconfirmed cancellation leave system unchanged,original-regression,{},TS-10 | Invalid quantities and unconfirmed cancellation leave system unchanged,PASSED,0.337
+"TS-11 | Invalid browser form produces feedback, correction creates one order",original-regression,{},"TS-11 | Invalid browser form produces feedback, correction creates one order",PASSED,0.326
+OF-001,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 1}",OF-001 | create-quantity | alpha / LAMP / 1,PASSED,0.305
+OF-002,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 2}",OF-002 | create-quantity | alpha / LAMP / 2,PASSED,0.307
+OF-003,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 3}",OF-003 | create-quantity | alpha / LAMP / 3,PASSED,0.33
+OF-004,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 4}",OF-004 | create-quantity | alpha / LAMP / 4,PASSED,0.34
+OF-005,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 5}",OF-005 | create-quantity | alpha / LAMP / 5,PASSED,0.324
+OF-006,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 6}",OF-006 | create-quantity | alpha / LAMP / 6,PASSED,0.327
+OF-007,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 7}",OF-007 | create-quantity | alpha / LAMP / 7,PASSED,0.345
+OF-008,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 8}",OF-008 | create-quantity | alpha / LAMP / 8,PASSED,0.335
+OF-009,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 9}",OF-009 | create-quantity | alpha / LAMP / 9,PASSED,0.327
+OF-010,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": 10}",OF-010 | create-quantity | alpha / LAMP / 10,PASSED,0.339
+OF-011,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 1}",OF-011 | create-quantity | alpha / MUG / 1,PASSED,0.313
+OF-012,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 2}",OF-012 | create-quantity | alpha / MUG / 2,PASSED,0.332
+OF-013,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 3}",OF-013 | create-quantity | alpha / MUG / 3,PASSED,0.354
+OF-014,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 4}",OF-014 | create-quantity | alpha / MUG / 4,PASSED,0.302
+OF-015,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 5}",OF-015 | create-quantity | alpha / MUG / 5,PASSED,0.325
+OF-016,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 6}",OF-016 | create-quantity | alpha / MUG / 6,PASSED,0.323
+OF-017,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 7}",OF-017 | create-quantity | alpha / MUG / 7,PASSED,0.298
+OF-018,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 8}",OF-018 | create-quantity | alpha / MUG / 8,PASSED,0.298
+OF-019,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 9}",OF-019 | create-quantity | alpha / MUG / 9,PASSED,0.296
+OF-020,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": 10}",OF-020 | create-quantity | alpha / MUG / 10,PASSED,0.302
+OF-021,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 1}",OF-021 | create-quantity | alpha / CABLE / 1,PASSED,0.305
+OF-022,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 2}",OF-022 | create-quantity | alpha / CABLE / 2,PASSED,0.298
+OF-023,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 3}",OF-023 | create-quantity | alpha / CABLE / 3,PASSED,0.316
+OF-024,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 4}",OF-024 | create-quantity | alpha / CABLE / 4,PASSED,0.319
+OF-025,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 5}",OF-025 | create-quantity | alpha / CABLE / 5,PASSED,0.31
+OF-026,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 6}",OF-026 | create-quantity | alpha / CABLE / 6,PASSED,0.3
+OF-027,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 7}",OF-027 | create-quantity | alpha / CABLE / 7,PASSED,0.305
+OF-028,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 8}",OF-028 | create-quantity | alpha / CABLE / 8,PASSED,0.324
+OF-029,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 9}",OF-029 | create-quantity | alpha / CABLE / 9,PASSED,0.343
+OF-030,create-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": 10}",OF-030 | create-quantity | alpha / CABLE / 10,PASSED,0.389
+OF-031,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 1}",OF-031 | create-quantity | beta / LAMP / 1,PASSED,0.524
+OF-032,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 2}",OF-032 | create-quantity | beta / LAMP / 2,PASSED,0.447
+OF-033,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 3}",OF-033 | create-quantity | beta / LAMP / 3,PASSED,0.321
+OF-034,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 4}",OF-034 | create-quantity | beta / LAMP / 4,PASSED,0.345
+OF-035,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 5}",OF-035 | create-quantity | beta / LAMP / 5,PASSED,0.337
+OF-036,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 6}",OF-036 | create-quantity | beta / LAMP / 6,PASSED,0.345
+OF-037,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 7}",OF-037 | create-quantity | beta / LAMP / 7,PASSED,0.338
+OF-038,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 8}",OF-038 | create-quantity | beta / LAMP / 8,PASSED,0.331
+OF-039,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 9}",OF-039 | create-quantity | beta / LAMP / 9,PASSED,0.344
+OF-040,create-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": 10}",OF-040 | create-quantity | beta / LAMP / 10,PASSED,0.361
+OF-041,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 1}",OF-041 | create-quantity | beta / MUG / 1,PASSED,0.378
+OF-042,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 2}",OF-042 | create-quantity | beta / MUG / 2,PASSED,0.369
+OF-043,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 3}",OF-043 | create-quantity | beta / MUG / 3,PASSED,0.325
+OF-044,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 4}",OF-044 | create-quantity | beta / MUG / 4,PASSED,0.307
+OF-045,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 5}",OF-045 | create-quantity | beta / MUG / 5,PASSED,0.285
+OF-046,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 6}",OF-046 | create-quantity | beta / MUG / 6,PASSED,0.304
+OF-047,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 7}",OF-047 | create-quantity | beta / MUG / 7,PASSED,0.308
+OF-048,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 8}",OF-048 | create-quantity | beta / MUG / 8,PASSED,0.297
+OF-049,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 9}",OF-049 | create-quantity | beta / MUG / 9,PASSED,0.298
+OF-050,create-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": 10}",OF-050 | create-quantity | beta / MUG / 10,PASSED,0.297
+OF-051,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 1}",OF-051 | create-quantity | beta / CABLE / 1,PASSED,0.311
+OF-052,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 2}",OF-052 | create-quantity | beta / CABLE / 2,PASSED,0.314
+OF-053,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 3}",OF-053 | create-quantity | beta / CABLE / 3,PASSED,0.3
+OF-054,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 4}",OF-054 | create-quantity | beta / CABLE / 4,PASSED,0.299
+OF-055,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 5}",OF-055 | create-quantity | beta / CABLE / 5,PASSED,0.298
+OF-056,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 6}",OF-056 | create-quantity | beta / CABLE / 6,PASSED,0.312
+OF-057,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 7}",OF-057 | create-quantity | beta / CABLE / 7,PASSED,0.295
+OF-058,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 8}",OF-058 | create-quantity | beta / CABLE / 8,PASSED,0.276
+OF-059,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 9}",OF-059 | create-quantity | beta / CABLE / 9,PASSED,0.293
+OF-060,create-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": 10}",OF-060 | create-quantity | beta / CABLE / 10,PASSED,0.293
+OF-061,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": ""-1""}",OF-061 | invalid-quantity | alpha / LAMP / -1,PASSED,0.347
+OF-062,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": ""0""}",OF-062 | invalid-quantity | alpha / LAMP / 0,PASSED,0.339
+OF-063,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": ""11""}",OF-063 | invalid-quantity | alpha / LAMP / 11,PASSED,0.344
+OF-064,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": ""1.5""}",OF-064 | invalid-quantity | alpha / LAMP / 1.5,PASSED,0.329
+OF-065,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""qty"": """"}",OF-065 | invalid-quantity | alpha / LAMP / ,PASSED,0.33
+OF-066,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": ""-1""}",OF-066 | invalid-quantity | alpha / MUG / -1,PASSED,0.353
+OF-067,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": ""0""}",OF-067 | invalid-quantity | alpha / MUG / 0,PASSED,0.365
+OF-068,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": ""11""}",OF-068 | invalid-quantity | alpha / MUG / 11,PASSED,0.37
+OF-069,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": ""1.5""}",OF-069 | invalid-quantity | alpha / MUG / 1.5,PASSED,0.356
+OF-070,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""qty"": """"}",OF-070 | invalid-quantity | alpha / MUG / ,PASSED,0.366
+OF-071,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": ""-1""}",OF-071 | invalid-quantity | alpha / CABLE / -1,PASSED,0.344
+OF-072,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": ""0""}",OF-072 | invalid-quantity | alpha / CABLE / 0,PASSED,0.335
+OF-073,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": ""11""}",OF-073 | invalid-quantity | alpha / CABLE / 11,PASSED,0.339
+OF-074,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": ""1.5""}",OF-074 | invalid-quantity | alpha / CABLE / 1.5,PASSED,0.362
+OF-075,invalid-quantity,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""qty"": """"}",OF-075 | invalid-quantity | alpha / CABLE / ,PASSED,0.368
+OF-076,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": ""-1""}",OF-076 | invalid-quantity | beta / LAMP / -1,PASSED,0.374
+OF-077,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": ""0""}",OF-077 | invalid-quantity | beta / LAMP / 0,PASSED,0.368
+OF-078,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": ""11""}",OF-078 | invalid-quantity | beta / LAMP / 11,PASSED,0.345
+OF-079,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": ""1.5""}",OF-079 | invalid-quantity | beta / LAMP / 1.5,PASSED,0.361
+OF-080,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""qty"": """"}",OF-080 | invalid-quantity | beta / LAMP / ,PASSED,0.358
+OF-081,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": ""-1""}",OF-081 | invalid-quantity | beta / MUG / -1,PASSED,0.357
+OF-082,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": ""0""}",OF-082 | invalid-quantity | beta / MUG / 0,PASSED,0.352
+OF-083,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": ""11""}",OF-083 | invalid-quantity | beta / MUG / 11,PASSED,0.358
+OF-084,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": ""1.5""}",OF-084 | invalid-quantity | beta / MUG / 1.5,PASSED,0.363
+OF-085,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""qty"": """"}",OF-085 | invalid-quantity | beta / MUG / ,PASSED,0.341
+OF-086,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": ""-1""}",OF-086 | invalid-quantity | beta / CABLE / -1,PASSED,0.341
+OF-087,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": ""0""}",OF-087 | invalid-quantity | beta / CABLE / 0,PASSED,0.337
+OF-088,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": ""11""}",OF-088 | invalid-quantity | beta / CABLE / 11,PASSED,0.358
+OF-089,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": ""1.5""}",OF-089 | invalid-quantity | beta / CABLE / 1.5,PASSED,0.363
+OF-090,invalid-quantity,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""qty"": """"}",OF-090 | invalid-quantity | beta / CABLE / ,PASSED,0.367
+OF-091,customer-validation,"{""tenant"": ""alpha"", ""kind"": ""one-character""}",OF-091 | customer-validation | alpha / one-character,PASSED,0.31
+OF-092,customer-validation,"{""tenant"": ""alpha"", ""kind"": ""max-120""}",OF-092 | customer-validation | alpha / max-120,PASSED,0.306
+OF-093,customer-validation,"{""tenant"": ""alpha"", ""kind"": ""trim-spaces""}",OF-093 | customer-validation | alpha / trim-spaces,PASSED,0.321
+OF-094,customer-validation,"{""tenant"": ""alpha"", ""kind"": ""unicode""}",OF-094 | customer-validation | alpha / unicode,PASSED,0.301
+OF-095,customer-validation,"{""tenant"": ""alpha"", ""kind"": ""blank""}",OF-095 | customer-validation | alpha / blank,PASSED,0.357
+OF-096,customer-validation,"{""tenant"": ""alpha"", ""kind"": ""spaces-only""}",OF-096 | customer-validation | alpha / spaces-only,PASSED,0.358
+OF-097,customer-validation,"{""tenant"": ""beta"", ""kind"": ""one-character""}",OF-097 | customer-validation | beta / one-character,PASSED,0.294
+OF-098,customer-validation,"{""tenant"": ""beta"", ""kind"": ""max-120""}",OF-098 | customer-validation | beta / max-120,PASSED,0.317
+OF-099,customer-validation,"{""tenant"": ""beta"", ""kind"": ""trim-spaces""}",OF-099 | customer-validation | beta / trim-spaces,PASSED,0.318
+OF-100,customer-validation,"{""tenant"": ""beta"", ""kind"": ""unicode""}",OF-100 | customer-validation | beta / unicode,PASSED,0.308
+OF-101,customer-validation,"{""tenant"": ""beta"", ""kind"": ""blank""}",OF-101 | customer-validation | beta / blank,PASSED,0.344
+OF-102,customer-validation,"{""tenant"": ""beta"", ""kind"": ""spaces-only""}",OF-102 | customer-validation | beta / spaces-only,PASSED,0.334
+OF-103,search,"{""tenant"": ""alpha"", ""role"": ""manager"", ""kind"": ""customer-exact""}",OF-103 | search | alpha / manager / customer-exact,PASSED,0.295
+OF-104,search,"{""tenant"": ""alpha"", ""role"": ""manager"", ""kind"": ""customer-partial""}",OF-104 | search | alpha / manager / customer-partial,PASSED,0.32
+OF-105,search,"{""tenant"": ""alpha"", ""role"": ""manager"", ""kind"": ""customer-upcase""}",OF-105 | search | alpha / manager / customer-upcase,PASSED,0.318
+OF-106,search,"{""tenant"": ""alpha"", ""role"": ""manager"", ""kind"": ""customer-lowcase""}",OF-106 | search | alpha / manager / customer-lowcase,PASSED,0.29
+OF-107,search,"{""tenant"": ""alpha"", ""role"": ""manager"", ""kind"": ""customer-trimmed""}",OF-107 | search | alpha / manager / customer-trimmed,PASSED,0.324
+OF-108,search,"{""tenant"": ""alpha"", ""role"": ""manager"", ""kind"": ""id-exact""}",OF-108 | search | alpha / manager / id-exact,PASSED,0.311
+OF-109,search,"{""tenant"": ""alpha"", ""role"": ""manager"", ""kind"": ""id-partial""}",OF-109 | search | alpha / manager / id-partial,PASSED,0.285
+OF-110,search,"{""tenant"": ""alpha"", ""role"": ""manager"", ""kind"": ""no-match""}",OF-110 | search | alpha / manager / no-match,PASSED,0.277
+OF-111,search,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""kind"": ""customer-exact""}",OF-111 | search | alpha / viewer / customer-exact,PASSED,0.296
+OF-112,search,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""kind"": ""customer-partial""}",OF-112 | search | alpha / viewer / customer-partial,PASSED,0.281
+OF-113,search,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""kind"": ""customer-upcase""}",OF-113 | search | alpha / viewer / customer-upcase,PASSED,0.308
+OF-114,search,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""kind"": ""customer-lowcase""}",OF-114 | search | alpha / viewer / customer-lowcase,PASSED,0.317
+OF-115,search,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""kind"": ""customer-trimmed""}",OF-115 | search | alpha / viewer / customer-trimmed,PASSED,0.303
+OF-116,search,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""kind"": ""id-exact""}",OF-116 | search | alpha / viewer / id-exact,PASSED,0.323
+OF-117,search,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""kind"": ""id-partial""}",OF-117 | search | alpha / viewer / id-partial,PASSED,0.312
+OF-118,search,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""kind"": ""no-match""}",OF-118 | search | alpha / viewer / no-match,PASSED,0.312
+OF-119,search,"{""tenant"": ""beta"", ""role"": ""manager"", ""kind"": ""customer-exact""}",OF-119 | search | beta / manager / customer-exact,PASSED,0.322
+OF-120,search,"{""tenant"": ""beta"", ""role"": ""manager"", ""kind"": ""customer-partial""}",OF-120 | search | beta / manager / customer-partial,PASSED,0.329
+OF-121,search,"{""tenant"": ""beta"", ""role"": ""manager"", ""kind"": ""customer-upcase""}",OF-121 | search | beta / manager / customer-upcase,PASSED,0.306
+OF-122,search,"{""tenant"": ""beta"", ""role"": ""manager"", ""kind"": ""customer-lowcase""}",OF-122 | search | beta / manager / customer-lowcase,PASSED,0.328
+OF-123,search,"{""tenant"": ""beta"", ""role"": ""manager"", ""kind"": ""customer-trimmed""}",OF-123 | search | beta / manager / customer-trimmed,PASSED,0.341
+OF-124,search,"{""tenant"": ""beta"", ""role"": ""manager"", ""kind"": ""id-exact""}",OF-124 | search | beta / manager / id-exact,PASSED,0.308
+OF-125,search,"{""tenant"": ""beta"", ""role"": ""manager"", ""kind"": ""id-partial""}",OF-125 | search | beta / manager / id-partial,PASSED,0.311
+OF-126,search,"{""tenant"": ""beta"", ""role"": ""manager"", ""kind"": ""no-match""}",OF-126 | search | beta / manager / no-match,PASSED,0.305
+OF-127,search,"{""tenant"": ""beta"", ""role"": ""viewer"", ""kind"": ""customer-exact""}",OF-127 | search | beta / viewer / customer-exact,PASSED,0.306
+OF-128,search,"{""tenant"": ""beta"", ""role"": ""viewer"", ""kind"": ""customer-partial""}",OF-128 | search | beta / viewer / customer-partial,PASSED,0.299
+OF-129,search,"{""tenant"": ""beta"", ""role"": ""viewer"", ""kind"": ""customer-upcase""}",OF-129 | search | beta / viewer / customer-upcase,PASSED,0.327
+OF-130,search,"{""tenant"": ""beta"", ""role"": ""viewer"", ""kind"": ""customer-lowcase""}",OF-130 | search | beta / viewer / customer-lowcase,PASSED,0.303
+OF-131,search,"{""tenant"": ""beta"", ""role"": ""viewer"", ""kind"": ""customer-trimmed""}",OF-131 | search | beta / viewer / customer-trimmed,PASSED,0.307
+OF-132,search,"{""tenant"": ""beta"", ""role"": ""viewer"", ""kind"": ""id-exact""}",OF-132 | search | beta / viewer / id-exact,PASSED,0.311
+OF-133,search,"{""tenant"": ""beta"", ""role"": ""viewer"", ""kind"": ""id-partial""}",OF-133 | search | beta / viewer / id-partial,PASSED,0.302
+OF-134,search,"{""tenant"": ""beta"", ""role"": ""viewer"", ""kind"": ""no-match""}",OF-134 | search | beta / viewer / no-match,PASSED,0.311
+OF-135,role-state,"{""tenant"": ""alpha"", ""role"": ""manager"", ""sku"": ""LAMP"", ""state"": ""processing""}",OF-135 | role-state | alpha / manager / LAMP / processing,PASSED,0.319
+OF-136,role-state,"{""tenant"": ""alpha"", ""role"": ""manager"", ""sku"": ""LAMP"", ""state"": ""cancelled""}",OF-136 | role-state | alpha / manager / LAMP / cancelled,PASSED,0.327
+OF-137,role-state,"{""tenant"": ""alpha"", ""role"": ""manager"", ""sku"": ""MUG"", ""state"": ""processing""}",OF-137 | role-state | alpha / manager / MUG / processing,PASSED,0.308
+OF-138,role-state,"{""tenant"": ""alpha"", ""role"": ""manager"", ""sku"": ""MUG"", ""state"": ""cancelled""}",OF-138 | role-state | alpha / manager / MUG / cancelled,PASSED,0.32
+OF-139,role-state,"{""tenant"": ""alpha"", ""role"": ""manager"", ""sku"": ""CABLE"", ""state"": ""processing""}",OF-139 | role-state | alpha / manager / CABLE / processing,PASSED,0.316
+OF-140,role-state,"{""tenant"": ""alpha"", ""role"": ""manager"", ""sku"": ""CABLE"", ""state"": ""cancelled""}",OF-140 | role-state | alpha / manager / CABLE / cancelled,PASSED,0.307
+OF-141,role-state,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""sku"": ""LAMP"", ""state"": ""processing""}",OF-141 | role-state | alpha / viewer / LAMP / processing,PASSED,0.323
+OF-142,role-state,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""sku"": ""LAMP"", ""state"": ""cancelled""}",OF-142 | role-state | alpha / viewer / LAMP / cancelled,PASSED,0.334
+OF-143,role-state,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""sku"": ""MUG"", ""state"": ""processing""}",OF-143 | role-state | alpha / viewer / MUG / processing,PASSED,0.298
+OF-144,role-state,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""sku"": ""MUG"", ""state"": ""cancelled""}",OF-144 | role-state | alpha / viewer / MUG / cancelled,PASSED,0.299
+OF-145,role-state,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""sku"": ""CABLE"", ""state"": ""processing""}",OF-145 | role-state | alpha / viewer / CABLE / processing,PASSED,0.296
+OF-146,role-state,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""sku"": ""CABLE"", ""state"": ""cancelled""}",OF-146 | role-state | alpha / viewer / CABLE / cancelled,PASSED,0.323
+OF-147,role-state,"{""tenant"": ""beta"", ""role"": ""manager"", ""sku"": ""LAMP"", ""state"": ""processing""}",OF-147 | role-state | beta / manager / LAMP / processing,PASSED,0.318
+OF-148,role-state,"{""tenant"": ""beta"", ""role"": ""manager"", ""sku"": ""LAMP"", ""state"": ""cancelled""}",OF-148 | role-state | beta / manager / LAMP / cancelled,PASSED,0.301
+OF-149,role-state,"{""tenant"": ""beta"", ""role"": ""manager"", ""sku"": ""MUG"", ""state"": ""processing""}",OF-149 | role-state | beta / manager / MUG / processing,PASSED,0.311
+OF-150,role-state,"{""tenant"": ""beta"", ""role"": ""manager"", ""sku"": ""MUG"", ""state"": ""cancelled""}",OF-150 | role-state | beta / manager / MUG / cancelled,PASSED,0.339
+OF-151,role-state,"{""tenant"": ""beta"", ""role"": ""manager"", ""sku"": ""CABLE"", ""state"": ""processing""}",OF-151 | role-state | beta / manager / CABLE / processing,PASSED,0.309
+OF-152,role-state,"{""tenant"": ""beta"", ""role"": ""manager"", ""sku"": ""CABLE"", ""state"": ""cancelled""}",OF-152 | role-state | beta / manager / CABLE / cancelled,PASSED,0.297
+OF-153,role-state,"{""tenant"": ""beta"", ""role"": ""viewer"", ""sku"": ""LAMP"", ""state"": ""processing""}",OF-153 | role-state | beta / viewer / LAMP / processing,PASSED,0.332
+OF-154,role-state,"{""tenant"": ""beta"", ""role"": ""viewer"", ""sku"": ""LAMP"", ""state"": ""cancelled""}",OF-154 | role-state | beta / viewer / LAMP / cancelled,PASSED,0.327
+OF-155,role-state,"{""tenant"": ""beta"", ""role"": ""viewer"", ""sku"": ""MUG"", ""state"": ""processing""}",OF-155 | role-state | beta / viewer / MUG / processing,PASSED,0.312
+OF-156,role-state,"{""tenant"": ""beta"", ""role"": ""viewer"", ""sku"": ""MUG"", ""state"": ""cancelled""}",OF-156 | role-state | beta / viewer / MUG / cancelled,PASSED,0.334
+OF-157,role-state,"{""tenant"": ""beta"", ""role"": ""viewer"", ""sku"": ""CABLE"", ""state"": ""processing""}",OF-157 | role-state | beta / viewer / CABLE / processing,PASSED,0.311
+OF-158,role-state,"{""tenant"": ""beta"", ""role"": ""viewer"", ""sku"": ""CABLE"", ""state"": ""cancelled""}",OF-158 | role-state | beta / viewer / CABLE / cancelled,PASSED,0.288
+OF-159,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""kind"": ""confirm""}",OF-159 | cancel-lifecycle | alpha / LAMP / confirm,PASSED,0.416
+OF-160,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""kind"": ""dismiss-confirm""}",OF-160 | cancel-lifecycle | alpha / LAMP / dismiss-confirm,PASSED,0.459
+OF-161,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""kind"": ""filter-abandons""}",OF-161 | cancel-lifecycle | alpha / LAMP / filter-abandons,PASSED,0.46
+OF-162,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""kind"": ""logout-abandons""}",OF-162 | cancel-lifecycle | alpha / LAMP / logout-abandons,PASSED,0.577
+OF-163,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""kind"": ""confirm""}",OF-163 | cancel-lifecycle | alpha / MUG / confirm,PASSED,0.409
+OF-164,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""kind"": ""dismiss-confirm""}",OF-164 | cancel-lifecycle | alpha / MUG / dismiss-confirm,PASSED,0.443
+OF-165,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""kind"": ""filter-abandons""}",OF-165 | cancel-lifecycle | alpha / MUG / filter-abandons,PASSED,0.484
+OF-166,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""kind"": ""logout-abandons""}",OF-166 | cancel-lifecycle | alpha / MUG / logout-abandons,PASSED,0.539
+OF-167,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""kind"": ""confirm""}",OF-167 | cancel-lifecycle | alpha / CABLE / confirm,PASSED,0.388
+OF-168,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""kind"": ""dismiss-confirm""}",OF-168 | cancel-lifecycle | alpha / CABLE / dismiss-confirm,PASSED,0.431
+OF-169,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""kind"": ""filter-abandons""}",OF-169 | cancel-lifecycle | alpha / CABLE / filter-abandons,PASSED,0.461
+OF-170,cancel-lifecycle,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""kind"": ""logout-abandons""}",OF-170 | cancel-lifecycle | alpha / CABLE / logout-abandons,PASSED,0.577
+OF-171,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""kind"": ""confirm""}",OF-171 | cancel-lifecycle | beta / LAMP / confirm,PASSED,0.374
+OF-172,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""kind"": ""dismiss-confirm""}",OF-172 | cancel-lifecycle | beta / LAMP / dismiss-confirm,PASSED,0.441
+OF-173,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""kind"": ""filter-abandons""}",OF-173 | cancel-lifecycle | beta / LAMP / filter-abandons,PASSED,0.471
+OF-174,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""kind"": ""logout-abandons""}",OF-174 | cancel-lifecycle | beta / LAMP / logout-abandons,PASSED,0.557
+OF-175,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""kind"": ""confirm""}",OF-175 | cancel-lifecycle | beta / MUG / confirm,PASSED,0.35
+OF-176,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""kind"": ""dismiss-confirm""}",OF-176 | cancel-lifecycle | beta / MUG / dismiss-confirm,PASSED,0.42
+OF-177,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""kind"": ""filter-abandons""}",OF-177 | cancel-lifecycle | beta / MUG / filter-abandons,PASSED,0.503
+OF-178,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""kind"": ""logout-abandons""}",OF-178 | cancel-lifecycle | beta / MUG / logout-abandons,PASSED,0.564
+OF-179,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""kind"": ""confirm""}",OF-179 | cancel-lifecycle | beta / CABLE / confirm,PASSED,0.375
+OF-180,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""kind"": ""dismiss-confirm""}",OF-180 | cancel-lifecycle | beta / CABLE / dismiss-confirm,PASSED,0.441
+OF-181,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""kind"": ""filter-abandons""}",OF-181 | cancel-lifecycle | beta / CABLE / filter-abandons,PASSED,0.472
+OF-182,cancel-lifecycle,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""kind"": ""logout-abandons""}",OF-182 | cancel-lifecycle | beta / CABLE / logout-abandons,PASSED,0.552
+OF-183,pagination,"{""tenant"": ""alpha"", ""role"": ""manager"", ""count"": 0}",OF-183 | pagination | alpha / manager / 0,PASSED,0.298
+OF-184,pagination,"{""tenant"": ""alpha"", ""role"": ""manager"", ""count"": 1}",OF-184 | pagination | alpha / manager / 1,PASSED,0.274
+OF-185,pagination,"{""tenant"": ""alpha"", ""role"": ""manager"", ""count"": 5}",OF-185 | pagination | alpha / manager / 5,PASSED,0.31
+OF-186,pagination,"{""tenant"": ""alpha"", ""role"": ""manager"", ""count"": 6}",OF-186 | pagination | alpha / manager / 6,PASSED,0.404
+OF-187,pagination,"{""tenant"": ""alpha"", ""role"": ""manager"", ""count"": 11}",OF-187 | pagination | alpha / manager / 11,PASSED,0.469
+OF-188,pagination,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""count"": 0}",OF-188 | pagination | alpha / viewer / 0,PASSED,0.303
+OF-189,pagination,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""count"": 1}",OF-189 | pagination | alpha / viewer / 1,PASSED,0.289
+OF-190,pagination,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""count"": 5}",OF-190 | pagination | alpha / viewer / 5,PASSED,0.336
+OF-191,pagination,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""count"": 6}",OF-191 | pagination | alpha / viewer / 6,PASSED,0.392
+OF-192,pagination,"{""tenant"": ""alpha"", ""role"": ""viewer"", ""count"": 11}",OF-192 | pagination | alpha / viewer / 11,PASSED,0.47
+OF-193,pagination,"{""tenant"": ""beta"", ""role"": ""manager"", ""count"": 0}",OF-193 | pagination | beta / manager / 0,PASSED,0.3
+OF-194,pagination,"{""tenant"": ""beta"", ""role"": ""manager"", ""count"": 1}",OF-194 | pagination | beta / manager / 1,PASSED,0.272
+OF-195,pagination,"{""tenant"": ""beta"", ""role"": ""manager"", ""count"": 5}",OF-195 | pagination | beta / manager / 5,PASSED,0.307
+OF-196,pagination,"{""tenant"": ""beta"", ""role"": ""manager"", ""count"": 6}",OF-196 | pagination | beta / manager / 6,PASSED,0.418
+OF-197,pagination,"{""tenant"": ""beta"", ""role"": ""manager"", ""count"": 11}",OF-197 | pagination | beta / manager / 11,PASSED,0.474
+OF-198,pagination,"{""tenant"": ""beta"", ""role"": ""viewer"", ""count"": 0}",OF-198 | pagination | beta / viewer / 0,PASSED,0.284
+OF-199,pagination,"{""tenant"": ""beta"", ""role"": ""viewer"", ""count"": 1}",OF-199 | pagination | beta / viewer / 1,PASSED,0.288
+OF-200,pagination,"{""tenant"": ""beta"", ""role"": ""viewer"", ""count"": 5}",OF-200 | pagination | beta / viewer / 5,PASSED,0.306
+OF-201,pagination,"{""tenant"": ""beta"", ""role"": ""viewer"", ""count"": 6}",OF-201 | pagination | beta / viewer / 6,PASSED,0.427
+OF-202,pagination,"{""tenant"": ""beta"", ""role"": ""viewer"", ""count"": 11}",OF-202 | pagination | beta / viewer / 11,PASSED,0.516
+OF-203,idempotency,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""kind"": ""replay""}",OF-203 | idempotency | alpha / LAMP / replay,PASSED,0.321
+OF-204,idempotency,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""kind"": ""payload-conflict""}",OF-204 | idempotency | alpha / LAMP / payload-conflict,PASSED,0.295
+OF-205,idempotency,"{""tenant"": ""alpha"", ""sku"": ""LAMP"", ""kind"": ""other-tenant-key""}",OF-205 | idempotency | alpha / LAMP / other-tenant-key,PASSED,0.351
+OF-206,idempotency,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""kind"": ""replay""}",OF-206 | idempotency | alpha / MUG / replay,PASSED,0.321
+OF-207,idempotency,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""kind"": ""payload-conflict""}",OF-207 | idempotency | alpha / MUG / payload-conflict,PASSED,0.292
+OF-208,idempotency,"{""tenant"": ""alpha"", ""sku"": ""MUG"", ""kind"": ""other-tenant-key""}",OF-208 | idempotency | alpha / MUG / other-tenant-key,PASSED,0.307
+OF-209,idempotency,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""kind"": ""replay""}",OF-209 | idempotency | alpha / CABLE / replay,PASSED,0.314
+OF-210,idempotency,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""kind"": ""payload-conflict""}",OF-210 | idempotency | alpha / CABLE / payload-conflict,PASSED,0.313
+OF-211,idempotency,"{""tenant"": ""alpha"", ""sku"": ""CABLE"", ""kind"": ""other-tenant-key""}",OF-211 | idempotency | alpha / CABLE / other-tenant-key,PASSED,0.302
+OF-212,idempotency,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""kind"": ""replay""}",OF-212 | idempotency | beta / LAMP / replay,PASSED,0.322
+OF-213,idempotency,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""kind"": ""payload-conflict""}",OF-213 | idempotency | beta / LAMP / payload-conflict,PASSED,0.304
+OF-214,idempotency,"{""tenant"": ""beta"", ""sku"": ""LAMP"", ""kind"": ""other-tenant-key""}",OF-214 | idempotency | beta / LAMP / other-tenant-key,PASSED,0.308
+OF-215,idempotency,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""kind"": ""replay""}",OF-215 | idempotency | beta / MUG / replay,PASSED,0.325
+OF-216,idempotency,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""kind"": ""payload-conflict""}",OF-216 | idempotency | beta / MUG / payload-conflict,PASSED,0.291
+OF-217,idempotency,"{""tenant"": ""beta"", ""sku"": ""MUG"", ""kind"": ""other-tenant-key""}",OF-217 | idempotency | beta / MUG / other-tenant-key,PASSED,0.3
+OF-218,idempotency,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""kind"": ""replay""}",OF-218 | idempotency | beta / CABLE / replay,PASSED,0.3
+OF-219,idempotency,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""kind"": ""payload-conflict""}",OF-219 | idempotency | beta / CABLE / payload-conflict,PASSED,0.306
+OF-220,idempotency,"{""tenant"": ""beta"", ""sku"": ""CABLE"", ""kind"": ""other-tenant-key""}",OF-220 | idempotency | beta / CABLE / other-tenant-key,PASSED,0.314

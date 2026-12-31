@@ -1,0 +1,2804 @@
+{
+  "suite": "Playwright Python",
+  "run": "Expanded risk matrix; fresh isolated synthetic local fixture",
+  "logical_inventory": 231,
+  "expanded_logical_cases": 220,
+  "original_logical_cases": 11,
+  "browser_execution_scope": "Chromium desktop only; not an expanded cross-browser result",
+  "scheduled": 231,
+  "executed": 231,
+  "passed": 231,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "other_expanded_browser_profiles_not_run": [
+    "chromium-mobile",
+    "firefox-desktop",
+    "webkit-desktop"
+  ],
+  "not_run_browser_executions": 693,
+  "by_category": {
+    "original-regression": {
+      "PASSED": 11
+    },
+    "create-quantity": {
+      "PASSED": 60
+    },
+    "invalid-quantity": {
+      "PASSED": 30
+    },
+    "customer-validation": {
+      "PASSED": 12
+    },
+    "search": {
+      "PASSED": 32
+    },
+    "role-state": {
+      "PASSED": 24
+    },
+    "cancel-lifecycle": {
+      "PASSED": 24
+    },
+    "pagination": {
+      "PASSED": 20
+    },
+    "idempotency": {
+      "PASSED": 18
+    }
+  },
+  "framework_summary": {
+    "suite": "Playwright Python",
+    "started_with_fresh_fixture": true,
+    "engine": "chromium",
+    "profile": "desktop",
+    "finished_utc": "2026-12-31T22:18:05.753447+00:00",
+    "exit_code": 0,
+    "total": 231,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 231
+  },
+  "cases": [
+    {
+      "case_id": "test_manager_login_seed_order[desktop]",
+      "category": "original-regression",
+      "parameters": {},
+      "framework_name": "test_manager_login_seed_order[desktop]",
+      "status": "PASSED",
+      "duration_seconds": 0.666
+    },
+    {
+      "case_id": "test_switch_tenant_and_logout[desktop]",
+      "category": "original-regression",
+      "parameters": {},
+      "framework_name": "test_switch_tenant_and_logout[desktop]",
+      "status": "PASSED",
+      "duration_seconds": 0.407
+    },
+    {
+      "case_id": "test_create_order_ui_and_independent_api[desktop]",
+      "category": "original-regression",
+      "parameters": {},
+      "framework_name": "test_create_order_ui_and_independent_api[desktop]",
+      "status": "PASSED",
+      "duration_seconds": 0.298
+    },
+    {
+      "case_id": "test_cancel_dismiss_then_confirm_and_event_audit[desktop]",
+      "category": "original-regression",
+      "parameters": {},
+      "framework_name": "test_cancel_dismiss_then_confirm_and_event_audit[desktop]",
+      "status": "PASSED",
+      "duration_seconds": 0.407
+    },
+    {
+      "case_id": "test_viewer_cannot_write_ui_or_api[desktop]",
+      "category": "original-regression",
+      "parameters": {},
+      "framework_name": "test_viewer_cannot_write_ui_or_api[desktop]",
+      "status": "PASSED",
+      "duration_seconds": 0.232
+    },
+    {
+      "case_id": "test_status_filter_and_combined_search[desktop]",
+      "category": "original-regression",
+      "parameters": {},
+      "framework_name": "test_status_filter_and_combined_search[desktop]",
+      "status": "PASSED",
+      "duration_seconds": 0.276
+    },
+    {
+      "case_id": "test_empty_search_and_recovery[desktop]",
+      "category": "original-regression",
+      "parameters": {},
+      "framework_name": "test_empty_search_and_recovery[desktop]",
+      "status": "PASSED",
+      "duration_seconds": 0.284
+    },
+    {
+      "case_id": "test_pagination_matches_api_and_no_duplicate_rows[desktop]",
+      "category": "original-regression",
+      "parameters": {},
+      "framework_name": "test_pagination_matches_api_and_no_duplicate_rows[desktop]",
+      "status": "PASSED",
+      "duration_seconds": 0.35
+    },
+    {
+      "case_id": "test_idempotent_api_creation_visible_once_in_ui[desktop]",
+      "category": "original-regression",
+      "parameters": {},
+      "framework_name": "test_idempotent_api_creation_visible_once_in_ui[desktop]",
+      "status": "PASSED",
+      "duration_seconds": 0.215
+    },
+    {
+      "case_id": "test_illegal_shipped_cancellation_no_ui_control_or_state_change[desktop]",
+      "category": "original-regression",
+      "parameters": {},
+      "framework_name": "test_illegal_shipped_cancellation_no_ui_control_or_state_change[desktop]",
+      "status": "PASSED",
+      "duration_seconds": 0.217
+    },
+    {
+      "case_id": "test_invalid_quantity_feedback_and_corrected_browser_creation[desktop]",
+      "category": "original-regression",
+      "parameters": {},
+      "framework_name": "test_invalid_quantity_feedback_and_corrected_browser_creation[desktop]",
+      "status": "PASSED",
+      "duration_seconds": 0.287
+    },
+    {
+      "case_id": "OF-001",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "qty": 1
+      },
+      "framework_name": "test_risk_case[desktop-OF-001-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.248
+    },
+    {
+      "case_id": "OF-002",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "qty": 2
+      },
+      "framework_name": "test_risk_case[desktop-OF-002-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.233
+    },
+    {
+      "case_id": "OF-003",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "qty": 3
+      },
+      "framework_name": "test_risk_case[desktop-OF-003-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.233
+    },
+    {
+      "case_id": "OF-004",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "qty": 4
+      },
+      "framework_name": "test_risk_case[desktop-OF-004-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.246
+    },
+    {
+      "case_id": "OF-005",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "qty": 5
+      },
+      "framework_name": "test_risk_case[desktop-OF-005-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.239
+    },
+    {
+      "case_id": "OF-006",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "qty": 6
+      },
+      "framework_name": "test_risk_case[desktop-OF-006-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.242
+    },
+    {
+      "case_id": "OF-007",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "qty": 7
+      },
+      "framework_name": "test_risk_case[desktop-OF-007-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.236
+    },
+    {
+      "case_id": "OF-008",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "qty": 8
+      },
+      "framework_name": "test_risk_case[desktop-OF-008-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.237
+    },
+    {
+      "case_id": "OF-009",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "qty": 9
+      },
+      "framework_name": "test_risk_case[desktop-OF-009-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.242
+    },
+    {
+      "case_id": "OF-010",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "qty": 10
+      },
+      "framework_name": "test_risk_case[desktop-OF-010-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.248
+    },
+    {
+      "case_id": "OF-011",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "qty": 1
+      },
+      "framework_name": "test_risk_case[desktop-OF-011-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.239
+    },
+    {
+      "case_id": "OF-012",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "qty": 2
+      },
+      "framework_name": "test_risk_case[desktop-OF-012-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.227
+    },
+    {
+      "case_id": "OF-013",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "qty": 3
+      },
+      "framework_name": "test_risk_case[desktop-OF-013-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.237
+    },
+    {
+      "case_id": "OF-014",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "qty": 4
+      },
+      "framework_name": "test_risk_case[desktop-OF-014-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.216
+    },
+    {
+      "case_id": "OF-015",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "qty": 5
+      },
+      "framework_name": "test_risk_case[desktop-OF-015-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.215
+    },
+    {
+      "case_id": "OF-016",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "qty": 6
+      },
+      "framework_name": "test_risk_case[desktop-OF-016-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.233
+    },
+    {
+      "case_id": "OF-017",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "qty": 7
+      },
+      "framework_name": "test_risk_case[desktop-OF-017-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.233
+    },
+    {
+      "case_id": "OF-018",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "qty": 8
+      },
+      "framework_name": "test_risk_case[desktop-OF-018-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.24
+    },
+    {
+      "case_id": "OF-019",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "qty": 9
+      },
+      "framework_name": "test_risk_case[desktop-OF-019-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.245
+    },
+    {
+      "case_id": "OF-020",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "qty": 10
+      },
+      "framework_name": "test_risk_case[desktop-OF-020-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.243
+    },
+    {
+      "case_id": "OF-021",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "qty": 1
+      },
+      "framework_name": "test_risk_case[desktop-OF-021-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.236
+    },
+    {
+      "case_id": "OF-022",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "qty": 2
+      },
+      "framework_name": "test_risk_case[desktop-OF-022-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.245
+    },
+    {
+      "case_id": "OF-023",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "qty": 3
+      },
+      "framework_name": "test_risk_case[desktop-OF-023-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.236
+    },
+    {
+      "case_id": "OF-024",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "qty": 4
+      },
+      "framework_name": "test_risk_case[desktop-OF-024-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.226
+    },
+    {
+      "case_id": "OF-025",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "qty": 5
+      },
+      "framework_name": "test_risk_case[desktop-OF-025-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.216
+    },
+    {
+      "case_id": "OF-026",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "qty": 6
+      },
+      "framework_name": "test_risk_case[desktop-OF-026-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.238
+    },
+    {
+      "case_id": "OF-027",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "qty": 7
+      },
+      "framework_name": "test_risk_case[desktop-OF-027-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.235
+    },
+    {
+      "case_id": "OF-028",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "qty": 8
+      },
+      "framework_name": "test_risk_case[desktop-OF-028-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.243
+    },
+    {
+      "case_id": "OF-029",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "qty": 9
+      },
+      "framework_name": "test_risk_case[desktop-OF-029-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.24
+    },
+    {
+      "case_id": "OF-030",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "qty": 10
+      },
+      "framework_name": "test_risk_case[desktop-OF-030-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.242
+    },
+    {
+      "case_id": "OF-031",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "qty": 1
+      },
+      "framework_name": "test_risk_case[desktop-OF-031-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.247
+    },
+    {
+      "case_id": "OF-032",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "qty": 2
+      },
+      "framework_name": "test_risk_case[desktop-OF-032-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.243
+    },
+    {
+      "case_id": "OF-033",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "qty": 3
+      },
+      "framework_name": "test_risk_case[desktop-OF-033-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.241
+    },
+    {
+      "case_id": "OF-034",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "qty": 4
+      },
+      "framework_name": "test_risk_case[desktop-OF-034-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.24
+    },
+    {
+      "case_id": "OF-035",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "qty": 5
+      },
+      "framework_name": "test_risk_case[desktop-OF-035-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.224
+    },
+    {
+      "case_id": "OF-036",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "qty": 6
+      },
+      "framework_name": "test_risk_case[desktop-OF-036-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.238
+    },
+    {
+      "case_id": "OF-037",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "qty": 7
+      },
+      "framework_name": "test_risk_case[desktop-OF-037-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.235
+    },
+    {
+      "case_id": "OF-038",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "qty": 8
+      },
+      "framework_name": "test_risk_case[desktop-OF-038-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.242
+    },
+    {
+      "case_id": "OF-039",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "qty": 9
+      },
+      "framework_name": "test_risk_case[desktop-OF-039-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.238
+    },
+    {
+      "case_id": "OF-040",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "qty": 10
+      },
+      "framework_name": "test_risk_case[desktop-OF-040-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.226
+    },
+    {
+      "case_id": "OF-041",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "qty": 1
+      },
+      "framework_name": "test_risk_case[desktop-OF-041-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.235
+    },
+    {
+      "case_id": "OF-042",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "qty": 2
+      },
+      "framework_name": "test_risk_case[desktop-OF-042-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.239
+    },
+    {
+      "case_id": "OF-043",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "qty": 3
+      },
+      "framework_name": "test_risk_case[desktop-OF-043-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.241
+    },
+    {
+      "case_id": "OF-044",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "qty": 4
+      },
+      "framework_name": "test_risk_case[desktop-OF-044-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.238
+    },
+    {
+      "case_id": "OF-045",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "qty": 5
+      },
+      "framework_name": "test_risk_case[desktop-OF-045-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.232
+    },
+    {
+      "case_id": "OF-046",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "qty": 6
+      },
+      "framework_name": "test_risk_case[desktop-OF-046-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.219
+    },
+    {
+      "case_id": "OF-047",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "qty": 7
+      },
+      "framework_name": "test_risk_case[desktop-OF-047-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.242
+    },
+    {
+      "case_id": "OF-048",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "qty": 8
+      },
+      "framework_name": "test_risk_case[desktop-OF-048-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.241
+    },
+    {
+      "case_id": "OF-049",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "qty": 9
+      },
+      "framework_name": "test_risk_case[desktop-OF-049-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.224
+    },
+    {
+      "case_id": "OF-050",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "qty": 10
+      },
+      "framework_name": "test_risk_case[desktop-OF-050-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.238
+    },
+    {
+      "case_id": "OF-051",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "qty": 1
+      },
+      "framework_name": "test_risk_case[desktop-OF-051-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.236
+    },
+    {
+      "case_id": "OF-052",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "qty": 2
+      },
+      "framework_name": "test_risk_case[desktop-OF-052-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.224
+    },
+    {
+      "case_id": "OF-053",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "qty": 3
+      },
+      "framework_name": "test_risk_case[desktop-OF-053-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.242
+    },
+    {
+      "case_id": "OF-054",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "qty": 4
+      },
+      "framework_name": "test_risk_case[desktop-OF-054-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.223
+    },
+    {
+      "case_id": "OF-055",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "qty": 5
+      },
+      "framework_name": "test_risk_case[desktop-OF-055-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.242
+    },
+    {
+      "case_id": "OF-056",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "qty": 6
+      },
+      "framework_name": "test_risk_case[desktop-OF-056-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.241
+    },
+    {
+      "case_id": "OF-057",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "qty": 7
+      },
+      "framework_name": "test_risk_case[desktop-OF-057-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.238
+    },
+    {
+      "case_id": "OF-058",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "qty": 8
+      },
+      "framework_name": "test_risk_case[desktop-OF-058-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.233
+    },
+    {
+      "case_id": "OF-059",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "qty": 9
+      },
+      "framework_name": "test_risk_case[desktop-OF-059-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.233
+    },
+    {
+      "case_id": "OF-060",
+      "category": "create-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "qty": 10
+      },
+      "framework_name": "test_risk_case[desktop-OF-060-create-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.235
+    },
+    {
+      "case_id": "OF-061",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "qty": "-1"
+      },
+      "framework_name": "test_risk_case[desktop-OF-061-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.276
+    },
+    {
+      "case_id": "OF-062",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "qty": "0"
+      },
+      "framework_name": "test_risk_case[desktop-OF-062-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.289
+    },
+    {
+      "case_id": "OF-063",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "qty": "11"
+      },
+      "framework_name": "test_risk_case[desktop-OF-063-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.299
+    },
+    {
+      "case_id": "OF-064",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "qty": "1.5"
+      },
+      "framework_name": "test_risk_case[desktop-OF-064-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.305
+    },
+    {
+      "case_id": "OF-065",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "qty": ""
+      },
+      "framework_name": "test_risk_case[desktop-OF-065-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.293
+    },
+    {
+      "case_id": "OF-066",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "qty": "-1"
+      },
+      "framework_name": "test_risk_case[desktop-OF-066-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.276
+    },
+    {
+      "case_id": "OF-067",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "qty": "0"
+      },
+      "framework_name": "test_risk_case[desktop-OF-067-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.288
+    },
+    {
+      "case_id": "OF-068",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "qty": "11"
+      },
+      "framework_name": "test_risk_case[desktop-OF-068-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.302
+    },
+    {
+      "case_id": "OF-069",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "qty": "1.5"
+      },
+      "framework_name": "test_risk_case[desktop-OF-069-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.289
+    },
+    {
+      "case_id": "OF-070",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "qty": ""
+      },
+      "framework_name": "test_risk_case[desktop-OF-070-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.315
+    },
+    {
+      "case_id": "OF-071",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "qty": "-1"
+      },
+      "framework_name": "test_risk_case[desktop-OF-071-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.269
+    },
+    {
+      "case_id": "OF-072",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "qty": "0"
+      },
+      "framework_name": "test_risk_case[desktop-OF-072-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.307
+    },
+    {
+      "case_id": "OF-073",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "qty": "11"
+      },
+      "framework_name": "test_risk_case[desktop-OF-073-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.35
+    },
+    {
+      "case_id": "OF-074",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "qty": "1.5"
+      },
+      "framework_name": "test_risk_case[desktop-OF-074-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.295
+    },
+    {
+      "case_id": "OF-075",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "qty": ""
+      },
+      "framework_name": "test_risk_case[desktop-OF-075-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.284
+    },
+    {
+      "case_id": "OF-076",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "qty": "-1"
+      },
+      "framework_name": "test_risk_case[desktop-OF-076-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.29
+    },
+    {
+      "case_id": "OF-077",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "qty": "0"
+      },
+      "framework_name": "test_risk_case[desktop-OF-077-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.271
+    },
+    {
+      "case_id": "OF-078",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "qty": "11"
+      },
+      "framework_name": "test_risk_case[desktop-OF-078-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.287
+    },
+    {
+      "case_id": "OF-079",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "qty": "1.5"
+      },
+      "framework_name": "test_risk_case[desktop-OF-079-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.292
+    },
+    {
+      "case_id": "OF-080",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "qty": ""
+      },
+      "framework_name": "test_risk_case[desktop-OF-080-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.288
+    },
+    {
+      "case_id": "OF-081",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "qty": "-1"
+      },
+      "framework_name": "test_risk_case[desktop-OF-081-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.283
+    },
+    {
+      "case_id": "OF-082",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "qty": "0"
+      },
+      "framework_name": "test_risk_case[desktop-OF-082-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.3
+    },
+    {
+      "case_id": "OF-083",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "qty": "11"
+      },
+      "framework_name": "test_risk_case[desktop-OF-083-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.281
+    },
+    {
+      "case_id": "OF-084",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "qty": "1.5"
+      },
+      "framework_name": "test_risk_case[desktop-OF-084-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.267
+    },
+    {
+      "case_id": "OF-085",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "qty": ""
+      },
+      "framework_name": "test_risk_case[desktop-OF-085-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.283
+    },
+    {
+      "case_id": "OF-086",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "qty": "-1"
+      },
+      "framework_name": "test_risk_case[desktop-OF-086-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.279
+    },
+    {
+      "case_id": "OF-087",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "qty": "0"
+      },
+      "framework_name": "test_risk_case[desktop-OF-087-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.266
+    },
+    {
+      "case_id": "OF-088",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "qty": "11"
+      },
+      "framework_name": "test_risk_case[desktop-OF-088-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.295
+    },
+    {
+      "case_id": "OF-089",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "qty": "1.5"
+      },
+      "framework_name": "test_risk_case[desktop-OF-089-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.29
+    },
+    {
+      "case_id": "OF-090",
+      "category": "invalid-quantity",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "qty": ""
+      },
+      "framework_name": "test_risk_case[desktop-OF-090-invalid-quantity]",
+      "status": "PASSED",
+      "duration_seconds": 0.289
+    },
+    {
+      "case_id": "OF-091",
+      "category": "customer-validation",
+      "parameters": {
+        "tenant": "alpha",
+        "kind": "one-character"
+      },
+      "framework_name": "test_risk_case[desktop-OF-091-customer-validation]",
+      "status": "PASSED",
+      "duration_seconds": 0.225
+    },
+    {
+      "case_id": "OF-092",
+      "category": "customer-validation",
+      "parameters": {
+        "tenant": "alpha",
+        "kind": "max-120"
+      },
+      "framework_name": "test_risk_case[desktop-OF-092-customer-validation]",
+      "status": "PASSED",
+      "duration_seconds": 0.243
+    },
+    {
+      "case_id": "OF-093",
+      "category": "customer-validation",
+      "parameters": {
+        "tenant": "alpha",
+        "kind": "trim-spaces"
+      },
+      "framework_name": "test_risk_case[desktop-OF-093-customer-validation]",
+      "status": "PASSED",
+      "duration_seconds": 0.236
+    },
+    {
+      "case_id": "OF-094",
+      "category": "customer-validation",
+      "parameters": {
+        "tenant": "alpha",
+        "kind": "unicode"
+      },
+      "framework_name": "test_risk_case[desktop-OF-094-customer-validation]",
+      "status": "PASSED",
+      "duration_seconds": 0.236
+    },
+    {
+      "case_id": "OF-095",
+      "category": "customer-validation",
+      "parameters": {
+        "tenant": "alpha",
+        "kind": "blank"
+      },
+      "framework_name": "test_risk_case[desktop-OF-095-customer-validation]",
+      "status": "PASSED",
+      "duration_seconds": 0.288
+    },
+    {
+      "case_id": "OF-096",
+      "category": "customer-validation",
+      "parameters": {
+        "tenant": "alpha",
+        "kind": "spaces-only"
+      },
+      "framework_name": "test_risk_case[desktop-OF-096-customer-validation]",
+      "status": "PASSED",
+      "duration_seconds": 0.279
+    },
+    {
+      "case_id": "OF-097",
+      "category": "customer-validation",
+      "parameters": {
+        "tenant": "beta",
+        "kind": "one-character"
+      },
+      "framework_name": "test_risk_case[desktop-OF-097-customer-validation]",
+      "status": "PASSED",
+      "duration_seconds": 0.24
+    },
+    {
+      "case_id": "OF-098",
+      "category": "customer-validation",
+      "parameters": {
+        "tenant": "beta",
+        "kind": "max-120"
+      },
+      "framework_name": "test_risk_case[desktop-OF-098-customer-validation]",
+      "status": "PASSED",
+      "duration_seconds": 0.239
+    },
+    {
+      "case_id": "OF-099",
+      "category": "customer-validation",
+      "parameters": {
+        "tenant": "beta",
+        "kind": "trim-spaces"
+      },
+      "framework_name": "test_risk_case[desktop-OF-099-customer-validation]",
+      "status": "PASSED",
+      "duration_seconds": 0.241
+    },
+    {
+      "case_id": "OF-100",
+      "category": "customer-validation",
+      "parameters": {
+        "tenant": "beta",
+        "kind": "unicode"
+      },
+      "framework_name": "test_risk_case[desktop-OF-100-customer-validation]",
+      "status": "PASSED",
+      "duration_seconds": 0.254
+    },
+    {
+      "case_id": "OF-101",
+      "category": "customer-validation",
+      "parameters": {
+        "tenant": "beta",
+        "kind": "blank"
+      },
+      "framework_name": "test_risk_case[desktop-OF-101-customer-validation]",
+      "status": "PASSED",
+      "duration_seconds": 0.278
+    },
+    {
+      "case_id": "OF-102",
+      "category": "customer-validation",
+      "parameters": {
+        "tenant": "beta",
+        "kind": "spaces-only"
+      },
+      "framework_name": "test_risk_case[desktop-OF-102-customer-validation]",
+      "status": "PASSED",
+      "duration_seconds": 0.29
+    },
+    {
+      "case_id": "OF-103",
+      "category": "search",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "kind": "customer-exact"
+      },
+      "framework_name": "test_risk_case[desktop-OF-103-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.252
+    },
+    {
+      "case_id": "OF-104",
+      "category": "search",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "kind": "customer-partial"
+      },
+      "framework_name": "test_risk_case[desktop-OF-104-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.306
+    },
+    {
+      "case_id": "OF-105",
+      "category": "search",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "kind": "customer-upcase"
+      },
+      "framework_name": "test_risk_case[desktop-OF-105-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.276
+    },
+    {
+      "case_id": "OF-106",
+      "category": "search",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "kind": "customer-lowcase"
+      },
+      "framework_name": "test_risk_case[desktop-OF-106-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.245
+    },
+    {
+      "case_id": "OF-107",
+      "category": "search",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "kind": "customer-trimmed"
+      },
+      "framework_name": "test_risk_case[desktop-OF-107-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.248
+    },
+    {
+      "case_id": "OF-108",
+      "category": "search",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "kind": "id-exact"
+      },
+      "framework_name": "test_risk_case[desktop-OF-108-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.256
+    },
+    {
+      "case_id": "OF-109",
+      "category": "search",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "kind": "id-partial"
+      },
+      "framework_name": "test_risk_case[desktop-OF-109-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.237
+    },
+    {
+      "case_id": "OF-110",
+      "category": "search",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "kind": "no-match"
+      },
+      "framework_name": "test_risk_case[desktop-OF-110-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.251
+    },
+    {
+      "case_id": "OF-111",
+      "category": "search",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "kind": "customer-exact"
+      },
+      "framework_name": "test_risk_case[desktop-OF-111-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.266
+    },
+    {
+      "case_id": "OF-112",
+      "category": "search",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "kind": "customer-partial"
+      },
+      "framework_name": "test_risk_case[desktop-OF-112-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.259
+    },
+    {
+      "case_id": "OF-113",
+      "category": "search",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "kind": "customer-upcase"
+      },
+      "framework_name": "test_risk_case[desktop-OF-113-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.255
+    },
+    {
+      "case_id": "OF-114",
+      "category": "search",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "kind": "customer-lowcase"
+      },
+      "framework_name": "test_risk_case[desktop-OF-114-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.291
+    },
+    {
+      "case_id": "OF-115",
+      "category": "search",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "kind": "customer-trimmed"
+      },
+      "framework_name": "test_risk_case[desktop-OF-115-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.244
+    },
+    {
+      "case_id": "OF-116",
+      "category": "search",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "kind": "id-exact"
+      },
+      "framework_name": "test_risk_case[desktop-OF-116-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.255
+    },
+    {
+      "case_id": "OF-117",
+      "category": "search",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "kind": "id-partial"
+      },
+      "framework_name": "test_risk_case[desktop-OF-117-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.26
+    },
+    {
+      "case_id": "OF-118",
+      "category": "search",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "kind": "no-match"
+      },
+      "framework_name": "test_risk_case[desktop-OF-118-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.232
+    },
+    {
+      "case_id": "OF-119",
+      "category": "search",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "kind": "customer-exact"
+      },
+      "framework_name": "test_risk_case[desktop-OF-119-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.261
+    },
+    {
+      "case_id": "OF-120",
+      "category": "search",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "kind": "customer-partial"
+      },
+      "framework_name": "test_risk_case[desktop-OF-120-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.267
+    },
+    {
+      "case_id": "OF-121",
+      "category": "search",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "kind": "customer-upcase"
+      },
+      "framework_name": "test_risk_case[desktop-OF-121-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.265
+    },
+    {
+      "case_id": "OF-122",
+      "category": "search",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "kind": "customer-lowcase"
+      },
+      "framework_name": "test_risk_case[desktop-OF-122-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.289
+    },
+    {
+      "case_id": "OF-123",
+      "category": "search",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "kind": "customer-trimmed"
+      },
+      "framework_name": "test_risk_case[desktop-OF-123-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.251
+    },
+    {
+      "case_id": "OF-124",
+      "category": "search",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "kind": "id-exact"
+      },
+      "framework_name": "test_risk_case[desktop-OF-124-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.265
+    },
+    {
+      "case_id": "OF-125",
+      "category": "search",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "kind": "id-partial"
+      },
+      "framework_name": "test_risk_case[desktop-OF-125-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.25
+    },
+    {
+      "case_id": "OF-126",
+      "category": "search",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "kind": "no-match"
+      },
+      "framework_name": "test_risk_case[desktop-OF-126-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.231
+    },
+    {
+      "case_id": "OF-127",
+      "category": "search",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "kind": "customer-exact"
+      },
+      "framework_name": "test_risk_case[desktop-OF-127-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.256
+    },
+    {
+      "case_id": "OF-128",
+      "category": "search",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "kind": "customer-partial"
+      },
+      "framework_name": "test_risk_case[desktop-OF-128-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.261
+    },
+    {
+      "case_id": "OF-129",
+      "category": "search",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "kind": "customer-upcase"
+      },
+      "framework_name": "test_risk_case[desktop-OF-129-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.261
+    },
+    {
+      "case_id": "OF-130",
+      "category": "search",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "kind": "customer-lowcase"
+      },
+      "framework_name": "test_risk_case[desktop-OF-130-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.257
+    },
+    {
+      "case_id": "OF-131",
+      "category": "search",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "kind": "customer-trimmed"
+      },
+      "framework_name": "test_risk_case[desktop-OF-131-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.271
+    },
+    {
+      "case_id": "OF-132",
+      "category": "search",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "kind": "id-exact"
+      },
+      "framework_name": "test_risk_case[desktop-OF-132-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.282
+    },
+    {
+      "case_id": "OF-133",
+      "category": "search",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "kind": "id-partial"
+      },
+      "framework_name": "test_risk_case[desktop-OF-133-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.276
+    },
+    {
+      "case_id": "OF-134",
+      "category": "search",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "kind": "no-match"
+      },
+      "framework_name": "test_risk_case[desktop-OF-134-search]",
+      "status": "PASSED",
+      "duration_seconds": 0.245
+    },
+    {
+      "case_id": "OF-135",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "sku": "LAMP",
+        "state": "processing"
+      },
+      "framework_name": "test_risk_case[desktop-OF-135-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.261
+    },
+    {
+      "case_id": "OF-136",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "sku": "LAMP",
+        "state": "cancelled"
+      },
+      "framework_name": "test_risk_case[desktop-OF-136-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.279
+    },
+    {
+      "case_id": "OF-137",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "sku": "MUG",
+        "state": "processing"
+      },
+      "framework_name": "test_risk_case[desktop-OF-137-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.225
+    },
+    {
+      "case_id": "OF-138",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "sku": "MUG",
+        "state": "cancelled"
+      },
+      "framework_name": "test_risk_case[desktop-OF-138-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.257
+    },
+    {
+      "case_id": "OF-139",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "sku": "CABLE",
+        "state": "processing"
+      },
+      "framework_name": "test_risk_case[desktop-OF-139-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.256
+    },
+    {
+      "case_id": "OF-140",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "sku": "CABLE",
+        "state": "cancelled"
+      },
+      "framework_name": "test_risk_case[desktop-OF-140-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.242
+    },
+    {
+      "case_id": "OF-141",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "sku": "LAMP",
+        "state": "processing"
+      },
+      "framework_name": "test_risk_case[desktop-OF-141-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.259
+    },
+    {
+      "case_id": "OF-142",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "sku": "LAMP",
+        "state": "cancelled"
+      },
+      "framework_name": "test_risk_case[desktop-OF-142-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.24
+    },
+    {
+      "case_id": "OF-143",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "sku": "MUG",
+        "state": "processing"
+      },
+      "framework_name": "test_risk_case[desktop-OF-143-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.27
+    },
+    {
+      "case_id": "OF-144",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "sku": "MUG",
+        "state": "cancelled"
+      },
+      "framework_name": "test_risk_case[desktop-OF-144-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.259
+    },
+    {
+      "case_id": "OF-145",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "sku": "CABLE",
+        "state": "processing"
+      },
+      "framework_name": "test_risk_case[desktop-OF-145-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.263
+    },
+    {
+      "case_id": "OF-146",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "sku": "CABLE",
+        "state": "cancelled"
+      },
+      "framework_name": "test_risk_case[desktop-OF-146-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.259
+    },
+    {
+      "case_id": "OF-147",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "sku": "LAMP",
+        "state": "processing"
+      },
+      "framework_name": "test_risk_case[desktop-OF-147-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.288
+    },
+    {
+      "case_id": "OF-148",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "sku": "LAMP",
+        "state": "cancelled"
+      },
+      "framework_name": "test_risk_case[desktop-OF-148-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.245
+    },
+    {
+      "case_id": "OF-149",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "sku": "MUG",
+        "state": "processing"
+      },
+      "framework_name": "test_risk_case[desktop-OF-149-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.315
+    },
+    {
+      "case_id": "OF-150",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "sku": "MUG",
+        "state": "cancelled"
+      },
+      "framework_name": "test_risk_case[desktop-OF-150-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.264
+    },
+    {
+      "case_id": "OF-151",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "sku": "CABLE",
+        "state": "processing"
+      },
+      "framework_name": "test_risk_case[desktop-OF-151-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.271
+    },
+    {
+      "case_id": "OF-152",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "sku": "CABLE",
+        "state": "cancelled"
+      },
+      "framework_name": "test_risk_case[desktop-OF-152-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.296
+    },
+    {
+      "case_id": "OF-153",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "sku": "LAMP",
+        "state": "processing"
+      },
+      "framework_name": "test_risk_case[desktop-OF-153-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.234
+    },
+    {
+      "case_id": "OF-154",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "sku": "LAMP",
+        "state": "cancelled"
+      },
+      "framework_name": "test_risk_case[desktop-OF-154-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.264
+    },
+    {
+      "case_id": "OF-155",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "sku": "MUG",
+        "state": "processing"
+      },
+      "framework_name": "test_risk_case[desktop-OF-155-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.267
+    },
+    {
+      "case_id": "OF-156",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "sku": "MUG",
+        "state": "cancelled"
+      },
+      "framework_name": "test_risk_case[desktop-OF-156-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.226
+    },
+    {
+      "case_id": "OF-157",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "sku": "CABLE",
+        "state": "processing"
+      },
+      "framework_name": "test_risk_case[desktop-OF-157-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.224
+    },
+    {
+      "case_id": "OF-158",
+      "category": "role-state",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "sku": "CABLE",
+        "state": "cancelled"
+      },
+      "framework_name": "test_risk_case[desktop-OF-158-role-state]",
+      "status": "PASSED",
+      "duration_seconds": 0.222
+    },
+    {
+      "case_id": "OF-159",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "kind": "confirm"
+      },
+      "framework_name": "test_risk_case[desktop-OF-159-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.312
+    },
+    {
+      "case_id": "OF-160",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "kind": "dismiss-confirm"
+      },
+      "framework_name": "test_risk_case[desktop-OF-160-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.394
+    },
+    {
+      "case_id": "OF-161",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "kind": "filter-abandons"
+      },
+      "framework_name": "test_risk_case[desktop-OF-161-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.416
+    },
+    {
+      "case_id": "OF-162",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "kind": "logout-abandons"
+      },
+      "framework_name": "test_risk_case[desktop-OF-162-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.515
+    },
+    {
+      "case_id": "OF-163",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "kind": "confirm"
+      },
+      "framework_name": "test_risk_case[desktop-OF-163-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.344
+    },
+    {
+      "case_id": "OF-164",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "kind": "dismiss-confirm"
+      },
+      "framework_name": "test_risk_case[desktop-OF-164-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.378
+    },
+    {
+      "case_id": "OF-165",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "kind": "filter-abandons"
+      },
+      "framework_name": "test_risk_case[desktop-OF-165-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.394
+    },
+    {
+      "case_id": "OF-166",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "kind": "logout-abandons"
+      },
+      "framework_name": "test_risk_case[desktop-OF-166-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.516
+    },
+    {
+      "case_id": "OF-167",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "kind": "confirm"
+      },
+      "framework_name": "test_risk_case[desktop-OF-167-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.331
+    },
+    {
+      "case_id": "OF-168",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "kind": "dismiss-confirm"
+      },
+      "framework_name": "test_risk_case[desktop-OF-168-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.383
+    },
+    {
+      "case_id": "OF-169",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "kind": "filter-abandons"
+      },
+      "framework_name": "test_risk_case[desktop-OF-169-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.415
+    },
+    {
+      "case_id": "OF-170",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "kind": "logout-abandons"
+      },
+      "framework_name": "test_risk_case[desktop-OF-170-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.491
+    },
+    {
+      "case_id": "OF-171",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "kind": "confirm"
+      },
+      "framework_name": "test_risk_case[desktop-OF-171-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.324
+    },
+    {
+      "case_id": "OF-172",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "kind": "dismiss-confirm"
+      },
+      "framework_name": "test_risk_case[desktop-OF-172-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.392
+    },
+    {
+      "case_id": "OF-173",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "kind": "filter-abandons"
+      },
+      "framework_name": "test_risk_case[desktop-OF-173-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.398
+    },
+    {
+      "case_id": "OF-174",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "kind": "logout-abandons"
+      },
+      "framework_name": "test_risk_case[desktop-OF-174-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.501
+    },
+    {
+      "case_id": "OF-175",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "kind": "confirm"
+      },
+      "framework_name": "test_risk_case[desktop-OF-175-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.313
+    },
+    {
+      "case_id": "OF-176",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "kind": "dismiss-confirm"
+      },
+      "framework_name": "test_risk_case[desktop-OF-176-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.37
+    },
+    {
+      "case_id": "OF-177",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "kind": "filter-abandons"
+      },
+      "framework_name": "test_risk_case[desktop-OF-177-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.396
+    },
+    {
+      "case_id": "OF-178",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "kind": "logout-abandons"
+      },
+      "framework_name": "test_risk_case[desktop-OF-178-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.492
+    },
+    {
+      "case_id": "OF-179",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "kind": "confirm"
+      },
+      "framework_name": "test_risk_case[desktop-OF-179-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.332
+    },
+    {
+      "case_id": "OF-180",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "kind": "dismiss-confirm"
+      },
+      "framework_name": "test_risk_case[desktop-OF-180-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.403
+    },
+    {
+      "case_id": "OF-181",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "kind": "filter-abandons"
+      },
+      "framework_name": "test_risk_case[desktop-OF-181-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.42
+    },
+    {
+      "case_id": "OF-182",
+      "category": "cancel-lifecycle",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "kind": "logout-abandons"
+      },
+      "framework_name": "test_risk_case[desktop-OF-182-cancel-lifecycle]",
+      "status": "PASSED",
+      "duration_seconds": 0.492
+    },
+    {
+      "case_id": "OF-183",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "count": 0
+      },
+      "framework_name": "test_risk_case[desktop-OF-183-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.239
+    },
+    {
+      "case_id": "OF-184",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "count": 1
+      },
+      "framework_name": "test_risk_case[desktop-OF-184-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.217
+    },
+    {
+      "case_id": "OF-185",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "count": 5
+      },
+      "framework_name": "test_risk_case[desktop-OF-185-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.234
+    },
+    {
+      "case_id": "OF-186",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "count": 6
+      },
+      "framework_name": "test_risk_case[desktop-OF-186-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.316
+    },
+    {
+      "case_id": "OF-187",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "manager",
+        "count": 11
+      },
+      "framework_name": "test_risk_case[desktop-OF-187-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.38
+    },
+    {
+      "case_id": "OF-188",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "count": 0
+      },
+      "framework_name": "test_risk_case[desktop-OF-188-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.216
+    },
+    {
+      "case_id": "OF-189",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "count": 1
+      },
+      "framework_name": "test_risk_case[desktop-OF-189-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.217
+    },
+    {
+      "case_id": "OF-190",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "count": 5
+      },
+      "framework_name": "test_risk_case[desktop-OF-190-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.234
+    },
+    {
+      "case_id": "OF-191",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "count": 6
+      },
+      "framework_name": "test_risk_case[desktop-OF-191-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.331
+    },
+    {
+      "case_id": "OF-192",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "alpha",
+        "role": "viewer",
+        "count": 11
+      },
+      "framework_name": "test_risk_case[desktop-OF-192-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.382
+    },
+    {
+      "case_id": "OF-193",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "count": 0
+      },
+      "framework_name": "test_risk_case[desktop-OF-193-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.233
+    },
+    {
+      "case_id": "OF-194",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "count": 1
+      },
+      "framework_name": "test_risk_case[desktop-OF-194-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.215
+    },
+    {
+      "case_id": "OF-195",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "count": 5
+      },
+      "framework_name": "test_risk_case[desktop-OF-195-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.239
+    },
+    {
+      "case_id": "OF-196",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "count": 6
+      },
+      "framework_name": "test_risk_case[desktop-OF-196-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.338
+    },
+    {
+      "case_id": "OF-197",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "beta",
+        "role": "manager",
+        "count": 11
+      },
+      "framework_name": "test_risk_case[desktop-OF-197-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.416
+    },
+    {
+      "case_id": "OF-198",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "count": 0
+      },
+      "framework_name": "test_risk_case[desktop-OF-198-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.239
+    },
+    {
+      "case_id": "OF-199",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "count": 1
+      },
+      "framework_name": "test_risk_case[desktop-OF-199-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.213
+    },
+    {
+      "case_id": "OF-200",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "count": 5
+      },
+      "framework_name": "test_risk_case[desktop-OF-200-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.237
+    },
+    {
+      "case_id": "OF-201",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "count": 6
+      },
+      "framework_name": "test_risk_case[desktop-OF-201-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.333
+    },
+    {
+      "case_id": "OF-202",
+      "category": "pagination",
+      "parameters": {
+        "tenant": "beta",
+        "role": "viewer",
+        "count": 11
+      },
+      "framework_name": "test_risk_case[desktop-OF-202-pagination]",
+      "status": "PASSED",
+      "duration_seconds": 0.4
+    },
+    {
+      "case_id": "OF-203",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "kind": "replay"
+      },
+      "framework_name": "test_risk_case[desktop-OF-203-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.235
+    },
+    {
+      "case_id": "OF-204",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "kind": "payload-conflict"
+      },
+      "framework_name": "test_risk_case[desktop-OF-204-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.224
+    },
+    {
+      "case_id": "OF-205",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "LAMP",
+        "kind": "other-tenant-key"
+      },
+      "framework_name": "test_risk_case[desktop-OF-205-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.24
+    },
+    {
+      "case_id": "OF-206",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "kind": "replay"
+      },
+      "framework_name": "test_risk_case[desktop-OF-206-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.231
+    },
+    {
+      "case_id": "OF-207",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "kind": "payload-conflict"
+      },
+      "framework_name": "test_risk_case[desktop-OF-207-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.232
+    },
+    {
+      "case_id": "OF-208",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "MUG",
+        "kind": "other-tenant-key"
+      },
+      "framework_name": "test_risk_case[desktop-OF-208-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.243
+    },
+    {
+      "case_id": "OF-209",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "kind": "replay"
+      },
+      "framework_name": "test_risk_case[desktop-OF-209-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.259
+    },
+    {
+      "case_id": "OF-210",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "kind": "payload-conflict"
+      },
+      "framework_name": "test_risk_case[desktop-OF-210-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.247
+    },
+    {
+      "case_id": "OF-211",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "alpha",
+        "sku": "CABLE",
+        "kind": "other-tenant-key"
+      },
+      "framework_name": "test_risk_case[desktop-OF-211-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.233
+    },
+    {
+      "case_id": "OF-212",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "kind": "replay"
+      },
+      "framework_name": "test_risk_case[desktop-OF-212-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.229
+    },
+    {
+      "case_id": "OF-213",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "kind": "payload-conflict"
+      },
+      "framework_name": "test_risk_case[desktop-OF-213-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.218
+    },
+    {
+      "case_id": "OF-214",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "LAMP",
+        "kind": "other-tenant-key"
+      },
+      "framework_name": "test_risk_case[desktop-OF-214-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.244
+    },
+    {
+      "case_id": "OF-215",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "kind": "replay"
+      },
+      "framework_name": "test_risk_case[desktop-OF-215-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.265
+    },
+    {
+      "case_id": "OF-216",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "kind": "payload-conflict"
+      },
+      "framework_name": "test_risk_case[desktop-OF-216-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.268
+    },
+    {
+      "case_id": "OF-217",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "MUG",
+        "kind": "other-tenant-key"
+      },
+      "framework_name": "test_risk_case[desktop-OF-217-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.24
+    },
+    {
+      "case_id": "OF-218",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "kind": "replay"
+      },
+      "framework_name": "test_risk_case[desktop-OF-218-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.229
+    },
+    {
+      "case_id": "OF-219",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "kind": "payload-conflict"
+      },
+      "framework_name": "test_risk_case[desktop-OF-219-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.217
+    },
+    {
+      "case_id": "OF-220",
+      "category": "idempotency",
+      "parameters": {
+        "tenant": "beta",
+        "sku": "CABLE",
+        "kind": "other-tenant-key"
+      },
+      "framework_name": "test_risk_case[desktop-OF-220-idempotency]",
+      "status": "PASSED",
+      "duration_seconds": 0.426
+    }
+  ]
+}

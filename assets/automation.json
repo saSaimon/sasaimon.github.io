@@ -5,11 +5,15 @@
       "id": "playwright-python",
       "title": "Playwright Python",
       "group": "Web automation",
-      "tag": "Python · Playwright · pytest",
+      "tag": "Python \u00b7 Playwright \u00b7 pytest",
       "summary": "Page objects, browser workflows, API-backed assertions, role/tenant checks, and independent run reports.",
       "path": "suites/playwright-python",
-      "status": "44/44 hosted browser executions passed (Chromium, WebKit, Firefox); 33 local passes, 11 Mac Firefox launch-blocked",
+      "status": "231/231 logical cases passed on local Chromium desktop; prior 44/44 hosted baseline passed",
       "evidence": [
+        [
+          "Expanded interactive report",
+          "reports/playwright-python-expanded/"
+        ],
         [
           "Interactive run report",
           "reports/playwright-python/"
@@ -28,11 +32,15 @@
       "id": "playwright-typescript",
       "title": "Playwright TypeScript",
       "group": "Web automation",
-      "tag": "TypeScript · Playwright Test",
+      "tag": "TypeScript \u00b7 Playwright Test",
       "summary": "Typed fixtures, browser and mobile viewport journeys, API reconciliation, reusable POM and trace reporting.",
       "path": "suites/playwright-typescript",
-      "status": "44/44 hosted browser executions passed (Chromium, WebKit, Firefox); 33 local passes, 11 Mac Firefox launch-blocked",
+      "status": "231/231 logical cases passed on local Chromium desktop; prior 44/44 hosted baseline passed",
       "evidence": [
+        [
+          "Expanded interactive report",
+          "reports/playwright-typescript-expanded/"
+        ],
         [
           "Interactive run report",
           "reports/playwright-typescript/"
@@ -51,11 +59,19 @@
       "id": "selenium-grid",
       "title": "Advanced Selenium Grid & AI diagnostics",
       "group": "Web automation",
-      "tag": "Python · Selenium · Grid · AI",
+      "tag": "Python \u00b7 Selenium \u00b7 Grid \u00b7 AI",
       "summary": "Explicit waits, page objects, remote Grid parallel execution, screenshots and advisory AI failure triage.",
       "path": "suites/selenium-grid",
-      "status": "14/14 actual remote Grid scenarios passed (Chrome + Firefox, 2 workers); 7/7 local Chrome passes",
+      "status": "251/251 logical cases passed on local Chrome with two workers; prior 14/14 hosted Chrome/Firefox Grid passed",
       "evidence": [
+        [
+          "Expanded interactive report",
+          "reports/selenium-grid-expanded/"
+        ],
+        [
+          "Expanded case evidence",
+          "https://github.com/saSaimon/orderflow-quality-platform/tree/main/suites/selenium-grid/evidence/expanded"
+        ],
         [
           "Run summary",
           "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/selenium-grid/evidence/local-chrome/summary.json"
@@ -74,11 +90,19 @@
       "id": "appium-selenium",
       "title": "Appium + Selenium",
       "group": "Mobile & cross-surface",
-      "tag": "Android · Appium · Selenium",
+      "tag": "Android \u00b7 Appium \u00b7 Selenium",
       "summary": "Native mobile interaction paired with browser and independent API verification of the same order lifecycle.",
       "path": "suites/appium-selenium",
-      "status": "4/4 actual native Android API 36 + Selenium + HTTP passed; hosted SDK rerun pending",
+      "status": "219 runnable risk cases; 114 API projections passed; prior 4/4 native cases passed locally and in hosted CI; expanded native runs pending",
       "evidence": [
+        [
+          "Expanded validation",
+          "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/appium-selenium/evidence/expanded-validation.json"
+        ],
+        [
+          "Risk inventory",
+          "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/appium-selenium/risk-manifest.json"
+        ],
         [
           "Executed report",
           "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/appium-selenium/evidence/local-report.json"
@@ -90,6 +114,10 @@
         [
           "CI runs",
           "https://github.com/saSaimon/orderflow-quality-platform/actions/workflows/orderflow-mobile-appium.yml"
+        ],
+        [
+          "Passing native baseline CI",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53045550971"
         ]
       ]
     },
@@ -97,11 +125,19 @@
       "id": "playwright-mobile-walker",
       "title": "Playwright + Python Mobile Walker",
       "group": "Mobile & cross-surface",
-      "tag": "Python · Appium · YAML · Playwright",
+      "tag": "Python \u00b7 Appium \u00b7 YAML \u00b7 Playwright",
       "summary": "Declarative mobile steps, accessibility locators and web-to-mobile state verification using a clean-room Walker.",
       "path": "suites/playwright-mobile-walker",
-      "status": "3/3 real native/browser scenarios, 39/39 steps passed; hosted SDK rerun pending",
+      "status": "219 runnable risk cases; 114 API projections passed; earlier 3/3 native journeys passed locally and in hosted CI; expanded native runs pending",
       "evidence": [
+        [
+          "Expanded validation",
+          "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-mobile-walker/evidence/expanded-validation.json"
+        ],
+        [
+          "Risk inventory",
+          "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-mobile-walker/risk-manifest.json"
+        ],
         [
           "Executed report",
           "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-mobile-walker/evidence/local-report.json"
@@ -109,6 +145,10 @@
         [
           "JUnit evidence",
           "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-mobile-walker/evidence/local-junit.xml"
+        ],
+        [
+          "Passing native baseline CI",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53045550971"
         ]
       ]
     },
@@ -116,11 +156,19 @@
       "id": "playwright-maestro",
       "title": "Playwright TypeScript + Maestro",
       "group": "Mobile & cross-surface",
-      "tag": "TypeScript · Playwright · Maestro",
+      "tag": "TypeScript \u00b7 Playwright \u00b7 Maestro",
       "summary": "Browser-created order verified and cancelled through a native mobile flow, reconciled through API and browser.",
       "path": "suites/playwright-maestro",
-      "status": "1/1 real cross-surface journey and 2/2 web smoke passed; hosted web job pass, native rerun pending",
+      "status": "216 new runnable cases; 18/18 browser/API passed, 198 native cases not yet run; prior native journey passed locally and in hosted CI",
       "evidence": [
+        [
+          "Case inventory",
+          "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-maestro/evidence/matrix-inventory.csv"
+        ],
+        [
+          "Expanded evidence",
+          "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-maestro/evidence/matrix-expansion-summary.json"
+        ],
         [
           "Cross-surface report",
           "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-maestro/evidence/cross-surface-summary.json"
@@ -132,6 +180,10 @@
         [
           "CI runs",
           "https://github.com/saSaimon/orderflow-quality-platform/actions/workflows/orderflow-maestro.yml"
+        ],
+        [
+          "Passing native baseline CI",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53045788972"
         ]
       ]
     },
@@ -139,11 +191,19 @@
       "id": "api-automation",
       "title": "REST API automation",
       "group": "API & performance",
-      "tag": "Python · REST · HTTP contracts",
+      "tag": "Python \u00b7 REST \u00b7 HTTP contracts",
       "summary": "Typed client, tenant isolation, authorization, idempotency, lifecycle and audit checks against real SQLite state.",
       "path": "suites/api-automation",
-      "status": "24/24 passed on each of Python 3.14 and 3.15; concurrency and audit checks",
+      "status": "249/249 cases passed on each of Python 3.14 and 3.15; independent SQLite reconciliation",
       "evidence": [
+        [
+          "Expanded interactive report",
+          "reports/api-automation-expanded/"
+        ],
+        [
+          "Expanded run report",
+          "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/api-automation/evidence/matrix/report.json"
+        ],
         [
           "Run evidence",
           "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/api-automation/evidence/report.json"
@@ -166,11 +226,23 @@
       "id": "postman-newman",
       "title": "Postman workflows + Newman",
       "group": "API & performance",
-      "tag": "Postman Collection · Newman · JavaScript",
+      "tag": "Postman Collection \u00b7 Newman \u00b7 JavaScript",
       "summary": "Multi-step authenticated collection, runtime variables, response assertions and independent state reconciliation.",
       "path": "suites/postman-newman",
-      "status": "39 actual requests; 117/117 assertions passed, zero failures",
+      "status": "249/249 cases passed, 450 HTTP steps and 1,350 assertions; DB oracle reconciled",
       "evidence": [
+        [
+          "Expanded interactive report",
+          "reports/postman-newman-expanded/"
+        ],
+        [
+          "Expanded run report",
+          "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/postman-newman/evidence/matrix/report.json"
+        ],
+        [
+          "Expanded importable collection",
+          "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/postman-newman/OrderFlow.matrix.postman_collection.json"
+        ],
         [
           "Run summary",
           "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/postman-newman/evidence/report.json"
@@ -189,11 +261,23 @@
       "id": "k6-performance",
       "title": "k6 performance testing",
       "group": "API & performance",
-      "tag": "Grafana k6 · Load profiles · Thresholds",
+      "tag": "Grafana k6 \u00b7 Load profiles \u00b7 Thresholds",
       "summary": "Parameterized local workload scenarios, percentile latency, business checks, threshold gates and reusable reports.",
       "path": "suites/k6-performance",
-      "status": "631 actual requests, 1,250/1,250 checks and 4 local threshold gates passed",
+      "status": "278/278 functional contract cases; 1,115 checks, 48 DB checks; four separate load profiles previously passed local gates",
       "evidence": [
+        [
+          "Expanded interactive report",
+          "reports/k6-performance-expanded/"
+        ],
+        [
+          "Contract matrix results",
+          "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/k6-performance/evidence/CONTRACT-RESULTS.md"
+        ],
+        [
+          "Per-case results",
+          "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/k6-performance/evidence/contract-local-cases.csv"
+        ],
         [
           "Profile results",
           "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/k6-performance/evidence/RESULTS.md"

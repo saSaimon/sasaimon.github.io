@@ -1,0 +1,17 @@
+{
+  "unique_design": 244,
+  "unique_executed": 244,
+  "expanded": {
+    "PASSED": 244,
+    "FAILED": 0,
+    "SKIPPED": 0
+  },
+  "all_pytest": {
+    "PASSED": 251,
+    "FAILED": 0,
+    "SKIPPED": 0
+  },
+  "legacy_or_other": 7,
+  "all_passed_cases_have_browser_and_http_observations": true,
+  "complete": true
+}

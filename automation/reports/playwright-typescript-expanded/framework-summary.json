@@ -1,0 +1,15 @@
+{
+  "suite": "Playwright TypeScript",
+  "started_with_fresh_fixture": true,
+  "projects": [
+    "chromium-desktop"
+  ],
+  "finished_utc": "2026-12-31T22:18:56.756Z",
+  "total": 231,
+  "passed": 231,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "duration_ms": 41004.215000000004,
+  "exit_code": 0
+}

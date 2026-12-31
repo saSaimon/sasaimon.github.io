@@ -1,0 +1,241 @@
+{
+  "scope": "Independent SQLite read-only state oracle; no application API used.",
+  "expected_new_orders": 9,
+  "actual_new_orders": 9,
+  "actual_order_count": 12,
+  "actual_audit_count": 21,
+  "actual_idempotency_count": 9,
+  "assertions": [
+    {
+      "assertion": "seed ORD-A-1001 exact row unchanged",
+      "passed": true
+    },
+    {
+      "assertion": "seed ORD-A-1001 exactly original create audit",
+      "passed": true
+    },
+    {
+      "assertion": "seed ORD-A-1002 exact row unchanged",
+      "passed": true
+    },
+    {
+      "assertion": "seed ORD-A-1002 exactly original create audit",
+      "passed": true
+    },
+    {
+      "assertion": "seed ORD-B-1001 exact row unchanged",
+      "passed": true
+    },
+    {
+      "assertion": "seed ORD-B-1001 exactly original create audit",
+      "passed": true
+    },
+    {
+      "assertion": "all successful idempotency namespaces exactly expected; all negatives non-mutating",
+      "passed": true
+    },
+    {
+      "assertion": "alpha contract-LIFE-001 exactly one idempotency record",
+      "passed": true,
+      "case_id": "LIFE-001"
+    },
+    {
+      "assertion": "alpha contract-LIFE-001 exact persisted order/price and cancelled state",
+      "passed": true,
+      "case_id": "LIFE-001"
+    },
+    {
+      "assertion": "alpha contract-LIFE-001 canonical payload retained",
+      "passed": true,
+      "case_id": "LIFE-001"
+    },
+    {
+      "assertion": "alpha contract-LIFE-001 exact ordered created/cancel audit",
+      "passed": true,
+      "case_id": "LIFE-001"
+    },
+    {
+      "assertion": "alpha contract-LIFE-002 exactly one idempotency record",
+      "passed": true,
+      "case_id": "LIFE-002"
+    },
+    {
+      "assertion": "alpha contract-LIFE-002 exact persisted order/price and cancelled state",
+      "passed": true,
+      "case_id": "LIFE-002"
+    },
+    {
+      "assertion": "alpha contract-LIFE-002 canonical payload retained",
+      "passed": true,
+      "case_id": "LIFE-002"
+    },
+    {
+      "assertion": "alpha contract-LIFE-002 exact ordered created/cancel audit",
+      "passed": true,
+      "case_id": "LIFE-002"
+    },
+    {
+      "assertion": "alpha contract-LIFE-003 exactly one idempotency record",
+      "passed": true,
+      "case_id": "LIFE-003"
+    },
+    {
+      "assertion": "alpha contract-LIFE-003 exact persisted order/price and cancelled state",
+      "passed": true,
+      "case_id": "LIFE-003"
+    },
+    {
+      "assertion": "alpha contract-LIFE-003 canonical payload retained",
+      "passed": true,
+      "case_id": "LIFE-003"
+    },
+    {
+      "assertion": "alpha contract-LIFE-003 exact ordered created/cancel audit",
+      "passed": true,
+      "case_id": "LIFE-003"
+    },
+    {
+      "assertion": "beta contract-LIFE-004 exactly one idempotency record",
+      "passed": true,
+      "case_id": "LIFE-004"
+    },
+    {
+      "assertion": "beta contract-LIFE-004 exact persisted order/price and cancelled state",
+      "passed": true,
+      "case_id": "LIFE-004"
+    },
+    {
+      "assertion": "beta contract-LIFE-004 canonical payload retained",
+      "passed": true,
+      "case_id": "LIFE-004"
+    },
+    {
+      "assertion": "beta contract-LIFE-004 exact ordered created/cancel audit",
+      "passed": true,
+      "case_id": "LIFE-004"
+    },
+    {
+      "assertion": "beta contract-LIFE-005 exactly one idempotency record",
+      "passed": true,
+      "case_id": "LIFE-005"
+    },
+    {
+      "assertion": "beta contract-LIFE-005 exact persisted order/price and cancelled state",
+      "passed": true,
+      "case_id": "LIFE-005"
+    },
+    {
+      "assertion": "beta contract-LIFE-005 canonical payload retained",
+      "passed": true,
+      "case_id": "LIFE-005"
+    },
+    {
+      "assertion": "beta contract-LIFE-005 exact ordered created/cancel audit",
+      "passed": true,
+      "case_id": "LIFE-005"
+    },
+    {
+      "assertion": "beta contract-LIFE-006 exactly one idempotency record",
+      "passed": true,
+      "case_id": "LIFE-006"
+    },
+    {
+      "assertion": "beta contract-LIFE-006 exact persisted order/price and cancelled state",
+      "passed": true,
+      "case_id": "LIFE-006"
+    },
+    {
+      "assertion": "beta contract-LIFE-006 canonical payload retained",
+      "passed": true,
+      "case_id": "LIFE-006"
+    },
+    {
+      "assertion": "beta contract-LIFE-006 exact ordered created/cancel audit",
+      "passed": true,
+      "case_id": "LIFE-006"
+    },
+    {
+      "assertion": "alpha contract-LIFE-007 exactly one idempotency record",
+      "passed": true,
+      "case_id": "LIFE-007"
+    },
+    {
+      "assertion": "alpha contract-LIFE-007 exact persisted order/price and cancelled state",
+      "passed": true,
+      "case_id": "LIFE-007"
+    },
+    {
+      "assertion": "alpha contract-LIFE-007 canonical payload retained",
+      "passed": true,
+      "case_id": "LIFE-007"
+    },
+    {
+      "assertion": "alpha contract-LIFE-007 exact ordered created/cancel audit",
+      "passed": true,
+      "case_id": "LIFE-007"
+    },
+    {
+      "assertion": "alpha contract-LIFE-008 exactly one idempotency record",
+      "passed": true,
+      "case_id": "LIFE-008"
+    },
+    {
+      "assertion": "alpha contract-LIFE-008 exact persisted order/price and cancelled state",
+      "passed": true,
+      "case_id": "LIFE-008"
+    },
+    {
+      "assertion": "alpha contract-LIFE-008 canonical payload retained",
+      "passed": true,
+      "case_id": "LIFE-008"
+    },
+    {
+      "assertion": "alpha contract-LIFE-008 exact ordered created/cancel audit",
+      "passed": true,
+      "case_id": "LIFE-008"
+    },
+    {
+      "assertion": "beta contract-LIFE-008 exactly one idempotency record",
+      "passed": true,
+      "case_id": "LIFE-008"
+    },
+    {
+      "assertion": "beta contract-LIFE-008 exact persisted order/price and cancelled state",
+      "passed": true,
+      "case_id": "LIFE-008"
+    },
+    {
+      "assertion": "beta contract-LIFE-008 canonical payload retained",
+      "passed": true,
+      "case_id": "LIFE-008"
+    },
+    {
+      "assertion": "beta contract-LIFE-008 exact ordered created/cancel audit",
+      "passed": true,
+      "case_id": "LIFE-008"
+    },
+    {
+      "assertion": "all new IDs unique, independent of tenant key reuse",
+      "passed": true
+    },
+    {
+      "assertion": "no unexpected order created by validation, role or conflict cases",
+      "passed": true
+    },
+    {
+      "assertion": "no unexpected audit events by denial, replay or repeat cancellation",
+      "passed": true
+    },
+    {
+      "assertion": "tenant counts exact",
+      "passed": true
+    },
+    {
+      "assertion": "no orphan event rows",
+      "passed": true
+    }
+  ],
+  "checks_passed": 48,
+  "checks_failed": 0,
+  "gate": "PASS"
+}

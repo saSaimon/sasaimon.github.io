@@ -1,0 +1,172 @@
+{
+  "scope": "local actual Chromium responsive navigation smoke",
+  "case_count": 33,
+  "passed": 33,
+  "cases": [
+    {
+      "viewport": 320,
+      "route": "/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/roles/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/project-management/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/product-management/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/technical-support/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/automation/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/engineering/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/research/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/certifications/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "scroll-driven experience navigation",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "role navigation and active tab",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/roles/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/project-management/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/product-management/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/technical-support/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/automation/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/engineering/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/research/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/certifications/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "scroll-driven experience navigation",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "role navigation and active tab",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/roles/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/project-management/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/product-management/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/technical-support/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/automation/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/engineering/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/research/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/certifications/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "scroll-driven experience navigation",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "role navigation and active tab",
+      "status": "PASS"
+    }
+  ]
+}

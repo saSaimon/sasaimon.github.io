@@ -1,0 +1,474 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites id="" name="" tests="231" failures="0" skipped="0" errors="0" time="41.004215">
+<testsuite name="orders.spec.ts" timestamp="2026-12-31T22:18:15.678Z" hostname="local-workstation" tests="11" failures="0" skipped="0" time="4.123" errors="0">
+<testcase name="TS-01 | Manager sign-in displays seeded order and shipped action restriction" classname="orders.spec.ts" time="0.397">
+</testcase>
+<testcase name="TS-02 | UI-created order reconciles computed backend amount and audit" classname="orders.spec.ts" time="0.476">
+<system-out>
+
+[[ATTACHMENT|artifacts/orders-TS-02-UI-created-or-a11ea-ed-backend-amount-and-audit-chromium-desktop/attachments/Created-order-synthetic-browser-evidence--5ca55e7e578940c543640a1f0730d8e4abbfcfed.png]]
+
+</system-out>
+</testcase>
+<testcase name="TS-03 | Confirmed cancel writes, dismissed cancel does not" classname="orders.spec.ts" time="0.438">
+</testcase>
+<testcase name="TS-04 | Viewer has read permission only; unauthorized writes leave state intact" classname="orders.spec.ts" time="0.293">
+</testcase>
+<testcase name="TS-05 | Tenant boundaries survive account switch and direct API lookup" classname="orders.spec.ts" time="0.488">
+</testcase>
+<testcase name="TS-06 | Status and text filtering reconcile with API result set" classname="orders.spec.ts" time="0.356">
+</testcase>
+<testcase name="TS-07 | Empty search can recover to original record without reload" classname="orders.spec.ts" time="0.324">
+</testcase>
+<testcase name="TS-08 | Pagination aligns with backend ordering; boundary transitions" classname="orders.spec.ts" time="0.387">
+</testcase>
+<testcase name="TS-09 | Duplicate request creates one visible order; conflicting payload rejected" classname="orders.spec.ts" time="0.301">
+</testcase>
+<testcase name="TS-10 | Invalid quantities and unconfirmed cancellation leave system unchanged" classname="orders.spec.ts" time="0.337">
+</testcase>
+<testcase name="TS-11 | Invalid browser form produces feedback, correction creates one order" classname="orders.spec.ts" time="0.326">
+</testcase>
+</testsuite>
+<testsuite name="risk-matrix.spec.ts" timestamp="2026-12-31T22:18:15.678Z" hostname="local-workstation" tests="220" failures="0" skipped="0" time="75.265" errors="0">
+<testcase name="OF-001 | create-quantity | alpha / LAMP / 1" classname="risk-matrix.spec.ts" time="0.305">
+</testcase>
+<testcase name="OF-002 | create-quantity | alpha / LAMP / 2" classname="risk-matrix.spec.ts" time="0.307">
+</testcase>
+<testcase name="OF-003 | create-quantity | alpha / LAMP / 3" classname="risk-matrix.spec.ts" time="0.33">
+</testcase>
+<testcase name="OF-004 | create-quantity | alpha / LAMP / 4" classname="risk-matrix.spec.ts" time="0.34">
+</testcase>
+<testcase name="OF-005 | create-quantity | alpha / LAMP / 5" classname="risk-matrix.spec.ts" time="0.324">
+</testcase>
+<testcase name="OF-006 | create-quantity | alpha / LAMP / 6" classname="risk-matrix.spec.ts" time="0.327">
+</testcase>
+<testcase name="OF-007 | create-quantity | alpha / LAMP / 7" classname="risk-matrix.spec.ts" time="0.345">
+</testcase>
+<testcase name="OF-008 | create-quantity | alpha / LAMP / 8" classname="risk-matrix.spec.ts" time="0.335">
+</testcase>
+<testcase name="OF-009 | create-quantity | alpha / LAMP / 9" classname="risk-matrix.spec.ts" time="0.327">
+</testcase>
+<testcase name="OF-010 | create-quantity | alpha / LAMP / 10" classname="risk-matrix.spec.ts" time="0.339">
+</testcase>
+<testcase name="OF-011 | create-quantity | alpha / MUG / 1" classname="risk-matrix.spec.ts" time="0.313">
+</testcase>
+<testcase name="OF-012 | create-quantity | alpha / MUG / 2" classname="risk-matrix.spec.ts" time="0.332">
+</testcase>
+<testcase name="OF-013 | create-quantity | alpha / MUG / 3" classname="risk-matrix.spec.ts" time="0.354">
+</testcase>
+<testcase name="OF-014 | create-quantity | alpha / MUG / 4" classname="risk-matrix.spec.ts" time="0.302">
+</testcase>
+<testcase name="OF-015 | create-quantity | alpha / MUG / 5" classname="risk-matrix.spec.ts" time="0.325">
+</testcase>
+<testcase name="OF-016 | create-quantity | alpha / MUG / 6" classname="risk-matrix.spec.ts" time="0.323">
+</testcase>
+<testcase name="OF-017 | create-quantity | alpha / MUG / 7" classname="risk-matrix.spec.ts" time="0.298">
+</testcase>
+<testcase name="OF-018 | create-quantity | alpha / MUG / 8" classname="risk-matrix.spec.ts" time="0.298">
+</testcase>
+<testcase name="OF-019 | create-quantity | alpha / MUG / 9" classname="risk-matrix.spec.ts" time="0.296">
+</testcase>
+<testcase name="OF-020 | create-quantity | alpha / MUG / 10" classname="risk-matrix.spec.ts" time="0.302">
+</testcase>
+<testcase name="OF-021 | create-quantity | alpha / CABLE / 1" classname="risk-matrix.spec.ts" time="0.305">
+</testcase>
+<testcase name="OF-022 | create-quantity | alpha / CABLE / 2" classname="risk-matrix.spec.ts" time="0.298">
+</testcase>
+<testcase name="OF-023 | create-quantity | alpha / CABLE / 3" classname="risk-matrix.spec.ts" time="0.316">
+</testcase>
+<testcase name="OF-024 | create-quantity | alpha / CABLE / 4" classname="risk-matrix.spec.ts" time="0.319">
+</testcase>
+<testcase name="OF-025 | create-quantity | alpha / CABLE / 5" classname="risk-matrix.spec.ts" time="0.31">
+</testcase>
+<testcase name="OF-026 | create-quantity | alpha / CABLE / 6" classname="risk-matrix.spec.ts" time="0.3">
+</testcase>
+<testcase name="OF-027 | create-quantity | alpha / CABLE / 7" classname="risk-matrix.spec.ts" time="0.305">
+</testcase>
+<testcase name="OF-028 | create-quantity | alpha / CABLE / 8" classname="risk-matrix.spec.ts" time="0.324">
+</testcase>
+<testcase name="OF-029 | create-quantity | alpha / CABLE / 9" classname="risk-matrix.spec.ts" time="0.343">
+</testcase>
+<testcase name="OF-030 | create-quantity | alpha / CABLE / 10" classname="risk-matrix.spec.ts" time="0.389">
+</testcase>
+<testcase name="OF-031 | create-quantity | beta / LAMP / 1" classname="risk-matrix.spec.ts" time="0.524">
+</testcase>
+<testcase name="OF-032 | create-quantity | beta / LAMP / 2" classname="risk-matrix.spec.ts" time="0.447">
+</testcase>
+<testcase name="OF-033 | create-quantity | beta / LAMP / 3" classname="risk-matrix.spec.ts" time="0.321">
+</testcase>
+<testcase name="OF-034 | create-quantity | beta / LAMP / 4" classname="risk-matrix.spec.ts" time="0.345">
+</testcase>
+<testcase name="OF-035 | create-quantity | beta / LAMP / 5" classname="risk-matrix.spec.ts" time="0.337">
+</testcase>
+<testcase name="OF-036 | create-quantity | beta / LAMP / 6" classname="risk-matrix.spec.ts" time="0.345">
+</testcase>
+<testcase name="OF-037 | create-quantity | beta / LAMP / 7" classname="risk-matrix.spec.ts" time="0.338">
+</testcase>
+<testcase name="OF-038 | create-quantity | beta / LAMP / 8" classname="risk-matrix.spec.ts" time="0.331">
+</testcase>
+<testcase name="OF-039 | create-quantity | beta / LAMP / 9" classname="risk-matrix.spec.ts" time="0.344">
+</testcase>
+<testcase name="OF-040 | create-quantity | beta / LAMP / 10" classname="risk-matrix.spec.ts" time="0.361">
+</testcase>
+<testcase name="OF-041 | create-quantity | beta / MUG / 1" classname="risk-matrix.spec.ts" time="0.378">
+</testcase>
+<testcase name="OF-042 | create-quantity | beta / MUG / 2" classname="risk-matrix.spec.ts" time="0.369">
+</testcase>
+<testcase name="OF-043 | create-quantity | beta / MUG / 3" classname="risk-matrix.spec.ts" time="0.325">
+</testcase>
+<testcase name="OF-044 | create-quantity | beta / MUG / 4" classname="risk-matrix.spec.ts" time="0.307">
+</testcase>
+<testcase name="OF-045 | create-quantity | beta / MUG / 5" classname="risk-matrix.spec.ts" time="0.285">
+</testcase>
+<testcase name="OF-046 | create-quantity | beta / MUG / 6" classname="risk-matrix.spec.ts" time="0.304">
+</testcase>
+<testcase name="OF-047 | create-quantity | beta / MUG / 7" classname="risk-matrix.spec.ts" time="0.308">
+</testcase>
+<testcase name="OF-048 | create-quantity | beta / MUG / 8" classname="risk-matrix.spec.ts" time="0.297">
+</testcase>
+<testcase name="OF-049 | create-quantity | beta / MUG / 9" classname="risk-matrix.spec.ts" time="0.298">
+</testcase>
+<testcase name="OF-050 | create-quantity | beta / MUG / 10" classname="risk-matrix.spec.ts" time="0.297">
+</testcase>
+<testcase name="OF-051 | create-quantity | beta / CABLE / 1" classname="risk-matrix.spec.ts" time="0.311">
+</testcase>
+<testcase name="OF-052 | create-quantity | beta / CABLE / 2" classname="risk-matrix.spec.ts" time="0.314">
+</testcase>
+<testcase name="OF-053 | create-quantity | beta / CABLE / 3" classname="risk-matrix.spec.ts" time="0.3">
+</testcase>
+<testcase name="OF-054 | create-quantity | beta / CABLE / 4" classname="risk-matrix.spec.ts" time="0.299">
+</testcase>
+<testcase name="OF-055 | create-quantity | beta / CABLE / 5" classname="risk-matrix.spec.ts" time="0.298">
+</testcase>
+<testcase name="OF-056 | create-quantity | beta / CABLE / 6" classname="risk-matrix.spec.ts" time="0.312">
+</testcase>
+<testcase name="OF-057 | create-quantity | beta / CABLE / 7" classname="risk-matrix.spec.ts" time="0.295">
+</testcase>
+<testcase name="OF-058 | create-quantity | beta / CABLE / 8" classname="risk-matrix.spec.ts" time="0.276">
+</testcase>
+<testcase name="OF-059 | create-quantity | beta / CABLE / 9" classname="risk-matrix.spec.ts" time="0.293">
+</testcase>
+<testcase name="OF-060 | create-quantity | beta / CABLE / 10" classname="risk-matrix.spec.ts" time="0.293">
+</testcase>
+<testcase name="OF-061 | invalid-quantity | alpha / LAMP / -1" classname="risk-matrix.spec.ts" time="0.347">
+</testcase>
+<testcase name="OF-062 | invalid-quantity | alpha / LAMP / 0" classname="risk-matrix.spec.ts" time="0.339">
+</testcase>
+<testcase name="OF-063 | invalid-quantity | alpha / LAMP / 11" classname="risk-matrix.spec.ts" time="0.344">
+</testcase>
+<testcase name="OF-064 | invalid-quantity | alpha / LAMP / 1.5" classname="risk-matrix.spec.ts" time="0.329">
+</testcase>
+<testcase name="OF-065 | invalid-quantity | alpha / LAMP / " classname="risk-matrix.spec.ts" time="0.33">
+</testcase>
+<testcase name="OF-066 | invalid-quantity | alpha / MUG / -1" classname="risk-matrix.spec.ts" time="0.353">
+</testcase>
+<testcase name="OF-067 | invalid-quantity | alpha / MUG / 0" classname="risk-matrix.spec.ts" time="0.365">
+</testcase>
+<testcase name="OF-068 | invalid-quantity | alpha / MUG / 11" classname="risk-matrix.spec.ts" time="0.37">
+</testcase>
+<testcase name="OF-069 | invalid-quantity | alpha / MUG / 1.5" classname="risk-matrix.spec.ts" time="0.356">
+</testcase>
+<testcase name="OF-070 | invalid-quantity | alpha / MUG / " classname="risk-matrix.spec.ts" time="0.366">
+</testcase>
+<testcase name="OF-071 | invalid-quantity | alpha / CABLE / -1" classname="risk-matrix.spec.ts" time="0.344">
+</testcase>
+<testcase name="OF-072 | invalid-quantity | alpha / CABLE / 0" classname="risk-matrix.spec.ts" time="0.335">
+</testcase>
+<testcase name="OF-073 | invalid-quantity | alpha / CABLE / 11" classname="risk-matrix.spec.ts" time="0.339">
+</testcase>
+<testcase name="OF-074 | invalid-quantity | alpha / CABLE / 1.5" classname="risk-matrix.spec.ts" time="0.362">
+</testcase>
+<testcase name="OF-075 | invalid-quantity | alpha / CABLE / " classname="risk-matrix.spec.ts" time="0.368">
+</testcase>
+<testcase name="OF-076 | invalid-quantity | beta / LAMP / -1" classname="risk-matrix.spec.ts" time="0.374">
+</testcase>
+<testcase name="OF-077 | invalid-quantity | beta / LAMP / 0" classname="risk-matrix.spec.ts" time="0.368">
+</testcase>
+<testcase name="OF-078 | invalid-quantity | beta / LAMP / 11" classname="risk-matrix.spec.ts" time="0.345">
+</testcase>
+<testcase name="OF-079 | invalid-quantity | beta / LAMP / 1.5" classname="risk-matrix.spec.ts" time="0.361">
+</testcase>
+<testcase name="OF-080 | invalid-quantity | beta / LAMP / " classname="risk-matrix.spec.ts" time="0.358">
+</testcase>
+<testcase name="OF-081 | invalid-quantity | beta / MUG / -1" classname="risk-matrix.spec.ts" time="0.357">
+</testcase>
+<testcase name="OF-082 | invalid-quantity | beta / MUG / 0" classname="risk-matrix.spec.ts" time="0.352">
+</testcase>
+<testcase name="OF-083 | invalid-quantity | beta / MUG / 11" classname="risk-matrix.spec.ts" time="0.358">
+</testcase>
+<testcase name="OF-084 | invalid-quantity | beta / MUG / 1.5" classname="risk-matrix.spec.ts" time="0.363">
+</testcase>
+<testcase name="OF-085 | invalid-quantity | beta / MUG / " classname="risk-matrix.spec.ts" time="0.341">
+</testcase>
+<testcase name="OF-086 | invalid-quantity | beta / CABLE / -1" classname="risk-matrix.spec.ts" time="0.341">
+</testcase>
+<testcase name="OF-087 | invalid-quantity | beta / CABLE / 0" classname="risk-matrix.spec.ts" time="0.337">
+</testcase>
+<testcase name="OF-088 | invalid-quantity | beta / CABLE / 11" classname="risk-matrix.spec.ts" time="0.358">
+</testcase>
+<testcase name="OF-089 | invalid-quantity | beta / CABLE / 1.5" classname="risk-matrix.spec.ts" time="0.363">
+</testcase>
+<testcase name="OF-090 | invalid-quantity | beta / CABLE / " classname="risk-matrix.spec.ts" time="0.367">
+</testcase>
+<testcase name="OF-091 | customer-validation | alpha / one-character" classname="risk-matrix.spec.ts" time="0.31">
+</testcase>
+<testcase name="OF-092 | customer-validation | alpha / max-120" classname="risk-matrix.spec.ts" time="0.306">
+</testcase>
+<testcase name="OF-093 | customer-validation | alpha / trim-spaces" classname="risk-matrix.spec.ts" time="0.321">
+</testcase>
+<testcase name="OF-094 | customer-validation | alpha / unicode" classname="risk-matrix.spec.ts" time="0.301">
+</testcase>
+<testcase name="OF-095 | customer-validation | alpha / blank" classname="risk-matrix.spec.ts" time="0.357">
+</testcase>
+<testcase name="OF-096 | customer-validation | alpha / spaces-only" classname="risk-matrix.spec.ts" time="0.358">
+</testcase>
+<testcase name="OF-097 | customer-validation | beta / one-character" classname="risk-matrix.spec.ts" time="0.294">
+</testcase>
+<testcase name="OF-098 | customer-validation | beta / max-120" classname="risk-matrix.spec.ts" time="0.317">
+</testcase>
+<testcase name="OF-099 | customer-validation | beta / trim-spaces" classname="risk-matrix.spec.ts" time="0.318">
+</testcase>
+<testcase name="OF-100 | customer-validation | beta / unicode" classname="risk-matrix.spec.ts" time="0.308">
+</testcase>
+<testcase name="OF-101 | customer-validation | beta / blank" classname="risk-matrix.spec.ts" time="0.344">
+</testcase>
+<testcase name="OF-102 | customer-validation | beta / spaces-only" classname="risk-matrix.spec.ts" time="0.334">
+</testcase>
+<testcase name="OF-103 | search | alpha / manager / customer-exact" classname="risk-matrix.spec.ts" time="0.295">
+</testcase>
+<testcase name="OF-104 | search | alpha / manager / customer-partial" classname="risk-matrix.spec.ts" time="0.32">
+</testcase>
+<testcase name="OF-105 | search | alpha / manager / customer-upcase" classname="risk-matrix.spec.ts" time="0.318">
+</testcase>
+<testcase name="OF-106 | search | alpha / manager / customer-lowcase" classname="risk-matrix.spec.ts" time="0.29">
+</testcase>
+<testcase name="OF-107 | search | alpha / manager / customer-trimmed" classname="risk-matrix.spec.ts" time="0.324">
+</testcase>
+<testcase name="OF-108 | search | alpha / manager / id-exact" classname="risk-matrix.spec.ts" time="0.311">
+</testcase>
+<testcase name="OF-109 | search | alpha / manager / id-partial" classname="risk-matrix.spec.ts" time="0.285">
+</testcase>
+<testcase name="OF-110 | search | alpha / manager / no-match" classname="risk-matrix.spec.ts" time="0.277">
+</testcase>
+<testcase name="OF-111 | search | alpha / viewer / customer-exact" classname="risk-matrix.spec.ts" time="0.296">
+</testcase>
+<testcase name="OF-112 | search | alpha / viewer / customer-partial" classname="risk-matrix.spec.ts" time="0.281">
+</testcase>
+<testcase name="OF-113 | search | alpha / viewer / customer-upcase" classname="risk-matrix.spec.ts" time="0.308">
+</testcase>
+<testcase name="OF-114 | search | alpha / viewer / customer-lowcase" classname="risk-matrix.spec.ts" time="0.317">
+</testcase>
+<testcase name="OF-115 | search | alpha / viewer / customer-trimmed" classname="risk-matrix.spec.ts" time="0.303">
+</testcase>
+<testcase name="OF-116 | search | alpha / viewer / id-exact" classname="risk-matrix.spec.ts" time="0.323">
+</testcase>
+<testcase name="OF-117 | search | alpha / viewer / id-partial" classname="risk-matrix.spec.ts" time="0.312">
+</testcase>
+<testcase name="OF-118 | search | alpha / viewer / no-match" classname="risk-matrix.spec.ts" time="0.312">
+</testcase>
+<testcase name="OF-119 | search | beta / manager / customer-exact" classname="risk-matrix.spec.ts" time="0.322">
+</testcase>
+<testcase name="OF-120 | search | beta / manager / customer-partial" classname="risk-matrix.spec.ts" time="0.329">
+</testcase>
+<testcase name="OF-121 | search | beta / manager / customer-upcase" classname="risk-matrix.spec.ts" time="0.306">
+</testcase>
+<testcase name="OF-122 | search | beta / manager / customer-lowcase" classname="risk-matrix.spec.ts" time="0.328">
+</testcase>
+<testcase name="OF-123 | search | beta / manager / customer-trimmed" classname="risk-matrix.spec.ts" time="0.341">
+</testcase>
+<testcase name="OF-124 | search | beta / manager / id-exact" classname="risk-matrix.spec.ts" time="0.308">
+</testcase>
+<testcase name="OF-125 | search | beta / manager / id-partial" classname="risk-matrix.spec.ts" time="0.311">
+</testcase>
+<testcase name="OF-126 | search | beta / manager / no-match" classname="risk-matrix.spec.ts" time="0.305">
+</testcase>
+<testcase name="OF-127 | search | beta / viewer / customer-exact" classname="risk-matrix.spec.ts" time="0.306">
+</testcase>
+<testcase name="OF-128 | search | beta / viewer / customer-partial" classname="risk-matrix.spec.ts" time="0.299">
+</testcase>
+<testcase name="OF-129 | search | beta / viewer / customer-upcase" classname="risk-matrix.spec.ts" time="0.327">
+</testcase>
+<testcase name="OF-130 | search | beta / viewer / customer-lowcase" classname="risk-matrix.spec.ts" time="0.303">
+</testcase>
+<testcase name="OF-131 | search | beta / viewer / customer-trimmed" classname="risk-matrix.spec.ts" time="0.307">
+</testcase>
+<testcase name="OF-132 | search | beta / viewer / id-exact" classname="risk-matrix.spec.ts" time="0.311">
+</testcase>
+<testcase name="OF-133 | search | beta / viewer / id-partial" classname="risk-matrix.spec.ts" time="0.302">
+</testcase>
+<testcase name="OF-134 | search | beta / viewer / no-match" classname="risk-matrix.spec.ts" time="0.311">
+</testcase>
+<testcase name="OF-135 | role-state | alpha / manager / LAMP / processing" classname="risk-matrix.spec.ts" time="0.319">
+</testcase>
+<testcase name="OF-136 | role-state | alpha / manager / LAMP / cancelled" classname="risk-matrix.spec.ts" time="0.327">
+</testcase>
+<testcase name="OF-137 | role-state | alpha / manager / MUG / processing" classname="risk-matrix.spec.ts" time="0.308">
+</testcase>
+<testcase name="OF-138 | role-state | alpha / manager / MUG / cancelled" classname="risk-matrix.spec.ts" time="0.32">
+</testcase>
+<testcase name="OF-139 | role-state | alpha / manager / CABLE / processing" classname="risk-matrix.spec.ts" time="0.316">
+</testcase>
+<testcase name="OF-140 | role-state | alpha / manager / CABLE / cancelled" classname="risk-matrix.spec.ts" time="0.307">
+</testcase>
+<testcase name="OF-141 | role-state | alpha / viewer / LAMP / processing" classname="risk-matrix.spec.ts" time="0.323">
+</testcase>
+<testcase name="OF-142 | role-state | alpha / viewer / LAMP / cancelled" classname="risk-matrix.spec.ts" time="0.334">
+</testcase>
+<testcase name="OF-143 | role-state | alpha / viewer / MUG / processing" classname="risk-matrix.spec.ts" time="0.298">
+</testcase>
+<testcase name="OF-144 | role-state | alpha / viewer / MUG / cancelled" classname="risk-matrix.spec.ts" time="0.299">
+</testcase>
+<testcase name="OF-145 | role-state | alpha / viewer / CABLE / processing" classname="risk-matrix.spec.ts" time="0.296">
+</testcase>
+<testcase name="OF-146 | role-state | alpha / viewer / CABLE / cancelled" classname="risk-matrix.spec.ts" time="0.323">
+</testcase>
+<testcase name="OF-147 | role-state | beta / manager / LAMP / processing" classname="risk-matrix.spec.ts" time="0.318">
+</testcase>
+<testcase name="OF-148 | role-state | beta / manager / LAMP / cancelled" classname="risk-matrix.spec.ts" time="0.301">
+</testcase>
+<testcase name="OF-149 | role-state | beta / manager / MUG / processing" classname="risk-matrix.spec.ts" time="0.311">
+</testcase>
+<testcase name="OF-150 | role-state | beta / manager / MUG / cancelled" classname="risk-matrix.spec.ts" time="0.339">
+</testcase>
+<testcase name="OF-151 | role-state | beta / manager / CABLE / processing" classname="risk-matrix.spec.ts" time="0.309">
+</testcase>
+<testcase name="OF-152 | role-state | beta / manager / CABLE / cancelled" classname="risk-matrix.spec.ts" time="0.297">
+</testcase>
+<testcase name="OF-153 | role-state | beta / viewer / LAMP / processing" classname="risk-matrix.spec.ts" time="0.332">
+</testcase>
+<testcase name="OF-154 | role-state | beta / viewer / LAMP / cancelled" classname="risk-matrix.spec.ts" time="0.327">
+</testcase>
+<testcase name="OF-155 | role-state | beta / viewer / MUG / processing" classname="risk-matrix.spec.ts" time="0.312">
+</testcase>
+<testcase name="OF-156 | role-state | beta / viewer / MUG / cancelled" classname="risk-matrix.spec.ts" time="0.334">
+</testcase>
+<testcase name="OF-157 | role-state | beta / viewer / CABLE / processing" classname="risk-matrix.spec.ts" time="0.311">
+</testcase>
+<testcase name="OF-158 | role-state | beta / viewer / CABLE / cancelled" classname="risk-matrix.spec.ts" time="0.288">
+</testcase>
+<testcase name="OF-159 | cancel-lifecycle | alpha / LAMP / confirm" classname="risk-matrix.spec.ts" time="0.416">
+</testcase>
+<testcase name="OF-160 | cancel-lifecycle | alpha / LAMP / dismiss-confirm" classname="risk-matrix.spec.ts" time="0.459">
+</testcase>
+<testcase name="OF-161 | cancel-lifecycle | alpha / LAMP / filter-abandons" classname="risk-matrix.spec.ts" time="0.46">
+</testcase>
+<testcase name="OF-162 | cancel-lifecycle | alpha / LAMP / logout-abandons" classname="risk-matrix.spec.ts" time="0.577">
+</testcase>
+<testcase name="OF-163 | cancel-lifecycle | alpha / MUG / confirm" classname="risk-matrix.spec.ts" time="0.409">
+</testcase>
+<testcase name="OF-164 | cancel-lifecycle | alpha / MUG / dismiss-confirm" classname="risk-matrix.spec.ts" time="0.443">
+</testcase>
+<testcase name="OF-165 | cancel-lifecycle | alpha / MUG / filter-abandons" classname="risk-matrix.spec.ts" time="0.484">
+</testcase>
+<testcase name="OF-166 | cancel-lifecycle | alpha / MUG / logout-abandons" classname="risk-matrix.spec.ts" time="0.539">
+</testcase>
+<testcase name="OF-167 | cancel-lifecycle | alpha / CABLE / confirm" classname="risk-matrix.spec.ts" time="0.388">
+</testcase>
+<testcase name="OF-168 | cancel-lifecycle | alpha / CABLE / dismiss-confirm" classname="risk-matrix.spec.ts" time="0.431">
+</testcase>
+<testcase name="OF-169 | cancel-lifecycle | alpha / CABLE / filter-abandons" classname="risk-matrix.spec.ts" time="0.461">
+</testcase>
+<testcase name="OF-170 | cancel-lifecycle | alpha / CABLE / logout-abandons" classname="risk-matrix.spec.ts" time="0.577">
+</testcase>
+<testcase name="OF-171 | cancel-lifecycle | beta / LAMP / confirm" classname="risk-matrix.spec.ts" time="0.374">
+</testcase>
+<testcase name="OF-172 | cancel-lifecycle | beta / LAMP / dismiss-confirm" classname="risk-matrix.spec.ts" time="0.441">
+</testcase>
+<testcase name="OF-173 | cancel-lifecycle | beta / LAMP / filter-abandons" classname="risk-matrix.spec.ts" time="0.471">
+</testcase>
+<testcase name="OF-174 | cancel-lifecycle | beta / LAMP / logout-abandons" classname="risk-matrix.spec.ts" time="0.557">
+</testcase>
+<testcase name="OF-175 | cancel-lifecycle | beta / MUG / confirm" classname="risk-matrix.spec.ts" time="0.35">
+</testcase>
+<testcase name="OF-176 | cancel-lifecycle | beta / MUG / dismiss-confirm" classname="risk-matrix.spec.ts" time="0.42">
+</testcase>
+<testcase name="OF-177 | cancel-lifecycle | beta / MUG / filter-abandons" classname="risk-matrix.spec.ts" time="0.503">
+</testcase>
+<testcase name="OF-178 | cancel-lifecycle | beta / MUG / logout-abandons" classname="risk-matrix.spec.ts" time="0.564">
+</testcase>
+<testcase name="OF-179 | cancel-lifecycle | beta / CABLE / confirm" classname="risk-matrix.spec.ts" time="0.375">
+</testcase>
+<testcase name="OF-180 | cancel-lifecycle | beta / CABLE / dismiss-confirm" classname="risk-matrix.spec.ts" time="0.441">
+</testcase>
+<testcase name="OF-181 | cancel-lifecycle | beta / CABLE / filter-abandons" classname="risk-matrix.spec.ts" time="0.472">
+</testcase>
+<testcase name="OF-182 | cancel-lifecycle | beta / CABLE / logout-abandons" classname="risk-matrix.spec.ts" time="0.552">
+</testcase>
+<testcase name="OF-183 | pagination | alpha / manager / 0" classname="risk-matrix.spec.ts" time="0.298">
+</testcase>
+<testcase name="OF-184 | pagination | alpha / manager / 1" classname="risk-matrix.spec.ts" time="0.274">
+</testcase>
+<testcase name="OF-185 | pagination | alpha / manager / 5" classname="risk-matrix.spec.ts" time="0.31">
+</testcase>
+<testcase name="OF-186 | pagination | alpha / manager / 6" classname="risk-matrix.spec.ts" time="0.404">
+</testcase>
+<testcase name="OF-187 | pagination | alpha / manager / 11" classname="risk-matrix.spec.ts" time="0.469">
+</testcase>
+<testcase name="OF-188 | pagination | alpha / viewer / 0" classname="risk-matrix.spec.ts" time="0.303">
+</testcase>
+<testcase name="OF-189 | pagination | alpha / viewer / 1" classname="risk-matrix.spec.ts" time="0.289">
+</testcase>
+<testcase name="OF-190 | pagination | alpha / viewer / 5" classname="risk-matrix.spec.ts" time="0.336">
+</testcase>
+<testcase name="OF-191 | pagination | alpha / viewer / 6" classname="risk-matrix.spec.ts" time="0.392">
+</testcase>
+<testcase name="OF-192 | pagination | alpha / viewer / 11" classname="risk-matrix.spec.ts" time="0.47">
+</testcase>
+<testcase name="OF-193 | pagination | beta / manager / 0" classname="risk-matrix.spec.ts" time="0.3">
+</testcase>
+<testcase name="OF-194 | pagination | beta / manager / 1" classname="risk-matrix.spec.ts" time="0.272">
+</testcase>
+<testcase name="OF-195 | pagination | beta / manager / 5" classname="risk-matrix.spec.ts" time="0.307">
+</testcase>
+<testcase name="OF-196 | pagination | beta / manager / 6" classname="risk-matrix.spec.ts" time="0.418">
+</testcase>
+<testcase name="OF-197 | pagination | beta / manager / 11" classname="risk-matrix.spec.ts" time="0.474">
+</testcase>
+<testcase name="OF-198 | pagination | beta / viewer / 0" classname="risk-matrix.spec.ts" time="0.284">
+</testcase>
+<testcase name="OF-199 | pagination | beta / viewer / 1" classname="risk-matrix.spec.ts" time="0.288">
+</testcase>
+<testcase name="OF-200 | pagination | beta / viewer / 5" classname="risk-matrix.spec.ts" time="0.306">
+</testcase>
+<testcase name="OF-201 | pagination | beta / viewer / 6" classname="risk-matrix.spec.ts" time="0.427">
+</testcase>
+<testcase name="OF-202 | pagination | beta / viewer / 11" classname="risk-matrix.spec.ts" time="0.516">
+</testcase>
+<testcase name="OF-203 | idempotency | alpha / LAMP / replay" classname="risk-matrix.spec.ts" time="0.321">
+</testcase>
+<testcase name="OF-204 | idempotency | alpha / LAMP / payload-conflict" classname="risk-matrix.spec.ts" time="0.295">
+</testcase>
+<testcase name="OF-205 | idempotency | alpha / LAMP / other-tenant-key" classname="risk-matrix.spec.ts" time="0.351">
+</testcase>
+<testcase name="OF-206 | idempotency | alpha / MUG / replay" classname="risk-matrix.spec.ts" time="0.321">
+</testcase>
+<testcase name="OF-207 | idempotency | alpha / MUG / payload-conflict" classname="risk-matrix.spec.ts" time="0.292">
+</testcase>
+<testcase name="OF-208 | idempotency | alpha / MUG / other-tenant-key" classname="risk-matrix.spec.ts" time="0.307">
+</testcase>
+<testcase name="OF-209 | idempotency | alpha / CABLE / replay" classname="risk-matrix.spec.ts" time="0.314">
+</testcase>
+<testcase name="OF-210 | idempotency | alpha / CABLE / payload-conflict" classname="risk-matrix.spec.ts" time="0.313">
+</testcase>
+<testcase name="OF-211 | idempotency | alpha / CABLE / other-tenant-key" classname="risk-matrix.spec.ts" time="0.302">
+</testcase>
+<testcase name="OF-212 | idempotency | beta / LAMP / replay" classname="risk-matrix.spec.ts" time="0.322">
+</testcase>
+<testcase name="OF-213 | idempotency | beta / LAMP / payload-conflict" classname="risk-matrix.spec.ts" time="0.304">
+</testcase>
+<testcase name="OF-214 | idempotency | beta / LAMP / other-tenant-key" classname="risk-matrix.spec.ts" time="0.308">
+</testcase>
+<testcase name="OF-215 | idempotency | beta / MUG / replay" classname="risk-matrix.spec.ts" time="0.325">
+</testcase>
+<testcase name="OF-216 | idempotency | beta / MUG / payload-conflict" classname="risk-matrix.spec.ts" time="0.291">
+</testcase>
+<testcase name="OF-217 | idempotency | beta / MUG / other-tenant-key" classname="risk-matrix.spec.ts" time="0.3">
+</testcase>
+<testcase name="OF-218 | idempotency | beta / CABLE / replay" classname="risk-matrix.spec.ts" time="0.3">
+</testcase>
+<testcase name="OF-219 | idempotency | beta / CABLE / payload-conflict" classname="risk-matrix.spec.ts" time="0.306">
+</testcase>
+<testcase name="OF-220 | idempotency | beta / CABLE / other-tenant-key" classname="risk-matrix.spec.ts" time="0.314">
+</testcase>
+</testsuite>
+</testsuites>
