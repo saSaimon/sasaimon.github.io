@@ -1,0 +1,5 @@
+﻿name,task,target,forecast,variance_business_days
+Foundation ready,D08,2027-02-12,2027-02-12,0
+Feature integrated,D17,2027-02-26,2027-02-26,0
+Release candidate ready,D27,2027-03-11,2027-03-11,0
+Go/no-go target,D28,2027-03-12,2027-03-12,0

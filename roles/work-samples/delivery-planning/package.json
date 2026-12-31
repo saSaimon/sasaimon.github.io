@@ -1,0 +1,1 @@
+{"name":"delivery-planning-lab","version":"1.0.0","private":true,"scripts":{"test:dashboard":"node tests/dashboard-smoke.mjs"},"devDependencies":{"playwright":"1.66.1"}}

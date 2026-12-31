@@ -1,0 +1,203 @@
+{
+  "funnel": {
+    "signup": 240,
+    "workspace_created": 206,
+    "import_succeeded": 122,
+    "first_exception_resolved": 89
+  },
+  "feedback_n": 96,
+  "top_rice": {
+    "id": "O1",
+    "opportunity": "Guided CSV mapping and retry",
+    "reach": "84",
+    "reach_basis": "workspace-created minus import-success",
+    "impact": "2",
+    "confidence": "0.8",
+    "effort_person_months": "2",
+    "assumption": "Assume guided mapping materially reduces import friction; effort is product-engineering estimate not measured",
+    "score": 67.2,
+    "stress_score": 33.6
+  },
+  "experiment": {
+    "eligible_baseline_numerator": 89,
+    "eligible_baseline_denominator": 206,
+    "baseline_rate": 0.4320388349514563,
+    "target_absolute_mde": 0.1,
+    "target_rate_assumption": 0.5320388349514563,
+    "alpha_two_sided": 0.05,
+    "power": 0.8,
+    "raw_per_arm": 390.75655977719214,
+    "minimum_mature_per_arm": 391,
+    "enrollment_target_per_arm_with_10pct_buffer": 435,
+    "total_enrollment_target": 870,
+    "status": "PLANNED_NOT_RUN",
+    "observed_uplift": null
+  },
+  "validation": {
+    "checks": [
+      {
+        "name": "240 declared unique synthetic workspace IDs",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "No personal fields in synthetic dataset",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "All accounts labeled synthetic and mature for seven-day metric",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "All events belong to known workspaces and allowed stage",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "No duplicate workspace-stage events",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "All workspaces have signup event at day zero",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "All funnel sequences are nested and chronological",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Exact declared funnel totals",
+        "passed": true,
+        "detail": "{'signup': 240, 'workspace_created': 206, 'import_succeeded': 122, 'first_exception_resolved': 89}"
+      },
+      {
+        "name": "Total event count reconciles stage totals",
+        "passed": true,
+        "detail": "657"
+      },
+      {
+        "name": "Segment totals reconcile every stage",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "96 unique synthetic feedback records and workspaces",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Feedback references valid workspaces and matching segments",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Feedback stage matches funnel event evidence",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Feedback counts reconcile",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Unique opportunity IDs",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Reach reconciles to disclosed cohort O1",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "RICE assumptions within declared scale O1",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Reach reconciles to disclosed cohort O2",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "RICE assumptions within declared scale O2",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Reach reconciles to disclosed cohort O3",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "RICE assumptions within declared scale O3",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Reach reconciles to disclosed cohort O4",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "RICE assumptions within declared scale O4",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Reach reconciles to disclosed cohort O5",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "RICE assumptions within declared scale O5",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "RICE selected O1 and score reconciles",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "All stories trace to opportunity and release gate",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "All Must stories belong to chosen opportunity",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Story event names unique",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Roadmap gate order and ownership",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Decision register includes experiment and guardrails",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Experiment uses eligible baseline and positive MDE, no observed uplift",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": 32,
+    "total": 32,
+    "gate": "PASS"
+  }
+}

@@ -1,0 +1,6722 @@
+{
+  "seed_records": [
+    {
+      "id": "A1",
+      "tenant": "A",
+      "title": "alpha report",
+      "body": "Synthetic alpha <note>",
+      "state": "draft"
+    },
+    {
+      "id": "A2",
+      "tenant": "A",
+      "title": "budget 100%",
+      "body": "100% coverage",
+      "state": "draft"
+    },
+    {
+      "id": "A3",
+      "tenant": "A",
+      "title": "literal_under",
+      "body": "quote O'Reilly & archive",
+      "state": "locked"
+    },
+    {
+      "id": "B1",
+      "tenant": "B",
+      "title": "alpha report",
+      "body": "Synthetic B <note>",
+      "state": "draft"
+    },
+    {
+      "id": "B2",
+      "tenant": "B",
+      "title": "budget 100%",
+      "body": "100% coverage",
+      "state": "draft"
+    },
+    {
+      "id": "B3",
+      "tenant": "B",
+      "title": "literal_under",
+      "body": "quote O'Reilly & archive",
+      "state": "locked"
+    }
+  ],
+  "cases": [
+    {
+      "id": "SEC-A-ADMIN-A1-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "A1",
+              "tenant": "A",
+              "title": "alpha report",
+              "body": "Synthetic alpha <note>",
+              "state": "draft"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-A1-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/view/records/A1",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>alpha report</h1><p>Synthetic alpha &lt;note&gt;</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-A1-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 409,
+            "payload": {
+              "error": "confirmation_required"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-A1-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "A1",
+              "tenant": "A",
+              "title": "alpha report",
+              "body": "Synthetic alpha <note>",
+              "state": "locked"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "A1",
+          "tenant": "A",
+          "title": "alpha report",
+          "body": "Synthetic alpha <note>",
+          "state": "locked"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "A",
+          "record_id": "A1",
+          "action": "lock"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-A2-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "A2",
+              "tenant": "A",
+              "title": "budget 100%",
+              "body": "100% coverage",
+              "state": "draft"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-A2-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/view/records/A2",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>budget 100%</h1><p>100% coverage</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-A2-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 409,
+            "payload": {
+              "error": "confirmation_required"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-A2-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "A2",
+              "tenant": "A",
+              "title": "budget 100%",
+              "body": "100% coverage",
+              "state": "locked"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "A2",
+          "tenant": "A",
+          "title": "budget 100%",
+          "body": "100% coverage",
+          "state": "locked"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "A",
+          "record_id": "A2",
+          "action": "lock"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-A3-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "A3",
+              "tenant": "A",
+              "title": "literal_under",
+              "body": "quote O'Reilly & archive",
+              "state": "locked"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-A3-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/view/records/A3",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>literal_under</h1><p>quote O&#x27;Reilly &amp; archive</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-A3-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 409,
+            "payload": {
+              "error": "confirmation_required"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-A3-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 409,
+            "payload": {
+              "error": "invalid_state"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-B1-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-B1-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/view/records/B1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-B1-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-B1-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-B2-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-B2-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/view/records/B2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-B2-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-B2-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-B3-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-B3-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/view/records/B3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-B3-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-ADMIN-B3-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-A1-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "A1",
+              "tenant": "A",
+              "title": "alpha report",
+              "body": "Synthetic alpha <note>",
+              "state": "draft"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-A1-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/view/records/A1",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>alpha report</h1><p>Synthetic alpha &lt;note&gt;</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-A1-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-A1-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-A2-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "A2",
+              "tenant": "A",
+              "title": "budget 100%",
+              "body": "100% coverage",
+              "state": "draft"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-A2-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/view/records/A2",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>budget 100%</h1><p>100% coverage</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-A2-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-A2-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-A3-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "A3",
+              "tenant": "A",
+              "title": "literal_under",
+              "body": "quote O'Reilly & archive",
+              "state": "locked"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-A3-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/view/records/A3",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>literal_under</h1><p>quote O&#x27;Reilly &amp; archive</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-A3-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-A3-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-B1-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-B1-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/view/records/B1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-B1-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-B1-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-B2-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-B2-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/view/records/B2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-B2-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-B2-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-B3-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-B3-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/view/records/B3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-B3-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-EDITOR-B3-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-A1-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "A1",
+              "tenant": "A",
+              "title": "alpha report",
+              "body": "Synthetic alpha <note>",
+              "state": "draft"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-A1-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/view/records/A1",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>alpha report</h1><p>Synthetic alpha &lt;note&gt;</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-A1-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-A1-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-A2-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "A2",
+              "tenant": "A",
+              "title": "budget 100%",
+              "body": "100% coverage",
+              "state": "draft"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-A2-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/view/records/A2",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>budget 100%</h1><p>100% coverage</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-A2-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-A2-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-A3-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "A3",
+              "tenant": "A",
+              "title": "literal_under",
+              "body": "quote O'Reilly & archive",
+              "state": "locked"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-A3-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/view/records/A3",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>literal_under</h1><p>quote O&#x27;Reilly &amp; archive</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-A3-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-A3-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-B1-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-B1-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/view/records/B1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-B1-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-B1-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-B2-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-B2-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/view/records/B2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-B2-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-B2-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-B3-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-B3-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/view/records/B3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-B3-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-A-VIEWER-B3-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-A1-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-A1-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/view/records/A1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-A1-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-A1-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-A2-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-A2-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/view/records/A2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-A2-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-A2-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-A3-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-A3-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/view/records/A3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-A3-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-A3-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-B1-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "B1",
+              "tenant": "B",
+              "title": "alpha report",
+              "body": "Synthetic B <note>",
+              "state": "draft"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-B1-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/view/records/B1",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>alpha report</h1><p>Synthetic B &lt;note&gt;</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-B1-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 409,
+            "payload": {
+              "error": "confirmation_required"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-B1-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "B1",
+              "tenant": "B",
+              "title": "alpha report",
+              "body": "Synthetic B <note>",
+              "state": "locked"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "B1",
+          "tenant": "B",
+          "title": "alpha report",
+          "body": "Synthetic B <note>",
+          "state": "locked"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "B",
+          "record_id": "B1",
+          "action": "lock"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-B2-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "B2",
+              "tenant": "B",
+              "title": "budget 100%",
+              "body": "100% coverage",
+              "state": "draft"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-B2-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/view/records/B2",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>budget 100%</h1><p>100% coverage</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-B2-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 409,
+            "payload": {
+              "error": "confirmation_required"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-B2-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "B2",
+              "tenant": "B",
+              "title": "budget 100%",
+              "body": "100% coverage",
+              "state": "locked"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "B2",
+          "tenant": "B",
+          "title": "budget 100%",
+          "body": "100% coverage",
+          "state": "locked"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "B",
+          "record_id": "B2",
+          "action": "lock"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-B3-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "B3",
+              "tenant": "B",
+              "title": "literal_under",
+              "body": "quote O'Reilly & archive",
+              "state": "locked"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-B3-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/view/records/B3",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>literal_under</h1><p>quote O&#x27;Reilly &amp; archive</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-B3-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 409,
+            "payload": {
+              "error": "confirmation_required"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-ADMIN-B3-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 409,
+            "payload": {
+              "error": "invalid_state"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-A1-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-A1-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/view/records/A1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-A1-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-A1-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-A2-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-A2-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/view/records/A2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-A2-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-A2-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-A3-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-A3-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/view/records/A3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-A3-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-A3-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-B1-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "B1",
+              "tenant": "B",
+              "title": "alpha report",
+              "body": "Synthetic B <note>",
+              "state": "draft"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-B1-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/view/records/B1",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>alpha report</h1><p>Synthetic B &lt;note&gt;</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-B1-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-B1-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-B2-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "B2",
+              "tenant": "B",
+              "title": "budget 100%",
+              "body": "100% coverage",
+              "state": "draft"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-B2-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/view/records/B2",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>budget 100%</h1><p>100% coverage</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-B2-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-B2-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-B3-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "B3",
+              "tenant": "B",
+              "title": "literal_under",
+              "body": "quote O'Reilly & archive",
+              "state": "locked"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-B3-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/view/records/B3",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>literal_under</h1><p>quote O&#x27;Reilly &amp; archive</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-B3-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-EDITOR-B3-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "PATCH",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-A1-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-A1-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/view/records/A1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-A1-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-A1-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-A2-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-A2-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/view/records/A2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-A2-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-A2-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/A2",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-A3-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-A3-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/view/records/A3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-A3-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-A3-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/A3",
+          "expected": {
+            "http": 404,
+            "payload": {
+              "error": "not_found"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-B1-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "B1",
+              "tenant": "B",
+              "title": "alpha report",
+              "body": "Synthetic B <note>",
+              "state": "draft"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-B1-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/view/records/B1",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>alpha report</h1><p>Synthetic B &lt;note&gt;</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-B1-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-B1-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-B2-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "B2",
+              "tenant": "B",
+              "title": "budget 100%",
+              "body": "100% coverage",
+              "state": "draft"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-B2-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/view/records/B2",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>budget 100%</h1><p>100% coverage</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-B2-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-B2-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/B2",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-B3-API",
+      "category": "record read authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "B3",
+              "tenant": "B",
+              "title": "literal_under",
+              "body": "quote O'Reilly & archive",
+              "state": "locked"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-B3-HTML",
+      "category": "rendering authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/view/records/B3",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>literal_under</h1><p>quote O&#x27;Reilly &amp; archive</p>"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-B3-LOCK-0",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": false,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-B-VIEWER-B3-LOCK-1",
+      "category": "role/tenant/confirmation/state",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "PATCH",
+          "path": "/api/records/B3",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-A-01",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": [
+                {
+                  "id": "A1",
+                  "tenant": "A",
+                  "title": "alpha report",
+                  "body": "Synthetic alpha <note>",
+                  "state": "draft"
+                },
+                {
+                  "id": "A2",
+                  "tenant": "A",
+                  "title": "budget 100%",
+                  "body": "100% coverage",
+                  "state": "draft"
+                },
+                {
+                  "id": "A3",
+                  "tenant": "A",
+                  "title": "literal_under",
+                  "body": "quote O'Reilly & archive",
+                  "state": "locked"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-A-02",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=alpha",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": [
+                {
+                  "id": "A1",
+                  "tenant": "A",
+                  "title": "alpha report",
+                  "body": "Synthetic alpha <note>",
+                  "state": "draft"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-A-03",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=ALPHA",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": [
+                {
+                  "id": "A1",
+                  "tenant": "A",
+                  "title": "alpha report",
+                  "body": "Synthetic alpha <note>",
+                  "state": "draft"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-A-04",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=budget",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": [
+                {
+                  "id": "A2",
+                  "tenant": "A",
+                  "title": "budget 100%",
+                  "body": "100% coverage",
+                  "state": "draft"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-A-05",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=100%25",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": [
+                {
+                  "id": "A2",
+                  "tenant": "A",
+                  "title": "budget 100%",
+                  "body": "100% coverage",
+                  "state": "draft"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-A-06",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=%25",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": [
+                {
+                  "id": "A2",
+                  "tenant": "A",
+                  "title": "budget 100%",
+                  "body": "100% coverage",
+                  "state": "draft"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-A-07",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=_",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": [
+                {
+                  "id": "A3",
+                  "tenant": "A",
+                  "title": "literal_under",
+                  "body": "quote O'Reilly & archive",
+                  "state": "locked"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-A-08",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=literal_under",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": [
+                {
+                  "id": "A3",
+                  "tenant": "A",
+                  "title": "literal_under",
+                  "body": "quote O'Reilly & archive",
+                  "state": "locked"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-A-09",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=literalXunder",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": []
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-A-10",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=%27",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": []
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-A-11",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=canary%27+OR+%27x%27%3D%27x",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": []
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-A-12",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=%5C",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": []
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-B-01",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": [
+                {
+                  "id": "B1",
+                  "tenant": "B",
+                  "title": "alpha report",
+                  "body": "Synthetic B <note>",
+                  "state": "draft"
+                },
+                {
+                  "id": "B2",
+                  "tenant": "B",
+                  "title": "budget 100%",
+                  "body": "100% coverage",
+                  "state": "draft"
+                },
+                {
+                  "id": "B3",
+                  "tenant": "B",
+                  "title": "literal_under",
+                  "body": "quote O'Reilly & archive",
+                  "state": "locked"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-B-02",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=alpha",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": [
+                {
+                  "id": "B1",
+                  "tenant": "B",
+                  "title": "alpha report",
+                  "body": "Synthetic B <note>",
+                  "state": "draft"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-B-03",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=ALPHA",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": [
+                {
+                  "id": "B1",
+                  "tenant": "B",
+                  "title": "alpha report",
+                  "body": "Synthetic B <note>",
+                  "state": "draft"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-B-04",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=budget",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": [
+                {
+                  "id": "B2",
+                  "tenant": "B",
+                  "title": "budget 100%",
+                  "body": "100% coverage",
+                  "state": "draft"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-B-05",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=100%25",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": [
+                {
+                  "id": "B2",
+                  "tenant": "B",
+                  "title": "budget 100%",
+                  "body": "100% coverage",
+                  "state": "draft"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-B-06",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=%25",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": [
+                {
+                  "id": "B2",
+                  "tenant": "B",
+                  "title": "budget 100%",
+                  "body": "100% coverage",
+                  "state": "draft"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-B-07",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=_",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": [
+                {
+                  "id": "B3",
+                  "tenant": "B",
+                  "title": "literal_under",
+                  "body": "quote O'Reilly & archive",
+                  "state": "locked"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-B-08",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=literal_under",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": [
+                {
+                  "id": "B3",
+                  "tenant": "B",
+                  "title": "literal_under",
+                  "body": "quote O'Reilly & archive",
+                  "state": "locked"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-B-09",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=literalXunder",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": []
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-B-10",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=%27",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": []
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-B-11",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=canary%27+OR+%27x%27%3D%27x",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": []
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEARCH-B-12",
+      "category": "literal parameterized search",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/records?q=%5C",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "records": []
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-ADMIN-GOOD",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 201,
+            "payload": {
+              "id": "AN4",
+              "tenant": "A",
+              "title": "new note",
+              "body": "body",
+              "state": "draft"
+            }
+          },
+          "body": {
+            "title": "  new note  ",
+            "body": "body",
+            "confirmed": true
+          }
+        },
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/view/records/AN4",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>new note</h1><p>body</p>"
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "AN4",
+          "tenant": "A",
+          "title": "new note",
+          "body": "body",
+          "state": "draft"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "A",
+          "record_id": "AN4",
+          "action": "create"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-ADMIN-EMPTY",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "   ",
+            "body": "body",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-ADMIN-MAX",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 201,
+            "payload": {
+              "id": "AN4",
+              "tenant": "A",
+              "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+              "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+              "state": "draft"
+            }
+          },
+          "body": {
+            "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+            "confirmed": true
+          }
+        },
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/view/records/AN4",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</h1><p>yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy</p>"
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "AN4",
+          "tenant": "A",
+          "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "state": "draft"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "A",
+          "record_id": "AN4",
+          "action": "create"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-ADMIN-TITLEOVER",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "body": "body",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-ADMIN-BODYOVER",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-ADMIN-NOCONF",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 409,
+            "payload": {
+              "error": "confirmation_required"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "body",
+            "confirmed": false
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-ADMIN-CANARY",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 201,
+            "payload": {
+              "id": "AN4",
+              "tenant": "A",
+              "title": "<qa-canary>",
+              "body": "<safe-canary>&\"'",
+              "state": "draft"
+            }
+          },
+          "body": {
+            "title": "<qa-canary>",
+            "body": "<safe-canary>&\"'",
+            "confirmed": true
+          }
+        },
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/view/records/AN4",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>&lt;qa-canary&gt;</h1><p>&lt;safe-canary&gt;&amp;&quot;&#x27;</p>"
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "AN4",
+          "tenant": "A",
+          "title": "<qa-canary>",
+          "body": "<safe-canary>&\"'",
+          "state": "draft"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "A",
+          "record_id": "AN4",
+          "action": "create"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-ADMIN-OVERRIDE",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "body",
+            "confirmed": true,
+            "tenant": "foreign"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-EDITOR-GOOD",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 201,
+            "payload": {
+              "id": "AN4",
+              "tenant": "A",
+              "title": "new note",
+              "body": "body",
+              "state": "draft"
+            }
+          },
+          "body": {
+            "title": "  new note  ",
+            "body": "body",
+            "confirmed": true
+          }
+        },
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/view/records/AN4",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>new note</h1><p>body</p>"
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "AN4",
+          "tenant": "A",
+          "title": "new note",
+          "body": "body",
+          "state": "draft"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "A",
+          "record_id": "AN4",
+          "action": "create"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-EDITOR-EMPTY",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "   ",
+            "body": "body",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-EDITOR-MAX",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 201,
+            "payload": {
+              "id": "AN4",
+              "tenant": "A",
+              "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+              "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+              "state": "draft"
+            }
+          },
+          "body": {
+            "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+            "confirmed": true
+          }
+        },
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/view/records/AN4",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</h1><p>yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy</p>"
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "AN4",
+          "tenant": "A",
+          "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "state": "draft"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "A",
+          "record_id": "AN4",
+          "action": "create"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-EDITOR-TITLEOVER",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "body": "body",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-EDITOR-BODYOVER",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-EDITOR-NOCONF",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 409,
+            "payload": {
+              "error": "confirmation_required"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "body",
+            "confirmed": false
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-EDITOR-CANARY",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 201,
+            "payload": {
+              "id": "AN4",
+              "tenant": "A",
+              "title": "<qa-canary>",
+              "body": "<safe-canary>&\"'",
+              "state": "draft"
+            }
+          },
+          "body": {
+            "title": "<qa-canary>",
+            "body": "<safe-canary>&\"'",
+            "confirmed": true
+          }
+        },
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/view/records/AN4",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>&lt;qa-canary&gt;</h1><p>&lt;safe-canary&gt;&amp;&quot;&#x27;</p>"
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "AN4",
+          "tenant": "A",
+          "title": "<qa-canary>",
+          "body": "<safe-canary>&\"'",
+          "state": "draft"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "A",
+          "record_id": "AN4",
+          "action": "create"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-EDITOR-OVERRIDE",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "body",
+            "confirmed": true,
+            "tenant": "foreign"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-VIEWER-GOOD",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "title": "  new note  ",
+            "body": "body",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-VIEWER-EMPTY",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "title": "   ",
+            "body": "body",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-VIEWER-MAX",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-VIEWER-TITLEOVER",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "body": "body",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-VIEWER-BODYOVER",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-VIEWER-NOCONF",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "body",
+            "confirmed": false
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-VIEWER-CANARY",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "title": "<qa-canary>",
+            "body": "<safe-canary>&\"'",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-A-VIEWER-OVERRIDE",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "body",
+            "confirmed": true,
+            "tenant": "foreign"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-ADMIN-GOOD",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 201,
+            "payload": {
+              "id": "BN4",
+              "tenant": "B",
+              "title": "new note",
+              "body": "body",
+              "state": "draft"
+            }
+          },
+          "body": {
+            "title": "  new note  ",
+            "body": "body",
+            "confirmed": true
+          }
+        },
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/view/records/BN4",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>new note</h1><p>body</p>"
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "BN4",
+          "tenant": "B",
+          "title": "new note",
+          "body": "body",
+          "state": "draft"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "B",
+          "record_id": "BN4",
+          "action": "create"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-ADMIN-EMPTY",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "   ",
+            "body": "body",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-ADMIN-MAX",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 201,
+            "payload": {
+              "id": "BN4",
+              "tenant": "B",
+              "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+              "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+              "state": "draft"
+            }
+          },
+          "body": {
+            "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+            "confirmed": true
+          }
+        },
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/view/records/BN4",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</h1><p>yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy</p>"
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "BN4",
+          "tenant": "B",
+          "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "state": "draft"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "B",
+          "record_id": "BN4",
+          "action": "create"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-ADMIN-TITLEOVER",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "body": "body",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-ADMIN-BODYOVER",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-ADMIN-NOCONF",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 409,
+            "payload": {
+              "error": "confirmation_required"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "body",
+            "confirmed": false
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-ADMIN-CANARY",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 201,
+            "payload": {
+              "id": "BN4",
+              "tenant": "B",
+              "title": "<qa-canary>",
+              "body": "<safe-canary>&\"'",
+              "state": "draft"
+            }
+          },
+          "body": {
+            "title": "<qa-canary>",
+            "body": "<safe-canary>&\"'",
+            "confirmed": true
+          }
+        },
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/view/records/BN4",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>&lt;qa-canary&gt;</h1><p>&lt;safe-canary&gt;&amp;&quot;&#x27;</p>"
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "BN4",
+          "tenant": "B",
+          "title": "<qa-canary>",
+          "body": "<safe-canary>&\"'",
+          "state": "draft"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "B",
+          "record_id": "BN4",
+          "action": "create"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-ADMIN-OVERRIDE",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "body",
+            "confirmed": true,
+            "tenant": "foreign"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-EDITOR-GOOD",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 201,
+            "payload": {
+              "id": "BN4",
+              "tenant": "B",
+              "title": "new note",
+              "body": "body",
+              "state": "draft"
+            }
+          },
+          "body": {
+            "title": "  new note  ",
+            "body": "body",
+            "confirmed": true
+          }
+        },
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/view/records/BN4",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>new note</h1><p>body</p>"
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "BN4",
+          "tenant": "B",
+          "title": "new note",
+          "body": "body",
+          "state": "draft"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "B",
+          "record_id": "BN4",
+          "action": "create"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-EDITOR-EMPTY",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "   ",
+            "body": "body",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-EDITOR-MAX",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 201,
+            "payload": {
+              "id": "BN4",
+              "tenant": "B",
+              "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+              "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+              "state": "draft"
+            }
+          },
+          "body": {
+            "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+            "confirmed": true
+          }
+        },
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/view/records/BN4",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</h1><p>yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy</p>"
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "BN4",
+          "tenant": "B",
+          "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "state": "draft"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "B",
+          "record_id": "BN4",
+          "action": "create"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-EDITOR-TITLEOVER",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "body": "body",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-EDITOR-BODYOVER",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-EDITOR-NOCONF",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 409,
+            "payload": {
+              "error": "confirmation_required"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "body",
+            "confirmed": false
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-EDITOR-CANARY",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 201,
+            "payload": {
+              "id": "BN4",
+              "tenant": "B",
+              "title": "<qa-canary>",
+              "body": "<safe-canary>&\"'",
+              "state": "draft"
+            }
+          },
+          "body": {
+            "title": "<qa-canary>",
+            "body": "<safe-canary>&\"'",
+            "confirmed": true
+          }
+        },
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/view/records/BN4",
+          "expected": {
+            "http": 200,
+            "payload": "<!doctype html><title>Record</title><h1>&lt;qa-canary&gt;</h1><p>&lt;safe-canary&gt;&amp;&quot;&#x27;</p>"
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "BN4",
+          "tenant": "B",
+          "title": "<qa-canary>",
+          "body": "<safe-canary>&\"'",
+          "state": "draft"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "B",
+          "record_id": "BN4",
+          "action": "create"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-EDITOR-OVERRIDE",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "body",
+            "confirmed": true,
+            "tenant": "foreign"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-VIEWER-GOOD",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "title": "  new note  ",
+            "body": "body",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-VIEWER-EMPTY",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "title": "   ",
+            "body": "body",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-VIEWER-MAX",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-VIEWER-TITLEOVER",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "body": "body",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-VIEWER-BODYOVER",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-VIEWER-NOCONF",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "body",
+            "confirmed": false
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-VIEWER-CANARY",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "title": "<qa-canary>",
+            "body": "<safe-canary>&\"'",
+            "confirmed": true
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-CREATE-B-VIEWER-OVERRIDE",
+      "category": "create validation/escaping",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 403,
+            "payload": {
+              "error": "forbidden"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "body",
+            "confirmed": true,
+            "tenant": "foreign"
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-AUTH-01",
+      "category": "opaque session authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": null,
+          "method": "GET",
+          "path": "/api/records",
+          "expected": {
+            "http": 401,
+            "payload": {
+              "error": "unauthenticated"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-AUTH-02",
+      "category": "opaque session authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "",
+          "method": "GET",
+          "path": "/api/records",
+          "expected": {
+            "http": 401,
+            "payload": {
+              "error": "unauthenticated"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-AUTH-03",
+      "category": "opaque session authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin",
+          "method": "GET",
+          "path": "/api/records",
+          "expected": {
+            "http": 401,
+            "payload": {
+              "error": "unauthenticated"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-AUTH-04",
+      "category": "opaque session authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-8",
+          "method": "GET",
+          "path": "/api/records",
+          "expected": {
+            "http": 401,
+            "payload": {
+              "error": "unauthenticated"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-AUTH-05",
+      "category": "opaque session authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-viewer-7",
+          "method": "GET",
+          "path": "/api/records",
+          "expected": {
+            "http": 401,
+            "payload": {
+              "error": "unauthenticated"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-AUTH-06",
+      "category": "opaque session authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-C-admin-7",
+          "method": "GET",
+          "path": "/api/records",
+          "expected": {
+            "http": 401,
+            "payload": {
+              "error": "unauthenticated"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-AUTH-07",
+      "category": "opaque session authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-revoked-1",
+          "method": "GET",
+          "path": "/api/records",
+          "expected": {
+            "http": 401,
+            "payload": {
+              "error": "unauthenticated"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-AUTH-08",
+      "category": "opaque session authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-revoked-1",
+          "method": "GET",
+          "path": "/api/records",
+          "expected": {
+            "http": 401,
+            "payload": {
+              "error": "unauthenticated"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-AUTH-09",
+      "category": "opaque session authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-a-admin-7",
+          "method": "GET",
+          "path": "/api/records",
+          "expected": {
+            "http": 401,
+            "payload": {
+              "error": "unauthenticated"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-AUTH-10",
+      "category": "opaque session authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7x",
+          "method": "GET",
+          "path": "/api/records",
+          "expected": {
+            "http": 401,
+            "payload": {
+              "error": "unauthenticated"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-AUTH-11",
+      "category": "opaque session authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "opaque.invalid",
+          "method": "GET",
+          "path": "/api/records",
+          "expected": {
+            "http": 401,
+            "payload": {
+              "error": "unauthenticated"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-AUTH-12",
+      "category": "opaque session authorization",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "null",
+          "method": "GET",
+          "path": "/api/records",
+          "expected": {
+            "http": 401,
+            "payload": {
+              "error": "unauthenticated"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-RATE-A-ADMIN",
+      "category": "bounded quota",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 2
+            }
+          }
+        },
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 1
+            }
+          }
+        },
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 0
+            }
+          }
+        },
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 429,
+            "payload": {
+              "error": "rate_limited"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {
+        "lab-A-admin-7": 3
+      }
+    },
+    {
+      "id": "SEC-RATE-A-EDITOR",
+      "category": "bounded quota",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 2
+            }
+          }
+        },
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 1
+            }
+          }
+        },
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 0
+            }
+          }
+        },
+        {
+          "token": "lab-A-editor-8",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 429,
+            "payload": {
+              "error": "rate_limited"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {
+        "lab-A-editor-8": 3
+      }
+    },
+    {
+      "id": "SEC-RATE-A-VIEWER",
+      "category": "bounded quota",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 2
+            }
+          }
+        },
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 1
+            }
+          }
+        },
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 0
+            }
+          }
+        },
+        {
+          "token": "lab-A-viewer-9",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 429,
+            "payload": {
+              "error": "rate_limited"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {
+        "lab-A-viewer-9": 3
+      }
+    },
+    {
+      "id": "SEC-RATE-B-ADMIN",
+      "category": "bounded quota",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 2
+            }
+          }
+        },
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 1
+            }
+          }
+        },
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 0
+            }
+          }
+        },
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 429,
+            "payload": {
+              "error": "rate_limited"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {
+        "lab-B-admin-7": 3
+      }
+    },
+    {
+      "id": "SEC-RATE-B-EDITOR",
+      "category": "bounded quota",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 2
+            }
+          }
+        },
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 1
+            }
+          }
+        },
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 0
+            }
+          }
+        },
+        {
+          "token": "lab-B-editor-8",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 429,
+            "payload": {
+              "error": "rate_limited"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {
+        "lab-B-editor-8": 3
+      }
+    },
+    {
+      "id": "SEC-RATE-B-VIEWER",
+      "category": "bounded quota",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 2
+            }
+          }
+        },
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 1
+            }
+          }
+        },
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 0
+            }
+          }
+        },
+        {
+          "token": "lab-B-viewer-9",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 429,
+            "payload": {
+              "error": "rate_limited"
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {
+        "lab-B-viewer-9": 3
+      }
+    },
+    {
+      "id": "SEC-WIRE-CONTENT",
+      "category": "wire validation/error minimization",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "",
+            "confirmed": true
+          },
+          "content_type": "text/plain",
+          "raw": false
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-WIRE-NULL",
+      "category": "wire validation/error minimization",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": "null",
+          "content_type": "application/json",
+          "raw": true
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-WIRE-ARRAY",
+      "category": "wire validation/error minimization",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": "[]",
+          "content_type": "application/json",
+          "raw": true
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-WIRE-BROKEN",
+      "category": "wire validation/error minimization",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": "{broken",
+          "content_type": "application/json",
+          "raw": true
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-WIRE-BOOL",
+      "category": "wire validation/error minimization",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "",
+            "confirmed": "true"
+          },
+          "content_type": "application/json",
+          "raw": false
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-WIRE-NUL",
+      "category": "wire validation/error minimization",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "note\u0000",
+            "body": "",
+            "confirmed": true
+          },
+          "content_type": "application/json",
+          "raw": false
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-WIRE-TYPE",
+      "category": "wire validation/error minimization",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": 42,
+            "body": "",
+            "confirmed": true
+          },
+          "content_type": "application/json",
+          "raw": false
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-WIRE-LENGTH",
+      "category": "wire validation/error minimization",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "POST",
+          "path": "/api/records",
+          "expected": {
+            "http": 400,
+            "payload": {
+              "error": "invalid_body"
+            }
+          },
+          "body": {
+            "title": "note",
+            "body": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "confirmed": true
+          },
+          "content_type": "application/json",
+          "raw": false
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEQ-A-LOCK-REPLAY",
+      "category": "write lifecycle",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "A1",
+              "tenant": "A",
+              "title": "alpha report",
+              "body": "Synthetic alpha <note>",
+              "state": "locked"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        },
+        {
+          "token": "lab-A-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 409,
+            "payload": {
+              "error": "invalid_state"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        },
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/api/records/A1",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "A1",
+              "tenant": "A",
+              "title": "alpha report",
+              "body": "Synthetic alpha <note>",
+              "state": "locked"
+            }
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "A1",
+          "tenant": "A",
+          "title": "alpha report",
+          "body": "Synthetic alpha <note>",
+          "state": "locked"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "A",
+          "record_id": "A1",
+          "action": "lock"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEQ-A-QUOTA-ISOLATION",
+      "category": "quota identity isolation",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 2
+            }
+          }
+        },
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 2
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {
+        "lab-A-admin-7": 1,
+        "lab-B-admin-7": 1
+      }
+    },
+    {
+      "id": "SEC-SEQ-B-LOCK-REPLAY",
+      "category": "write lifecycle",
+      "risk": "critical",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "B1",
+              "tenant": "B",
+              "title": "alpha report",
+              "body": "Synthetic B <note>",
+              "state": "locked"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        },
+        {
+          "token": "lab-B-admin-7",
+          "method": "PATCH",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 409,
+            "payload": {
+              "error": "invalid_state"
+            }
+          },
+          "body": {
+            "confirmed": true,
+            "state": "locked"
+          }
+        },
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/api/records/B1",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "id": "B1",
+              "tenant": "B",
+              "title": "alpha report",
+              "body": "Synthetic B <note>",
+              "state": "locked"
+            }
+          }
+        }
+      ],
+      "expected_changes": [
+        {
+          "id": "B1",
+          "tenant": "B",
+          "title": "alpha report",
+          "body": "Synthetic B <note>",
+          "state": "locked"
+        }
+      ],
+      "expected_events": [
+        {
+          "tenant": "B",
+          "record_id": "B1",
+          "action": "lock"
+        }
+      ],
+      "expected_quota": {}
+    },
+    {
+      "id": "SEC-SEQ-B-QUOTA-ISOLATION",
+      "category": "quota identity isolation",
+      "risk": "high",
+      "steps": [
+        {
+          "token": "lab-B-admin-7",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 2
+            }
+          }
+        },
+        {
+          "token": "lab-A-admin-7",
+          "method": "GET",
+          "path": "/api/quota",
+          "expected": {
+            "http": 200,
+            "payload": {
+              "remaining": 2
+            }
+          }
+        }
+      ],
+      "expected_changes": [],
+      "expected_events": [],
+      "expected_quota": {
+        "lab-B-admin-7": 1,
+        "lab-A-admin-7": 1
+      }
+    }
+  ]
+}

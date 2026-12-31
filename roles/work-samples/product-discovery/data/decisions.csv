@@ -1,0 +1,6 @@
+decision_id,stage,decision,rationale,tradeoff,owner,status,trigger_to_revisit
+D01,Discovery,Prioritize O1 guided CSV mapping,Largest measured funnel drop after workspace creation and feedback triangulation,Post-import guidance deferred,Product,Proposed,If validation conflicts with funnel or opportunity ranking
+D02,Design,Restrict MVP to preview validation and retry,Targets import completion with bounded engineering scope,No custom report export or layout,Product+Engineering,Proposed,If prototype cannot recover partial failures safely
+D03,Experiment,Randomize by workspace after creation,Matches eligibility and avoids teammate contamination,Primary effect applies to created workspaces only,Product+Data,Proposed,If assignment cannot be stable
+D04,Guardrails,Block rollout on cross-tenant exposure or duplicate durable records,Security and integrity outweigh conversion gain,May slow ramp,Security+Engineering,Proposed,Only after validated remediation and review
+D05,Measurement,No uplift claim until mature randomized trial,Prevents synthetic data from being mistaken for product impact,No immediate business impact claim,Product+Data,Proposed,When planned experiment meets sample and data quality gates

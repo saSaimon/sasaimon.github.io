@@ -1,0 +1,97 @@
+feedback_id,workspace_id,segment,stage_at_feedback,theme,synthetic_quote,simulated
+F001,W067,small,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F002,W005,small,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F003,W113,small,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F004,W049,small,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F005,W030,small,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F006,W174,mid,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F007,W134,mid,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F008,W208,large,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F009,W223,large,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F010,W193,mid,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F011,W221,large,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F012,W069,small,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F013,W150,mid,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F014,W010,small,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F015,W086,small,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F016,W039,small,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F017,W008,small,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F018,W132,mid,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F019,W106,small,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F020,W141,mid,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F021,W037,small,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F022,W235,large,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F023,W085,small,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F024,W165,mid,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F025,W231,large,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F026,W014,small,import_drop,mapping_confusing,I cannot tell which CSV column matches the dispatch field.,True
+F027,W121,mid,import_drop,retry_lost_progress,"A row fails, then I have to start the upload from scratch.",True
+F028,W228,large,import_drop,retry_lost_progress,"A row fails, then I have to start the upload from scratch.",True
+F029,W112,small,import_drop,retry_lost_progress,"A row fails, then I have to start the upload from scratch.",True
+F030,W011,small,import_drop,retry_lost_progress,"A row fails, then I have to start the upload from scratch.",True
+F031,W081,small,import_drop,retry_lost_progress,"A row fails, then I have to start the upload from scratch.",True
+F032,W036,small,import_drop,retry_lost_progress,"A row fails, then I have to start the upload from scratch.",True
+F033,W138,mid,import_drop,retry_lost_progress,"A row fails, then I have to start the upload from scratch.",True
+F034,W186,mid,import_drop,retry_lost_progress,"A row fails, then I have to start the upload from scratch.",True
+F035,W230,large,import_drop,retry_lost_progress,"A row fails, then I have to start the upload from scratch.",True
+F036,W143,mid,import_drop,retry_lost_progress,"A row fails, then I have to start the upload from scratch.",True
+F037,W126,mid,import_drop,retry_lost_progress,"A row fails, then I have to start the upload from scratch.",True
+F038,W032,small,import_drop,retry_lost_progress,"A row fails, then I have to start the upload from scratch.",True
+F039,W206,large,import_drop,retry_lost_progress,"A row fails, then I have to start the upload from scratch.",True
+F040,W017,small,import_drop,retry_lost_progress,"A row fails, then I have to start the upload from scratch.",True
+F041,W059,small,import_drop,permissions_unclear,I cannot tell who can connect the feed or edit an import.,True
+F042,W196,mid,import_drop,permissions_unclear,I cannot tell who can connect the feed or edit an import.,True
+F043,W070,small,import_drop,permissions_unclear,I cannot tell who can connect the feed or edit an import.,True
+F044,W075,small,import_drop,permissions_unclear,I cannot tell who can connect the feed or edit an import.,True
+F045,W152,mid,import_drop,permissions_unclear,I cannot tell who can connect the feed or edit an import.,True
+F046,W019,small,import_drop,permissions_unclear,I cannot tell who can connect the feed or edit an import.,True
+F047,W156,mid,import_drop,permissions_unclear,I cannot tell who can connect the feed or edit an import.,True
+F048,W162,mid,import_drop,permissions_unclear,I cannot tell who can connect the feed or edit an import.,True
+F049,W201,mid,activated,positive,I could resolve the first exception without asking another person.,True
+F050,W225,large,activated,positive,I could resolve the first exception without asking another person.,True
+F051,W053,small,activated,positive,I could resolve the first exception without asking another person.,True
+F052,W105,small,activated,positive,I could resolve the first exception without asking another person.,True
+F053,W115,small,activated,positive,I could resolve the first exception without asking another person.,True
+F054,W149,mid,activated,positive,I could resolve the first exception without asking another person.,True
+F055,W004,small,activated,positive,I could resolve the first exception without asking another person.,True
+F056,W226,large,activated,positive,I could resolve the first exception without asking another person.,True
+F057,W092,small,activated,positive,I could resolve the first exception without asking another person.,True
+F058,W144,mid,activated,positive,I could resolve the first exception without asking another person.,True
+F059,W041,small,activated,positive,I could resolve the first exception without asking another person.,True
+F060,W179,mid,activated,positive,I could resolve the first exception without asking another person.,True
+F061,W155,mid,activated,positive,I could resolve the first exception without asking another person.,True
+F062,W064,small,activated,positive,I could resolve the first exception without asking another person.,True
+F063,W110,small,activated,positive,I could resolve the first exception without asking another person.,True
+F064,W203,mid,activated,positive,I could resolve the first exception without asking another person.,True
+F065,W232,large,activated,positive,I could resolve the first exception without asking another person.,True
+F066,W093,small,activated,positive,I could resolve the first exception without asking another person.,True
+F067,W190,mid,activated,dashboard_layout,I want to reorder columns before starting the daily queue.,True
+F068,W104,small,activated,dashboard_layout,I want to reorder columns before starting the daily queue.,True
+F069,W161,mid,activated,dashboard_layout,I want to reorder columns before starting the daily queue.,True
+F070,W079,small,activated,dashboard_layout,I want to reorder columns before starting the daily queue.,True
+F071,W211,large,activated,dashboard_layout,I want to reorder columns before starting the daily queue.,True
+F072,W033,small,activated,dashboard_layout,I want to reorder columns before starting the daily queue.,True
+F073,W034,small,activated,report_export,I need a weekly exception export for my internal report.,True
+F074,W084,small,activated,report_export,I need a weekly exception export for my internal report.,True
+F075,W159,mid,activated,report_export,I need a weekly exception export for my internal report.,True
+F076,W127,mid,activated,report_export,I need a weekly exception export for my internal report.,True
+F077,W164,mid,import_not_activated,training_needed,I want a short example of what a resolved exception looks like.,True
+F078,W195,mid,import_not_activated,training_needed,I want a short example of what a resolved exception looks like.,True
+F079,W002,small,import_not_activated,training_needed,I want a short example of what a resolved exception looks like.,True
+F080,W022,small,import_not_activated,training_needed,I want a short example of what a resolved exception looks like.,True
+F081,W129,mid,import_not_activated,training_needed,I want a short example of what a resolved exception looks like.,True
+F082,W056,small,import_not_activated,training_needed,I want a short example of what a resolved exception looks like.,True
+F083,W137,mid,import_not_activated,training_needed,I want a short example of what a resolved exception looks like.,True
+F084,W107,small,import_not_activated,training_needed,I want a short example of what a resolved exception looks like.,True
+F085,W040,small,import_not_activated,training_needed,I want a short example of what a resolved exception looks like.,True
+F086,W031,small,import_not_activated,training_needed,I want a short example of what a resolved exception looks like.,True
+F087,W204,mid,import_not_activated,training_needed,I want a short example of what a resolved exception looks like.,True
+F088,W097,small,import_not_activated,training_needed,I want a short example of what a resolved exception looks like.,True
+F089,W015,small,import_not_activated,permissions_unclear,I cannot tell who can connect the feed or edit an import.,True
+F090,W151,mid,import_not_activated,permissions_unclear,I cannot tell who can connect the feed or edit an import.,True
+F091,W210,large,import_not_activated,permissions_unclear,I cannot tell who can connect the feed or edit an import.,True
+F092,W157,mid,import_not_activated,permissions_unclear,I cannot tell who can connect the feed or edit an import.,True
+F093,W096,small,not_created,create_friction,I was not sure what information was required to create a workspace.,True
+F094,W147,mid,not_created,create_friction,I was not sure what information was required to create a workspace.,True
+F095,W188,mid,not_created,create_friction,I was not sure what information was required to create a workspace.,True
+F096,W153,mid,not_created,create_friction,I was not sure what information was required to create a workspace.,True

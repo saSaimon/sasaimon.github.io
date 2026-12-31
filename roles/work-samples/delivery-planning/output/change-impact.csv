@@ -1,0 +1,33 @@
+﻿id,title,baseline_finish,simulated_finish,status
+D01,"Confirm release outcome, scope and owners",2027-02-01,2027-02-01,Unchanged
+D02,Specify inventory event contract and alert rules,2027-02-04,2027-02-04,Unchanged
+D06,Plan test environment and rollback mechanism,2027-02-03,2027-02-03,Unchanged
+D03,Design inventory alert preferences and states,2027-02-09,2027-02-09,Unchanged
+D04,Define event schema and idempotency contract,2027-02-09,2027-02-09,Unchanged
+D05,Design risk-based quality strategy,2027-02-08,2027-02-08,Unchanged
+D07,Threat model event and preference boundaries,2027-02-08,2027-02-08,Unchanged
+D18,Refine release acceptance and support playbook,2027-02-18,2027-02-18,Unchanged
+D08,Build API skeleton and contract stubs,2027-02-12,2027-02-12,Unchanged
+D09,Build frontend shell and test hooks,2027-02-11,2027-02-11,Unchanged
+D15,Run privacy design review and acceptance mapping,2027-02-17,2027-02-17,Unchanged
+C01,Specify configurable retention and deletion behavior,,2027-02-22,Added scope
+D10,Implement event ingestion and deduplication,2027-02-18,2027-02-18,Unchanged
+D12,Implement preference UI and validation,2027-02-19,2027-02-19,Unchanged
+D14,Build API/UI automation and test fixtures,2027-02-18,2027-02-18,Unchanged
+C02,Review retention design and failure states,,2027-03-01,Added scope
+D11,Implement threshold rules and preferences API,2027-02-24,2027-02-24,Unchanged
+D13,Implement alert history and empty states,2027-02-24,2027-02-24,Unchanged
+D16,Configure staging deployment and CI quality gate,2027-02-24,2027-02-24,Unchanged
+C03,Implement retention cleanup and deletion API,,2027-03-05,Added scope
+D17,Execute integrated feature verification,2027-02-26,2027-02-26,Unchanged
+D21,Resilience and rollback drill on staging,2027-03-03,2027-03-03,Unchanged
+C04,Verify retention boundaries and deletion lifecycle,,2027-03-09,Added scope
+D20,Verify accessibility and interaction regression,2027-03-03,2027-03-03,Unchanged
+D22,Resolve planned integration and security hardening,2027-03-03,2027-03-12,Forecast shifted
+D23,Frontend interaction polish and error messaging,2027-03-02,2027-03-02,Unchanged
+D19,Facilitate UAT against acceptance examples,2027-03-03,2027-03-12,Forecast shifted
+D24,Review privacy controls and release evidence,2027-03-02,2027-03-15,Forecast shifted
+D25,Run release-candidate regression,2027-03-09,2027-03-19,Forecast shifted
+D26,"Prepare release notes, support and rollback package",2027-03-05,2027-03-17,Forecast shifted
+D27,Build and verify release candidate,2027-03-11,2027-03-23,Forecast shifted
+D28,Facilitate release go/no-go decision,2027-03-12,2027-03-24,Forecast shifted

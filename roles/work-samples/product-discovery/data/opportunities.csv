@@ -1,0 +1,6 @@
+id,opportunity,reach,reach_basis,impact,confidence,effort_person_months,assumption
+O1,Guided CSV mapping and retry,84,workspace-created minus import-success,2,0.8,2,Assume guided mapping materially reduces import friction; effort is product-engineering estimate not measured
+O2,First-exception walkthrough,33,import-success minus activated,2,0.6,1.5,Assume one guided workflow helps non-activated teams
+O3,Workspace creation assistant,34,signup minus workspace-created,1,0.5,1,Assume existing creation friction can be reduced
+O4,Custom queue columns,89,activated cohort as upper bound,0.5,0.4,2,Assume engaged teams benefit; reach is an upper bound not verified demand
+O5,Weekly export enhancements,89,activated cohort as upper bound,0.5,0.4,2.5,Assume export aids recurring operations; reach is upper bound not verified demand

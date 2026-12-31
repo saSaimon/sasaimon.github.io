@@ -1,0 +1,8 @@
+gate,owner_role,required_evidence,baseline_status,decision_if_missing
+Acceptance and UAT,Product Analyst,Recorded acceptance examples and UAT outcomes,NOT VERIFIED,Hold production decision
+Functional/API/UI regression,QA Engineer,Executed results and triaged critical findings,NOT VERIFIED,Hold production decision
+Privacy and tenancy controls,Security Reviewer,Reviewed scoped access and retention evidence,NOT VERIFIED,Hold production decision
+CI and release candidate,Platform Engineer,Build artifact and staging smoke evidence,NOT VERIFIED,Hold production decision
+Rollback and monitoring,Platform Engineer,Rollback drill and monitoring checklist,NOT VERIFIED,Hold production decision
+Support readiness,Delivery Lead,Release notes and support handoff acknowledgment,NOT VERIFIED,Hold production decision
+Final go/no-go,Delivery Lead,Required gate evidence and authorized owner approvals,NOT VERIFIED,No release authorization

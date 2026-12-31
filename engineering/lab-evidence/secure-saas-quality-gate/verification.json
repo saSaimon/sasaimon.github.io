@@ -1,0 +1,8 @@
+{
+  "distinct_cases": 246,
+  "complete_clean_and_combined": true,
+  "mutation_families_detected": 8,
+  "clean_passed": 246,
+  "combined_failed": 202,
+  "actual_http_requests_clean": 282
+}

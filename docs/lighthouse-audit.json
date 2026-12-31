@@ -1,0 +1,90 @@
+{
+  "scope": "actual Lighthouse CLI 13.9.1 lab audits against live public pages; mobile simulated, not field Core Web Vitals or Google rank",
+  "before": [
+    {
+      "route": "https://sasaimon.github.io/evidence/",
+      "timestamp": "2026-12-31T23:21:24.652Z",
+      "lighthouse_version": "13.9.1",
+      "form_factor": "mobile",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 1188.6475,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 1188.6475,
+          "unit": "millisecond"
+        },
+        "total-blocking-time": {
+          "value": 4,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "speed-index": {
+          "value": 1877.8257718291284,
+          "unit": "millisecond"
+        }
+      },
+      "accessibility_findings": []
+    },
+    {
+      "route": "https://sasaimon.github.io/",
+      "timestamp": "2026-12-31T23:21:17.908Z",
+      "lighthouse_version": "13.9.1",
+      "form_factor": "mobile",
+      "scores": {
+        "performance": 100,
+        "accessibility": 96,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 1204.839,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 1204.839,
+          "unit": "millisecond"
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "speed-index": {
+          "value": 1562.393744252153,
+          "unit": "millisecond"
+        }
+      },
+      "accessibility_findings": [
+        {
+          "selector": "div#project-list > section#client-work > div.group-head > span",
+          "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.03 (foreground color: #837564, background color: #f6f3e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "selector": "div#project-list > section#engineering-work > div.group-head > span",
+          "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.03 (foreground color: #837564, background color: #f6f3e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "selector": "div#project-list > section#independent-work > div.group-head > span",
+          "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.03 (foreground color: #837564, background color: #f6f3e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    }
+  ],
+  "after": null,
+  "change": "Darkened project-count text to improve measured contrast of 4.03:1; after audit pending."
+}

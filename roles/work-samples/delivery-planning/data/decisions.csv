@@ -1,0 +1,5 @@
+id,date,subject,status,owner_role,rationale,follow_up
+DEC-01,2027-02-01,Scope baseline,Illustrative planning assumption,Delivery Lead,A narrow alerts rollout keeps delivery and test evidence comprehensible,Review with real team before use
+DEC-02,2027-02-01,Capacity model,Illustrative planning assumption,Delivery Lead,Use person-days with blocked availability rather than inventing story-point velocity,Reconcile with actual team calendar
+DEC-03,2027-02-15,Retention change request CR-01,Simulated and unapproved,Product Analyst,Model privacy scope and dependency impact without claiming approval,Review actual privacy requirement and rebaseline if accepted
+DEC-04,2027-03-12,Go/no-go decision,Not made,Delivery Lead,No actual release evidence or real approvers exist in this sample,All required evidence and authorization needed

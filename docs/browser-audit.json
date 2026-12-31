@@ -1,7 +1,7 @@
 {
   "scope": "local actual Chromium responsive navigation smoke",
-  "case_count": 90,
-  "passed": 90,
+  "case_count": 102,
+  "passed": 102,
   "cases": [
     {
       "viewport": 320,
@@ -135,6 +135,26 @@
     },
     {
       "viewport": 320,
+      "route": "/roles/work-samples/product-discovery/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/roles/work-samples/delivery-planning/output/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/projects/secure-saas-quality-gate.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/engineering/lab-evidence/secure-saas-quality-gate/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -285,6 +305,26 @@
     },
     {
       "viewport": 390,
+      "route": "/roles/work-samples/product-discovery/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/roles/work-samples/delivery-planning/output/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/projects/secure-saas-quality-gate.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/engineering/lab-evidence/secure-saas-quality-gate/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -431,6 +471,26 @@
     {
       "viewport": 1440,
       "route": "/automation/reports/native-full-initial/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/roles/work-samples/product-discovery/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/roles/work-samples/delivery-planning/output/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/projects/secure-saas-quality-gate.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/engineering/lab-evidence/secure-saas-quality-gate/",
       "status": "PASS"
     },
     {

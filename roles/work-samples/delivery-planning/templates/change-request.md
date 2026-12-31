@@ -1,0 +1,11 @@
+# Change request template
+- Change ID, requestor, date and status (proposed / accepted / rejected):
+- Business reason and scope change:
+- Affected requirements, dependency links and owner roles:
+- Additional estimated effort by role:
+- Baseline capacity and milestones:
+- Scenario forecast, capacity overage, business-day variance:
+- Risks if accepted / deferred:
+- Options and recommendation:
+- Decision owner, approval evidence and date (do not infer):
+- Rebaseline and communicate only after approved:

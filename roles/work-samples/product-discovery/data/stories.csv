@@ -1,0 +1,9 @@
+story_id,priority,opportunity,persona,user_story,acceptance,metric,event,owner,release_gate
+US01,Must,O1,Workspace admin,Preview and map CSV fields before commit,Show required fields and sample rows; missing or duplicated required mapping prevents commit,Import conversion,import_previewed,Design+Engineering,G1
+US02,Must,O1,Workspace admin,See row errors without losing valid mappings,Row-level error reasons; no silent drop; no policy-sensitive data in logs,Import reliability,import_validation_failed,Engineering+QA,G1
+US03,Must,O1,Workspace admin,Retry corrected rows without duplicating records,Idempotency key; exact imported row count; duplicate submission creates no duplicate records,Duplicate rate,import_retry_completed,Engineering+QA,G1
+US04,Must,O1,Workspace admin,Know whether the import actually succeeded,Success only after durable commit; status visible on reload; failures explain next action,Import conversion,import_succeeded,Engineering+QA,G1
+US05,Must,O1,Non-admin operator,Know why an import cannot be started,Unauthorized role cannot commit or access another workspace; clear no-access message,Authorization incidents,import_access_denied,Security+QA,G1
+US06,Must,O1,Product analyst,Measure onboarding cohorts reliably,Unique workspace assignment and canonical events; dedupe retries; no payload PII,Event completeness,experiment_assigned,Data+Engineering,G2
+US07,Should,O1,Support operator,Explain common mapping failures,Short example CSV and troubleshooting link; copy reviewed by support,Support contacts,help_opened,Support+Design,G2
+US08,Later,O2,Dispatcher,See a guided first exception workflow,Guide is skippable; completed outcome fires only on durable resolution,Activation rate,first_exception_resolved,Product+Design,G3

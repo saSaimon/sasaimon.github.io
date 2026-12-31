@@ -332,6 +332,56 @@
           "ai-reliability-lab.html"
         ]
       ]
+    },
+    {
+      "id": "secure-saas-quality-gate",
+      "title": "Secure SaaS Quality Gate",
+      "tag": "Defensive security QA \u00b7 API \u00b7 SQLite",
+      "summary": "Local educational security regression for fictional tenants, roles, session boundaries, literal search, input/output validation and independent persisted state.",
+      "repo": "https://github.com/saSaimon/secure-saas-quality-gate",
+      "status": "246/246 clean contracts passed locally; 8/8 controlled fault families detected; combined gate blocked",
+      "evidence": [
+        [
+          "Interactive 246-case report",
+          "../engineering/lab-evidence/secure-saas-quality-gate/"
+        ],
+        [
+          "Golden case manifest",
+          "https://github.com/saSaimon/secure-saas-quality-gate/blob/main/cases.json"
+        ],
+        [
+          "Fault detections",
+          "https://github.com/saSaimon/secure-saas-quality-gate/blob/main/evidence/fault-detections.json"
+        ],
+        [
+          "Verification",
+          "https://github.com/saSaimon/secure-saas-quality-gate/blob/main/evidence/verification.json"
+        ]
+      ],
+      "detail": "../projects/secure-saas-quality-gate.html",
+      "results": {
+        "Independent clean logical cases": "246/246",
+        "Actual loopback HTTP requests per phase": "282",
+        "Controlled fault families detected": "8/8",
+        "Combined faulty cases failed": "202/246"
+      },
+      "problem": "Authorization, data minimization and state integrity need a stronger test oracle than checking one status code. This independent sandbox exercises defensive controls on fictional local records.",
+      "implemented": [
+        "Role/tenant authorization, confirmed writes, locked records and demo session revocation. Parameterized SQL stays enabled in all modes; literal quote and wildcard canaries test safe matching.",
+        "HTML output escaping, generic error responses, response headers, quota boundary and independent complete SQLite state checks. Eight controlled synthetic faults are detected individually.",
+        "Evidence from ten configurations on one reusable 246-case catalogue. Actual HTTP and state assertions, no external endpoints, real credentials or employer systems."
+      ],
+      "limitations": "Educational defensive security sample, not a production penetration test, OWASP certification, real vulnerability disclosure, or claim of prior cybersecurity employment. Synthetic fixed tokens and counters are not production identity/rate limiting. Combined faulty configuration has 202 failures and 44 passes, so release is blocked. No production traffic, external targets or browser CSP enforcement.",
+      "related": [
+        [
+          "Automation engineering",
+          "../automation/"
+        ],
+        [
+          "Independent AI reliability",
+          "ai-reliability-lab.html"
+        ]
+      ]
     }
   ],
   "legacy": [

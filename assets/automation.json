@@ -159,6 +159,14 @@
           "reports/native-full-initial/"
         ],
         [
+          "Original launcher/ADB diagnosis",
+          "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-mobile-walker/evidence/hosted-full-53049470830/diagnosis.json"
+        ],
+        [
+          "Focused 109-case AOSP retest (running)",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53054817666"
+        ],
+        [
           "Expanded validation",
           "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-mobile-walker/evidence/expanded-validation.json"
         ],

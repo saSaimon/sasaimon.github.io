@@ -1,0 +1,9 @@
+id,type,description,probability,impact,owner_role,trigger,response,status
+R01,Risk,Event producers send duplicate/out-of-order stock updates,Medium,High,Backend Engineer,Duplicate or late synthetic event observed,Implement idempotency and contract edge cases,Open (planned)
+R02,Risk,Low inventory alerts disclose another tenant's data,Low,Critical,Security Reviewer,Access boundary fails,Gate release on scoped API and negative tests,Open (planned)
+R03,Risk,Release schedule leaves little contingency for integration surprises,High,High,Delivery Lead,Any critical-path task exceeds estimate,Reforecast at refinement and use go/no-go gate rather than compressing validation,Open (planned)
+R04,Risk,Unclear retention requirement changes launch scope,Medium,High,Product Analyst,Privacy review raises additional retention acceptance,Use formal change impact simulation,Open (planned)
+A01,Assumption,One person-day available per role per weekday except stated reserves,N/A,High,Delivery Lead,Capacity differs from stated calendar,Review and rebaseline synthetic capacity,Assumption only
+I01,Issue,None observed in illustrative plan; integration evidence not yet available,N/A,N/A,QA Engineer,Actual verification uncovers blocking defect,Create issue and attach evidence,Not an observed issue
+D01,Dependency,Staging CI build depends on event ingestion contract,N/A,High,Platform Engineer,D10 not complete by planned boundary,Escalate forecast delay and avoid unverified deployment,Open (planned)
+D02,Dependency,Release candidate requires regression and release package,N/A,Critical,Delivery Lead,Any required release evidence incomplete,Hold go/no-go,Open (planned)

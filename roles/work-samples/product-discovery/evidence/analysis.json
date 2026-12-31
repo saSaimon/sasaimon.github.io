@@ -1,0 +1,313 @@
+{
+  "synthetic": true,
+  "generated_utc": "2026-12-31T23:20:12.896220+00:00",
+  "data_hashes": {
+    "decisions.csv": "f5e7f194b3c093c1e9e55ee3ca95c37bfb6450414b77324884d04f3080c91390",
+    "events.csv": "27379aff1fc6339efa67b868923713b88afd6d26f5fb6986690c074019daeb34",
+    "feedback.csv": "291a9a522df60fcf15377412d86e32e155eb1bd745025726898e3026bd36c9cf",
+    "opportunities.csv": "a7eb63b21840fe7155b41fe7591cba9d09628c5ae5689bb52f2933818d66fdbc",
+    "roadmap.csv": "aca4f4f3701cbf9fe0565285f3092d4007a5c73a5f6d0514c2dfee2929059c57",
+    "stories.csv": "939fe33a86b6d110248085d0282b43d4145474d690ff079fb622ac024e1173d4",
+    "workspaces.csv": "9302010c8ccd476b23ff0f497583a0f9fb4114e03da54b8ec4d98452cdb267d7"
+  },
+  "funnel": {
+    "signup": 240,
+    "workspace_created": 206,
+    "import_succeeded": 122,
+    "first_exception_resolved": 89
+  },
+  "funnel_pct_eligible": {
+    "workspace_created": 85.83,
+    "import_succeeded": 59.22,
+    "first_exception_resolved": 72.95
+  },
+  "segment_funnel": {
+    "large": {
+      "signup": 36,
+      "workspace_created": 34,
+      "import_succeeded": 16,
+      "first_exception_resolved": 12
+    },
+    "mid": {
+      "signup": 84,
+      "workspace_created": 76,
+      "import_succeeded": 46,
+      "first_exception_resolved": 35
+    },
+    "small": {
+      "signup": 120,
+      "workspace_created": 96,
+      "import_succeeded": 60,
+      "first_exception_resolved": 42
+    }
+  },
+  "dropoff_counts": {
+    "signup_to_workspace_created": 34,
+    "workspace_created_to_import_succeeded": 84,
+    "import_succeeded_to_first_exception_resolved": 33
+  },
+  "overall_activation_pct": 37.08,
+  "feedback_count": 96,
+  "feedback_themes": {
+    "mapping_confusing": 26,
+    "retry_lost_progress": 14,
+    "permissions_unclear": 12,
+    "positive": 18,
+    "dashboard_layout": 6,
+    "report_export": 4,
+    "training_needed": 12,
+    "create_friction": 4
+  },
+  "feedback_stage": {
+    "import_drop": 48,
+    "activated": 28,
+    "import_not_activated": 16,
+    "not_created": 4
+  },
+  "import_drop_feedback_n": 48,
+  "import_mapping_or_retry_feedback_n": 40,
+  "opportunities": [
+    {
+      "id": "O1",
+      "opportunity": "Guided CSV mapping and retry",
+      "reach": "84",
+      "reach_basis": "workspace-created minus import-success",
+      "impact": "2",
+      "confidence": "0.8",
+      "effort_person_months": "2",
+      "assumption": "Assume guided mapping materially reduces import friction; effort is product-engineering estimate not measured",
+      "score": 67.2,
+      "stress_score": 33.6
+    },
+    {
+      "id": "O2",
+      "opportunity": "First-exception walkthrough",
+      "reach": "33",
+      "reach_basis": "import-success minus activated",
+      "impact": "2",
+      "confidence": "0.6",
+      "effort_person_months": "1.5",
+      "assumption": "Assume one guided workflow helps non-activated teams",
+      "score": 26.4,
+      "stress_score": 11.73
+    },
+    {
+      "id": "O3",
+      "opportunity": "Workspace creation assistant",
+      "reach": "34",
+      "reach_basis": "signup minus workspace-created",
+      "impact": "1",
+      "confidence": "0.5",
+      "effort_person_months": "1",
+      "assumption": "Assume existing creation friction can be reduced",
+      "score": 17.0,
+      "stress_score": 6.8
+    },
+    {
+      "id": "O4",
+      "opportunity": "Custom queue columns",
+      "reach": "89",
+      "reach_basis": "activated cohort as upper bound",
+      "impact": "0.5",
+      "confidence": "0.4",
+      "effort_person_months": "2",
+      "assumption": "Assume engaged teams benefit; reach is an upper bound not verified demand",
+      "score": 8.9,
+      "stress_score": 2.97
+    },
+    {
+      "id": "O5",
+      "opportunity": "Weekly export enhancements",
+      "reach": "89",
+      "reach_basis": "activated cohort as upper bound",
+      "impact": "0.5",
+      "confidence": "0.4",
+      "effort_person_months": "2.5",
+      "assumption": "Assume export aids recurring operations; reach is upper bound not verified demand",
+      "score": 7.12,
+      "stress_score": 2.37
+    }
+  ],
+  "experiment": {
+    "eligible_baseline_numerator": 89,
+    "eligible_baseline_denominator": 206,
+    "baseline_rate": 0.4320388349514563,
+    "target_absolute_mde": 0.1,
+    "target_rate_assumption": 0.5320388349514563,
+    "alpha_two_sided": 0.05,
+    "power": 0.8,
+    "raw_per_arm": 390.75655977719214,
+    "minimum_mature_per_arm": 391,
+    "enrollment_target_per_arm_with_10pct_buffer": 435,
+    "total_enrollment_target": 870,
+    "status": "PLANNED_NOT_RUN",
+    "observed_uplift": null
+  },
+  "validation": {
+    "checks": [
+      {
+        "name": "240 declared unique synthetic workspace IDs",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "No personal fields in synthetic dataset",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "All accounts labeled synthetic and mature for seven-day metric",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "All events belong to known workspaces and allowed stage",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "No duplicate workspace-stage events",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "All workspaces have signup event at day zero",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "All funnel sequences are nested and chronological",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Exact declared funnel totals",
+        "passed": true,
+        "detail": "{'signup': 240, 'workspace_created': 206, 'import_succeeded': 122, 'first_exception_resolved': 89}"
+      },
+      {
+        "name": "Total event count reconciles stage totals",
+        "passed": true,
+        "detail": "657"
+      },
+      {
+        "name": "Segment totals reconcile every stage",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "96 unique synthetic feedback records and workspaces",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Feedback references valid workspaces and matching segments",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Feedback stage matches funnel event evidence",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Feedback counts reconcile",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Unique opportunity IDs",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Reach reconciles to disclosed cohort O1",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "RICE assumptions within declared scale O1",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Reach reconciles to disclosed cohort O2",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "RICE assumptions within declared scale O2",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Reach reconciles to disclosed cohort O3",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "RICE assumptions within declared scale O3",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Reach reconciles to disclosed cohort O4",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "RICE assumptions within declared scale O4",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Reach reconciles to disclosed cohort O5",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "RICE assumptions within declared scale O5",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "RICE selected O1 and score reconciles",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "All stories trace to opportunity and release gate",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "All Must stories belong to chosen opportunity",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Story event names unique",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Roadmap gate order and ownership",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Decision register includes experiment and guardrails",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "Experiment uses eligible baseline and positive MDE, no observed uplift",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": 32,
+    "total": 32,
+    "gate": "PASS"
+  }
+}

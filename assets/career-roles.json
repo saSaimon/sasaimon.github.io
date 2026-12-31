@@ -61,7 +61,21 @@
           "evidence": "Professional responsibilities described in the supplied career profile; project names withheld here."
         }
       ],
-      "sample": "delivery-release-plan"
+      "sample": "delivery-release-plan",
+      "lab": {
+        "title": "Stock Signal Delivery Planning Lab",
+        "summary": "Fictional inventory-alert rollout with three sprints, capacity-aware forecasting, dependencies, critical path, RAID and release governance. Switch between baseline and a privacy change request to inspect impact.",
+        "metrics": {
+          "Baseline backlog": "28 items",
+          "Estimated effort": "77 person-days",
+          "Change impact": "+8 business days",
+          "Validation": "13 model + 8 UI checks"
+        },
+        "report": "../roles/work-samples/delivery-planning/output/",
+        "repo": "https://github.com/saSaimon/delivery-planning-lab",
+        "note": "All dates, estimates and role allocations are synthetic planning assumptions. No real delivery, observed throughput, release authorization or coworker attribution is claimed.",
+        "ci": "https://github.com/saSaimon/delivery-planning-lab/actions/runs/53054979189"
+      }
     },
     {
       "slug": "product-management",
@@ -132,7 +146,21 @@
           "evidence": "Supplied product ownership career materials."
         }
       ],
-      "sample": "product-prd"
+      "sample": "product-prd",
+      "lab": {
+        "title": "FleetDesk Product Discovery Lab",
+        "summary": "A fictional mobility SaaS onboarding intervention grounded in a reproducible synthetic funnel and feedback dataset. Includes problem framing, RICE tradeoffs, PRD, acceptance criteria, phased roadmap and a pre-registered experiment.",
+        "metrics": {
+          "Synthetic workspaces": "240",
+          "Seven-day signup activation": "89/240",
+          "Analytical validations": "32/32",
+          "Experiment": "Planned only"
+        },
+        "report": "../roles/work-samples/product-discovery/",
+        "repo": "https://github.com/saSaimon/product-discovery-lab",
+        "note": "All cohort usage and feedback is generated, not real customer research. The experiment is planned, not executed; no uplift, launch or commercial outcome is claimed.",
+        "ci": "https://github.com/saSaimon/product-discovery-lab/actions/runs/53055057851"
+      }
     },
     {
       "slug": "technical-support",
@@ -208,7 +236,21 @@
           "evidence": "General career experience supported by the public clean-room technical demonstrations."
         }
       ],
-      "sample": "support-incident-runbook"
+      "sample": "support-incident-runbook",
+      "lab": {
+        "title": "SupportOps Quality Lab",
+        "summary": "A reproducible support workflow with a controlled gateway timeout, authorized order reconciliation, duplicate protection, SLA/incident triage and product feedback. Includes incident command, escalation and release evidence.",
+        "metrics": {
+          "Rule cases": "223/223",
+          "HTTP reproduction": "7/7",
+          "Synthetic incidents": "12",
+          "Release decision": "NO_GO"
+        },
+        "report": "../engineering/lab-evidence/support-ops-quality-lab/",
+        "repo": "https://github.com/saSaimon/support-ops-quality-lab",
+        "note": "Fictional support incidents and deterministic policy; not an actual customer queue or production SLA. The blocked illustrative release gate remains separate from passed implementation checks.",
+        "ci": "https://github.com/saSaimon/support-ops-quality-lab/actions/runs/53048544925"
+      }
     }
   ]
 }

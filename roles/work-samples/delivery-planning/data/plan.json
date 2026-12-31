@@ -1,0 +1,66 @@
+{
+  "project": "Stock Signal — low-inventory alert rollout",
+  "provenance": "Independent illustrative software-delivery work sample. All dates, task estimates, roles, constraints and scenarios are fictional. No actual team, Jira history, delivery or throughput is asserted.",
+  "start": "2027-02-01",
+  "target_release": "2027-03-12",
+  "calendar": "Monday–Friday; no public holiday exceptions in this synthetic example",
+  "sprints": [
+    {"id":"S1","name":"Discovery and foundation","start":"2027-02-01","end":"2027-02-12"},
+    {"id":"S2","name":"Build and integration","start":"2027-02-15","end":"2027-02-26"},
+    {"id":"S3","name":"Stabilization and release","start":"2027-03-01","end":"2027-03-12"}
+  ],
+  "roles": {
+    "Delivery Lead":{"units_per_day":1,"unavailable":["2027-02-11","2027-02-12","2027-02-25","2027-02-26","2027-03-01","2027-03-08"]},
+    "Product Analyst":{"units_per_day":1,"unavailable":["2027-02-10","2027-02-11","2027-02-15","2027-02-16","2027-03-05","2027-03-08"]},
+    "UX Designer":{"units_per_day":1,"unavailable":["2027-02-01","2027-02-02","2027-02-25","2027-02-26","2027-03-11","2027-03-12"]},
+    "Backend Engineer":{"units_per_day":1,"unavailable":["2027-02-02","2027-02-25","2027-02-26","2027-03-08","2027-03-09"]},
+    "Frontend Engineer":{"units_per_day":1,"unavailable":["2027-02-01","2027-02-02","2027-02-25","2027-02-26","2027-03-11","2027-03-12"]},
+    "QA Engineer":{"units_per_day":1,"unavailable":["2027-02-01","2027-02-02","2027-02-19","2027-02-22","2027-03-10","2027-03-11"]},
+    "Platform Engineer":{"units_per_day":1,"unavailable":["2027-02-11","2027-02-12","2027-02-15","2027-02-16","2027-03-05","2027-03-08"]},
+    "Security Reviewer":{"units_per_day":1,"unavailable":["2027-02-01","2027-02-02","2027-02-25","2027-02-26","2027-03-11","2027-03-12"]}
+  },
+  "unavailability_note": "Each role is a fictional one-person allocation. Unavailable dates are planned ceremony/leave/other-work reserve; not historical attendance. A person-day is a relative planning unit, not velocity or observed productivity. Post-S3 forecast capacity assumes one available person-day per weekday pending replanning.",
+  "tasks": [
+    {"id":"D01","title":"Confirm release outcome, scope and owners","role":"Delivery Lead","effort":1,"sprint":"S1","deps":[],"priority":"Must","acceptance":"Scope, milestones, decision authority and success hypothesis agreed in planning artifact."},
+    {"id":"D02","title":"Specify inventory event contract and alert rules","role":"Product Analyst","effort":3,"sprint":"S1","deps":["D01"],"priority":"Must","acceptance":"Threshold, duplicate event, preference and acceptance examples documented."},
+    {"id":"D03","title":"Design inventory alert preferences and states","role":"UX Designer","effort":3,"sprint":"S1","deps":["D02"],"priority":"Must","acceptance":"Opt-in, empty/error states and accessible interaction specification."},
+    {"id":"D04","title":"Define event schema and idempotency contract","role":"Backend Engineer","effort":3,"sprint":"S1","deps":["D02"],"priority":"Must","acceptance":"Versioned event schema, replay rules, tenancy isolation specified."},
+    {"id":"D05","title":"Design risk-based quality strategy","role":"QA Engineer","effort":2,"sprint":"S1","deps":["D02"],"priority":"Must","acceptance":"Core flows, boundary data, misuse cases, release evidence and test approach."},
+    {"id":"D06","title":"Plan test environment and rollback mechanism","role":"Platform Engineer","effort":2,"sprint":"S1","deps":["D01"],"priority":"Must","acceptance":"Staging configuration, deployment mechanism and rollback plan proposed."},
+    {"id":"D07","title":"Threat model event and preference boundaries","role":"Security Reviewer","effort":2,"sprint":"S1","deps":["D02"],"priority":"Must","acceptance":"Threat model with access boundaries and initial privacy concerns."},
+    {"id":"D08","title":"Build API skeleton and contract stubs","role":"Backend Engineer","effort":3,"sprint":"S1","deps":["D04"],"priority":"Must","acceptance":"Contract stubs serve documented request/response shape in fixture."},
+    {"id":"D09","title":"Build frontend shell and test hooks","role":"Frontend Engineer","effort":2,"sprint":"S1","deps":["D03"],"priority":"Must","acceptance":"Accessible shell with testable UI states."},
+    {"id":"D10","title":"Implement event ingestion and deduplication","role":"Backend Engineer","effort":4,"sprint":"S2","deps":["D08"],"priority":"Must","acceptance":"Duplicate and out-of-order fixture events handled without duplicate alerts."},
+    {"id":"D11","title":"Implement threshold rules and preferences API","role":"Backend Engineer","effort":4,"sprint":"S2","deps":["D10"],"priority":"Must","acceptance":"Threshold boundaries, opt-in and tenant isolation covered by API checks."},
+    {"id":"D12","title":"Implement preference UI and validation","role":"Frontend Engineer","effort":5,"sprint":"S2","deps":["D09","D08"],"priority":"Must","acceptance":"Preference change persists with success/error and accessibility states."},
+    {"id":"D13","title":"Implement alert history and empty states","role":"Frontend Engineer","effort":3,"sprint":"S2","deps":["D12","D10"],"priority":"Must","acceptance":"Alert history displays correct timeline and filtering."},
+    {"id":"D14","title":"Build API/UI automation and test fixtures","role":"QA Engineer","effort":4,"sprint":"S2","deps":["D05","D08"],"priority":"Must","acceptance":"Reproducible positive/negative automation with synthetic records."},
+    {"id":"D15","title":"Run privacy design review and acceptance mapping","role":"Security Reviewer","effort":3,"sprint":"S2","deps":["D07","D04"],"priority":"Must","acceptance":"Privacy retention assumptions and access-control acceptance criteria documented."},
+    {"id":"D16","title":"Configure staging deployment and CI quality gate","role":"Platform Engineer","effort":4,"sprint":"S2","deps":["D06","D10"],"priority":"Must","acceptance":"Repeatable staging release and CI gate configuration."},
+    {"id":"D17","title":"Execute integrated feature verification","role":"QA Engineer","effort":2,"sprint":"S2","deps":["D11","D13","D14","D16"],"priority":"Must","acceptance":"Integration report with event, alert, preference and history checks."},
+    {"id":"D18","title":"Refine release acceptance and support playbook","role":"Product Analyst","effort":2,"sprint":"S2","deps":["D02"],"priority":"Must","acceptance":"UAT scenarios and helpdesk handoff criteria prepared."},
+    {"id":"D19","title":"Facilitate UAT against acceptance examples","role":"Product Analyst","effort":3,"sprint":"S3","deps":["D17","D15","D18"],"priority":"Must","acceptance":"Recorded UAT outcomes and unresolved acceptance risks."},
+    {"id":"D20","title":"Verify accessibility and interaction regression","role":"QA Engineer","effort":3,"sprint":"S3","deps":["D13","D17"],"priority":"Must","acceptance":"Keyboard, focus, responsive and permission checks reported."},
+    {"id":"D21","title":"Resilience and rollback drill on staging","role":"Platform Engineer","effort":3,"sprint":"S3","deps":["D16"],"priority":"Must","acceptance":"Retry, failure recovery and rollback drill results available."},
+    {"id":"D22","title":"Resolve planned integration and security hardening","role":"Backend Engineer","effort":3,"sprint":"S3","deps":["D17","D15"],"priority":"Must","acceptance":"Hardening checklist and re-test evidence; no unresolved release blocker."},
+    {"id":"D23","title":"Frontend interaction polish and error messaging","role":"Frontend Engineer","effort":2,"sprint":"S3","deps":["D17"],"priority":"Should","acceptance":"Prioritized interaction refinements accepted or explicitly deferred."},
+    {"id":"D24","title":"Review privacy controls and release evidence","role":"Security Reviewer","effort":2,"sprint":"S3","deps":["D15","D17"],"priority":"Must","acceptance":"Security owner disposition of release-blocking controls."},
+    {"id":"D25","title":"Run release-candidate regression","role":"QA Engineer","effort":4,"sprint":"S3","deps":["D20","D22","D23","D19","D24"],"priority":"Must","acceptance":"Release regression results documented with no unresolved critical defects."},
+    {"id":"D26","title":"Prepare release notes, support and rollback package","role":"Delivery Lead","effort":2,"sprint":"S3","deps":["D19","D21","D22","D24"],"priority":"Must","acceptance":"Owner-ready release notes, rollback steps and monitoring checklist."},
+    {"id":"D27","title":"Build and verify release candidate","role":"Platform Engineer","effort":2,"sprint":"S3","deps":["D25","D26"],"priority":"Must","acceptance":"Candidate artifact and smoke evidence; rollback procedure linked."},
+    {"id":"D28","title":"Facilitate release go/no-go decision","role":"Delivery Lead","effort":1,"sprint":"S3","deps":["D27"],"priority":"Must","acceptance":"Evidence-backed decision; no actual authorization in this sample."}
+  ],
+  "milestones":[{"name":"Foundation ready","task":"D08","target":"2027-02-12"},{"name":"Feature integrated","task":"D17","target":"2027-02-26"},{"name":"Release candidate ready","task":"D27","target":"2027-03-11"},{"name":"Go/no-go target","task":"D28","target":"2027-03-12"}],
+  "change": {
+    "id":"CR-01","name":"Add alert-event retention and deletion controls","status":"Unapproved what-if simulation",
+    "trigger":"Hypothetical privacy review introduces a new launch requirement; no approval, real stakeholder or regulatory claim.",
+    "tasks":[
+      {"id":"C01","title":"Specify configurable retention and deletion behavior","role":"Product Analyst","effort":2,"sprint":"S2","deps":["D15"],"priority":"Must","acceptance":"Updated retention and deletion acceptance examples."},
+      {"id":"C02","title":"Review retention design and failure states","role":"Security Reviewer","effort":3,"sprint":"S2","deps":["C01"],"priority":"Must","acceptance":"Revised privacy control acceptance."},
+      {"id":"C03","title":"Implement retention cleanup and deletion API","role":"Backend Engineer","effort":4,"sprint":"S2","deps":["D11","C02"],"priority":"Must","acceptance":"Retention cleanup and scoped delete behave correctly in fixtures."},
+      {"id":"C04","title":"Verify retention boundaries and deletion lifecycle","role":"QA Engineer","effort":2,"sprint":"S3","deps":["C03"],"priority":"Must","acceptance":"Deletion, no cross-tenant erase and retention boundary evidence."}
+    ],
+    "add_dependencies":{"D19":["C04"],"D22":["C03"],"D24":["C04"],"D25":["C04"]},
+    "decision":"Rebaseline target and capacity if approved; do not remove mandatory security or regression gate to preserve calendar date. Alternative: defer the change only with explicit stakeholder/privacy agreement; not assumed viable."
+  }
+}

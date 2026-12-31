@@ -1,0 +1,18 @@
+test_actual_status_not_fabricated (test_planner.ForecastTests.test_actual_status_not_fabricated) ... ok
+test_baseline_has_no_role_overcommit (test_planner.ForecastTests.test_baseline_has_no_role_overcommit) ... ok
+test_baseline_reconciles (test_planner.ForecastTests.test_baseline_reconciles) ... ok
+test_change_adds_effort_and_shifts_target (test_planner.ForecastTests.test_change_adds_effort_and_shifts_target) ... ok
+test_change_reconciles (test_planner.ForecastTests.test_change_reconciles) ... ok
+test_dependency_only_chain_is_tight (test_planner.ForecastTests.test_dependency_only_chain_is_tight) ... ok
+test_deterministic_no_input_modification (test_planner.ForecastTests.test_deterministic_no_input_modification) ... ok
+test_generated_artifact_reconciles (test_planner.ForecastTests.test_generated_artifact_reconciles) ... ok
+test_known_baseline_release_target (test_planner.ForecastTests.test_known_baseline_release_target) ... ok
+test_reject_cycle (test_planner.ForecastTests.test_reject_cycle) ... ok
+test_reject_duplicate_id (test_planner.ForecastTests.test_reject_duplicate_id) ... ok
+test_reject_invalid_dependency (test_planner.ForecastTests.test_reject_invalid_dependency) ... ok
+test_scenario_overcommit_and_spillover_explicit (test_planner.ForecastTests.test_scenario_overcommit_and_spillover_explicit) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.006s
+
+OK

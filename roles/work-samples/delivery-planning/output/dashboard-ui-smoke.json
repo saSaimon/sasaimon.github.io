@@ -1,0 +1,39 @@
+{
+  "scope": "Actual Chromium dashboard UI smoke, independent illustrative scheduling artifacts",
+  "checks": [
+    {
+      "name": "Baseline forecast and backlog rendered",
+      "result": "PASS"
+    },
+    {
+      "name": "No authorization and readiness status",
+      "result": "PASS"
+    },
+    {
+      "name": "Change scenario forecast updates calculated cards and backlog",
+      "result": "PASS"
+    },
+    {
+      "name": "Change role overage appears in S2 capacity detail",
+      "result": "PASS"
+    },
+    {
+      "name": "Backlog filters work together",
+      "result": "PASS"
+    },
+    {
+      "name": "Return to baseline is deterministic",
+      "result": "PASS"
+    },
+    {
+      "name": "All linked downloadable artifacts exist",
+      "result": "PASS"
+    },
+    {
+      "name": "Narrow viewport has no page-level horizontal overflow or script errors",
+      "result": "PASS"
+    }
+  ],
+  "passed": 8,
+  "failed": 0
+}

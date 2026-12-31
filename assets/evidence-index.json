@@ -158,5 +158,15 @@
     "report": "../engineering/lab-evidence/meeting-notes-quality-lab/",
     "ci": "https://github.com/saSaimon/meeting-notes-quality-lab/actions/runs/53050464550",
     "status": "Release blocked"
+  },
+  {
+    "title": "Secure SaaS Quality Gate",
+    "group": "Defensive security QA",
+    "logical_cases": 246,
+    "result": "246/246 actual local clean cases; 8/8 controlled faults detected",
+    "scope": "282 HTTP responses per phase; parameterized literal search and defensive controls; 202 combined fault failures. Educational sample, not professional security claim.",
+    "report": "../engineering/lab-evidence/secure-saas-quality-gate/",
+    "ci": "https://github.com/saSaimon/secure-saas-quality-gate/actions",
+    "status": "Executed"
   }
 ]

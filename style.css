@@ -57,7 +57,7 @@ nav a.contact-nav[aria-current]{background:var(--gold);color:var(--dark)}
 .project-card:hover{border-color:#c38a3d;box-shadow:0 3px 0 #d4ad73}
 .category{color:#8a510c;letter-spacing:.045em}.project-card h3{font-size:19px}.tags span{background:#f1e8d5;color:#6d4b23;border-radius:99px;padding:5px 8px}
 .card-actions{border-top-color:#e9e0d2}.case-link{color:#75410b}.proof-link{color:#5f5649}
-.project-card:target{outline:2px solid #9f5b0f}.group-head span{color:#837564}
+.project-card:target{outline:2px solid #9f5b0f}.group-head span{color:#6f604e}
 .skills div{background:#fffcf7;border-color:#e1d6c3;border-radius:12px}
 .skills dt{color:var(--dark)}.demo-strip{border-color:var(--line)}
 .experience-list span.current{color:#527445}

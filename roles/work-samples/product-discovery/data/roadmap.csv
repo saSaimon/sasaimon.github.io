@@ -1,0 +1,8 @@
+phase,window,scope,owner,dependencies,exit_gate,decision
+Discovery,Week 0,Reconcile funnel and feedback; agree scope,PM+Data,Dataset definition,G0,Approve problem framing or revisit evidence
+Design,Week 1,Prototype preview and recovery; accessibility review,Design+PM,Engineering feasibility,G0,Proceed only with reviewed flow
+Build,Weeks 2-3,Mapping validation idempotent recovery authorization,Engineering+QA,Approved design and contract,G1,No critical defect or data-loss failure
+Instrumentation,Weeks 2-3,Events assignment dashboards and data review,Data+Engineering,Event taxonomy and dedupe,G2,Instrumentation acceptance before experiment
+Pilot,Week 4,Internal fictional test cohort; support readiness,Support+QA+PM,G1 and G2 complete,G2,Stop if integrity or privacy issues
+Experiment,Weeks 5 onward,Workspace-level eligible randomized trial,PM+Data,Pre-registered design and traffic,G3,Hold rollout pending sufficient mature sample
+Decision,After experiment,Review outcomes and guardrails with stakeholders,PM+Data+Security,Experiment analysis,G3,Ship iterate or rollback based on pre-registered rules

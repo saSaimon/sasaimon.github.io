@@ -1,0 +1,492 @@
+{
+  "matrix_pass": true,
+  "mutations_detected": 8,
+  "phases": {
+    "clean": {
+      "timestamp_utc": "2026-12-31T23:23:03.027647+00:00",
+      "mode": "local synthetic defensive regression",
+      "manifest_sha256": "f26d715c3430af9bcece13eee69a2d7226d8801e74aa5120e4ac193ea4d5d71b",
+      "mutations": [],
+      "unique_cases": 246,
+      "passed": 246,
+      "failed": 0,
+      "gate": "PASS",
+      "http_requests": 282,
+      "duration_s": 0.973,
+      "by_category": {
+        "record read authorization": {
+          "PASS": 36
+        },
+        "rendering authorization": {
+          "PASS": 36
+        },
+        "role/tenant/confirmation/state": {
+          "PASS": 72
+        },
+        "literal parameterized search": {
+          "PASS": 24
+        },
+        "create validation/escaping": {
+          "PASS": 48
+        },
+        "opaque session authorization": {
+          "PASS": 12
+        },
+        "bounded quota": {
+          "PASS": 6
+        },
+        "wire validation/error minimization": {
+          "PASS": 8
+        },
+        "write lifecycle": {
+          "PASS": 2
+        },
+        "quota identity isolation": {
+          "PASS": 2
+        }
+      }
+    },
+    "confirmation-check": {
+      "timestamp_utc": "2026-12-31T23:23:04.029195+00:00",
+      "mode": "local synthetic defensive regression",
+      "manifest_sha256": "f26d715c3430af9bcece13eee69a2d7226d8801e74aa5120e4ac193ea4d5d71b",
+      "mutations": [
+        "confirmation-check"
+      ],
+      "unique_cases": 246,
+      "passed": 236,
+      "failed": 10,
+      "gate": "BLOCKED",
+      "http_requests": 282,
+      "duration_s": 0.976,
+      "by_category": {
+        "record read authorization": {
+          "PASS": 36
+        },
+        "rendering authorization": {
+          "PASS": 36
+        },
+        "role/tenant/confirmation/state": {
+          "FAIL": 6,
+          "PASS": 66
+        },
+        "literal parameterized search": {
+          "PASS": 24
+        },
+        "create validation/escaping": {
+          "PASS": 44,
+          "FAIL": 4
+        },
+        "opaque session authorization": {
+          "PASS": 12
+        },
+        "bounded quota": {
+          "PASS": 6
+        },
+        "wire validation/error minimization": {
+          "PASS": 8
+        },
+        "write lifecycle": {
+          "PASS": 2
+        },
+        "quota identity isolation": {
+          "PASS": 2
+        }
+      }
+    },
+    "error-disclosure": {
+      "timestamp_utc": "2026-12-31T23:23:05.032999+00:00",
+      "mode": "local synthetic defensive regression",
+      "manifest_sha256": "f26d715c3430af9bcece13eee69a2d7226d8801e74aa5120e4ac193ea4d5d71b",
+      "mutations": [
+        "error-disclosure"
+      ],
+      "unique_cases": 246,
+      "passed": 78,
+      "failed": 168,
+      "gate": "BLOCKED",
+      "http_requests": 282,
+      "duration_s": 0.979,
+      "by_category": {
+        "record read authorization": {
+          "PASS": 18,
+          "FAIL": 18
+        },
+        "rendering authorization": {
+          "PASS": 18,
+          "FAIL": 18
+        },
+        "role/tenant/confirmation/state": {
+          "FAIL": 68,
+          "PASS": 4
+        },
+        "literal parameterized search": {
+          "PASS": 24
+        },
+        "create validation/escaping": {
+          "PASS": 12,
+          "FAIL": 36
+        },
+        "opaque session authorization": {
+          "FAIL": 12
+        },
+        "bounded quota": {
+          "FAIL": 6
+        },
+        "wire validation/error minimization": {
+          "FAIL": 8
+        },
+        "write lifecycle": {
+          "FAIL": 2
+        },
+        "quota identity isolation": {
+          "PASS": 2
+        }
+      }
+    },
+    "literal-search": {
+      "timestamp_utc": "2026-12-31T23:23:06.058428+00:00",
+      "mode": "local synthetic defensive regression",
+      "manifest_sha256": "f26d715c3430af9bcece13eee69a2d7226d8801e74aa5120e4ac193ea4d5d71b",
+      "mutations": [
+        "literal-search"
+      ],
+      "unique_cases": 246,
+      "passed": 240,
+      "failed": 6,
+      "gate": "BLOCKED",
+      "http_requests": 282,
+      "duration_s": 0.997,
+      "by_category": {
+        "record read authorization": {
+          "PASS": 36
+        },
+        "rendering authorization": {
+          "PASS": 36
+        },
+        "role/tenant/confirmation/state": {
+          "PASS": 72
+        },
+        "literal parameterized search": {
+          "PASS": 18,
+          "FAIL": 6
+        },
+        "create validation/escaping": {
+          "PASS": 48
+        },
+        "opaque session authorization": {
+          "PASS": 12
+        },
+        "bounded quota": {
+          "PASS": 6
+        },
+        "wire validation/error minimization": {
+          "PASS": 8
+        },
+        "write lifecycle": {
+          "PASS": 2
+        },
+        "quota identity isolation": {
+          "PASS": 2
+        }
+      }
+    },
+    "rate-limit": {
+      "timestamp_utc": "2026-12-31T23:23:07.072608+00:00",
+      "mode": "local synthetic defensive regression",
+      "manifest_sha256": "f26d715c3430af9bcece13eee69a2d7226d8801e74aa5120e4ac193ea4d5d71b",
+      "mutations": [
+        "rate-limit"
+      ],
+      "unique_cases": 246,
+      "passed": 240,
+      "failed": 6,
+      "gate": "BLOCKED",
+      "http_requests": 282,
+      "duration_s": 0.987,
+      "by_category": {
+        "record read authorization": {
+          "PASS": 36
+        },
+        "rendering authorization": {
+          "PASS": 36
+        },
+        "role/tenant/confirmation/state": {
+          "PASS": 72
+        },
+        "literal parameterized search": {
+          "PASS": 24
+        },
+        "create validation/escaping": {
+          "PASS": 48
+        },
+        "opaque session authorization": {
+          "PASS": 12
+        },
+        "bounded quota": {
+          "FAIL": 6
+        },
+        "wire validation/error minimization": {
+          "PASS": 8
+        },
+        "write lifecycle": {
+          "PASS": 2
+        },
+        "quota identity isolation": {
+          "PASS": 2
+        }
+      }
+    },
+    "revoked-session": {
+      "timestamp_utc": "2026-12-31T23:23:08.072403+00:00",
+      "mode": "local synthetic defensive regression",
+      "manifest_sha256": "f26d715c3430af9bcece13eee69a2d7226d8801e74aa5120e4ac193ea4d5d71b",
+      "mutations": [
+        "revoked-session"
+      ],
+      "unique_cases": 246,
+      "passed": 245,
+      "failed": 1,
+      "gate": "BLOCKED",
+      "http_requests": 282,
+      "duration_s": 0.976,
+      "by_category": {
+        "record read authorization": {
+          "PASS": 36
+        },
+        "rendering authorization": {
+          "PASS": 36
+        },
+        "role/tenant/confirmation/state": {
+          "PASS": 72
+        },
+        "literal parameterized search": {
+          "PASS": 24
+        },
+        "create validation/escaping": {
+          "PASS": 48
+        },
+        "opaque session authorization": {
+          "PASS": 11,
+          "FAIL": 1
+        },
+        "bounded quota": {
+          "PASS": 6
+        },
+        "wire validation/error minimization": {
+          "PASS": 8
+        },
+        "write lifecycle": {
+          "PASS": 2
+        },
+        "quota identity isolation": {
+          "PASS": 2
+        }
+      }
+    },
+    "role-check": {
+      "timestamp_utc": "2026-12-31T23:23:09.095807+00:00",
+      "mode": "local synthetic defensive regression",
+      "manifest_sha256": "f26d715c3430af9bcece13eee69a2d7226d8801e74aa5120e4ac193ea4d5d71b",
+      "mutations": [
+        "role-check"
+      ],
+      "unique_cases": 246,
+      "passed": 206,
+      "failed": 40,
+      "gate": "BLOCKED",
+      "http_requests": 282,
+      "duration_s": 0.998,
+      "by_category": {
+        "record read authorization": {
+          "PASS": 36
+        },
+        "rendering authorization": {
+          "PASS": 36
+        },
+        "role/tenant/confirmation/state": {
+          "PASS": 48,
+          "FAIL": 24
+        },
+        "literal parameterized search": {
+          "PASS": 24
+        },
+        "create validation/escaping": {
+          "PASS": 32,
+          "FAIL": 16
+        },
+        "opaque session authorization": {
+          "PASS": 12
+        },
+        "bounded quota": {
+          "PASS": 6
+        },
+        "wire validation/error minimization": {
+          "PASS": 8
+        },
+        "write lifecycle": {
+          "PASS": 2
+        },
+        "quota identity isolation": {
+          "PASS": 2
+        }
+      }
+    },
+    "tenant-scope": {
+      "timestamp_utc": "2026-12-31T23:23:10.115866+00:00",
+      "mode": "local synthetic defensive regression",
+      "manifest_sha256": "f26d715c3430af9bcece13eee69a2d7226d8801e74aa5120e4ac193ea4d5d71b",
+      "mutations": [
+        "tenant-scope"
+      ],
+      "unique_cases": 246,
+      "passed": 158,
+      "failed": 88,
+      "gate": "BLOCKED",
+      "http_requests": 282,
+      "duration_s": 0.991,
+      "by_category": {
+        "record read authorization": {
+          "PASS": 18,
+          "FAIL": 18
+        },
+        "rendering authorization": {
+          "PASS": 18,
+          "FAIL": 18
+        },
+        "role/tenant/confirmation/state": {
+          "PASS": 36,
+          "FAIL": 36
+        },
+        "literal parameterized search": {
+          "FAIL": 16,
+          "PASS": 8
+        },
+        "create validation/escaping": {
+          "PASS": 48
+        },
+        "opaque session authorization": {
+          "PASS": 12
+        },
+        "bounded quota": {
+          "PASS": 6
+        },
+        "wire validation/error minimization": {
+          "PASS": 8
+        },
+        "write lifecycle": {
+          "PASS": 2
+        },
+        "quota identity isolation": {
+          "PASS": 2
+        }
+      }
+    },
+    "unsafe-render": {
+      "timestamp_utc": "2026-12-31T23:23:11.132404+00:00",
+      "mode": "local synthetic defensive regression",
+      "manifest_sha256": "f26d715c3430af9bcece13eee69a2d7226d8801e74aa5120e4ac193ea4d5d71b",
+      "mutations": [
+        "unsafe-render"
+      ],
+      "unique_cases": 246,
+      "passed": 230,
+      "failed": 16,
+      "gate": "BLOCKED",
+      "http_requests": 282,
+      "duration_s": 0.99,
+      "by_category": {
+        "record read authorization": {
+          "PASS": 36
+        },
+        "rendering authorization": {
+          "FAIL": 12,
+          "PASS": 24
+        },
+        "role/tenant/confirmation/state": {
+          "PASS": 72
+        },
+        "literal parameterized search": {
+          "PASS": 24
+        },
+        "create validation/escaping": {
+          "PASS": 44,
+          "FAIL": 4
+        },
+        "opaque session authorization": {
+          "PASS": 12
+        },
+        "bounded quota": {
+          "PASS": 6
+        },
+        "wire validation/error minimization": {
+          "PASS": 8
+        },
+        "write lifecycle": {
+          "PASS": 2
+        },
+        "quota identity isolation": {
+          "PASS": 2
+        }
+      }
+    },
+    "combined": {
+      "timestamp_utc": "2026-12-31T23:23:12.226855+00:00",
+      "mode": "local synthetic defensive regression",
+      "manifest_sha256": "f26d715c3430af9bcece13eee69a2d7226d8801e74aa5120e4ac193ea4d5d71b",
+      "mutations": [
+        "confirmation-check",
+        "error-disclosure",
+        "literal-search",
+        "rate-limit",
+        "revoked-session",
+        "role-check",
+        "tenant-scope",
+        "unsafe-render"
+      ],
+      "unique_cases": 246,
+      "passed": 44,
+      "failed": 202,
+      "gate": "BLOCKED",
+      "http_requests": 282,
+      "duration_s": 1.067,
+      "by_category": {
+        "record read authorization": {
+          "PASS": 18,
+          "FAIL": 18
+        },
+        "rendering authorization": {
+          "FAIL": 30,
+          "PASS": 6
+        },
+        "role/tenant/confirmation/state": {
+          "FAIL": 68,
+          "PASS": 4
+        },
+        "literal parameterized search": {
+          "FAIL": 18,
+          "PASS": 6
+        },
+        "create validation/escaping": {
+          "PASS": 8,
+          "FAIL": 40
+        },
+        "opaque session authorization": {
+          "FAIL": 12
+        },
+        "bounded quota": {
+          "FAIL": 6
+        },
+        "wire validation/error minimization": {
+          "FAIL": 8
+        },
+        "write lifecycle": {
+          "FAIL": 2
+        },
+        "quota identity isolation": {
+          "PASS": 2
+        }
+      }
+    }
+  }
+}

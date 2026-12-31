@@ -1,0 +1,3025 @@
+{
+  "project": "Stock Signal \u2014 low-inventory alert rollout",
+  "provenance": "Independent illustrative software-delivery work sample. All dates, task estimates, roles, constraints and scenarios are fictional. No actual team, Jira history, delivery or throughput is asserted.",
+  "calendar": "Monday\u2013Friday; no public holiday exceptions in this synthetic example",
+  "baseline": {
+    "scenario": "Baseline planned forecast",
+    "status": "ILLUSTRATIVE BASELINE / NOT EXECUTED",
+    "release_forecast": "2027-03-12",
+    "target_release": "2027-03-12",
+    "variance_business_days": 0,
+    "total_effort_pd": 77,
+    "task_count": 28,
+    "calendar_windows": [
+      {
+        "id": "S1",
+        "name": "Discovery and foundation",
+        "start": "2027-02-01",
+        "end": "2027-02-12"
+      },
+      {
+        "id": "S2",
+        "name": "Build and integration",
+        "start": "2027-02-15",
+        "end": "2027-02-26"
+      },
+      {
+        "id": "S3",
+        "name": "Stabilization and release",
+        "start": "2027-03-01",
+        "end": "2027-03-12"
+      }
+    ],
+    "capacity": [
+      {
+        "sprint": "S1",
+        "role": "Delivery Lead",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 1,
+        "scheduled_pd": 1,
+        "targeted_effort_in_window_pd": 1,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 7,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S1",
+        "role": "Product Analyst",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 3,
+        "scheduled_pd": 3,
+        "targeted_effort_in_window_pd": 3,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 5,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S1",
+        "role": "UX Designer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 3,
+        "scheduled_pd": 3,
+        "targeted_effort_in_window_pd": 3,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 5,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S1",
+        "role": "Backend Engineer",
+        "capacity_pd": 9,
+        "targeted_effort_pd": 6,
+        "scheduled_pd": 6,
+        "targeted_effort_in_window_pd": 6,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 3,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S1",
+        "role": "Frontend Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 2,
+        "scheduled_pd": 2,
+        "targeted_effort_in_window_pd": 2,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 6,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S1",
+        "role": "QA Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 2,
+        "scheduled_pd": 2,
+        "targeted_effort_in_window_pd": 2,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 6,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S1",
+        "role": "Platform Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 2,
+        "scheduled_pd": 2,
+        "targeted_effort_in_window_pd": 2,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 6,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S1",
+        "role": "Security Reviewer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 2,
+        "scheduled_pd": 2,
+        "targeted_effort_in_window_pd": 2,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 6,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S2",
+        "role": "Delivery Lead",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 0,
+        "scheduled_pd": 0,
+        "targeted_effort_in_window_pd": 0,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 8,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S2",
+        "role": "Product Analyst",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 2,
+        "scheduled_pd": 2,
+        "targeted_effort_in_window_pd": 2,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 6,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S2",
+        "role": "UX Designer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 0,
+        "scheduled_pd": 0,
+        "targeted_effort_in_window_pd": 0,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 8,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S2",
+        "role": "Backend Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 8,
+        "scheduled_pd": 8,
+        "targeted_effort_in_window_pd": 8,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 0,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S2",
+        "role": "Frontend Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 8,
+        "scheduled_pd": 8,
+        "targeted_effort_in_window_pd": 8,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 0,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S2",
+        "role": "QA Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 6,
+        "scheduled_pd": 6,
+        "targeted_effort_in_window_pd": 6,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 2,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S2",
+        "role": "Platform Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 4,
+        "scheduled_pd": 4,
+        "targeted_effort_in_window_pd": 4,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 4,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S2",
+        "role": "Security Reviewer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 3,
+        "scheduled_pd": 3,
+        "targeted_effort_in_window_pd": 3,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 5,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S3",
+        "role": "Delivery Lead",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 3,
+        "scheduled_pd": 3,
+        "targeted_effort_in_window_pd": 3,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 5,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S3",
+        "role": "Product Analyst",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 3,
+        "scheduled_pd": 3,
+        "targeted_effort_in_window_pd": 3,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 5,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S3",
+        "role": "UX Designer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 0,
+        "scheduled_pd": 0,
+        "targeted_effort_in_window_pd": 0,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 8,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S3",
+        "role": "Backend Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 3,
+        "scheduled_pd": 3,
+        "targeted_effort_in_window_pd": 3,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 5,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S3",
+        "role": "Frontend Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 2,
+        "scheduled_pd": 2,
+        "targeted_effort_in_window_pd": 2,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 6,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S3",
+        "role": "QA Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 7,
+        "scheduled_pd": 7,
+        "targeted_effort_in_window_pd": 7,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 1,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S3",
+        "role": "Platform Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 5,
+        "scheduled_pd": 5,
+        "targeted_effort_in_window_pd": 5,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 3,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S3",
+        "role": "Security Reviewer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 2,
+        "scheduled_pd": 2,
+        "targeted_effort_in_window_pd": 2,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 6,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      }
+    ],
+    "tasks": [
+      {
+        "id": "D01",
+        "title": "Confirm release outcome, scope and owners",
+        "role": "Delivery Lead",
+        "effort": 1,
+        "sprint": "S1",
+        "deps": [],
+        "priority": "Must",
+        "acceptance": "Scope, milestones, decision authority and success hypothesis agreed in planning artifact.",
+        "planned_start": "2027-02-01",
+        "planned_finish": "2027-02-01",
+        "workdays": [
+          "2027-02-01"
+        ],
+        "earliest_start": "2027-02-01",
+        "earliest_finish": "2027-02-01",
+        "float_days": 0,
+        "deadline_float_days": 0,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D02",
+        "title": "Specify inventory event contract and alert rules",
+        "role": "Product Analyst",
+        "effort": 3,
+        "sprint": "S1",
+        "deps": [
+          "D01"
+        ],
+        "priority": "Must",
+        "acceptance": "Threshold, duplicate event, preference and acceptance examples documented.",
+        "planned_start": "2027-02-02",
+        "planned_finish": "2027-02-04",
+        "workdays": [
+          "2027-02-02",
+          "2027-02-03",
+          "2027-02-04"
+        ],
+        "earliest_start": "2027-02-02",
+        "earliest_finish": "2027-02-04",
+        "float_days": 0,
+        "deadline_float_days": 0,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D06",
+        "title": "Plan test environment and rollback mechanism",
+        "role": "Platform Engineer",
+        "effort": 2,
+        "sprint": "S1",
+        "deps": [
+          "D01"
+        ],
+        "priority": "Must",
+        "acceptance": "Staging configuration, deployment mechanism and rollback plan proposed.",
+        "planned_start": "2027-02-02",
+        "planned_finish": "2027-02-03",
+        "workdays": [
+          "2027-02-02",
+          "2027-02-03"
+        ],
+        "earliest_start": "2027-02-02",
+        "earliest_finish": "2027-02-03",
+        "float_days": 11,
+        "deadline_float_days": 11,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D03",
+        "title": "Design inventory alert preferences and states",
+        "role": "UX Designer",
+        "effort": 3,
+        "sprint": "S1",
+        "deps": [
+          "D02"
+        ],
+        "priority": "Must",
+        "acceptance": "Opt-in, empty/error states and accessible interaction specification.",
+        "planned_start": "2027-02-05",
+        "planned_finish": "2027-02-09",
+        "workdays": [
+          "2027-02-05",
+          "2027-02-08",
+          "2027-02-09"
+        ],
+        "earliest_start": "2027-02-05",
+        "earliest_finish": "2027-02-09",
+        "float_days": 1,
+        "deadline_float_days": 1,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D04",
+        "title": "Define event schema and idempotency contract",
+        "role": "Backend Engineer",
+        "effort": 3,
+        "sprint": "S1",
+        "deps": [
+          "D02"
+        ],
+        "priority": "Must",
+        "acceptance": "Versioned event schema, replay rules, tenancy isolation specified.",
+        "planned_start": "2027-02-05",
+        "planned_finish": "2027-02-09",
+        "workdays": [
+          "2027-02-05",
+          "2027-02-08",
+          "2027-02-09"
+        ],
+        "earliest_start": "2027-02-05",
+        "earliest_finish": "2027-02-09",
+        "float_days": 0,
+        "deadline_float_days": 0,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D05",
+        "title": "Design risk-based quality strategy",
+        "role": "QA Engineer",
+        "effort": 2,
+        "sprint": "S1",
+        "deps": [
+          "D02"
+        ],
+        "priority": "Must",
+        "acceptance": "Core flows, boundary data, misuse cases, release evidence and test approach.",
+        "planned_start": "2027-02-05",
+        "planned_finish": "2027-02-08",
+        "workdays": [
+          "2027-02-05",
+          "2027-02-08"
+        ],
+        "earliest_start": "2027-02-05",
+        "earliest_finish": "2027-02-08",
+        "float_days": 8,
+        "deadline_float_days": 8,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D07",
+        "title": "Threat model event and preference boundaries",
+        "role": "Security Reviewer",
+        "effort": 2,
+        "sprint": "S1",
+        "deps": [
+          "D02"
+        ],
+        "priority": "Must",
+        "acceptance": "Threat model with access boundaries and initial privacy concerns.",
+        "planned_start": "2027-02-05",
+        "planned_finish": "2027-02-08",
+        "workdays": [
+          "2027-02-05",
+          "2027-02-08"
+        ],
+        "earliest_start": "2027-02-05",
+        "earliest_finish": "2027-02-08",
+        "float_days": 11,
+        "deadline_float_days": 11,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D18",
+        "title": "Refine release acceptance and support playbook",
+        "role": "Product Analyst",
+        "effort": 2,
+        "sprint": "S2",
+        "deps": [
+          "D02"
+        ],
+        "priority": "Must",
+        "acceptance": "UAT scenarios and helpdesk handoff criteria prepared.",
+        "planned_start": "2027-02-17",
+        "planned_finish": "2027-02-18",
+        "workdays": [
+          "2027-02-17",
+          "2027-02-18"
+        ],
+        "earliest_start": "2027-02-15",
+        "earliest_finish": "2027-02-16",
+        "float_days": 8,
+        "deadline_float_days": 8,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "D08",
+        "title": "Build API skeleton and contract stubs",
+        "role": "Backend Engineer",
+        "effort": 3,
+        "sprint": "S1",
+        "deps": [
+          "D04"
+        ],
+        "priority": "Must",
+        "acceptance": "Contract stubs serve documented request/response shape in fixture.",
+        "planned_start": "2027-02-10",
+        "planned_finish": "2027-02-12",
+        "workdays": [
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12"
+        ],
+        "earliest_start": "2027-02-10",
+        "earliest_finish": "2027-02-12",
+        "float_days": 0,
+        "deadline_float_days": 0,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D09",
+        "title": "Build frontend shell and test hooks",
+        "role": "Frontend Engineer",
+        "effort": 2,
+        "sprint": "S1",
+        "deps": [
+          "D03"
+        ],
+        "priority": "Must",
+        "acceptance": "Accessible shell with testable UI states.",
+        "planned_start": "2027-02-10",
+        "planned_finish": "2027-02-11",
+        "workdays": [
+          "2027-02-10",
+          "2027-02-11"
+        ],
+        "earliest_start": "2027-02-10",
+        "earliest_finish": "2027-02-11",
+        "float_days": 1,
+        "deadline_float_days": 1,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D15",
+        "title": "Run privacy design review and acceptance mapping",
+        "role": "Security Reviewer",
+        "effort": 3,
+        "sprint": "S2",
+        "deps": [
+          "D07",
+          "D04"
+        ],
+        "priority": "Must",
+        "acceptance": "Privacy retention assumptions and access-control acceptance criteria documented.",
+        "planned_start": "2027-02-15",
+        "planned_finish": "2027-02-17",
+        "workdays": [
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17"
+        ],
+        "earliest_start": "2027-02-15",
+        "earliest_finish": "2027-02-17",
+        "float_days": 7,
+        "deadline_float_days": 7,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "D10",
+        "title": "Implement event ingestion and deduplication",
+        "role": "Backend Engineer",
+        "effort": 4,
+        "sprint": "S2",
+        "deps": [
+          "D08"
+        ],
+        "priority": "Must",
+        "acceptance": "Duplicate and out-of-order fixture events handled without duplicate alerts.",
+        "planned_start": "2027-02-15",
+        "planned_finish": "2027-02-18",
+        "workdays": [
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18"
+        ],
+        "earliest_start": "2027-02-15",
+        "earliest_finish": "2027-02-18",
+        "float_days": 0,
+        "deadline_float_days": 0,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "D12",
+        "title": "Implement preference UI and validation",
+        "role": "Frontend Engineer",
+        "effort": 5,
+        "sprint": "S2",
+        "deps": [
+          "D09",
+          "D08"
+        ],
+        "priority": "Must",
+        "acceptance": "Preference change persists with success/error and accessibility states.",
+        "planned_start": "2027-02-15",
+        "planned_finish": "2027-02-19",
+        "workdays": [
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19"
+        ],
+        "earliest_start": "2027-02-15",
+        "earliest_finish": "2027-02-19",
+        "float_days": 0,
+        "deadline_float_days": 0,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "D14",
+        "title": "Build API/UI automation and test fixtures",
+        "role": "QA Engineer",
+        "effort": 4,
+        "sprint": "S2",
+        "deps": [
+          "D05",
+          "D08"
+        ],
+        "priority": "Must",
+        "acceptance": "Reproducible positive/negative automation with synthetic records.",
+        "planned_start": "2027-02-15",
+        "planned_finish": "2027-02-18",
+        "workdays": [
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18"
+        ],
+        "earliest_start": "2027-02-15",
+        "earliest_finish": "2027-02-18",
+        "float_days": 4,
+        "deadline_float_days": 4,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "D11",
+        "title": "Implement threshold rules and preferences API",
+        "role": "Backend Engineer",
+        "effort": 4,
+        "sprint": "S2",
+        "deps": [
+          "D10"
+        ],
+        "priority": "Must",
+        "acceptance": "Threshold boundaries, opt-in and tenant isolation covered by API checks.",
+        "planned_start": "2027-02-19",
+        "planned_finish": "2027-02-24",
+        "workdays": [
+          "2027-02-19",
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24"
+        ],
+        "earliest_start": "2027-02-19",
+        "earliest_finish": "2027-02-24",
+        "float_days": 0,
+        "deadline_float_days": 0,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "D13",
+        "title": "Implement alert history and empty states",
+        "role": "Frontend Engineer",
+        "effort": 3,
+        "sprint": "S2",
+        "deps": [
+          "D12",
+          "D10"
+        ],
+        "priority": "Must",
+        "acceptance": "Alert history displays correct timeline and filtering.",
+        "planned_start": "2027-02-22",
+        "planned_finish": "2027-02-24",
+        "workdays": [
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24"
+        ],
+        "earliest_start": "2027-02-22",
+        "earliest_finish": "2027-02-24",
+        "float_days": 0,
+        "deadline_float_days": 0,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "D16",
+        "title": "Configure staging deployment and CI quality gate",
+        "role": "Platform Engineer",
+        "effort": 4,
+        "sprint": "S2",
+        "deps": [
+          "D06",
+          "D10"
+        ],
+        "priority": "Must",
+        "acceptance": "Repeatable staging release and CI gate configuration.",
+        "planned_start": "2027-02-19",
+        "planned_finish": "2027-02-24",
+        "workdays": [
+          "2027-02-19",
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24"
+        ],
+        "earliest_start": "2027-02-19",
+        "earliest_finish": "2027-02-24",
+        "float_days": 0,
+        "deadline_float_days": 0,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "D17",
+        "title": "Execute integrated feature verification",
+        "role": "QA Engineer",
+        "effort": 2,
+        "sprint": "S2",
+        "deps": [
+          "D11",
+          "D13",
+          "D14",
+          "D16"
+        ],
+        "priority": "Must",
+        "acceptance": "Integration report with event, alert, preference and history checks.",
+        "planned_start": "2027-02-25",
+        "planned_finish": "2027-02-26",
+        "workdays": [
+          "2027-02-25",
+          "2027-02-26"
+        ],
+        "earliest_start": "2027-02-25",
+        "earliest_finish": "2027-02-26",
+        "float_days": 0,
+        "deadline_float_days": 0,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "D21",
+        "title": "Resilience and rollback drill on staging",
+        "role": "Platform Engineer",
+        "effort": 3,
+        "sprint": "S3",
+        "deps": [
+          "D16"
+        ],
+        "priority": "Must",
+        "acceptance": "Retry, failure recovery and rollback drill results available.",
+        "planned_start": "2027-03-01",
+        "planned_finish": "2027-03-03",
+        "workdays": [
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03"
+        ],
+        "earliest_start": "2027-03-01",
+        "earliest_finish": "2027-03-03",
+        "float_days": 2,
+        "deadline_float_days": 2,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S3"
+      },
+      {
+        "id": "D19",
+        "title": "Facilitate UAT against acceptance examples",
+        "role": "Product Analyst",
+        "effort": 3,
+        "sprint": "S3",
+        "deps": [
+          "D17",
+          "D15",
+          "D18"
+        ],
+        "priority": "Must",
+        "acceptance": "Recorded UAT outcomes and unresolved acceptance risks.",
+        "planned_start": "2027-03-01",
+        "planned_finish": "2027-03-03",
+        "workdays": [
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03"
+        ],
+        "earliest_start": "2027-03-01",
+        "earliest_finish": "2027-03-03",
+        "float_days": 0,
+        "deadline_float_days": 0,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S3"
+      },
+      {
+        "id": "D20",
+        "title": "Verify accessibility and interaction regression",
+        "role": "QA Engineer",
+        "effort": 3,
+        "sprint": "S3",
+        "deps": [
+          "D13",
+          "D17"
+        ],
+        "priority": "Must",
+        "acceptance": "Keyboard, focus, responsive and permission checks reported.",
+        "planned_start": "2027-03-01",
+        "planned_finish": "2027-03-03",
+        "workdays": [
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03"
+        ],
+        "earliest_start": "2027-03-01",
+        "earliest_finish": "2027-03-03",
+        "float_days": 0,
+        "deadline_float_days": 0,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S3"
+      },
+      {
+        "id": "D22",
+        "title": "Resolve planned integration and security hardening",
+        "role": "Backend Engineer",
+        "effort": 3,
+        "sprint": "S3",
+        "deps": [
+          "D17",
+          "D15"
+        ],
+        "priority": "Must",
+        "acceptance": "Hardening checklist and re-test evidence; no unresolved release blocker.",
+        "planned_start": "2027-03-01",
+        "planned_finish": "2027-03-03",
+        "workdays": [
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03"
+        ],
+        "earliest_start": "2027-03-01",
+        "earliest_finish": "2027-03-03",
+        "float_days": 0,
+        "deadline_float_days": 0,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S3"
+      },
+      {
+        "id": "D23",
+        "title": "Frontend interaction polish and error messaging",
+        "role": "Frontend Engineer",
+        "effort": 2,
+        "sprint": "S3",
+        "deps": [
+          "D17"
+        ],
+        "priority": "Should",
+        "acceptance": "Prioritized interaction refinements accepted or explicitly deferred.",
+        "planned_start": "2027-03-01",
+        "planned_finish": "2027-03-02",
+        "workdays": [
+          "2027-03-01",
+          "2027-03-02"
+        ],
+        "earliest_start": "2027-03-01",
+        "earliest_finish": "2027-03-02",
+        "float_days": 1,
+        "deadline_float_days": 1,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S3"
+      },
+      {
+        "id": "D24",
+        "title": "Review privacy controls and release evidence",
+        "role": "Security Reviewer",
+        "effort": 2,
+        "sprint": "S3",
+        "deps": [
+          "D15",
+          "D17"
+        ],
+        "priority": "Must",
+        "acceptance": "Security owner disposition of release-blocking controls.",
+        "planned_start": "2027-03-01",
+        "planned_finish": "2027-03-02",
+        "workdays": [
+          "2027-03-01",
+          "2027-03-02"
+        ],
+        "earliest_start": "2027-03-01",
+        "earliest_finish": "2027-03-02",
+        "float_days": 1,
+        "deadline_float_days": 1,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S3"
+      },
+      {
+        "id": "D25",
+        "title": "Run release-candidate regression",
+        "role": "QA Engineer",
+        "effort": 4,
+        "sprint": "S3",
+        "deps": [
+          "D20",
+          "D22",
+          "D23",
+          "D19",
+          "D24"
+        ],
+        "priority": "Must",
+        "acceptance": "Release regression results documented with no unresolved critical defects.",
+        "planned_start": "2027-03-04",
+        "planned_finish": "2027-03-09",
+        "workdays": [
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-08",
+          "2027-03-09"
+        ],
+        "earliest_start": "2027-03-04",
+        "earliest_finish": "2027-03-09",
+        "float_days": 0,
+        "deadline_float_days": 0,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S3"
+      },
+      {
+        "id": "D26",
+        "title": "Prepare release notes, support and rollback package",
+        "role": "Delivery Lead",
+        "effort": 2,
+        "sprint": "S3",
+        "deps": [
+          "D19",
+          "D21",
+          "D22",
+          "D24"
+        ],
+        "priority": "Must",
+        "acceptance": "Owner-ready release notes, rollback steps and monitoring checklist.",
+        "planned_start": "2027-03-04",
+        "planned_finish": "2027-03-05",
+        "workdays": [
+          "2027-03-04",
+          "2027-03-05"
+        ],
+        "earliest_start": "2027-03-04",
+        "earliest_finish": "2027-03-05",
+        "float_days": 2,
+        "deadline_float_days": 2,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S3"
+      },
+      {
+        "id": "D27",
+        "title": "Build and verify release candidate",
+        "role": "Platform Engineer",
+        "effort": 2,
+        "sprint": "S3",
+        "deps": [
+          "D25",
+          "D26"
+        ],
+        "priority": "Must",
+        "acceptance": "Candidate artifact and smoke evidence; rollback procedure linked.",
+        "planned_start": "2027-03-10",
+        "planned_finish": "2027-03-11",
+        "workdays": [
+          "2027-03-10",
+          "2027-03-11"
+        ],
+        "earliest_start": "2027-03-10",
+        "earliest_finish": "2027-03-11",
+        "float_days": 0,
+        "deadline_float_days": 0,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S3"
+      },
+      {
+        "id": "D28",
+        "title": "Facilitate release go/no-go decision",
+        "role": "Delivery Lead",
+        "effort": 1,
+        "sprint": "S3",
+        "deps": [
+          "D27"
+        ],
+        "priority": "Must",
+        "acceptance": "Evidence-backed decision; no actual authorization in this sample.",
+        "planned_start": "2027-03-12",
+        "planned_finish": "2027-03-12",
+        "workdays": [
+          "2027-03-12"
+        ],
+        "earliest_start": "2027-03-12",
+        "earliest_finish": "2027-03-12",
+        "float_days": 0,
+        "deadline_float_days": 0,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S3"
+      }
+    ],
+    "milestones": [
+      {
+        "name": "Foundation ready",
+        "task": "D08",
+        "target": "2027-02-12",
+        "forecast": "2027-02-12",
+        "variance_business_days": 0
+      },
+      {
+        "name": "Feature integrated",
+        "task": "D17",
+        "target": "2027-02-26",
+        "forecast": "2027-02-26",
+        "variance_business_days": 0
+      },
+      {
+        "name": "Release candidate ready",
+        "task": "D27",
+        "target": "2027-03-11",
+        "forecast": "2027-03-11",
+        "variance_business_days": 0
+      },
+      {
+        "name": "Go/no-go target",
+        "task": "D28",
+        "target": "2027-03-12",
+        "forecast": "2027-03-12",
+        "variance_business_days": 0
+      }
+    ],
+    "dependency_cpm": {
+      "forecast": "2027-03-12",
+      "critical_ids": [
+        "D01",
+        "D02",
+        "D04",
+        "D08",
+        "D10",
+        "D12",
+        "D11",
+        "D13",
+        "D16",
+        "D17",
+        "D19",
+        "D20",
+        "D22",
+        "D25",
+        "D27",
+        "D28"
+      ],
+      "tight_critical_chain": [
+        "D01",
+        "D02",
+        "D04",
+        "D08",
+        "D10",
+        "D11",
+        "D17",
+        "D19",
+        "D25",
+        "D27",
+        "D28"
+      ],
+      "target_variance_business_days": 0,
+      "tasks": {
+        "D01": {
+          "earliest_start": "2027-02-01",
+          "earliest_finish": "2027-02-01",
+          "float_days": 0,
+          "deadline_float_days": 0
+        },
+        "D02": {
+          "earliest_start": "2027-02-02",
+          "earliest_finish": "2027-02-04",
+          "float_days": 0,
+          "deadline_float_days": 0
+        },
+        "D06": {
+          "earliest_start": "2027-02-02",
+          "earliest_finish": "2027-02-03",
+          "float_days": 11,
+          "deadline_float_days": 11
+        },
+        "D03": {
+          "earliest_start": "2027-02-05",
+          "earliest_finish": "2027-02-09",
+          "float_days": 1,
+          "deadline_float_days": 1
+        },
+        "D04": {
+          "earliest_start": "2027-02-05",
+          "earliest_finish": "2027-02-09",
+          "float_days": 0,
+          "deadline_float_days": 0
+        },
+        "D05": {
+          "earliest_start": "2027-02-05",
+          "earliest_finish": "2027-02-08",
+          "float_days": 8,
+          "deadline_float_days": 8
+        },
+        "D07": {
+          "earliest_start": "2027-02-05",
+          "earliest_finish": "2027-02-08",
+          "float_days": 11,
+          "deadline_float_days": 11
+        },
+        "D18": {
+          "earliest_start": "2027-02-15",
+          "earliest_finish": "2027-02-16",
+          "float_days": 8,
+          "deadline_float_days": 8
+        },
+        "D08": {
+          "earliest_start": "2027-02-10",
+          "earliest_finish": "2027-02-12",
+          "float_days": 0,
+          "deadline_float_days": 0
+        },
+        "D09": {
+          "earliest_start": "2027-02-10",
+          "earliest_finish": "2027-02-11",
+          "float_days": 1,
+          "deadline_float_days": 1
+        },
+        "D15": {
+          "earliest_start": "2027-02-15",
+          "earliest_finish": "2027-02-17",
+          "float_days": 7,
+          "deadline_float_days": 7
+        },
+        "D10": {
+          "earliest_start": "2027-02-15",
+          "earliest_finish": "2027-02-18",
+          "float_days": 0,
+          "deadline_float_days": 0
+        },
+        "D12": {
+          "earliest_start": "2027-02-15",
+          "earliest_finish": "2027-02-19",
+          "float_days": 0,
+          "deadline_float_days": 0
+        },
+        "D14": {
+          "earliest_start": "2027-02-15",
+          "earliest_finish": "2027-02-18",
+          "float_days": 4,
+          "deadline_float_days": 4
+        },
+        "D11": {
+          "earliest_start": "2027-02-19",
+          "earliest_finish": "2027-02-24",
+          "float_days": 0,
+          "deadline_float_days": 0
+        },
+        "D13": {
+          "earliest_start": "2027-02-22",
+          "earliest_finish": "2027-02-24",
+          "float_days": 0,
+          "deadline_float_days": 0
+        },
+        "D16": {
+          "earliest_start": "2027-02-19",
+          "earliest_finish": "2027-02-24",
+          "float_days": 0,
+          "deadline_float_days": 0
+        },
+        "D17": {
+          "earliest_start": "2027-02-25",
+          "earliest_finish": "2027-02-26",
+          "float_days": 0,
+          "deadline_float_days": 0
+        },
+        "D21": {
+          "earliest_start": "2027-03-01",
+          "earliest_finish": "2027-03-03",
+          "float_days": 2,
+          "deadline_float_days": 2
+        },
+        "D19": {
+          "earliest_start": "2027-03-01",
+          "earliest_finish": "2027-03-03",
+          "float_days": 0,
+          "deadline_float_days": 0
+        },
+        "D20": {
+          "earliest_start": "2027-03-01",
+          "earliest_finish": "2027-03-03",
+          "float_days": 0,
+          "deadline_float_days": 0
+        },
+        "D22": {
+          "earliest_start": "2027-03-01",
+          "earliest_finish": "2027-03-03",
+          "float_days": 0,
+          "deadline_float_days": 0
+        },
+        "D23": {
+          "earliest_start": "2027-03-01",
+          "earliest_finish": "2027-03-02",
+          "float_days": 1,
+          "deadline_float_days": 1
+        },
+        "D24": {
+          "earliest_start": "2027-03-01",
+          "earliest_finish": "2027-03-02",
+          "float_days": 1,
+          "deadline_float_days": 1
+        },
+        "D25": {
+          "earliest_start": "2027-03-04",
+          "earliest_finish": "2027-03-09",
+          "float_days": 0,
+          "deadline_float_days": 0
+        },
+        "D26": {
+          "earliest_start": "2027-03-04",
+          "earliest_finish": "2027-03-05",
+          "float_days": 2,
+          "deadline_float_days": 2
+        },
+        "D27": {
+          "earliest_start": "2027-03-10",
+          "earliest_finish": "2027-03-11",
+          "float_days": 0,
+          "deadline_float_days": 0
+        },
+        "D28": {
+          "earliest_start": "2027-03-12",
+          "earliest_finish": "2027-03-12",
+          "float_days": 0,
+          "deadline_float_days": 0
+        }
+      }
+    },
+    "assumptions": "Each role is a fictional one-person allocation. Unavailable dates are planned ceremony/leave/other-work reserve; not historical attendance. A person-day is a relative planning unit, not velocity or observed productivity. Post-S3 forecast capacity assumes one available person-day per weekday pending replanning.",
+    "actual_throughput": null,
+    "actual_completion": null
+  },
+  "change": {
+    "scenario": "CR-01 proposed change simulation",
+    "status": "SIMULATED / UNAPPROVED",
+    "release_forecast": "2027-03-24",
+    "target_release": "2027-03-12",
+    "variance_business_days": 8,
+    "total_effort_pd": 88,
+    "task_count": 32,
+    "calendar_windows": [
+      {
+        "id": "S1",
+        "name": "Discovery and foundation",
+        "start": "2027-02-01",
+        "end": "2027-02-12"
+      },
+      {
+        "id": "S2",
+        "name": "Build and integration",
+        "start": "2027-02-15",
+        "end": "2027-02-26"
+      },
+      {
+        "id": "S3",
+        "name": "Stabilization and release",
+        "start": "2027-03-01",
+        "end": "2027-03-12"
+      },
+      {
+        "id": "OVERFLOW",
+        "name": "Uncommitted forecast beyond S3",
+        "start": "2027-03-15",
+        "end": "2027-03-24"
+      }
+    ],
+    "capacity": [
+      {
+        "sprint": "S1",
+        "role": "Delivery Lead",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 1,
+        "scheduled_pd": 1,
+        "targeted_effort_in_window_pd": 1,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 7,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S1",
+        "role": "Product Analyst",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 3,
+        "scheduled_pd": 3,
+        "targeted_effort_in_window_pd": 3,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 5,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S1",
+        "role": "UX Designer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 3,
+        "scheduled_pd": 3,
+        "targeted_effort_in_window_pd": 3,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 5,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S1",
+        "role": "Backend Engineer",
+        "capacity_pd": 9,
+        "targeted_effort_pd": 6,
+        "scheduled_pd": 6,
+        "targeted_effort_in_window_pd": 6,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 3,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S1",
+        "role": "Frontend Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 2,
+        "scheduled_pd": 2,
+        "targeted_effort_in_window_pd": 2,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 6,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S1",
+        "role": "QA Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 2,
+        "scheduled_pd": 2,
+        "targeted_effort_in_window_pd": 2,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 6,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S1",
+        "role": "Platform Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 2,
+        "scheduled_pd": 2,
+        "targeted_effort_in_window_pd": 2,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 6,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S1",
+        "role": "Security Reviewer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 2,
+        "scheduled_pd": 2,
+        "targeted_effort_in_window_pd": 2,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 6,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S2",
+        "role": "Delivery Lead",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 0,
+        "scheduled_pd": 0,
+        "targeted_effort_in_window_pd": 0,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 8,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S2",
+        "role": "Product Analyst",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 4,
+        "scheduled_pd": 4,
+        "targeted_effort_in_window_pd": 4,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 4,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S2",
+        "role": "UX Designer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 0,
+        "scheduled_pd": 0,
+        "targeted_effort_in_window_pd": 0,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 8,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S2",
+        "role": "Backend Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 12,
+        "scheduled_pd": 8,
+        "targeted_effort_in_window_pd": 8,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 0,
+        "target_demand_overage_pd": 4,
+        "spillover_outside_target_pd": 4
+      },
+      {
+        "sprint": "S2",
+        "role": "Frontend Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 8,
+        "scheduled_pd": 8,
+        "targeted_effort_in_window_pd": 8,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 0,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S2",
+        "role": "QA Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 6,
+        "scheduled_pd": 6,
+        "targeted_effort_in_window_pd": 6,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 2,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S2",
+        "role": "Platform Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 4,
+        "scheduled_pd": 4,
+        "targeted_effort_in_window_pd": 4,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 4,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S2",
+        "role": "Security Reviewer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 6,
+        "scheduled_pd": 5,
+        "targeted_effort_in_window_pd": 5,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 3,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 1
+      },
+      {
+        "sprint": "S3",
+        "role": "Delivery Lead",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 3,
+        "scheduled_pd": 0,
+        "targeted_effort_in_window_pd": 0,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 8,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 3
+      },
+      {
+        "sprint": "S3",
+        "role": "Product Analyst",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 3,
+        "scheduled_pd": 3,
+        "targeted_effort_in_window_pd": 3,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 5,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S3",
+        "role": "UX Designer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 0,
+        "scheduled_pd": 0,
+        "targeted_effort_in_window_pd": 0,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 8,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S3",
+        "role": "Backend Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 3,
+        "scheduled_pd": 7,
+        "targeted_effort_in_window_pd": 3,
+        "inbound_other_sprints_pd": 4,
+        "unallocated_capacity_pd": 1,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S3",
+        "role": "Frontend Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 2,
+        "scheduled_pd": 2,
+        "targeted_effort_in_window_pd": 2,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 6,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "S3",
+        "role": "QA Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 9,
+        "scheduled_pd": 5,
+        "targeted_effort_in_window_pd": 5,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 3,
+        "target_demand_overage_pd": 1,
+        "spillover_outside_target_pd": 4
+      },
+      {
+        "sprint": "S3",
+        "role": "Platform Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 5,
+        "scheduled_pd": 3,
+        "targeted_effort_in_window_pd": 3,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 5,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 2
+      },
+      {
+        "sprint": "S3",
+        "role": "Security Reviewer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 2,
+        "scheduled_pd": 2,
+        "targeted_effort_in_window_pd": 1,
+        "inbound_other_sprints_pd": 1,
+        "unallocated_capacity_pd": 6,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 1
+      },
+      {
+        "sprint": "OVERFLOW",
+        "role": "Delivery Lead",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 0,
+        "scheduled_pd": 3,
+        "targeted_effort_in_window_pd": 0,
+        "inbound_other_sprints_pd": 3,
+        "unallocated_capacity_pd": 5,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "OVERFLOW",
+        "role": "Product Analyst",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 0,
+        "scheduled_pd": 0,
+        "targeted_effort_in_window_pd": 0,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 8,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "OVERFLOW",
+        "role": "UX Designer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 0,
+        "scheduled_pd": 0,
+        "targeted_effort_in_window_pd": 0,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 8,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "OVERFLOW",
+        "role": "Backend Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 0,
+        "scheduled_pd": 0,
+        "targeted_effort_in_window_pd": 0,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 8,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "OVERFLOW",
+        "role": "Frontend Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 0,
+        "scheduled_pd": 0,
+        "targeted_effort_in_window_pd": 0,
+        "inbound_other_sprints_pd": 0,
+        "unallocated_capacity_pd": 8,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "OVERFLOW",
+        "role": "QA Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 0,
+        "scheduled_pd": 4,
+        "targeted_effort_in_window_pd": 0,
+        "inbound_other_sprints_pd": 4,
+        "unallocated_capacity_pd": 4,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "OVERFLOW",
+        "role": "Platform Engineer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 0,
+        "scheduled_pd": 2,
+        "targeted_effort_in_window_pd": 0,
+        "inbound_other_sprints_pd": 2,
+        "unallocated_capacity_pd": 6,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      },
+      {
+        "sprint": "OVERFLOW",
+        "role": "Security Reviewer",
+        "capacity_pd": 8,
+        "targeted_effort_pd": 0,
+        "scheduled_pd": 1,
+        "targeted_effort_in_window_pd": 0,
+        "inbound_other_sprints_pd": 1,
+        "unallocated_capacity_pd": 7,
+        "target_demand_overage_pd": 0,
+        "spillover_outside_target_pd": 0
+      }
+    ],
+    "tasks": [
+      {
+        "id": "D01",
+        "title": "Confirm release outcome, scope and owners",
+        "role": "Delivery Lead",
+        "effort": 1,
+        "sprint": "S1",
+        "deps": [],
+        "priority": "Must",
+        "acceptance": "Scope, milestones, decision authority and success hypothesis agreed in planning artifact.",
+        "planned_start": "2027-02-01",
+        "planned_finish": "2027-02-01",
+        "workdays": [
+          "2027-02-01"
+        ],
+        "earliest_start": "2027-02-01",
+        "earliest_finish": "2027-02-01",
+        "float_days": 0,
+        "deadline_float_days": -4,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D02",
+        "title": "Specify inventory event contract and alert rules",
+        "role": "Product Analyst",
+        "effort": 3,
+        "sprint": "S1",
+        "deps": [
+          "D01"
+        ],
+        "priority": "Must",
+        "acceptance": "Threshold, duplicate event, preference and acceptance examples documented.",
+        "planned_start": "2027-02-02",
+        "planned_finish": "2027-02-04",
+        "workdays": [
+          "2027-02-02",
+          "2027-02-03",
+          "2027-02-04"
+        ],
+        "earliest_start": "2027-02-02",
+        "earliest_finish": "2027-02-04",
+        "float_days": 0,
+        "deadline_float_days": -4,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D06",
+        "title": "Plan test environment and rollback mechanism",
+        "role": "Platform Engineer",
+        "effort": 2,
+        "sprint": "S1",
+        "deps": [
+          "D01"
+        ],
+        "priority": "Must",
+        "acceptance": "Staging configuration, deployment mechanism and rollback plan proposed.",
+        "planned_start": "2027-02-02",
+        "planned_finish": "2027-02-03",
+        "workdays": [
+          "2027-02-02",
+          "2027-02-03"
+        ],
+        "earliest_start": "2027-02-02",
+        "earliest_finish": "2027-02-03",
+        "float_days": 15,
+        "deadline_float_days": 11,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D03",
+        "title": "Design inventory alert preferences and states",
+        "role": "UX Designer",
+        "effort": 3,
+        "sprint": "S1",
+        "deps": [
+          "D02"
+        ],
+        "priority": "Must",
+        "acceptance": "Opt-in, empty/error states and accessible interaction specification.",
+        "planned_start": "2027-02-05",
+        "planned_finish": "2027-02-09",
+        "workdays": [
+          "2027-02-05",
+          "2027-02-08",
+          "2027-02-09"
+        ],
+        "earliest_start": "2027-02-05",
+        "earliest_finish": "2027-02-09",
+        "float_days": 5,
+        "deadline_float_days": 1,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D04",
+        "title": "Define event schema and idempotency contract",
+        "role": "Backend Engineer",
+        "effort": 3,
+        "sprint": "S1",
+        "deps": [
+          "D02"
+        ],
+        "priority": "Must",
+        "acceptance": "Versioned event schema, replay rules, tenancy isolation specified.",
+        "planned_start": "2027-02-05",
+        "planned_finish": "2027-02-09",
+        "workdays": [
+          "2027-02-05",
+          "2027-02-08",
+          "2027-02-09"
+        ],
+        "earliest_start": "2027-02-05",
+        "earliest_finish": "2027-02-09",
+        "float_days": 0,
+        "deadline_float_days": -4,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D05",
+        "title": "Design risk-based quality strategy",
+        "role": "QA Engineer",
+        "effort": 2,
+        "sprint": "S1",
+        "deps": [
+          "D02"
+        ],
+        "priority": "Must",
+        "acceptance": "Core flows, boundary data, misuse cases, release evidence and test approach.",
+        "planned_start": "2027-02-05",
+        "planned_finish": "2027-02-08",
+        "workdays": [
+          "2027-02-05",
+          "2027-02-08"
+        ],
+        "earliest_start": "2027-02-05",
+        "earliest_finish": "2027-02-08",
+        "float_days": 12,
+        "deadline_float_days": 8,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D07",
+        "title": "Threat model event and preference boundaries",
+        "role": "Security Reviewer",
+        "effort": 2,
+        "sprint": "S1",
+        "deps": [
+          "D02"
+        ],
+        "priority": "Must",
+        "acceptance": "Threat model with access boundaries and initial privacy concerns.",
+        "planned_start": "2027-02-05",
+        "planned_finish": "2027-02-08",
+        "workdays": [
+          "2027-02-05",
+          "2027-02-08"
+        ],
+        "earliest_start": "2027-02-05",
+        "earliest_finish": "2027-02-08",
+        "float_days": 4,
+        "deadline_float_days": 0,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D18",
+        "title": "Refine release acceptance and support playbook",
+        "role": "Product Analyst",
+        "effort": 2,
+        "sprint": "S2",
+        "deps": [
+          "D02"
+        ],
+        "priority": "Must",
+        "acceptance": "UAT scenarios and helpdesk handoff criteria prepared.",
+        "planned_start": "2027-02-17",
+        "planned_finish": "2027-02-18",
+        "workdays": [
+          "2027-02-17",
+          "2027-02-18"
+        ],
+        "earliest_start": "2027-02-15",
+        "earliest_finish": "2027-02-16",
+        "float_days": 12,
+        "deadline_float_days": 8,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "D08",
+        "title": "Build API skeleton and contract stubs",
+        "role": "Backend Engineer",
+        "effort": 3,
+        "sprint": "S1",
+        "deps": [
+          "D04"
+        ],
+        "priority": "Must",
+        "acceptance": "Contract stubs serve documented request/response shape in fixture.",
+        "planned_start": "2027-02-10",
+        "planned_finish": "2027-02-12",
+        "workdays": [
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12"
+        ],
+        "earliest_start": "2027-02-10",
+        "earliest_finish": "2027-02-12",
+        "float_days": 0,
+        "deadline_float_days": -4,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D09",
+        "title": "Build frontend shell and test hooks",
+        "role": "Frontend Engineer",
+        "effort": 2,
+        "sprint": "S1",
+        "deps": [
+          "D03"
+        ],
+        "priority": "Must",
+        "acceptance": "Accessible shell with testable UI states.",
+        "planned_start": "2027-02-10",
+        "planned_finish": "2027-02-11",
+        "workdays": [
+          "2027-02-10",
+          "2027-02-11"
+        ],
+        "earliest_start": "2027-02-10",
+        "earliest_finish": "2027-02-11",
+        "float_days": 5,
+        "deadline_float_days": 1,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S1"
+      },
+      {
+        "id": "D15",
+        "title": "Run privacy design review and acceptance mapping",
+        "role": "Security Reviewer",
+        "effort": 3,
+        "sprint": "S2",
+        "deps": [
+          "D07",
+          "D04"
+        ],
+        "priority": "Must",
+        "acceptance": "Privacy retention assumptions and access-control acceptance criteria documented.",
+        "planned_start": "2027-02-15",
+        "planned_finish": "2027-02-17",
+        "workdays": [
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17"
+        ],
+        "earliest_start": "2027-02-15",
+        "earliest_finish": "2027-02-17",
+        "float_days": 0,
+        "deadline_float_days": -4,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "C01",
+        "title": "Specify configurable retention and deletion behavior",
+        "role": "Product Analyst",
+        "effort": 2,
+        "sprint": "S2",
+        "deps": [
+          "D15"
+        ],
+        "priority": "Must",
+        "acceptance": "Updated retention and deletion acceptance examples.",
+        "planned_start": "2027-02-19",
+        "planned_finish": "2027-02-22",
+        "workdays": [
+          "2027-02-19",
+          "2027-02-22"
+        ],
+        "earliest_start": "2027-02-18",
+        "earliest_finish": "2027-02-19",
+        "float_days": 0,
+        "deadline_float_days": -4,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "D10",
+        "title": "Implement event ingestion and deduplication",
+        "role": "Backend Engineer",
+        "effort": 4,
+        "sprint": "S2",
+        "deps": [
+          "D08"
+        ],
+        "priority": "Must",
+        "acceptance": "Duplicate and out-of-order fixture events handled without duplicate alerts.",
+        "planned_start": "2027-02-15",
+        "planned_finish": "2027-02-18",
+        "workdays": [
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18"
+        ],
+        "earliest_start": "2027-02-15",
+        "earliest_finish": "2027-02-18",
+        "float_days": 0,
+        "deadline_float_days": -4,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "D12",
+        "title": "Implement preference UI and validation",
+        "role": "Frontend Engineer",
+        "effort": 5,
+        "sprint": "S2",
+        "deps": [
+          "D09",
+          "D08"
+        ],
+        "priority": "Must",
+        "acceptance": "Preference change persists with success/error and accessibility states.",
+        "planned_start": "2027-02-15",
+        "planned_finish": "2027-02-19",
+        "workdays": [
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19"
+        ],
+        "earliest_start": "2027-02-15",
+        "earliest_finish": "2027-02-19",
+        "float_days": 4,
+        "deadline_float_days": 0,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "D14",
+        "title": "Build API/UI automation and test fixtures",
+        "role": "QA Engineer",
+        "effort": 4,
+        "sprint": "S2",
+        "deps": [
+          "D05",
+          "D08"
+        ],
+        "priority": "Must",
+        "acceptance": "Reproducible positive/negative automation with synthetic records.",
+        "planned_start": "2027-02-15",
+        "planned_finish": "2027-02-18",
+        "workdays": [
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18"
+        ],
+        "earliest_start": "2027-02-15",
+        "earliest_finish": "2027-02-18",
+        "float_days": 8,
+        "deadline_float_days": 4,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "C02",
+        "title": "Review retention design and failure states",
+        "role": "Security Reviewer",
+        "effort": 3,
+        "sprint": "S2",
+        "deps": [
+          "C01"
+        ],
+        "priority": "Must",
+        "acceptance": "Revised privacy control acceptance.",
+        "planned_start": "2027-02-23",
+        "planned_finish": "2027-03-01",
+        "workdays": [
+          "2027-02-23",
+          "2027-02-24",
+          "2027-03-01"
+        ],
+        "earliest_start": "2027-02-22",
+        "earliest_finish": "2027-02-24",
+        "float_days": 0,
+        "deadline_float_days": -4,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S3"
+      },
+      {
+        "id": "D11",
+        "title": "Implement threshold rules and preferences API",
+        "role": "Backend Engineer",
+        "effort": 4,
+        "sprint": "S2",
+        "deps": [
+          "D10"
+        ],
+        "priority": "Must",
+        "acceptance": "Threshold boundaries, opt-in and tenant isolation covered by API checks.",
+        "planned_start": "2027-02-19",
+        "planned_finish": "2027-02-24",
+        "workdays": [
+          "2027-02-19",
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24"
+        ],
+        "earliest_start": "2027-02-19",
+        "earliest_finish": "2027-02-24",
+        "float_days": 0,
+        "deadline_float_days": -4,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "D13",
+        "title": "Implement alert history and empty states",
+        "role": "Frontend Engineer",
+        "effort": 3,
+        "sprint": "S2",
+        "deps": [
+          "D12",
+          "D10"
+        ],
+        "priority": "Must",
+        "acceptance": "Alert history displays correct timeline and filtering.",
+        "planned_start": "2027-02-22",
+        "planned_finish": "2027-02-24",
+        "workdays": [
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24"
+        ],
+        "earliest_start": "2027-02-22",
+        "earliest_finish": "2027-02-24",
+        "float_days": 4,
+        "deadline_float_days": 0,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "D16",
+        "title": "Configure staging deployment and CI quality gate",
+        "role": "Platform Engineer",
+        "effort": 4,
+        "sprint": "S2",
+        "deps": [
+          "D06",
+          "D10"
+        ],
+        "priority": "Must",
+        "acceptance": "Repeatable staging release and CI gate configuration.",
+        "planned_start": "2027-02-19",
+        "planned_finish": "2027-02-24",
+        "workdays": [
+          "2027-02-19",
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24"
+        ],
+        "earliest_start": "2027-02-19",
+        "earliest_finish": "2027-02-24",
+        "float_days": 4,
+        "deadline_float_days": 0,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "C03",
+        "title": "Implement retention cleanup and deletion API",
+        "role": "Backend Engineer",
+        "effort": 4,
+        "sprint": "S2",
+        "deps": [
+          "D11",
+          "C02"
+        ],
+        "priority": "Must",
+        "acceptance": "Retention cleanup and scoped delete behave correctly in fixtures.",
+        "planned_start": "2027-03-02",
+        "planned_finish": "2027-03-05",
+        "workdays": [
+          "2027-03-02",
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05"
+        ],
+        "earliest_start": "2027-02-25",
+        "earliest_finish": "2027-03-02",
+        "float_days": 0,
+        "deadline_float_days": -4,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S3"
+      },
+      {
+        "id": "D17",
+        "title": "Execute integrated feature verification",
+        "role": "QA Engineer",
+        "effort": 2,
+        "sprint": "S2",
+        "deps": [
+          "D11",
+          "D13",
+          "D14",
+          "D16"
+        ],
+        "priority": "Must",
+        "acceptance": "Integration report with event, alert, preference and history checks.",
+        "planned_start": "2027-02-25",
+        "planned_finish": "2027-02-26",
+        "workdays": [
+          "2027-02-25",
+          "2027-02-26"
+        ],
+        "earliest_start": "2027-02-25",
+        "earliest_finish": "2027-02-26",
+        "float_days": 4,
+        "deadline_float_days": 0,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S2"
+      },
+      {
+        "id": "D21",
+        "title": "Resilience and rollback drill on staging",
+        "role": "Platform Engineer",
+        "effort": 3,
+        "sprint": "S3",
+        "deps": [
+          "D16"
+        ],
+        "priority": "Must",
+        "acceptance": "Retry, failure recovery and rollback drill results available.",
+        "planned_start": "2027-03-01",
+        "planned_finish": "2027-03-03",
+        "workdays": [
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03"
+        ],
+        "earliest_start": "2027-03-01",
+        "earliest_finish": "2027-03-03",
+        "float_days": 6,
+        "deadline_float_days": 2,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S3"
+      },
+      {
+        "id": "C04",
+        "title": "Verify retention boundaries and deletion lifecycle",
+        "role": "QA Engineer",
+        "effort": 2,
+        "sprint": "S3",
+        "deps": [
+          "C03"
+        ],
+        "priority": "Must",
+        "acceptance": "Deletion, no cross-tenant erase and retention boundary evidence.",
+        "planned_start": "2027-03-08",
+        "planned_finish": "2027-03-09",
+        "workdays": [
+          "2027-03-08",
+          "2027-03-09"
+        ],
+        "earliest_start": "2027-03-03",
+        "earliest_finish": "2027-03-04",
+        "float_days": 0,
+        "deadline_float_days": -4,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S3"
+      },
+      {
+        "id": "D20",
+        "title": "Verify accessibility and interaction regression",
+        "role": "QA Engineer",
+        "effort": 3,
+        "sprint": "S3",
+        "deps": [
+          "D13",
+          "D17"
+        ],
+        "priority": "Must",
+        "acceptance": "Keyboard, focus, responsive and permission checks reported.",
+        "planned_start": "2027-03-01",
+        "planned_finish": "2027-03-03",
+        "workdays": [
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03"
+        ],
+        "earliest_start": "2027-03-01",
+        "earliest_finish": "2027-03-03",
+        "float_days": 4,
+        "deadline_float_days": 0,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S3"
+      },
+      {
+        "id": "D22",
+        "title": "Resolve planned integration and security hardening",
+        "role": "Backend Engineer",
+        "effort": 3,
+        "sprint": "S3",
+        "deps": [
+          "D17",
+          "D15",
+          "C03"
+        ],
+        "priority": "Must",
+        "acceptance": "Hardening checklist and re-test evidence; no unresolved release blocker.",
+        "planned_start": "2027-03-10",
+        "planned_finish": "2027-03-12",
+        "workdays": [
+          "2027-03-10",
+          "2027-03-11",
+          "2027-03-12"
+        ],
+        "earliest_start": "2027-03-03",
+        "earliest_finish": "2027-03-05",
+        "float_days": 2,
+        "deadline_float_days": -2,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S3"
+      },
+      {
+        "id": "D23",
+        "title": "Frontend interaction polish and error messaging",
+        "role": "Frontend Engineer",
+        "effort": 2,
+        "sprint": "S3",
+        "deps": [
+          "D17"
+        ],
+        "priority": "Should",
+        "acceptance": "Prioritized interaction refinements accepted or explicitly deferred.",
+        "planned_start": "2027-03-01",
+        "planned_finish": "2027-03-02",
+        "workdays": [
+          "2027-03-01",
+          "2027-03-02"
+        ],
+        "earliest_start": "2027-03-01",
+        "earliest_finish": "2027-03-02",
+        "float_days": 5,
+        "deadline_float_days": 1,
+        "critical_dependency_only": false,
+        "assigned_sprint": "S3"
+      },
+      {
+        "id": "D19",
+        "title": "Facilitate UAT against acceptance examples",
+        "role": "Product Analyst",
+        "effort": 3,
+        "sprint": "S3",
+        "deps": [
+          "D17",
+          "D15",
+          "D18",
+          "C04"
+        ],
+        "priority": "Must",
+        "acceptance": "Recorded UAT outcomes and unresolved acceptance risks.",
+        "planned_start": "2027-03-10",
+        "planned_finish": "2027-03-12",
+        "workdays": [
+          "2027-03-10",
+          "2027-03-11",
+          "2027-03-12"
+        ],
+        "earliest_start": "2027-03-05",
+        "earliest_finish": "2027-03-09",
+        "float_days": 0,
+        "deadline_float_days": -4,
+        "critical_dependency_only": true,
+        "assigned_sprint": "S3"
+      },
+      {
+        "id": "D24",
+        "title": "Review privacy controls and release evidence",
+        "role": "Security Reviewer",
+        "effort": 2,
+        "sprint": "S3",
+        "deps": [
+          "D15",
+          "D17",
+          "C04"
+        ],
+        "priority": "Must",
+        "acceptance": "Security owner disposition of release-blocking controls.",
+        "planned_start": "2027-03-10",
+        "planned_finish": "2027-03-15",
+        "workdays": [
+          "2027-03-10",
+          "2027-03-15"
+        ],
+        "earliest_start": "2027-03-05",
+        "earliest_finish": "2027-03-08",
+        "float_days": 1,
+        "deadline_float_days": -3,
+        "critical_dependency_only": false,
+        "assigned_sprint": "OVERFLOW"
+      },
+      {
+        "id": "D25",
+        "title": "Run release-candidate regression",
+        "role": "QA Engineer",
+        "effort": 4,
+        "sprint": "S3",
+        "deps": [
+          "D20",
+          "D22",
+          "D23",
+          "D19",
+          "D24",
+          "C04"
+        ],
+        "priority": "Must",
+        "acceptance": "Release regression results documented with no unresolved critical defects.",
+        "planned_start": "2027-03-16",
+        "planned_finish": "2027-03-19",
+        "workdays": [
+          "2027-03-16",
+          "2027-03-17",
+          "2027-03-18",
+          "2027-03-19"
+        ],
+        "earliest_start": "2027-03-10",
+        "earliest_finish": "2027-03-15",
+        "float_days": 0,
+        "deadline_float_days": -4,
+        "critical_dependency_only": true,
+        "assigned_sprint": "OVERFLOW"
+      },
+      {
+        "id": "D26",
+        "title": "Prepare release notes, support and rollback package",
+        "role": "Delivery Lead",
+        "effort": 2,
+        "sprint": "S3",
+        "deps": [
+          "D19",
+          "D21",
+          "D22",
+          "D24"
+        ],
+        "priority": "Must",
+        "acceptance": "Owner-ready release notes, rollback steps and monitoring checklist.",
+        "planned_start": "2027-03-16",
+        "planned_finish": "2027-03-17",
+        "workdays": [
+          "2027-03-16",
+          "2027-03-17"
+        ],
+        "earliest_start": "2027-03-10",
+        "earliest_finish": "2027-03-11",
+        "float_days": 2,
+        "deadline_float_days": -2,
+        "critical_dependency_only": false,
+        "assigned_sprint": "OVERFLOW"
+      },
+      {
+        "id": "D27",
+        "title": "Build and verify release candidate",
+        "role": "Platform Engineer",
+        "effort": 2,
+        "sprint": "S3",
+        "deps": [
+          "D25",
+          "D26"
+        ],
+        "priority": "Must",
+        "acceptance": "Candidate artifact and smoke evidence; rollback procedure linked.",
+        "planned_start": "2027-03-22",
+        "planned_finish": "2027-03-23",
+        "workdays": [
+          "2027-03-22",
+          "2027-03-23"
+        ],
+        "earliest_start": "2027-03-16",
+        "earliest_finish": "2027-03-17",
+        "float_days": 0,
+        "deadline_float_days": -4,
+        "critical_dependency_only": true,
+        "assigned_sprint": "OVERFLOW"
+      },
+      {
+        "id": "D28",
+        "title": "Facilitate release go/no-go decision",
+        "role": "Delivery Lead",
+        "effort": 1,
+        "sprint": "S3",
+        "deps": [
+          "D27"
+        ],
+        "priority": "Must",
+        "acceptance": "Evidence-backed decision; no actual authorization in this sample.",
+        "planned_start": "2027-03-24",
+        "planned_finish": "2027-03-24",
+        "workdays": [
+          "2027-03-24"
+        ],
+        "earliest_start": "2027-03-18",
+        "earliest_finish": "2027-03-18",
+        "float_days": 0,
+        "deadline_float_days": -4,
+        "critical_dependency_only": true,
+        "assigned_sprint": "OVERFLOW"
+      }
+    ],
+    "milestones": [
+      {
+        "name": "Foundation ready",
+        "task": "D08",
+        "target": "2027-02-12",
+        "forecast": "2027-02-12",
+        "variance_business_days": 0
+      },
+      {
+        "name": "Feature integrated",
+        "task": "D17",
+        "target": "2027-02-26",
+        "forecast": "2027-02-26",
+        "variance_business_days": 0
+      },
+      {
+        "name": "Release candidate ready",
+        "task": "D27",
+        "target": "2027-03-11",
+        "forecast": "2027-03-23",
+        "variance_business_days": 8
+      },
+      {
+        "name": "Go/no-go target",
+        "task": "D28",
+        "target": "2027-03-12",
+        "forecast": "2027-03-24",
+        "variance_business_days": 8
+      }
+    ],
+    "dependency_cpm": {
+      "forecast": "2027-03-18",
+      "critical_ids": [
+        "D01",
+        "D02",
+        "D04",
+        "D08",
+        "D15",
+        "C01",
+        "D10",
+        "C02",
+        "D11",
+        "C03",
+        "C04",
+        "D19",
+        "D25",
+        "D27",
+        "D28"
+      ],
+      "tight_critical_chain": [
+        "D15",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "D19",
+        "D25",
+        "D27",
+        "D28"
+      ],
+      "target_variance_business_days": 4,
+      "tasks": {
+        "D01": {
+          "earliest_start": "2027-02-01",
+          "earliest_finish": "2027-02-01",
+          "float_days": 0,
+          "deadline_float_days": -4
+        },
+        "D02": {
+          "earliest_start": "2027-02-02",
+          "earliest_finish": "2027-02-04",
+          "float_days": 0,
+          "deadline_float_days": -4
+        },
+        "D06": {
+          "earliest_start": "2027-02-02",
+          "earliest_finish": "2027-02-03",
+          "float_days": 15,
+          "deadline_float_days": 11
+        },
+        "D03": {
+          "earliest_start": "2027-02-05",
+          "earliest_finish": "2027-02-09",
+          "float_days": 5,
+          "deadline_float_days": 1
+        },
+        "D04": {
+          "earliest_start": "2027-02-05",
+          "earliest_finish": "2027-02-09",
+          "float_days": 0,
+          "deadline_float_days": -4
+        },
+        "D05": {
+          "earliest_start": "2027-02-05",
+          "earliest_finish": "2027-02-08",
+          "float_days": 12,
+          "deadline_float_days": 8
+        },
+        "D07": {
+          "earliest_start": "2027-02-05",
+          "earliest_finish": "2027-02-08",
+          "float_days": 4,
+          "deadline_float_days": 0
+        },
+        "D18": {
+          "earliest_start": "2027-02-15",
+          "earliest_finish": "2027-02-16",
+          "float_days": 12,
+          "deadline_float_days": 8
+        },
+        "D08": {
+          "earliest_start": "2027-02-10",
+          "earliest_finish": "2027-02-12",
+          "float_days": 0,
+          "deadline_float_days": -4
+        },
+        "D09": {
+          "earliest_start": "2027-02-10",
+          "earliest_finish": "2027-02-11",
+          "float_days": 5,
+          "deadline_float_days": 1
+        },
+        "D15": {
+          "earliest_start": "2027-02-15",
+          "earliest_finish": "2027-02-17",
+          "float_days": 0,
+          "deadline_float_days": -4
+        },
+        "C01": {
+          "earliest_start": "2027-02-18",
+          "earliest_finish": "2027-02-19",
+          "float_days": 0,
+          "deadline_float_days": -4
+        },
+        "D10": {
+          "earliest_start": "2027-02-15",
+          "earliest_finish": "2027-02-18",
+          "float_days": 0,
+          "deadline_float_days": -4
+        },
+        "D12": {
+          "earliest_start": "2027-02-15",
+          "earliest_finish": "2027-02-19",
+          "float_days": 4,
+          "deadline_float_days": 0
+        },
+        "D14": {
+          "earliest_start": "2027-02-15",
+          "earliest_finish": "2027-02-18",
+          "float_days": 8,
+          "deadline_float_days": 4
+        },
+        "C02": {
+          "earliest_start": "2027-02-22",
+          "earliest_finish": "2027-02-24",
+          "float_days": 0,
+          "deadline_float_days": -4
+        },
+        "D11": {
+          "earliest_start": "2027-02-19",
+          "earliest_finish": "2027-02-24",
+          "float_days": 0,
+          "deadline_float_days": -4
+        },
+        "D13": {
+          "earliest_start": "2027-02-22",
+          "earliest_finish": "2027-02-24",
+          "float_days": 4,
+          "deadline_float_days": 0
+        },
+        "D16": {
+          "earliest_start": "2027-02-19",
+          "earliest_finish": "2027-02-24",
+          "float_days": 4,
+          "deadline_float_days": 0
+        },
+        "C03": {
+          "earliest_start": "2027-02-25",
+          "earliest_finish": "2027-03-02",
+          "float_days": 0,
+          "deadline_float_days": -4
+        },
+        "D17": {
+          "earliest_start": "2027-02-25",
+          "earliest_finish": "2027-02-26",
+          "float_days": 4,
+          "deadline_float_days": 0
+        },
+        "D21": {
+          "earliest_start": "2027-03-01",
+          "earliest_finish": "2027-03-03",
+          "float_days": 6,
+          "deadline_float_days": 2
+        },
+        "C04": {
+          "earliest_start": "2027-03-03",
+          "earliest_finish": "2027-03-04",
+          "float_days": 0,
+          "deadline_float_days": -4
+        },
+        "D20": {
+          "earliest_start": "2027-03-01",
+          "earliest_finish": "2027-03-03",
+          "float_days": 4,
+          "deadline_float_days": 0
+        },
+        "D22": {
+          "earliest_start": "2027-03-03",
+          "earliest_finish": "2027-03-05",
+          "float_days": 2,
+          "deadline_float_days": -2
+        },
+        "D23": {
+          "earliest_start": "2027-03-01",
+          "earliest_finish": "2027-03-02",
+          "float_days": 5,
+          "deadline_float_days": 1
+        },
+        "D19": {
+          "earliest_start": "2027-03-05",
+          "earliest_finish": "2027-03-09",
+          "float_days": 0,
+          "deadline_float_days": -4
+        },
+        "D24": {
+          "earliest_start": "2027-03-05",
+          "earliest_finish": "2027-03-08",
+          "float_days": 1,
+          "deadline_float_days": -3
+        },
+        "D25": {
+          "earliest_start": "2027-03-10",
+          "earliest_finish": "2027-03-15",
+          "float_days": 0,
+          "deadline_float_days": -4
+        },
+        "D26": {
+          "earliest_start": "2027-03-10",
+          "earliest_finish": "2027-03-11",
+          "float_days": 2,
+          "deadline_float_days": -2
+        },
+        "D27": {
+          "earliest_start": "2027-03-16",
+          "earliest_finish": "2027-03-17",
+          "float_days": 0,
+          "deadline_float_days": -4
+        },
+        "D28": {
+          "earliest_start": "2027-03-18",
+          "earliest_finish": "2027-03-18",
+          "float_days": 0,
+          "deadline_float_days": -4
+        }
+      }
+    },
+    "assumptions": "Each role is a fictional one-person allocation. Unavailable dates are planned ceremony/leave/other-work reserve; not historical attendance. A person-day is a relative planning unit, not velocity or observed productivity. Post-S3 forecast capacity assumes one available person-day per weekday pending replanning.",
+    "actual_throughput": null,
+    "actual_completion": null
+  },
+  "change_request": {
+    "id": "CR-01",
+    "name": "Add alert-event retention and deletion controls",
+    "status": "Unapproved what-if simulation",
+    "trigger": "Hypothetical privacy review introduces a new launch requirement; no approval, real stakeholder or regulatory claim.",
+    "tasks": [
+      {
+        "id": "C01",
+        "title": "Specify configurable retention and deletion behavior",
+        "role": "Product Analyst",
+        "effort": 2,
+        "sprint": "S2",
+        "deps": [
+          "D15"
+        ],
+        "priority": "Must",
+        "acceptance": "Updated retention and deletion acceptance examples."
+      },
+      {
+        "id": "C02",
+        "title": "Review retention design and failure states",
+        "role": "Security Reviewer",
+        "effort": 3,
+        "sprint": "S2",
+        "deps": [
+          "C01"
+        ],
+        "priority": "Must",
+        "acceptance": "Revised privacy control acceptance."
+      },
+      {
+        "id": "C03",
+        "title": "Implement retention cleanup and deletion API",
+        "role": "Backend Engineer",
+        "effort": 4,
+        "sprint": "S2",
+        "deps": [
+          "D11",
+          "C02"
+        ],
+        "priority": "Must",
+        "acceptance": "Retention cleanup and scoped delete behave correctly in fixtures."
+      },
+      {
+        "id": "C04",
+        "title": "Verify retention boundaries and deletion lifecycle",
+        "role": "QA Engineer",
+        "effort": 2,
+        "sprint": "S3",
+        "deps": [
+          "C03"
+        ],
+        "priority": "Must",
+        "acceptance": "Deletion, no cross-tenant erase and retention boundary evidence."
+      }
+    ],
+    "add_dependencies": {
+      "D19": [
+        "C04"
+      ],
+      "D22": [
+        "C03"
+      ],
+      "D24": [
+        "C04"
+      ],
+      "D25": [
+        "C04"
+      ]
+    },
+    "decision": "Rebaseline target and capacity if approved; do not remove mandatory security or regression gate to preserve calendar date. Alternative: defer the change only with explicit stakeholder/privacy agreement; not assumed viable."
+  },
+  "raid": [
+    {
+      "id": "R01",
+      "type": "Risk",
+      "description": "Event producers send duplicate/out-of-order stock updates",
+      "probability": "Medium",
+      "impact": "High",
+      "owner_role": "Backend Engineer",
+      "trigger": "Duplicate or late synthetic event observed",
+      "response": "Implement idempotency and contract edge cases",
+      "status": "Open (planned)"
+    },
+    {
+      "id": "R02",
+      "type": "Risk",
+      "description": "Low inventory alerts disclose another tenant's data",
+      "probability": "Low",
+      "impact": "Critical",
+      "owner_role": "Security Reviewer",
+      "trigger": "Access boundary fails",
+      "response": "Gate release on scoped API and negative tests",
+      "status": "Open (planned)"
+    },
+    {
+      "id": "R03",
+      "type": "Risk",
+      "description": "Release schedule leaves little contingency for integration surprises",
+      "probability": "High",
+      "impact": "High",
+      "owner_role": "Delivery Lead",
+      "trigger": "Any critical-path task exceeds estimate",
+      "response": "Reforecast at refinement and use go/no-go gate rather than compressing validation",
+      "status": "Open (planned)"
+    },
+    {
+      "id": "R04",
+      "type": "Risk",
+      "description": "Unclear retention requirement changes launch scope",
+      "probability": "Medium",
+      "impact": "High",
+      "owner_role": "Product Analyst",
+      "trigger": "Privacy review raises additional retention acceptance",
+      "response": "Use formal change impact simulation",
+      "status": "Open (planned)"
+    },
+    {
+      "id": "A01",
+      "type": "Assumption",
+      "description": "One person-day available per role per weekday except stated reserves",
+      "probability": "N/A",
+      "impact": "High",
+      "owner_role": "Delivery Lead",
+      "trigger": "Capacity differs from stated calendar",
+      "response": "Review and rebaseline synthetic capacity",
+      "status": "Assumption only"
+    },
+    {
+      "id": "I01",
+      "type": "Issue",
+      "description": "None observed in illustrative plan; integration evidence not yet available",
+      "probability": "N/A",
+      "impact": "N/A",
+      "owner_role": "QA Engineer",
+      "trigger": "Actual verification uncovers blocking defect",
+      "response": "Create issue and attach evidence",
+      "status": "Not an observed issue"
+    },
+    {
+      "id": "D01",
+      "type": "Dependency",
+      "description": "Staging CI build depends on event ingestion contract",
+      "probability": "N/A",
+      "impact": "High",
+      "owner_role": "Platform Engineer",
+      "trigger": "D10 not complete by planned boundary",
+      "response": "Escalate forecast delay and avoid unverified deployment",
+      "status": "Open (planned)"
+    },
+    {
+      "id": "D02",
+      "type": "Dependency",
+      "description": "Release candidate requires regression and release package",
+      "probability": "N/A",
+      "impact": "Critical",
+      "owner_role": "Delivery Lead",
+      "trigger": "Any required release evidence incomplete",
+      "response": "Hold go/no-go",
+      "status": "Open (planned)"
+    }
+  ],
+  "readiness": [
+    {
+      "gate": "Acceptance and UAT",
+      "owner_role": "Product Analyst",
+      "required_evidence": "Recorded acceptance examples and UAT outcomes",
+      "baseline_status": "NOT VERIFIED",
+      "decision_if_missing": "Hold production decision"
+    },
+    {
+      "gate": "Functional/API/UI regression",
+      "owner_role": "QA Engineer",
+      "required_evidence": "Executed results and triaged critical findings",
+      "baseline_status": "NOT VERIFIED",
+      "decision_if_missing": "Hold production decision"
+    },
+    {
+      "gate": "Privacy and tenancy controls",
+      "owner_role": "Security Reviewer",
+      "required_evidence": "Reviewed scoped access and retention evidence",
+      "baseline_status": "NOT VERIFIED",
+      "decision_if_missing": "Hold production decision"
+    },
+    {
+      "gate": "CI and release candidate",
+      "owner_role": "Platform Engineer",
+      "required_evidence": "Build artifact and staging smoke evidence",
+      "baseline_status": "NOT VERIFIED",
+      "decision_if_missing": "Hold production decision"
+    },
+    {
+      "gate": "Rollback and monitoring",
+      "owner_role": "Platform Engineer",
+      "required_evidence": "Rollback drill and monitoring checklist",
+      "baseline_status": "NOT VERIFIED",
+      "decision_if_missing": "Hold production decision"
+    },
+    {
+      "gate": "Support readiness",
+      "owner_role": "Delivery Lead",
+      "required_evidence": "Release notes and support handoff acknowledgment",
+      "baseline_status": "NOT VERIFIED",
+      "decision_if_missing": "Hold production decision"
+    },
+    {
+      "gate": "Final go/no-go",
+      "owner_role": "Delivery Lead",
+      "required_evidence": "Required gate evidence and authorized owner approvals",
+      "baseline_status": "NOT VERIFIED",
+      "decision_if_missing": "No release authorization"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "DEC-01",
+      "date": "2027-02-01",
+      "subject": "Scope baseline",
+      "status": "Illustrative planning assumption",
+      "owner_role": "Delivery Lead",
+      "rationale": "A narrow alerts rollout keeps delivery and test evidence comprehensible",
+      "follow_up": "Review with real team before use"
+    },
+    {
+      "id": "DEC-02",
+      "date": "2027-02-01",
+      "subject": "Capacity model",
+      "status": "Illustrative planning assumption",
+      "owner_role": "Delivery Lead",
+      "rationale": "Use person-days with blocked availability rather than inventing story-point velocity",
+      "follow_up": "Reconcile with actual team calendar"
+    },
+    {
+      "id": "DEC-03",
+      "date": "2027-02-15",
+      "subject": "Retention change request CR-01",
+      "status": "Simulated and unapproved",
+      "owner_role": "Product Analyst",
+      "rationale": "Model privacy scope and dependency impact without claiming approval",
+      "follow_up": "Review actual privacy requirement and rebaseline if accepted"
+    },
+    {
+      "id": "DEC-04",
+      "date": "2027-03-12",
+      "subject": "Go/no-go decision",
+      "status": "Not made",
+      "owner_role": "Delivery Lead",
+      "rationale": "No actual release evidence or real approvers exist in this sample",
+      "follow_up": "All required evidence and authorization needed"
+    }
+  ]
+}

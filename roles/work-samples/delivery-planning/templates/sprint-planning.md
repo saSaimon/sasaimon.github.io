@@ -1,0 +1,12 @@
+# Sprint planning template
+- Sprint ID and actual calendar:
+- Product goal / acceptance outcome:
+- Role-level available person-days (exclude leave, other commitments, ceremony reserve):
+- Backlog ID, owner role, estimate, dependency, priority, acceptance evidence:
+- Capacity versus targeted demand by role:
+- Resource-levelled forecast and dependency-only critical path:
+- Inbound/outbound work and sequencing constraints:
+- Risks, assumptions, issues, dependencies (with owner and trigger):
+- Definition of done / evidence required:
+- Actual progress (record only after observation):
+- Review and reforecast cadence:
