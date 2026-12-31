@@ -1,0 +1,37 @@
+"""Reconcile every displayed logical design count against published evidence.
+This audits source report counts; it never infers extra unique cases from browsers,
+HTTP steps, repeat runs, assertions, mutation phases, or hosted job conclusions.
+"""
+import hashlib,json
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+rows={r['title']:r for r in json.loads((ROOT/'assets/evidence-index.json').read_text())}
+result=[]
+def load(path):
+ p=ROOT/path; raw=p.read_bytes();return json.loads(raw),hashlib.sha256(raw).hexdigest()
+def check(title,path,extract):
+ d,sha=load(path);design,passed,failed,not_run=extract(d)
+ assert title in rows,(title,'not listed');assert design==rows[title]['logical_cases'],(title,design,rows[title]['logical_cases']);assert all(isinstance(n,int) and n>=0 for n in (design,passed,failed,not_run));assert design==passed+failed+not_run,(title,design,passed,failed,not_run)
+ result.append({'project':title,'logical_cases':design,'primary_evidence_pass':passed,'primary_evidence_fail':failed,'primary_evidence_not_run':not_run,'source':path,'source_sha256':sha,'status':'PASS'})
+check('Playwright Python','automation/reports/playwright-python-expanded/framework-summary.json',lambda d:(d['total'],d['passed'],d['failed']+d['errors'],d['skipped']))
+check('Playwright TypeScript','automation/reports/playwright-typescript-expanded/framework-summary.json',lambda d:(d['total'],d['passed'],d['failed']+d['flaky'],d['skipped']))
+check('Selenium Grid','automation/reports/selenium-grid-expanded/verification.json',lambda d:(d['unique_design']+d['legacy_or_other'],d['all_pytest']['PASSED'],d['all_pytest']['FAILED'],d['all_pytest']['SKIPPED']))
+for title,slug in [('Appium + Selenium','appium-selenium'),('Playwright Mobile Walker','playwright-mobile-walker')]:
+ check(title,'automation/reports/native-full-initial/aggregate.json',lambda d,slug=slug:(lambda x:(x['designed'],x['passed'],x['failed'],x['not_run']))(d['suite_summary'][slug]))
+# The local matrix was design-discovered; corrected hosted native subset is a separate report.
+maestro_sub,_=load('automation/reports/maestro-subset/hosted-53049213282-success.json');sub=maestro_sub['hosted_native_matrix_subset']['test_counts'];assert maestro_sub['hosted_native_matrix_subset']['verdict']=='PASS' and sub['unexpected']==0 and sub['skipped']==0
+check('Playwright + Maestro','automation/reports/maestro-subset/matrix-expansion-summary.json',lambda d:(d['total_new_designed'],d['new_passed']+sub['expected'],d['new_failed'],d['new_not_executed']-sub['expected']))
+for title,rel in [('REST API automation','api-automation-expanded'),('Postman / Newman','postman-newman-expanded')]:
+ check(title,'automation/reports/'+rel+'/report.json',lambda d:(d['summary']['scheduled'],d['summary']['passed'],len(d['cases'])-d['summary']['passed'],d['summary']['scheduled']-len(d['cases'])))
+check('k6 Contract & Performance','automation/reports/k6-performance-expanded/contract-local-summary.json',lambda d:(d['declared_cases'],d['case_verdicts']['PASS'],d['case_verdicts']['FAIL']+d['case_verdicts']['INVALID'],d['case_verdicts']['NOT_RUN']))
+check('AI Reliability Lab','engineering/lab-evidence/reliability-expanded/matrix.json',lambda d:(lambda x:(x['unique_cases'],x['passed'],x['failed'],0))(d['phases']['clean']))
+check('Agentic QA Lab','engineering/lab-evidence/agentic-expanded/report.json',lambda d:(lambda s:(s['scheduled'],s['passed'],s['failed']+s['errors'],s['scheduled']-s['executed']))(d['summary']))
+check('Mobility QA Orchestrator','engineering/lab-evidence/mobility-expanded/summary.json',lambda d:(lambda s:(d['case_count'],s['passed'],s['failed']+s['errors'],d['case_count']-s['executed']))(next(s for s in d['runs'] if s['name']=='clean')))
+check('Document Intelligence QA','engineering/lab-evidence/document-intelligence-qa/candidate/report.json',lambda d:(lambda s:(s['scheduled'],s['passed'],s['failed'],s['blocked']))(d['summary']))
+check('Locator Recovery QA','engineering/lab-evidence/locator-recovery-qa/framework-summary.json',lambda d:(d['expected']+d['unexpected']+d['flaky']+d['skipped'],d['expected'],d['unexpected']+d['flaky'],d['skipped']))
+check('SupportOps Quality Lab','engineering/lab-evidence/support-ops-quality-lab/validation.json',lambda d:(d['designed'],d['passed'],d['failed'],d['designed']-d['executed']))
+check('Meeting Notes Quality Lab','engineering/lab-evidence/meeting-notes-quality-lab/report.json',lambda d:(lambda s:(s['scheduled'],s['passed'],s['failed']+s['errors'],s['scheduled']-s['executed']))(d['summary']))
+check('Secure SaaS Quality Gate','engineering/lab-evidence/secure-saas-quality-gate/verification.json',lambda d:(d['distinct_cases'],d['clean_passed'],d['distinct_cases']-d['clean_passed'],0))
+assert set(rows)=={i['project'] for i in result},(set(rows)-{i['project'] for i in result})
+walker,walker_sha=load('automation/reports/walker-retest/reconciliation.json');assert walker['logical_cases']==219 and walker['unique_ids_observed_pass_at_least_once']==219 and walker['initial_verdicts']=={'PASS':110,'NOT_RUN':55,'FAIL':54} and walker['targeted_retest_verdicts']=={'PASS':109} and not walker['source_initial_complete_pass'] and not walker['retest_complete_matrix_pass'];assert len({r['id'] for r in walker['rows']})==219 and all(r['observed_pass_at_least_once'] for r in walker['rows']);
+print(json.dumps({'walker_retest_reconciliation':{'source_sha256':walker_sha,'unique_pass_at_least_once':219,'initial_pass':110,'target_pass':109,'note':'Cross-run only; source initial verdicts remain preserved.'},'scope':'Primary copied evidence counts reconcile to the portfolio logical case catalogue; separate hosted browser repetitions, real model holdouts and controlled fault experiments are not summed. Original full mobile failure counts preserved, no product diagnosis inferred.','project_counts_reconciled':len(result),'status':'PASS','projects':result},indent=2))

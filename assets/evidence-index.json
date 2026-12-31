@@ -43,11 +43,11 @@
     "title": "Playwright Mobile Walker",
     "group": "Mobile automation",
     "logical_cases": 219,
-    "result": "110 PASS \u00b7 54 source FAIL \u00b7 55 NOT_RUN",
-    "scope": "Original source verdicts preserved: one 55-case ADB-offline setup shard, and 54 launcher-ANR native identity timeouts. Affected native identity assertions were blocked; some API fixture steps passed.",
-    "report": "../automation/reports/native-full-initial/",
-    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53049470830",
-    "status": "Partial"
+    "result": "219/219 unique IDs observed PASS across two runs",
+    "scope": "110 initial passes + 109/109 exact targeted AOSP retest; initial 54 source FAIL and 55 NOT_RUN preserved. Not a single full clean run or one-environment pass.",
+    "report": "../automation/reports/walker-retest/",
+    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53054817666",
+    "status": "Executed"
   },
   {
     "title": "Playwright + Maestro",

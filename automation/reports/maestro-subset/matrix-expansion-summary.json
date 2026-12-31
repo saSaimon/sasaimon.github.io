@@ -1,0 +1,36 @@
+{
+  "schema": "orderflow-playwright-maestro-expanded-matrix-v1",
+  "total_new_designed": 216,
+  "runner_discovered": 216,
+  "new_native_cross_surface_cases": 198,
+  "new_browser_api_cases": 18,
+  "new_executed": 18,
+  "new_passed": 18,
+  "new_failed": 0,
+  "new_not_executed": 198,
+  "native_matrix_pass_rate": null,
+  "workflows": {
+    "web-native-dismiss": 18,
+    "web-native-cancel": 18,
+    "web-own-viewer-processing": 18,
+    "web-own-viewer-cancelled": 18,
+    "web-other-manager": 18,
+    "web-other-viewer": 18,
+    "native-web-manager-cancel": 18,
+    "native-web-own-viewer": 18,
+    "web-cancel-native-manager": 18,
+    "web-invalid-native-check": 18,
+    "native-invalid-web-check": 18,
+    "web-filter-projection": 18
+  },
+  "prior_evidence": {
+    "actual_browser_smoke_passed": 2,
+    "actual_cross_surface_journey_passed": 1,
+    "maestro_native_flows_within_prior_journey": 2,
+    "prior_evidence_files": [
+      "web-only-summary.json",
+      "cross-surface-summary.json"
+    ]
+  },
+  "limitations": "Native matrix is discovered and wired to real Maestro flows; no expanded native test has been executed at the time of this local report. No production/client systems used. Previous native flow evidence is a distinct legacy journey, not 198 matrix passes."
+}

@@ -20,7 +20,7 @@ Full-stack automation portfolio: https://sasaimon.github.io/automation/ — nine
 
 Role-specific portfolios: [Project Management & Scrum](https://sasaimon.github.io/project-management/), [Product Management & Ownership](https://sasaimon.github.io/product-management/), and [Technical Support Engineering](https://sasaimon.github.io/technical-support/). Source-grounded career summaries are separate from illustrative downloadable work samples.
 
-SEO: canonical pages, unique metadata, Person/ProfilePage structured data, Open Graph previews, robots.txt, sitemap.xml and direct professional-profile links. Ranking, indexing and hiring are not guaranteed. Validate the generated site with `python3 scripts/audit_seo.py`. The local [browser smoke audit](docs/browser-audit.json) verifies 105 actual Chromium checks at 320, 390 and 1440px, including scroll navigation and role links (`python scripts/check_browser.py` with Playwright and Chrome installed).
+SEO: canonical pages, unique metadata, Person/ProfilePage structured data, Open Graph previews, robots.txt, sitemap.xml and direct professional-profile links. Ranking, indexing and hiring are not guaranteed. Validate the generated site with `python3 scripts/audit_seo.py`. The local [browser smoke audit](docs/browser-audit.json) verifies 108 actual Chromium checks at 320, 390 and 1440px, including scroll navigation and role links (`python scripts/check_browser.py` with Playwright and Chrome installed).
 
 Expanded automation: the nine framework suites contain 216–278 logical cases each; direct interactive reports distinguish actual local execution, prior hosted CI, and unexecuted native cases. Shared scenarios are not additive as globally unique business risks.
 
@@ -37,3 +37,7 @@ Role work samples now include [Stock Signal delivery planning](https://sasaimon.
 [QA leadership profile](https://sasaimon.github.io/qa-leadership/) presents personally confirmed team scope (up to 10) and quality-gate work sample; it does not present independent synthetic demo results as employer achievements.
 
 [Measured mobile Lighthouse lab audit](docs/lighthouse-audit.json): six live routes scored 100 in performance, accessibility, best practices and technical SEO after a real contrast correction (homepage accessibility 96→100). This does not establish real-user Core Web Vitals, search ranking or accessibility certification. [Public GitHub proof link audit](docs/github-link-audit.json): 145/145 verified unique links at this snapshot.
+
+[Case-count reconciliation audit](docs/execution-count-audit.json) validates each directory logical-case count against copied execution evidence, without treating repeated browser/mutation runs as new unique cases. [Search Console handoff](docs/SEARCH-CONSOLE.md) documents the remaining owner-verification step; no index or ranking claim.
+
+[Walker targeted retest reconciliation](https://sasaimon.github.io/automation/reports/walker-retest/): 109/109 selected AOSP retests passed, exact disjoint IDs matching the initial 54 FAIL and 55 NOT_RUN. With the original 110 passes, all 219 unique IDs have a recorded pass across two environments/runs; not a single complete clean matrix. Source verdicts remain preserved.

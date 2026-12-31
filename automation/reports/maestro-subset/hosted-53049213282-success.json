@@ -1,0 +1,50 @@
+{
+  "run_id": 53049213282,
+  "url": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53049213282",
+  "hosted_native_smoke": {
+    "suite": "Playwright TypeScript + Maestro cross-surface",
+    "mode": "cross-surface",
+    "started_utc": "2026-12-31T22:36:13.046Z",
+    "completed_utc": "2026-12-31T22:37:12.927Z",
+    "verdict": "PASS",
+    "exit_code": 0,
+    "test_counts": {
+      "expected": 1,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "duration_ms": 45373.337
+    },
+    "browser": "playwright-chromium",
+    "maestro_version": "2.14.0",
+    "case_filter": null,
+    "note": "Actual web + mobile flows requested; consult Playwright and Maestro reports for executed assertions."
+  },
+  "hosted_native_matrix_subset": {
+    "suite": "Playwright TypeScript + Maestro cross-surface",
+    "mode": "cross-matrix",
+    "started_utc": "2026-12-31T22:37:15.069Z",
+    "completed_utc": "2026-12-31T22:39:48.911Z",
+    "verdict": "PASS",
+    "exit_code": 0,
+    "test_counts": {
+      "expected": 4,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "duration_ms": 143408.274
+    },
+    "browser": "playwright-chromium",
+    "maestro_version": "2.14.0",
+    "case_filter": "XM-(020|091|109|181)",
+    "note": "Actual web + mobile flows requested; consult Playwright and Maestro reports for executed assertions."
+  },
+  "selected_matrix_ids": [
+    "XM-020",
+    "XM-091",
+    "XM-109",
+    "XM-181"
+  ],
+  "full_matrix_remaining_not_executed": 194,
+  "note": "Corrected hosted run against AOSP API34. Native readiness fix verified. Full optional campaign is not run by this report."
+}

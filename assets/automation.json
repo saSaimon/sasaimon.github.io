@@ -152,8 +152,12 @@
       "tag": "Python \u00b7 Appium \u00b7 YAML \u00b7 Playwright",
       "summary": "Declarative mobile steps, accessibility locators and web-to-mobile state verification using a clean-room Walker.",
       "path": "suites/playwright-mobile-walker",
-      "status": "First full hosted attempt: 110 PASS, 54 source FAIL from launcher ANR, 55 NOT_RUN from ADB offline. Targeted retest pending.",
+      "status": "219 unique IDs observed PASS across initial 110 passes and 109/109 targeted AOSP retest; first run 54 FAIL/55 NOT_RUN retained. Not a single full clean run.",
       "evidence": [
+        [
+          "Targeted retest reconciliation",
+          "reports/walker-retest/"
+        ],
         [
           "Full native initial run aggregate",
           "reports/native-full-initial/"
@@ -163,7 +167,7 @@
           "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-mobile-walker/evidence/hosted-full-53049470830/diagnosis.json"
         ],
         [
-          "Focused 109-case AOSP retest (running)",
+          "Passing 109/109 AOSP retest",
           "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53054817666"
         ],
         [

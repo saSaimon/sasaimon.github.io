@@ -1,0 +1,184 @@
+{
+  "walker_retest_reconciliation": {
+    "source_sha256": "d0a9525642e51da9aa01a1ee4b0bf17c278d99bbfe6016470ab5f25c0399a4f1",
+    "unique_pass_at_least_once": 219,
+    "initial_pass": 110,
+    "target_pass": 109,
+    "note": "Cross-run only; source initial verdicts remain preserved."
+  },
+  "scope": "Primary copied evidence counts reconcile to the portfolio logical case catalogue; separate hosted browser repetitions, real model holdouts and controlled fault experiments are not summed. Original full mobile failure counts preserved, no product diagnosis inferred.",
+  "project_counts_reconciled": 17,
+  "status": "PASS",
+  "projects": [
+    {
+      "project": "Playwright Python",
+      "logical_cases": 231,
+      "primary_evidence_pass": 231,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "automation/reports/playwright-python-expanded/framework-summary.json",
+      "source_sha256": "9ad3ec14fa9a48245b99aa3ee1a311cf1ec819fd777b6cadad84a3f5705184a9",
+      "status": "PASS"
+    },
+    {
+      "project": "Playwright TypeScript",
+      "logical_cases": 231,
+      "primary_evidence_pass": 231,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "automation/reports/playwright-typescript-expanded/framework-summary.json",
+      "source_sha256": "e0eb3cb760393c9773e5efb5d5c5c6a350891d051e3415855b571ad6bfa1fd77",
+      "status": "PASS"
+    },
+    {
+      "project": "Selenium Grid",
+      "logical_cases": 251,
+      "primary_evidence_pass": 251,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "automation/reports/selenium-grid-expanded/verification.json",
+      "source_sha256": "b7b065506232c2215d4e5eeef8f3954aa2546febe9fa118a9abb2dec6e9650ba",
+      "status": "PASS"
+    },
+    {
+      "project": "Appium + Selenium",
+      "logical_cases": 219,
+      "primary_evidence_pass": 219,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "automation/reports/native-full-initial/aggregate.json",
+      "source_sha256": "13e67065c5fca90612b916024f85c87593a8db642dff5e9e68632d310709c7c4",
+      "status": "PASS"
+    },
+    {
+      "project": "Playwright Mobile Walker",
+      "logical_cases": 219,
+      "primary_evidence_pass": 110,
+      "primary_evidence_fail": 54,
+      "primary_evidence_not_run": 55,
+      "source": "automation/reports/native-full-initial/aggregate.json",
+      "source_sha256": "13e67065c5fca90612b916024f85c87593a8db642dff5e9e68632d310709c7c4",
+      "status": "PASS"
+    },
+    {
+      "project": "Playwright + Maestro",
+      "logical_cases": 216,
+      "primary_evidence_pass": 22,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 194,
+      "source": "automation/reports/maestro-subset/matrix-expansion-summary.json",
+      "source_sha256": "cc540ab40ca9aa527937eaa60c2769880fcb3f545a2a884bc690e5639325a553",
+      "status": "PASS"
+    },
+    {
+      "project": "REST API automation",
+      "logical_cases": 249,
+      "primary_evidence_pass": 249,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "automation/reports/api-automation-expanded/report.json",
+      "source_sha256": "cc016b7290ae98ff64a7ea38fdb78fbb410c76ce3af1a3933f52184a72af226c",
+      "status": "PASS"
+    },
+    {
+      "project": "Postman / Newman",
+      "logical_cases": 249,
+      "primary_evidence_pass": 249,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "automation/reports/postman-newman-expanded/report.json",
+      "source_sha256": "efe25eba2725f671f49e3ee4502f84e1b6fa6437d0f744f832011d8eda59b834",
+      "status": "PASS"
+    },
+    {
+      "project": "k6 Contract & Performance",
+      "logical_cases": 278,
+      "primary_evidence_pass": 278,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "automation/reports/k6-performance-expanded/contract-local-summary.json",
+      "source_sha256": "7307d74bff529768edaa9da682bb328b948d1945267ae40ba122bbe387b08d98",
+      "status": "PASS"
+    },
+    {
+      "project": "AI Reliability Lab",
+      "logical_cases": 240,
+      "primary_evidence_pass": 240,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "engineering/lab-evidence/reliability-expanded/matrix.json",
+      "source_sha256": "b51186527a041b47bb47b634cb9b4eb6e594232fdcf7e99fd836273d29a6fec2",
+      "status": "PASS"
+    },
+    {
+      "project": "Agentic QA Lab",
+      "logical_cases": 268,
+      "primary_evidence_pass": 268,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "engineering/lab-evidence/agentic-expanded/report.json",
+      "source_sha256": "85060bd660f288e22b2a38819a67ff1f820dda7c6c4f8027028f6c9b952102f2",
+      "status": "PASS"
+    },
+    {
+      "project": "Mobility QA Orchestrator",
+      "logical_cases": 262,
+      "primary_evidence_pass": 262,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "engineering/lab-evidence/mobility-expanded/summary.json",
+      "source_sha256": "94f5ab8b2c259a49f72fdd8305aa0acc4a742136383cb81199aac5c511442014",
+      "status": "PASS"
+    },
+    {
+      "project": "Document Intelligence QA",
+      "logical_cases": 216,
+      "primary_evidence_pass": 202,
+      "primary_evidence_fail": 14,
+      "primary_evidence_not_run": 0,
+      "source": "engineering/lab-evidence/document-intelligence-qa/candidate/report.json",
+      "source_sha256": "88c981ef934dcb3a7141bac60eed5c642b4d6e8d1cf2455bfc1139ead4428e13",
+      "status": "PASS"
+    },
+    {
+      "project": "Locator Recovery QA",
+      "logical_cases": 260,
+      "primary_evidence_pass": 260,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "engineering/lab-evidence/locator-recovery-qa/framework-summary.json",
+      "source_sha256": "972cefb062708b9400cdf1b53b09c10779361b903d6f121ab5fcf49d1e2bbebb",
+      "status": "PASS"
+    },
+    {
+      "project": "SupportOps Quality Lab",
+      "logical_cases": 223,
+      "primary_evidence_pass": 223,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "engineering/lab-evidence/support-ops-quality-lab/validation.json",
+      "source_sha256": "9562fc07af957f4718ea13c699313f13fd2441eec27b6b7c5f73dd5622cea391",
+      "status": "PASS"
+    },
+    {
+      "project": "Meeting Notes Quality Lab",
+      "logical_cases": 293,
+      "primary_evidence_pass": 293,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "engineering/lab-evidence/meeting-notes-quality-lab/report.json",
+      "source_sha256": "b8eae51f0bf9a1a651ebfb1f9a625f80f2c212e4bef06866f2f649eaef0e52a0",
+      "status": "PASS"
+    },
+    {
+      "project": "Secure SaaS Quality Gate",
+      "logical_cases": 246,
+      "primary_evidence_pass": 246,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "engineering/lab-evidence/secure-saas-quality-gate/verification.json",
+      "source_sha256": "b7b3a56f63e5a2cfe4a5723fd76120988b8e767f2aecfb1b61b33acfcce71078",
+      "status": "PASS"
+    }
+  ]
+}
