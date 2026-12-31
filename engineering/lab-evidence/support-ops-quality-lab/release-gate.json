@@ -1,0 +1,10 @@
+{
+  "decision": "NO_GO",
+  "blockers": [
+    "INC-101: unresolved P0",
+    "INC-102: unresolved P1",
+    "INC-103: unresolved P1",
+    "INC-106: unresolved P0",
+    "Product approval missing"
+  ]
+}

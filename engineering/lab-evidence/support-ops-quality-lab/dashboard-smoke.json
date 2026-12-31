@@ -1,0 +1,22 @@
+{
+  "timestamp_utc": "2026-12-31T22:27:59.002249+00:00",
+  "scope": "static dashboard actual headless Chromium, separate from 223 rule tests and 7 HTTP reproduction checks",
+  "results": [
+    {
+      "viewport": "desktop",
+      "width": 1280,
+      "height": 900,
+      "body_overflow": false,
+      "links_valid": true,
+      "verdict": "PASS"
+    },
+    {
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "body_overflow": false,
+      "links_valid": true,
+      "verdict": "PASS"
+    }
+  ]
+}

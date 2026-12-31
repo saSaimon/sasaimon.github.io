@@ -1,0 +1,96 @@
+{
+  "timestamp_utc": "2026-12-31T22:27:40.991764+00:00",
+  "scope": "actual HTTP reproduction on isolated loopback fixture; not a recorded real incident",
+  "executed": 7,
+  "passed": 7,
+  "results": [
+    {
+      "id": "REPRO-01",
+      "step": "Initial order request produces simulated ambiguous timeout",
+      "method": "POST",
+      "path": "/orders",
+      "expected_status": 504,
+      "actual_status": 504,
+      "response": {
+        "error": "simulated upstream timeout",
+        "request_id": "SYN-TRACE-1"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "REPRO-02",
+      "step": "Read-after-timeout identifies persisted order",
+      "method": "GET",
+      "path": "/orders/reconcile?key=synthetic-ticket-key",
+      "expected_status": 200,
+      "actual_status": 200,
+      "response": {
+        "order_id": "SYN-ORD-1",
+        "state": "processing"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "REPRO-03",
+      "step": "Same key and payload returns original order",
+      "method": "POST",
+      "path": "/orders",
+      "expected_status": 200,
+      "actual_status": 200,
+      "response": {
+        "order_id": "SYN-ORD-1",
+        "replay": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "REPRO-04",
+      "step": "Changed payload with same key rejected",
+      "method": "POST",
+      "path": "/orders",
+      "expected_status": 409,
+      "actual_status": 409,
+      "response": {
+        "error": "key reused with changed payload"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "REPRO-05",
+      "step": "Foreign tenant cannot reconcile this order",
+      "method": "GET",
+      "path": "/orders/reconcile?key=synthetic-ticket-key",
+      "expected_status": 404,
+      "actual_status": 404,
+      "response": {
+        "error": "not found"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "REPRO-06",
+      "step": "Unauthorized reconciliation is denied",
+      "method": "GET",
+      "path": "/orders/reconcile?key=synthetic-ticket-key",
+      "expected_status": 401,
+      "actual_status": 401,
+      "response": {
+        "error": "unauthenticated"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "REPRO-07",
+      "step": "Actual synthetic write count and replay identity",
+      "expected": {
+        "record_count": 1,
+        "same_order": true
+      },
+      "actual": {
+        "record_count": 1,
+        "same_order": true
+      },
+      "verdict": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "PROD-203",
+    "title": "Enforce restricted-document access control",
+    "incident_ids": [
+      "INC-106"
+    ],
+    "reach": 200,
+    "impact": 5,
+    "confidence": 100,
+    "effort": 5,
+    "acceptance": [
+      "Cross-tenant reads deny before data serialization",
+      "Role checks are server-side",
+      "Synthetic deny-path and audit regression required"
+    ],
+    "score": "200.00",
+    "band": "NOW"
+  },
+  {
+    "id": "PROD-201",
+    "title": "Recover checkout reliably after gateway timeout",
+    "incident_ids": [
+      "INC-101",
+      "INC-102",
+      "INC-103"
+    ],
+    "reach": 250,
+    "impact": 5,
+    "confidence": 80,
+    "effort": 8,
+    "acceptance": [
+      "No duplicate orders for ambiguous retry",
+      "Reconcile request and order IDs",
+      "Return actionable status",
+      "Regression covers timeout/retry and tenant partitions"
+    ],
+    "score": "125.00",
+    "band": "NOW"
+  },
+  {
+    "id": "PROD-206",
+    "title": "Make reconciliation and safe replay visible",
+    "incident_ids": [
+      "INC-107",
+      "INC-109"
+    ],
+    "reach": 150,
+    "impact": 4,
+    "confidence": 90,
+    "effort": 5,
+    "acceptance": [
+      "Display queue freshness",
+      "Replay requires idempotency",
+      "Audit links are tenant scoped"
+    ],
+    "score": "108.00",
+    "band": "NOW"
+  },
+  {
+    "id": "PROD-202",
+    "title": "Repair invoice CSV schema handling",
+    "incident_ids": [
+      "INC-104"
+    ],
+    "reach": 100,
+    "impact": 2,
+    "confidence": 90,
+    "effort": 3,
+    "acceptance": [
+      "Optional columns retain correct positions",
+      "CSV headers match data",
+      "Exports open with UTF-8"
+    ],
+    "score": "60.00",
+    "band": "NEXT"
+  },
+  {
+    "id": "PROD-205",
+    "title": "Fix dashboard dates around UTC midnight",
+    "incident_ids": [
+      "INC-110"
+    ],
+    "reach": 80,
+    "impact": 3,
+    "confidence": 75,
+    "effort": 4,
+    "acceptance": [
+      "Apply documented timezone semantics",
+      "Boundary regression with midnight and local offsets"
+    ],
+    "score": "45.00",
+    "band": "NEXT"
+  },
+  {
+    "id": "PROD-204",
+    "title": "Persist mobile display preferences",
+    "incident_ids": [
+      "INC-108"
+    ],
+    "reach": 40,
+    "impact": 2,
+    "confidence": 75,
+    "effort": 3,
+    "acceptance": [
+      "Preferences persist restart",
+      "No cross-account preference leakage"
+    ],
+    "score": "20.00",
+    "band": "LATER"
+  }
+]

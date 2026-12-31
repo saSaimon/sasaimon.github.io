@@ -1,0 +1,1513 @@
+case_id,mutation,field,expected,actual,exact
+DIQ-001,clean,document_id,DI-101-A1,DI-101-A1,True
+DIQ-001,clean,date,2026-01-03,2026-01-03,True
+DIQ-001,clean,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-001,clean,currency,USD,USD,True
+DIQ-001,clean,subtotal,15.02,15.02,True
+DIQ-001,clean,tax,0.75,0.75,True
+DIQ-001,clean,total,15.77,15.77,True
+DIQ-002,rotate,document_id,DI-101-A1,DI-101-A1,True
+DIQ-002,rotate,date,2026-01-03,2026-01-03,True
+DIQ-002,rotate,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-002,rotate,currency,USD,USD,True
+DIQ-002,rotate,subtotal,15.02,15.02,True
+DIQ-002,rotate,tax,0.75,0.75,True
+DIQ-002,rotate,total,15.77,15.77,True
+DIQ-003,downsample,document_id,DI-101-A1,DI-101-A1,True
+DIQ-003,downsample,date,2026-01-03,2026-01-03,True
+DIQ-003,downsample,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-003,downsample,currency,USD,USD,True
+DIQ-003,downsample,subtotal,15.02,15.02,True
+DIQ-003,downsample,tax,0.75,0.75,True
+DIQ-003,downsample,total,15.77,15.77,True
+DIQ-004,low_contrast,document_id,DI-101-A1,DI-101-A1,True
+DIQ-004,low_contrast,date,2026-01-03,2026-01-03,True
+DIQ-004,low_contrast,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-004,low_contrast,currency,USD,USD,True
+DIQ-004,low_contrast,subtotal,15.02,15.02,True
+DIQ-004,low_contrast,tax,0.75,0.75,True
+DIQ-004,low_contrast,total,15.77,15.77,True
+DIQ-005,blur,document_id,DI-101-A1,DI-101-A1,True
+DIQ-005,blur,date,2026-01-03,2026-01-03,True
+DIQ-005,blur,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-005,blur,currency,USD,USD,True
+DIQ-005,blur,subtotal,15.02,15.02,True
+DIQ-005,blur,tax,0.75,0.75,True
+DIQ-005,blur,total,15.77,15.77,True
+DIQ-006,noise,document_id,DI-101-A1,DI-101-A1,True
+DIQ-006,noise,date,2026-01-03,2026-01-03,True
+DIQ-006,noise,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-006,noise,currency,USD,USD,True
+DIQ-006,noise,subtotal,15.02,15.02,True
+DIQ-006,noise,tax,0.75,0.75,True
+DIQ-006,noise,total,15.77,15.77,True
+DIQ-007,jpeg,document_id,DI-101-A1,DI-101-A1,True
+DIQ-007,jpeg,date,2026-01-03,2026-01-03,True
+DIQ-007,jpeg,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-007,jpeg,currency,USD,USD,True
+DIQ-007,jpeg,subtotal,15.02,15.02,True
+DIQ-007,jpeg,tax,0.75,0.75,True
+DIQ-007,jpeg,total,15.77,15.77,True
+DIQ-008,occlude_total,document_id,DI-101-A1,DI-101-A1,True
+DIQ-008,occlude_total,date,2026-01-03,2026-01-03,True
+DIQ-008,occlude_total,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-008,occlude_total,currency,USD,USD,True
+DIQ-008,occlude_total,subtotal,15.02,15.02,True
+DIQ-008,occlude_total,tax,0.75,0.75,True
+DIQ-008,occlude_total,total,15.77,,False
+DIQ-009,crop_total,document_id,DI-101-A1,DI-101-A1,True
+DIQ-009,crop_total,date,2026-01-03,2026-01-03,True
+DIQ-009,crop_total,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-009,crop_total,currency,USD,USD,True
+DIQ-009,crop_total,subtotal,15.02,15.02,True
+DIQ-009,crop_total,tax,0.75,0.75,True
+DIQ-009,crop_total,total,15.77,,False
+DIQ-010,clean,document_id,DI-102-A2,DI-102-A2,True
+DIQ-010,clean,date,2026-01-06,2026-01-06,True
+DIQ-010,clean,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-010,clean,currency,USD,USD,True
+DIQ-010,clean,subtotal,32.10,32.10,True
+DIQ-010,clean,tax,1.61,1.61,True
+DIQ-010,clean,total,33.71,33.71,True
+DIQ-011,rotate,document_id,DI-102-A2,DI-102-A2,True
+DIQ-011,rotate,date,2026-01-06,2026-01-06,True
+DIQ-011,rotate,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-011,rotate,currency,USD,USD,True
+DIQ-011,rotate,subtotal,32.10,32.10,True
+DIQ-011,rotate,tax,1.61,1.61,True
+DIQ-011,rotate,total,33.71,33.71,True
+DIQ-012,downsample,document_id,DI-102-A2,DI-102-A2,True
+DIQ-012,downsample,date,2026-01-06,2026-01-06,True
+DIQ-012,downsample,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-012,downsample,currency,USD,USD,True
+DIQ-012,downsample,subtotal,32.10,32.10,True
+DIQ-012,downsample,tax,1.61,1.61,True
+DIQ-012,downsample,total,33.71,33.71,True
+DIQ-013,low_contrast,document_id,DI-102-A2,DI-102-A2,True
+DIQ-013,low_contrast,date,2026-01-06,2026-01-06,True
+DIQ-013,low_contrast,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-013,low_contrast,currency,USD,USD,True
+DIQ-013,low_contrast,subtotal,32.10,32.10,True
+DIQ-013,low_contrast,tax,1.61,1.61,True
+DIQ-013,low_contrast,total,33.71,33.71,True
+DIQ-014,blur,document_id,DI-102-A2,DI-102-A2,True
+DIQ-014,blur,date,2026-01-06,2026-01-06,True
+DIQ-014,blur,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-014,blur,currency,USD,USD,True
+DIQ-014,blur,subtotal,32.10,32.10,True
+DIQ-014,blur,tax,1.61,1.61,True
+DIQ-014,blur,total,33.71,33.71,True
+DIQ-015,noise,document_id,DI-102-A2,DI-102-A2,True
+DIQ-015,noise,date,2026-01-06,2026-01-06,True
+DIQ-015,noise,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-015,noise,currency,USD,USD,True
+DIQ-015,noise,subtotal,32.10,32.10,True
+DIQ-015,noise,tax,1.61,1.61,True
+DIQ-015,noise,total,33.71,33.71,True
+DIQ-016,jpeg,document_id,DI-102-A2,DI-102-A2,True
+DIQ-016,jpeg,date,2026-01-06,2026-01-06,True
+DIQ-016,jpeg,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-016,jpeg,currency,USD,USD,True
+DIQ-016,jpeg,subtotal,32.10,32.10,True
+DIQ-016,jpeg,tax,1.61,1.61,True
+DIQ-016,jpeg,total,33.71,33.71,True
+DIQ-017,occlude_total,document_id,DI-102-A2,DI-102-A2,True
+DIQ-017,occlude_total,date,2026-01-06,2026-01-06,True
+DIQ-017,occlude_total,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-017,occlude_total,currency,USD,USD,True
+DIQ-017,occlude_total,subtotal,32.10,32.10,True
+DIQ-017,occlude_total,tax,1.61,1.61,True
+DIQ-017,occlude_total,total,33.71,,False
+DIQ-018,crop_total,document_id,DI-102-A2,DI-102-A2,True
+DIQ-018,crop_total,date,2026-01-06,2026-01-06,True
+DIQ-018,crop_total,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-018,crop_total,currency,USD,USD,True
+DIQ-018,crop_total,subtotal,32.10,32.10,True
+DIQ-018,crop_total,tax,1.61,1.61,True
+DIQ-018,crop_total,total,33.71,,False
+DIQ-019,clean,document_id,DI-103-A3,DI-103-A3,True
+DIQ-019,clean,date,2026-01-09,2026-01-09,True
+DIQ-019,clean,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-019,clean,currency,USD,USD,True
+DIQ-019,clean,subtotal,51.24,51.24,True
+DIQ-019,clean,tax,2.56,2.56,True
+DIQ-019,clean,total,53.80,53.80,True
+DIQ-020,rotate,document_id,DI-103-A3,DI-103-A3,True
+DIQ-020,rotate,date,2026-01-09,2026-01-09,True
+DIQ-020,rotate,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-020,rotate,currency,USD,USD,True
+DIQ-020,rotate,subtotal,51.24,51.24,True
+DIQ-020,rotate,tax,2.56,2.56,True
+DIQ-020,rotate,total,53.80,53.80,True
+DIQ-021,downsample,document_id,DI-103-A3,DI-103-A3,True
+DIQ-021,downsample,date,2026-01-09,2026-01-09,True
+DIQ-021,downsample,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-021,downsample,currency,USD,USD,True
+DIQ-021,downsample,subtotal,51.24,51.24,True
+DIQ-021,downsample,tax,2.56,2.56,True
+DIQ-021,downsample,total,53.80,53.80,True
+DIQ-022,low_contrast,document_id,DI-103-A3,DI-103-A3,True
+DIQ-022,low_contrast,date,2026-01-09,2026-01-09,True
+DIQ-022,low_contrast,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-022,low_contrast,currency,USD,USD,True
+DIQ-022,low_contrast,subtotal,51.24,51.24,True
+DIQ-022,low_contrast,tax,2.56,2.56,True
+DIQ-022,low_contrast,total,53.80,53.80,True
+DIQ-023,blur,document_id,DI-103-A3,DI-103-A3,True
+DIQ-023,blur,date,2026-01-09,2026-01-09,True
+DIQ-023,blur,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-023,blur,currency,USD,USD,True
+DIQ-023,blur,subtotal,51.24,51.24,True
+DIQ-023,blur,tax,2.56,2.56,True
+DIQ-023,blur,total,53.80,53.80,True
+DIQ-024,noise,document_id,DI-103-A3,DI-103-A3,True
+DIQ-024,noise,date,2026-01-09,2026-01-09,True
+DIQ-024,noise,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-024,noise,currency,USD,USD,True
+DIQ-024,noise,subtotal,51.24,51.24,True
+DIQ-024,noise,tax,2.56,2.56,True
+DIQ-024,noise,total,53.80,53.80,True
+DIQ-025,jpeg,document_id,DI-103-A3,DI-103-A3,True
+DIQ-025,jpeg,date,2026-01-09,2026-01-09,True
+DIQ-025,jpeg,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-025,jpeg,currency,USD,USD,True
+DIQ-025,jpeg,subtotal,51.24,51.24,True
+DIQ-025,jpeg,tax,2.56,2.56,True
+DIQ-025,jpeg,total,53.80,53.80,True
+DIQ-026,occlude_total,document_id,DI-103-A3,DI-103-A3,True
+DIQ-026,occlude_total,date,2026-01-09,2026-01-09,True
+DIQ-026,occlude_total,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-026,occlude_total,currency,USD,USD,True
+DIQ-026,occlude_total,subtotal,51.24,51.24,True
+DIQ-026,occlude_total,tax,2.56,2.56,True
+DIQ-026,occlude_total,total,53.80,,False
+DIQ-027,crop_total,document_id,DI-103-A3,DI-103-A3,True
+DIQ-027,crop_total,date,2026-01-09,2026-01-09,True
+DIQ-027,crop_total,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-027,crop_total,currency,USD,USD,True
+DIQ-027,crop_total,subtotal,51.24,51.24,True
+DIQ-027,crop_total,tax,2.56,2.56,True
+DIQ-027,crop_total,total,53.80,,False
+DIQ-028,clean,document_id,DI-104-A4,DI-104-A4,True
+DIQ-028,clean,date,2026-01-12,2026-01-12,True
+DIQ-028,clean,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-028,clean,currency,USD,USD,True
+DIQ-028,clean,subtotal,72.44,72.44,True
+DIQ-028,clean,tax,3.62,3.62,True
+DIQ-028,clean,total,76.06,76.06,True
+DIQ-029,rotate,document_id,DI-104-A4,DI-104-A4,True
+DIQ-029,rotate,date,2026-01-12,2026-01-12,True
+DIQ-029,rotate,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-029,rotate,currency,USD,USD,True
+DIQ-029,rotate,subtotal,72.44,72.44,True
+DIQ-029,rotate,tax,3.62,3.62,True
+DIQ-029,rotate,total,76.06,76.06,True
+DIQ-030,downsample,document_id,DI-104-A4,DI-104-A4,True
+DIQ-030,downsample,date,2026-01-12,2026-01-12,True
+DIQ-030,downsample,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-030,downsample,currency,USD,USD,True
+DIQ-030,downsample,subtotal,72.44,72.44,True
+DIQ-030,downsample,tax,3.62,3.62,True
+DIQ-030,downsample,total,76.06,76.06,True
+DIQ-031,low_contrast,document_id,DI-104-A4,DI-104-A4,True
+DIQ-031,low_contrast,date,2026-01-12,2026-01-12,True
+DIQ-031,low_contrast,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-031,low_contrast,currency,USD,USD,True
+DIQ-031,low_contrast,subtotal,72.44,72.44,True
+DIQ-031,low_contrast,tax,3.62,3.62,True
+DIQ-031,low_contrast,total,76.06,76.06,True
+DIQ-032,blur,document_id,DI-104-A4,DI-104-A4,True
+DIQ-032,blur,date,2026-01-12,2026-01-12,True
+DIQ-032,blur,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-032,blur,currency,USD,USD,True
+DIQ-032,blur,subtotal,72.44,72.44,True
+DIQ-032,blur,tax,3.62,3.62,True
+DIQ-032,blur,total,76.06,76.06,True
+DIQ-033,noise,document_id,DI-104-A4,DI-104-A4,True
+DIQ-033,noise,date,2026-01-12,2026-01-12,True
+DIQ-033,noise,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-033,noise,currency,USD,USD,True
+DIQ-033,noise,subtotal,72.44,72.44,True
+DIQ-033,noise,tax,3.62,3.62,True
+DIQ-033,noise,total,76.06,76.06,True
+DIQ-034,jpeg,document_id,DI-104-A4,DI-104-A4,True
+DIQ-034,jpeg,date,2026-01-12,2026-01-12,True
+DIQ-034,jpeg,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-034,jpeg,currency,USD,USD,True
+DIQ-034,jpeg,subtotal,72.44,72.44,True
+DIQ-034,jpeg,tax,3.62,3.62,True
+DIQ-034,jpeg,total,76.06,76.06,True
+DIQ-035,occlude_total,document_id,DI-104-A4,DI-104-A4,True
+DIQ-035,occlude_total,date,2026-01-12,2026-01-12,True
+DIQ-035,occlude_total,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-035,occlude_total,currency,USD,USD,True
+DIQ-035,occlude_total,subtotal,72.44,72.44,True
+DIQ-035,occlude_total,tax,3.62,3.62,True
+DIQ-035,occlude_total,total,76.06,,False
+DIQ-036,crop_total,document_id,DI-104-A4,DI-104-A4,True
+DIQ-036,crop_total,date,2026-01-12,2026-01-12,True
+DIQ-036,crop_total,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-036,crop_total,currency,USD,USD,True
+DIQ-036,crop_total,subtotal,72.44,72.44,True
+DIQ-036,crop_total,tax,3.62,3.62,True
+DIQ-036,crop_total,total,76.06,,False
+DIQ-037,clean,document_id,DI-105-A5,DI-105-A5,True
+DIQ-037,clean,date,2026-01-15,2026-01-15,True
+DIQ-037,clean,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-037,clean,currency,USD,USD,True
+DIQ-037,clean,subtotal,95.70,95.70,True
+DIQ-037,clean,tax,4.79,4.79,True
+DIQ-037,clean,total,100.49,100.49,True
+DIQ-038,rotate,document_id,DI-105-A5,DI-105-A5,True
+DIQ-038,rotate,date,2026-01-15,2026-01-15,True
+DIQ-038,rotate,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-038,rotate,currency,USD,USD,True
+DIQ-038,rotate,subtotal,95.70,95.70,True
+DIQ-038,rotate,tax,4.79,4.79,True
+DIQ-038,rotate,total,100.49,100.49,True
+DIQ-039,downsample,document_id,DI-105-A5,DI-105-A5,True
+DIQ-039,downsample,date,2026-01-15,2026-01-15,True
+DIQ-039,downsample,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-039,downsample,currency,USD,USD,True
+DIQ-039,downsample,subtotal,95.70,95.70,True
+DIQ-039,downsample,tax,4.79,4.79,True
+DIQ-039,downsample,total,100.49,100.49,True
+DIQ-040,low_contrast,document_id,DI-105-A5,DI-105-A5,True
+DIQ-040,low_contrast,date,2026-01-15,2026-01-15,True
+DIQ-040,low_contrast,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-040,low_contrast,currency,USD,USD,True
+DIQ-040,low_contrast,subtotal,95.70,95.70,True
+DIQ-040,low_contrast,tax,4.79,4.79,True
+DIQ-040,low_contrast,total,100.49,100.49,True
+DIQ-041,blur,document_id,DI-105-A5,DI-105-A5,True
+DIQ-041,blur,date,2026-01-15,2026-01-15,True
+DIQ-041,blur,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-041,blur,currency,USD,USD,True
+DIQ-041,blur,subtotal,95.70,95.70,True
+DIQ-041,blur,tax,4.79,4.79,True
+DIQ-041,blur,total,100.49,100.49,True
+DIQ-042,noise,document_id,DI-105-A5,DI-105-A5,True
+DIQ-042,noise,date,2026-01-15,2026-01-15,True
+DIQ-042,noise,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-042,noise,currency,USD,USD,True
+DIQ-042,noise,subtotal,95.70,95.70,True
+DIQ-042,noise,tax,4.79,4.79,True
+DIQ-042,noise,total,100.49,100.49,True
+DIQ-043,jpeg,document_id,DI-105-A5,DI-105-A5,True
+DIQ-043,jpeg,date,2026-01-15,2026-01-15,True
+DIQ-043,jpeg,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-043,jpeg,currency,USD,USD,True
+DIQ-043,jpeg,subtotal,95.70,95.70,True
+DIQ-043,jpeg,tax,4.79,4.79,True
+DIQ-043,jpeg,total,100.49,100.49,True
+DIQ-044,occlude_total,document_id,DI-105-A5,DI-105-A5,True
+DIQ-044,occlude_total,date,2026-01-15,2026-01-15,True
+DIQ-044,occlude_total,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-044,occlude_total,currency,USD,USD,True
+DIQ-044,occlude_total,subtotal,95.70,95.70,True
+DIQ-044,occlude_total,tax,4.79,4.79,True
+DIQ-044,occlude_total,total,100.49,,False
+DIQ-045,crop_total,document_id,DI-105-A5,DI-105-A5,True
+DIQ-045,crop_total,date,2026-01-15,2026-01-15,True
+DIQ-045,crop_total,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-045,crop_total,currency,USD,USD,True
+DIQ-045,crop_total,subtotal,95.70,95.70,True
+DIQ-045,crop_total,tax,4.79,4.79,True
+DIQ-045,crop_total,total,100.49,,False
+DIQ-046,clean,document_id,DI-106-A6,DI-106-A6,True
+DIQ-046,clean,date,2026-01-18,2026-01-18,True
+DIQ-046,clean,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-046,clean,currency,USD,USD,True
+DIQ-046,clean,subtotal,121.02,121.02,True
+DIQ-046,clean,tax,6.05,6.05,True
+DIQ-046,clean,total,128.82,128.82,True
+DIQ-047,rotate,document_id,DI-106-A6,DI-106-A6,True
+DIQ-047,rotate,date,2026-01-18,2026-01-18,True
+DIQ-047,rotate,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-047,rotate,currency,USD,USD,True
+DIQ-047,rotate,subtotal,121.02,121.02,True
+DIQ-047,rotate,tax,6.05,6.05,True
+DIQ-047,rotate,total,128.82,128.82,True
+DIQ-048,downsample,document_id,DI-106-A6,DI-106-A6,True
+DIQ-048,downsample,date,2026-01-18,2026-01-18,True
+DIQ-048,downsample,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-048,downsample,currency,USD,USD,True
+DIQ-048,downsample,subtotal,121.02,121.02,True
+DIQ-048,downsample,tax,6.05,6.05,True
+DIQ-048,downsample,total,128.82,128.82,True
+DIQ-049,low_contrast,document_id,DI-106-A6,DI-106-A6,True
+DIQ-049,low_contrast,date,2026-01-18,2026-01-18,True
+DIQ-049,low_contrast,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-049,low_contrast,currency,USD,USD,True
+DIQ-049,low_contrast,subtotal,121.02,121.02,True
+DIQ-049,low_contrast,tax,6.05,6.05,True
+DIQ-049,low_contrast,total,128.82,128.82,True
+DIQ-050,blur,document_id,DI-106-A6,DI-106-A6,True
+DIQ-050,blur,date,2026-01-18,2026-01-18,True
+DIQ-050,blur,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-050,blur,currency,USD,USD,True
+DIQ-050,blur,subtotal,121.02,121.02,True
+DIQ-050,blur,tax,6.05,6.05,True
+DIQ-050,blur,total,128.82,128.82,True
+DIQ-051,noise,document_id,DI-106-A6,DI-106-A6,True
+DIQ-051,noise,date,2026-01-18,2026-01-18,True
+DIQ-051,noise,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-051,noise,currency,USD,USD,True
+DIQ-051,noise,subtotal,121.02,121.02,True
+DIQ-051,noise,tax,6.05,6.05,True
+DIQ-051,noise,total,128.82,128.82,True
+DIQ-052,jpeg,document_id,DI-106-A6,DI-106-A6,True
+DIQ-052,jpeg,date,2026-01-18,2026-01-18,True
+DIQ-052,jpeg,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-052,jpeg,currency,USD,USD,True
+DIQ-052,jpeg,subtotal,121.02,121.02,True
+DIQ-052,jpeg,tax,6.05,6.05,True
+DIQ-052,jpeg,total,128.82,128.82,True
+DIQ-053,occlude_total,document_id,DI-106-A6,DI-106-A6,True
+DIQ-053,occlude_total,date,2026-01-18,2026-01-18,True
+DIQ-053,occlude_total,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-053,occlude_total,currency,USD,USD,True
+DIQ-053,occlude_total,subtotal,121.02,121.02,True
+DIQ-053,occlude_total,tax,6.05,6.05,True
+DIQ-053,occlude_total,total,128.82,,False
+DIQ-054,crop_total,document_id,DI-106-A6,DI-106-A6,True
+DIQ-054,crop_total,date,2026-01-18,2026-01-18,True
+DIQ-054,crop_total,seller,SYNTHETIC NORTHSTAR RETAIL,SYNTHETIC NORTHSTAR RETAIL,True
+DIQ-054,crop_total,currency,USD,USD,True
+DIQ-054,crop_total,subtotal,121.02,121.02,True
+DIQ-054,crop_total,tax,6.05,6.05,True
+DIQ-054,crop_total,total,128.82,,False
+DIQ-055,clean,document_id,DI-201-A2,DI-201-A2,True
+DIQ-055,clean,date,2026-02-03,2026-02-03,True
+DIQ-055,clean,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-055,clean,currency,EUR,EUR,True
+DIQ-055,clean,subtotal,17.19,17.19,True
+DIQ-055,clean,tax,1.20,1.20,True
+DIQ-055,clean,total,18.39,18.39,True
+DIQ-056,rotate,document_id,DI-201-A2,DI-201-A2,True
+DIQ-056,rotate,date,2026-02-03,2026-02-03,True
+DIQ-056,rotate,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-056,rotate,currency,EUR,EUR,True
+DIQ-056,rotate,subtotal,17.19,17.19,True
+DIQ-056,rotate,tax,1.20,1.20,True
+DIQ-056,rotate,total,18.39,18.39,True
+DIQ-057,downsample,document_id,DI-201-A2,DI-201-A2,True
+DIQ-057,downsample,date,2026-02-03,2026-02-03,True
+DIQ-057,downsample,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-057,downsample,currency,EUR,EUR,True
+DIQ-057,downsample,subtotal,17.19,17.19,True
+DIQ-057,downsample,tax,1.20,1.20,True
+DIQ-057,downsample,total,18.39,18.39,True
+DIQ-058,low_contrast,document_id,DI-201-A2,DI-201-A2,True
+DIQ-058,low_contrast,date,2026-02-03,2026-02-03,True
+DIQ-058,low_contrast,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-058,low_contrast,currency,EUR,EUR,True
+DIQ-058,low_contrast,subtotal,17.19,17.19,True
+DIQ-058,low_contrast,tax,1.20,1.20,True
+DIQ-058,low_contrast,total,18.39,18.39,True
+DIQ-059,blur,document_id,DI-201-A2,DI-201-A2,True
+DIQ-059,blur,date,2026-02-03,2026-02-03,True
+DIQ-059,blur,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-059,blur,currency,EUR,EUR,True
+DIQ-059,blur,subtotal,17.19,17.19,True
+DIQ-059,blur,tax,1.20,1.20,True
+DIQ-059,blur,total,18.39,18.39,True
+DIQ-060,noise,document_id,DI-201-A2,DI-201-A2,True
+DIQ-060,noise,date,2026-02-03,2026-02-03,True
+DIQ-060,noise,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-060,noise,currency,EUR,EUR,True
+DIQ-060,noise,subtotal,17.19,17.19,True
+DIQ-060,noise,tax,1.20,1.20,True
+DIQ-060,noise,total,18.39,18.39,True
+DIQ-061,jpeg,document_id,DI-201-A2,DI-201-A2,True
+DIQ-061,jpeg,date,2026-02-03,2026-02-03,True
+DIQ-061,jpeg,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-061,jpeg,currency,EUR,EUR,True
+DIQ-061,jpeg,subtotal,17.19,17.19,True
+DIQ-061,jpeg,tax,1.20,1.20,True
+DIQ-061,jpeg,total,18.39,18.39,True
+DIQ-062,occlude_total,document_id,DI-201-A2,DI-201-A2,True
+DIQ-062,occlude_total,date,2026-02-03,2026-02-03,True
+DIQ-062,occlude_total,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-062,occlude_total,currency,EUR,EUR,True
+DIQ-062,occlude_total,subtotal,17.19,17.19,True
+DIQ-062,occlude_total,tax,1.20,1.20,True
+DIQ-062,occlude_total,total,18.39,,False
+DIQ-063,crop_total,document_id,DI-201-A2,DI-201-A2,True
+DIQ-063,crop_total,date,2026-02-03,2026-02-03,True
+DIQ-063,crop_total,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-063,crop_total,currency,EUR,EUR,True
+DIQ-063,crop_total,subtotal,17.19,17.19,True
+DIQ-063,crop_total,tax,1.20,1.20,True
+DIQ-063,crop_total,total,18.39,,False
+DIQ-064,clean,document_id,DI-202-A3,DI-202-A3,True
+DIQ-064,clean,date,2026-02-06,2026-02-06,True
+DIQ-064,clean,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-064,clean,currency,EUR,EUR,True
+DIQ-064,clean,subtotal,36.44,36.44,True
+DIQ-064,clean,tax,2.55,2.55,True
+DIQ-064,clean,total,38.99,38.99,True
+DIQ-065,rotate,document_id,DI-202-A3,DI-202-A3,True
+DIQ-065,rotate,date,2026-02-06,2026-02-06,True
+DIQ-065,rotate,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-065,rotate,currency,EUR,EUR,True
+DIQ-065,rotate,subtotal,36.44,36.44,True
+DIQ-065,rotate,tax,2.55,2.55,True
+DIQ-065,rotate,total,38.99,38.99,True
+DIQ-066,downsample,document_id,DI-202-A3,DI-202-A3,True
+DIQ-066,downsample,date,2026-02-06,2026-02-06,True
+DIQ-066,downsample,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-066,downsample,currency,EUR,EUR,True
+DIQ-066,downsample,subtotal,36.44,36.44,True
+DIQ-066,downsample,tax,2.55,2.55,True
+DIQ-066,downsample,total,38.99,38.99,True
+DIQ-067,low_contrast,document_id,DI-202-A3,DI-202-A3,True
+DIQ-067,low_contrast,date,2026-02-06,2026-02-06,True
+DIQ-067,low_contrast,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-067,low_contrast,currency,EUR,EUR,True
+DIQ-067,low_contrast,subtotal,36.44,36.44,True
+DIQ-067,low_contrast,tax,2.55,2.55,True
+DIQ-067,low_contrast,total,38.99,38.99,True
+DIQ-068,blur,document_id,DI-202-A3,DI-202-A3,True
+DIQ-068,blur,date,2026-02-06,2026-02-06,True
+DIQ-068,blur,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-068,blur,currency,EUR,EUR,True
+DIQ-068,blur,subtotal,36.44,36.44,True
+DIQ-068,blur,tax,2.55,2.55,True
+DIQ-068,blur,total,38.99,38.99,True
+DIQ-069,noise,document_id,DI-202-A3,DI-202-A3,True
+DIQ-069,noise,date,2026-02-06,2026-02-06,True
+DIQ-069,noise,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-069,noise,currency,EUR,EUR,True
+DIQ-069,noise,subtotal,36.44,36.44,True
+DIQ-069,noise,tax,2.55,2.55,True
+DIQ-069,noise,total,38.99,38.99,True
+DIQ-070,jpeg,document_id,DI-202-A3,DI-202-A3,True
+DIQ-070,jpeg,date,2026-02-06,2026-02-06,True
+DIQ-070,jpeg,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-070,jpeg,currency,EUR,EUR,True
+DIQ-070,jpeg,subtotal,36.44,36.44,True
+DIQ-070,jpeg,tax,2.55,2.55,True
+DIQ-070,jpeg,total,38.99,38.99,True
+DIQ-071,occlude_total,document_id,DI-202-A3,DI-202-A3,True
+DIQ-071,occlude_total,date,2026-02-06,2026-02-06,True
+DIQ-071,occlude_total,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-071,occlude_total,currency,EUR,EUR,True
+DIQ-071,occlude_total,subtotal,36.44,36.44,True
+DIQ-071,occlude_total,tax,2.55,2.55,True
+DIQ-071,occlude_total,total,38.99,,False
+DIQ-072,crop_total,document_id,DI-202-A3,DI-202-A3,True
+DIQ-072,crop_total,date,2026-02-06,2026-02-06,True
+DIQ-072,crop_total,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-072,crop_total,currency,EUR,EUR,True
+DIQ-072,crop_total,subtotal,36.44,36.44,True
+DIQ-072,crop_total,tax,2.55,2.55,True
+DIQ-072,crop_total,total,38.99,,False
+DIQ-073,clean,document_id,DI-203-A4,DI-203-A4,True
+DIQ-073,clean,date,2026-02-09,2026-02-09,True
+DIQ-073,clean,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-073,clean,currency,EUR,EUR,True
+DIQ-073,clean,subtotal,57.75,57.75,True
+DIQ-073,clean,tax,4.04,4.04,True
+DIQ-073,clean,total,61.79,61.79,True
+DIQ-074,rotate,document_id,DI-203-A4,DI-203-A4,True
+DIQ-074,rotate,date,2026-02-09,2026-02-09,True
+DIQ-074,rotate,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-074,rotate,currency,EUR,EUR,True
+DIQ-074,rotate,subtotal,57.75,57.75,True
+DIQ-074,rotate,tax,4.04,4.04,True
+DIQ-074,rotate,total,61.79,61.79,True
+DIQ-075,downsample,document_id,DI-203-A4,DI-203-A4,True
+DIQ-075,downsample,date,2026-02-09,2026-02-09,True
+DIQ-075,downsample,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-075,downsample,currency,EUR,EUR,True
+DIQ-075,downsample,subtotal,57.75,57.75,True
+DIQ-075,downsample,tax,4.04,4.04,True
+DIQ-075,downsample,total,61.79,61.79,True
+DIQ-076,low_contrast,document_id,DI-203-A4,DI-203-A4,True
+DIQ-076,low_contrast,date,2026-02-09,2026-02-09,True
+DIQ-076,low_contrast,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-076,low_contrast,currency,EUR,EUR,True
+DIQ-076,low_contrast,subtotal,57.75,57.75,True
+DIQ-076,low_contrast,tax,4.04,4.04,True
+DIQ-076,low_contrast,total,61.79,61.79,True
+DIQ-077,blur,document_id,DI-203-A4,DI-203-A4,True
+DIQ-077,blur,date,2026-02-09,2026-02-09,True
+DIQ-077,blur,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-077,blur,currency,EUR,EUR,True
+DIQ-077,blur,subtotal,57.75,57.75,True
+DIQ-077,blur,tax,4.04,4.04,True
+DIQ-077,blur,total,61.79,61.79,True
+DIQ-078,noise,document_id,DI-203-A4,DI-203-A4,True
+DIQ-078,noise,date,2026-02-09,2026-02-09,True
+DIQ-078,noise,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-078,noise,currency,EUR,EUR,True
+DIQ-078,noise,subtotal,57.75,57.75,True
+DIQ-078,noise,tax,4.04,4.04,True
+DIQ-078,noise,total,61.79,61.79,True
+DIQ-079,jpeg,document_id,DI-203-A4,DI-203-A4,True
+DIQ-079,jpeg,date,2026-02-09,2026-02-09,True
+DIQ-079,jpeg,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-079,jpeg,currency,EUR,EUR,True
+DIQ-079,jpeg,subtotal,57.75,57.75,True
+DIQ-079,jpeg,tax,4.04,4.04,True
+DIQ-079,jpeg,total,61.79,61.79,True
+DIQ-080,occlude_total,document_id,DI-203-A4,DI-203-A4,True
+DIQ-080,occlude_total,date,2026-02-09,2026-02-09,True
+DIQ-080,occlude_total,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-080,occlude_total,currency,EUR,EUR,True
+DIQ-080,occlude_total,subtotal,57.75,57.75,True
+DIQ-080,occlude_total,tax,4.04,4.04,True
+DIQ-080,occlude_total,total,61.79,,False
+DIQ-081,crop_total,document_id,DI-203-A4,DI-203-A4,True
+DIQ-081,crop_total,date,2026-02-09,2026-02-09,True
+DIQ-081,crop_total,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-081,crop_total,currency,EUR,EUR,True
+DIQ-081,crop_total,subtotal,57.75,57.75,True
+DIQ-081,crop_total,tax,4.04,4.04,True
+DIQ-081,crop_total,total,61.79,,False
+DIQ-082,clean,document_id,DI-204-A5,DI-204-A5,True
+DIQ-082,clean,date,2026-02-12,2026-02-12,True
+DIQ-082,clean,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-082,clean,currency,EUR,EUR,True
+DIQ-082,clean,subtotal,81.12,81.12,True
+DIQ-082,clean,tax,5.68,5.68,True
+DIQ-082,clean,total,86.80,86.80,True
+DIQ-083,rotate,document_id,DI-204-A5,DI-204-A5,True
+DIQ-083,rotate,date,2026-02-12,2026-02-12,True
+DIQ-083,rotate,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-083,rotate,currency,EUR,EUR,True
+DIQ-083,rotate,subtotal,81.12,81.12,True
+DIQ-083,rotate,tax,5.68,5.68,True
+DIQ-083,rotate,total,86.80,86.80,True
+DIQ-084,downsample,document_id,DI-204-A5,DI-204-A5,True
+DIQ-084,downsample,date,2026-02-12,2026-02-12,True
+DIQ-084,downsample,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-084,downsample,currency,EUR,EUR,True
+DIQ-084,downsample,subtotal,81.12,81.12,True
+DIQ-084,downsample,tax,5.68,5.68,True
+DIQ-084,downsample,total,86.80,86.80,True
+DIQ-085,low_contrast,document_id,DI-204-A5,DI-204-A5,True
+DIQ-085,low_contrast,date,2026-02-12,2026-02-12,True
+DIQ-085,low_contrast,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-085,low_contrast,currency,EUR,EUR,True
+DIQ-085,low_contrast,subtotal,81.12,81.12,True
+DIQ-085,low_contrast,tax,5.68,5.68,True
+DIQ-085,low_contrast,total,86.80,86.80,True
+DIQ-086,blur,document_id,DI-204-A5,DI-204-A5,True
+DIQ-086,blur,date,2026-02-12,2026-02-12,True
+DIQ-086,blur,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-086,blur,currency,EUR,EUR,True
+DIQ-086,blur,subtotal,81.12,81.12,True
+DIQ-086,blur,tax,5.68,5.68,True
+DIQ-086,blur,total,86.80,86.80,True
+DIQ-087,noise,document_id,DI-204-A5,DI-204-A5,True
+DIQ-087,noise,date,2026-02-12,2026-02-12,True
+DIQ-087,noise,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-087,noise,currency,EUR,EUR,True
+DIQ-087,noise,subtotal,81.12,81.12,True
+DIQ-087,noise,tax,5.68,5.68,True
+DIQ-087,noise,total,86.80,86.80,True
+DIQ-088,jpeg,document_id,DI-204-A5,DI-204-A5,True
+DIQ-088,jpeg,date,2026-02-12,2026-02-12,True
+DIQ-088,jpeg,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-088,jpeg,currency,EUR,EUR,True
+DIQ-088,jpeg,subtotal,81.12,81.12,True
+DIQ-088,jpeg,tax,5.68,5.68,True
+DIQ-088,jpeg,total,86.80,86.80,True
+DIQ-089,occlude_total,document_id,DI-204-A5,DI-204-A5,True
+DIQ-089,occlude_total,date,2026-02-12,2026-02-12,True
+DIQ-089,occlude_total,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-089,occlude_total,currency,EUR,EUR,True
+DIQ-089,occlude_total,subtotal,81.12,81.12,True
+DIQ-089,occlude_total,tax,5.68,5.68,True
+DIQ-089,occlude_total,total,86.80,,False
+DIQ-090,crop_total,document_id,DI-204-A5,DI-204-A5,True
+DIQ-090,crop_total,date,2026-02-12,2026-02-12,True
+DIQ-090,crop_total,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-090,crop_total,currency,EUR,EUR,True
+DIQ-090,crop_total,subtotal,81.12,81.12,True
+DIQ-090,crop_total,tax,5.68,5.68,True
+DIQ-090,crop_total,total,86.80,,False
+DIQ-091,clean,document_id,DI-205-A6,DI-205-A6,True
+DIQ-091,clean,date,2026-02-15,2026-02-15,True
+DIQ-091,clean,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-091,clean,currency,EUR,EUR,True
+DIQ-091,clean,subtotal,106.55,106.55,True
+DIQ-091,clean,tax,7.46,7.46,True
+DIQ-091,clean,total,114.01,114.01,True
+DIQ-092,rotate,document_id,DI-205-A6,DI-205-A6,True
+DIQ-092,rotate,date,2026-02-15,2026-02-15,True
+DIQ-092,rotate,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-092,rotate,currency,EUR,EUR,True
+DIQ-092,rotate,subtotal,106.55,106.55,True
+DIQ-092,rotate,tax,7.46,7.46,True
+DIQ-092,rotate,total,114.01,114.01,True
+DIQ-093,downsample,document_id,DI-205-A6,DI-205-A6,True
+DIQ-093,downsample,date,2026-02-15,2026-02-15,True
+DIQ-093,downsample,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-093,downsample,currency,EUR,EUR,True
+DIQ-093,downsample,subtotal,106.55,106.55,True
+DIQ-093,downsample,tax,7.46,7.46,True
+DIQ-093,downsample,total,114.01,114.01,True
+DIQ-094,low_contrast,document_id,DI-205-A6,DI-205-A6,True
+DIQ-094,low_contrast,date,2026-02-15,2026-02-15,True
+DIQ-094,low_contrast,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-094,low_contrast,currency,EUR,EUR,True
+DIQ-094,low_contrast,subtotal,106.55,106.55,True
+DIQ-094,low_contrast,tax,7.46,7.46,True
+DIQ-094,low_contrast,total,114.01,114.01,True
+DIQ-095,blur,document_id,DI-205-A6,DI-205-A6,True
+DIQ-095,blur,date,2026-02-15,2026-02-15,True
+DIQ-095,blur,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-095,blur,currency,EUR,EUR,True
+DIQ-095,blur,subtotal,106.55,106.55,True
+DIQ-095,blur,tax,7.46,7.46,True
+DIQ-095,blur,total,114.01,114.01,True
+DIQ-096,noise,document_id,DI-205-A6,DI-205-A6,True
+DIQ-096,noise,date,2026-02-15,2026-02-15,True
+DIQ-096,noise,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-096,noise,currency,EUR,EUR,True
+DIQ-096,noise,subtotal,106.55,106.55,True
+DIQ-096,noise,tax,7.46,7.46,True
+DIQ-096,noise,total,114.01,114.01,True
+DIQ-097,jpeg,document_id,DI-205-A6,DI-205-A6,True
+DIQ-097,jpeg,date,2026-02-15,2026-02-15,True
+DIQ-097,jpeg,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-097,jpeg,currency,EUR,EUR,True
+DIQ-097,jpeg,subtotal,106.55,106.55,True
+DIQ-097,jpeg,tax,7.46,7.46,True
+DIQ-097,jpeg,total,114.01,114.01,True
+DIQ-098,occlude_total,document_id,DI-205-A6,DI-205-A6,True
+DIQ-098,occlude_total,date,2026-02-15,2026-02-15,True
+DIQ-098,occlude_total,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-098,occlude_total,currency,EUR,EUR,True
+DIQ-098,occlude_total,subtotal,106.55,106.55,True
+DIQ-098,occlude_total,tax,7.46,7.46,True
+DIQ-098,occlude_total,total,114.01,,False
+DIQ-099,crop_total,document_id,DI-205-A6,DI-205-A6,True
+DIQ-099,crop_total,date,2026-02-15,2026-02-15,True
+DIQ-099,crop_total,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-099,crop_total,currency,EUR,EUR,True
+DIQ-099,crop_total,subtotal,106.55,106.55,True
+DIQ-099,crop_total,tax,7.46,7.46,True
+DIQ-099,crop_total,total,114.01,,False
+DIQ-100,clean,document_id,DI-206-A7,DI-206-A7,True
+DIQ-100,clean,date,2026-02-18,2026-02-18,True
+DIQ-100,clean,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-100,clean,currency,EUR,EUR,True
+DIQ-100,clean,subtotal,134.04,134.04,True
+DIQ-100,clean,tax,9.38,9.38,True
+DIQ-100,clean,total,145.17,145.17,True
+DIQ-101,rotate,document_id,DI-206-A7,DI-206-A7,True
+DIQ-101,rotate,date,2026-02-18,2026-02-18,True
+DIQ-101,rotate,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-101,rotate,currency,EUR,EUR,True
+DIQ-101,rotate,subtotal,134.04,134.04,True
+DIQ-101,rotate,tax,9.38,9.38,True
+DIQ-101,rotate,total,145.17,145.17,True
+DIQ-102,downsample,document_id,DI-206-A7,DI-206-A7,True
+DIQ-102,downsample,date,2026-02-18,2026-02-18,True
+DIQ-102,downsample,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-102,downsample,currency,EUR,EUR,True
+DIQ-102,downsample,subtotal,134.04,134.04,True
+DIQ-102,downsample,tax,9.38,9.38,True
+DIQ-102,downsample,total,145.17,145.17,True
+DIQ-103,low_contrast,document_id,DI-206-A7,DI-206-A7,True
+DIQ-103,low_contrast,date,2026-02-18,2026-02-18,True
+DIQ-103,low_contrast,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-103,low_contrast,currency,EUR,EUR,True
+DIQ-103,low_contrast,subtotal,134.04,134.04,True
+DIQ-103,low_contrast,tax,9.38,9.38,True
+DIQ-103,low_contrast,total,145.17,145.17,True
+DIQ-104,blur,document_id,DI-206-A7,DI-206-A7,True
+DIQ-104,blur,date,2026-02-18,2026-02-18,True
+DIQ-104,blur,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-104,blur,currency,EUR,EUR,True
+DIQ-104,blur,subtotal,134.04,134.04,True
+DIQ-104,blur,tax,9.38,9.38,True
+DIQ-104,blur,total,145.17,145.17,True
+DIQ-105,noise,document_id,DI-206-A7,DI-206-A7,True
+DIQ-105,noise,date,2026-02-18,2026-02-18,True
+DIQ-105,noise,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-105,noise,currency,EUR,EUR,True
+DIQ-105,noise,subtotal,134.04,134.04,True
+DIQ-105,noise,tax,9.38,9.38,True
+DIQ-105,noise,total,145.17,145.17,True
+DIQ-106,jpeg,document_id,DI-206-A7,DI-206-A7,True
+DIQ-106,jpeg,date,2026-02-18,2026-02-18,True
+DIQ-106,jpeg,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-106,jpeg,currency,EUR,EUR,True
+DIQ-106,jpeg,subtotal,134.04,134.04,True
+DIQ-106,jpeg,tax,9.38,9.38,True
+DIQ-106,jpeg,total,145.17,145.17,True
+DIQ-107,occlude_total,document_id,DI-206-A7,DI-206-A7,True
+DIQ-107,occlude_total,date,2026-02-18,2026-02-18,True
+DIQ-107,occlude_total,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-107,occlude_total,currency,EUR,EUR,True
+DIQ-107,occlude_total,subtotal,134.04,134.04,True
+DIQ-107,occlude_total,tax,9.38,9.38,True
+DIQ-107,occlude_total,total,145.17,,False
+DIQ-108,crop_total,document_id,DI-206-A7,DI-206-A7,True
+DIQ-108,crop_total,date,2026-02-18,2026-02-18,True
+DIQ-108,crop_total,seller,SYNTHETIC SILVER PINE MART,SYNTHETIC SILVER PINE MART,True
+DIQ-108,crop_total,currency,EUR,EUR,True
+DIQ-108,crop_total,subtotal,134.04,134.04,True
+DIQ-108,crop_total,tax,9.38,9.38,True
+DIQ-108,crop_total,total,145.17,,False
+DIQ-109,clean,document_id,DI-301-A3,DI-301-A3,True
+DIQ-109,clean,date,2026-03-03,2026-03-03,True
+DIQ-109,clean,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-109,clean,currency,GBP,GBP,True
+DIQ-109,clean,subtotal,19.36,19.36,True
+DIQ-109,clean,tax,1.74,1.74,True
+DIQ-109,clean,total,21.10,21.10,True
+DIQ-110,rotate,document_id,DI-301-A3,DI-301-A3,True
+DIQ-110,rotate,date,2026-03-03,2026-03-03,True
+DIQ-110,rotate,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-110,rotate,currency,GBP,GBP,True
+DIQ-110,rotate,subtotal,19.36,,False
+DIQ-110,rotate,tax,1.74,1.74,True
+DIQ-110,rotate,total,21.10,21.10,True
+DIQ-111,downsample,document_id,DI-301-A3,DI-301-A3,True
+DIQ-111,downsample,date,2026-03-03,2026-03-03,True
+DIQ-111,downsample,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-111,downsample,currency,GBP,GBP,True
+DIQ-111,downsample,subtotal,19.36,19.36,True
+DIQ-111,downsample,tax,1.74,1.74,True
+DIQ-111,downsample,total,21.10,21.10,True
+DIQ-112,low_contrast,document_id,DI-301-A3,DI-301-A3,True
+DIQ-112,low_contrast,date,2026-03-03,2026-03-03,True
+DIQ-112,low_contrast,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-112,low_contrast,currency,GBP,GBP,True
+DIQ-112,low_contrast,subtotal,19.36,19.36,True
+DIQ-112,low_contrast,tax,1.74,1.74,True
+DIQ-112,low_contrast,total,21.10,21.10,True
+DIQ-113,blur,document_id,DI-301-A3,DI-301-A3,True
+DIQ-113,blur,date,2026-03-03,2026-03-03,True
+DIQ-113,blur,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-113,blur,currency,GBP,GBP,True
+DIQ-113,blur,subtotal,19.36,19.36,True
+DIQ-113,blur,tax,1.74,1.74,True
+DIQ-113,blur,total,21.10,21.10,True
+DIQ-114,noise,document_id,DI-301-A3,DI-301-A3,True
+DIQ-114,noise,date,2026-03-03,2026-03-03,True
+DIQ-114,noise,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-114,noise,currency,GBP,GBP,True
+DIQ-114,noise,subtotal,19.36,19.36,True
+DIQ-114,noise,tax,1.74,1.74,True
+DIQ-114,noise,total,21.10,21.10,True
+DIQ-115,jpeg,document_id,DI-301-A3,DI-301-A3,True
+DIQ-115,jpeg,date,2026-03-03,2026-03-03,True
+DIQ-115,jpeg,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-115,jpeg,currency,GBP,GBP,True
+DIQ-115,jpeg,subtotal,19.36,19.36,True
+DIQ-115,jpeg,tax,1.74,1.74,True
+DIQ-115,jpeg,total,21.10,21.10,True
+DIQ-116,occlude_total,document_id,DI-301-A3,DI-301-A3,True
+DIQ-116,occlude_total,date,2026-03-03,2026-03-03,True
+DIQ-116,occlude_total,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-116,occlude_total,currency,GBP,GBP,True
+DIQ-116,occlude_total,subtotal,19.36,19.36,True
+DIQ-116,occlude_total,tax,1.74,1.74,True
+DIQ-116,occlude_total,total,21.10,,False
+DIQ-117,crop_total,document_id,DI-301-A3,DI-301-A3,True
+DIQ-117,crop_total,date,2026-03-03,2026-03-03,True
+DIQ-117,crop_total,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-117,crop_total,currency,GBP,GBP,True
+DIQ-117,crop_total,subtotal,19.36,19.36,True
+DIQ-117,crop_total,tax,1.74,1.74,True
+DIQ-117,crop_total,total,21.10,,False
+DIQ-118,clean,document_id,DI-302-A4,DI-302-A4,True
+DIQ-118,clean,date,2026-03-06,2026-03-06,True
+DIQ-118,clean,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-118,clean,currency,GBP,GBP,True
+DIQ-118,clean,subtotal,40.78,40.78,True
+DIQ-118,clean,tax,3.67,3.67,True
+DIQ-118,clean,total,44.45,44.45,True
+DIQ-119,rotate,document_id,DI-302-A4,DI-302-A4,True
+DIQ-119,rotate,date,2026-03-06,2026-03-06,True
+DIQ-119,rotate,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-119,rotate,currency,GBP,GBP,True
+DIQ-119,rotate,subtotal,40.78,,False
+DIQ-119,rotate,tax,3.67,3.67,True
+DIQ-119,rotate,total,44.45,44.45,True
+DIQ-120,downsample,document_id,DI-302-A4,DI-302-A4,True
+DIQ-120,downsample,date,2026-03-06,2026-03-06,True
+DIQ-120,downsample,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-120,downsample,currency,GBP,GBP,True
+DIQ-120,downsample,subtotal,40.78,40.78,True
+DIQ-120,downsample,tax,3.67,3.67,True
+DIQ-120,downsample,total,44.45,,False
+DIQ-121,low_contrast,document_id,DI-302-A4,DI-302-A4,True
+DIQ-121,low_contrast,date,2026-03-06,2026-03-06,True
+DIQ-121,low_contrast,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-121,low_contrast,currency,GBP,GBP,True
+DIQ-121,low_contrast,subtotal,40.78,40.78,True
+DIQ-121,low_contrast,tax,3.67,3.67,True
+DIQ-121,low_contrast,total,44.45,,False
+DIQ-122,blur,document_id,DI-302-A4,DI-302-A4,True
+DIQ-122,blur,date,2026-03-06,2026-03-06,True
+DIQ-122,blur,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-122,blur,currency,GBP,GBP,True
+DIQ-122,blur,subtotal,40.78,40.78,True
+DIQ-122,blur,tax,3.67,3.67,True
+DIQ-122,blur,total,44.45,,False
+DIQ-123,noise,document_id,DI-302-A4,DI-302-A4,True
+DIQ-123,noise,date,2026-03-06,2026-03-06,True
+DIQ-123,noise,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-123,noise,currency,GBP,GBP,True
+DIQ-123,noise,subtotal,40.78,40.78,True
+DIQ-123,noise,tax,3.67,3.67,True
+DIQ-123,noise,total,44.45,44.45,True
+DIQ-124,jpeg,document_id,DI-302-A4,DI-302-A4,True
+DIQ-124,jpeg,date,2026-03-06,2026-03-06,True
+DIQ-124,jpeg,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-124,jpeg,currency,GBP,GBP,True
+DIQ-124,jpeg,subtotal,40.78,40.78,True
+DIQ-124,jpeg,tax,3.67,3.67,True
+DIQ-124,jpeg,total,44.45,44.45,True
+DIQ-125,occlude_total,document_id,DI-302-A4,DI-302-A4,True
+DIQ-125,occlude_total,date,2026-03-06,2026-03-06,True
+DIQ-125,occlude_total,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-125,occlude_total,currency,GBP,GBP,True
+DIQ-125,occlude_total,subtotal,40.78,40.78,True
+DIQ-125,occlude_total,tax,3.67,3.67,True
+DIQ-125,occlude_total,total,44.45,,False
+DIQ-126,crop_total,document_id,DI-302-A4,DI-302-A4,True
+DIQ-126,crop_total,date,2026-03-06,2026-03-06,True
+DIQ-126,crop_total,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-126,crop_total,currency,GBP,GBP,True
+DIQ-126,crop_total,subtotal,40.78,40.78,True
+DIQ-126,crop_total,tax,3.67,3.67,True
+DIQ-126,crop_total,total,44.45,,False
+DIQ-127,clean,document_id,DI-303-A5,,False
+DIQ-127,clean,date,2026-03-09,2026-03-09,True
+DIQ-127,clean,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-127,clean,currency,GBP,GBP,True
+DIQ-127,clean,subtotal,64.26,64.26,True
+DIQ-127,clean,tax,5.78,5.78,True
+DIQ-127,clean,total,70.04,70.04,True
+DIQ-128,rotate,document_id,DI-303-A5,DI-303-A5,True
+DIQ-128,rotate,date,2026-03-09,2026-03-09,True
+DIQ-128,rotate,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-128,rotate,currency,GBP,GBP,True
+DIQ-128,rotate,subtotal,64.26,64.26,True
+DIQ-128,rotate,tax,5.78,5.78,True
+DIQ-128,rotate,total,70.04,70.04,True
+DIQ-129,downsample,document_id,DI-303-A5,DI-303-A5,True
+DIQ-129,downsample,date,2026-03-09,2026-03-09,True
+DIQ-129,downsample,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-129,downsample,currency,GBP,GBP,True
+DIQ-129,downsample,subtotal,64.26,,False
+DIQ-129,downsample,tax,5.78,5.78,True
+DIQ-129,downsample,total,70.04,70.04,True
+DIQ-130,low_contrast,document_id,DI-303-A5,DI-303-A5,True
+DIQ-130,low_contrast,date,2026-03-09,2026-03-09,True
+DIQ-130,low_contrast,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-130,low_contrast,currency,GBP,GBP,True
+DIQ-130,low_contrast,subtotal,64.26,64.26,True
+DIQ-130,low_contrast,tax,5.78,5.78,True
+DIQ-130,low_contrast,total,70.04,70.04,True
+DIQ-131,blur,document_id,DI-303-A5,DI-303-A5,True
+DIQ-131,blur,date,2026-03-09,2026-03-09,True
+DIQ-131,blur,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-131,blur,currency,GBP,GBP,True
+DIQ-131,blur,subtotal,64.26,64.26,True
+DIQ-131,blur,tax,5.78,5.78,True
+DIQ-131,blur,total,70.04,70.04,True
+DIQ-132,noise,document_id,DI-303-A5,DI-303-A5,True
+DIQ-132,noise,date,2026-03-09,2026-03-09,True
+DIQ-132,noise,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-132,noise,currency,GBP,GBP,True
+DIQ-132,noise,subtotal,64.26,64.26,True
+DIQ-132,noise,tax,5.78,5.78,True
+DIQ-132,noise,total,70.04,70.04,True
+DIQ-133,jpeg,document_id,DI-303-A5,DI-303-A5,True
+DIQ-133,jpeg,date,2026-03-09,2026-03-09,True
+DIQ-133,jpeg,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-133,jpeg,currency,GBP,GBP,True
+DIQ-133,jpeg,subtotal,64.26,64.26,True
+DIQ-133,jpeg,tax,5.78,5.78,True
+DIQ-133,jpeg,total,70.04,70.04,True
+DIQ-134,occlude_total,document_id,DI-303-A5,,False
+DIQ-134,occlude_total,date,2026-03-09,2026-03-09,True
+DIQ-134,occlude_total,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-134,occlude_total,currency,GBP,GBP,True
+DIQ-134,occlude_total,subtotal,64.26,64.26,True
+DIQ-134,occlude_total,tax,5.78,5.78,True
+DIQ-134,occlude_total,total,70.04,,False
+DIQ-135,crop_total,document_id,DI-303-A5,DI-303-A5,True
+DIQ-135,crop_total,date,2026-03-09,2026-03-09,True
+DIQ-135,crop_total,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-135,crop_total,currency,GBP,GBP,True
+DIQ-135,crop_total,subtotal,64.26,64.26,True
+DIQ-135,crop_total,tax,5.78,5.78,True
+DIQ-135,crop_total,total,70.04,,False
+DIQ-136,clean,document_id,DI-304-A6,DI-304-A6,True
+DIQ-136,clean,date,2026-03-12,2026-03-12,True
+DIQ-136,clean,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-136,clean,currency,GBP,GBP,True
+DIQ-136,clean,subtotal,89.80,89.80,True
+DIQ-136,clean,tax,8.08,8.08,True
+DIQ-136,clean,total,97.88,97.88,True
+DIQ-137,rotate,document_id,DI-304-A6,DI-304-A6,True
+DIQ-137,rotate,date,2026-03-12,2026-03-12,True
+DIQ-137,rotate,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-137,rotate,currency,GBP,GBP,True
+DIQ-137,rotate,subtotal,89.80,89.80,True
+DIQ-137,rotate,tax,8.08,8.08,True
+DIQ-137,rotate,total,97.88,97.88,True
+DIQ-138,downsample,document_id,DI-304-A6,DI-304-A6,True
+DIQ-138,downsample,date,2026-03-12,2026-03-12,True
+DIQ-138,downsample,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-138,downsample,currency,GBP,GBP,True
+DIQ-138,downsample,subtotal,89.80,89.80,True
+DIQ-138,downsample,tax,8.08,8.08,True
+DIQ-138,downsample,total,97.88,97.88,True
+DIQ-139,low_contrast,document_id,DI-304-A6,DI-304-A6,True
+DIQ-139,low_contrast,date,2026-03-12,2026-03-12,True
+DIQ-139,low_contrast,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-139,low_contrast,currency,GBP,GBP,True
+DIQ-139,low_contrast,subtotal,89.80,89.80,True
+DIQ-139,low_contrast,tax,8.08,8.08,True
+DIQ-139,low_contrast,total,97.88,97.88,True
+DIQ-140,blur,document_id,DI-304-A6,DI-304-A6,True
+DIQ-140,blur,date,2026-03-12,2026-03-12,True
+DIQ-140,blur,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-140,blur,currency,GBP,GBP,True
+DIQ-140,blur,subtotal,89.80,89.80,True
+DIQ-140,blur,tax,8.08,8.08,True
+DIQ-140,blur,total,97.88,97.88,True
+DIQ-141,noise,document_id,DI-304-A6,DI-304-A6,True
+DIQ-141,noise,date,2026-03-12,2026-03-12,True
+DIQ-141,noise,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-141,noise,currency,GBP,GBP,True
+DIQ-141,noise,subtotal,89.80,89.80,True
+DIQ-141,noise,tax,8.08,8.08,True
+DIQ-141,noise,total,97.88,97.88,True
+DIQ-142,jpeg,document_id,DI-304-A6,DI-304-A6,True
+DIQ-142,jpeg,date,2026-03-12,2026-03-12,True
+DIQ-142,jpeg,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-142,jpeg,currency,GBP,GBP,True
+DIQ-142,jpeg,subtotal,89.80,89.80,True
+DIQ-142,jpeg,tax,8.08,8.08,True
+DIQ-142,jpeg,total,97.88,97.88,True
+DIQ-143,occlude_total,document_id,DI-304-A6,DI-304-A6,True
+DIQ-143,occlude_total,date,2026-03-12,2026-03-12,True
+DIQ-143,occlude_total,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-143,occlude_total,currency,GBP,GBP,True
+DIQ-143,occlude_total,subtotal,89.80,89.80,True
+DIQ-143,occlude_total,tax,8.08,8.08,True
+DIQ-143,occlude_total,total,97.88,,False
+DIQ-144,crop_total,document_id,DI-304-A6,DI-304-A6,True
+DIQ-144,crop_total,date,2026-03-12,2026-03-12,True
+DIQ-144,crop_total,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-144,crop_total,currency,GBP,GBP,True
+DIQ-144,crop_total,subtotal,89.80,89.80,True
+DIQ-144,crop_total,tax,8.08,8.08,True
+DIQ-144,crop_total,total,97.88,,False
+DIQ-145,clean,document_id,DI-305-A7,DI-305-A7,True
+DIQ-145,clean,date,2026-03-15,2026-03-15,True
+DIQ-145,clean,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-145,clean,currency,GBP,GBP,True
+DIQ-145,clean,subtotal,117.40,117.40,True
+DIQ-145,clean,tax,10.57,10.57,True
+DIQ-145,clean,total,127.97,127.97,True
+DIQ-146,rotate,document_id,DI-305-A7,DI-305-A7,True
+DIQ-146,rotate,date,2026-03-15,2026-03-15,True
+DIQ-146,rotate,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-146,rotate,currency,GBP,GBP,True
+DIQ-146,rotate,subtotal,117.40,117.40,True
+DIQ-146,rotate,tax,10.57,10.57,True
+DIQ-146,rotate,total,127.97,127.97,True
+DIQ-147,downsample,document_id,DI-305-A7,DI-305-A7,True
+DIQ-147,downsample,date,2026-03-15,2026-03-15,True
+DIQ-147,downsample,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-147,downsample,currency,GBP,GBP,True
+DIQ-147,downsample,subtotal,117.40,117.40,True
+DIQ-147,downsample,tax,10.57,10.57,True
+DIQ-147,downsample,total,127.97,127.97,True
+DIQ-148,low_contrast,document_id,DI-305-A7,DI-305-A7,True
+DIQ-148,low_contrast,date,2026-03-15,2026-03-15,True
+DIQ-148,low_contrast,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-148,low_contrast,currency,GBP,GBP,True
+DIQ-148,low_contrast,subtotal,117.40,117.40,True
+DIQ-148,low_contrast,tax,10.57,10.57,True
+DIQ-148,low_contrast,total,127.97,127.97,True
+DIQ-149,blur,document_id,DI-305-A7,DI-305-A7,True
+DIQ-149,blur,date,2026-03-15,2026-03-15,True
+DIQ-149,blur,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-149,blur,currency,GBP,GBP,True
+DIQ-149,blur,subtotal,117.40,,False
+DIQ-149,blur,tax,10.57,10.57,True
+DIQ-149,blur,total,127.97,127.97,True
+DIQ-150,noise,document_id,DI-305-A7,DI-305-A7,True
+DIQ-150,noise,date,2026-03-15,2026-03-15,True
+DIQ-150,noise,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-150,noise,currency,GBP,GBP,True
+DIQ-150,noise,subtotal,117.40,117.40,True
+DIQ-150,noise,tax,10.57,10.57,True
+DIQ-150,noise,total,127.97,127.97,True
+DIQ-151,jpeg,document_id,DI-305-A7,DI-305-A7,True
+DIQ-151,jpeg,date,2026-03-15,2026-03-15,True
+DIQ-151,jpeg,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-151,jpeg,currency,GBP,GBP,True
+DIQ-151,jpeg,subtotal,117.40,117.40,True
+DIQ-151,jpeg,tax,10.57,10.57,True
+DIQ-151,jpeg,total,127.97,127.97,True
+DIQ-152,occlude_total,document_id,DI-305-A7,DI-305-A7,True
+DIQ-152,occlude_total,date,2026-03-15,2026-03-15,True
+DIQ-152,occlude_total,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-152,occlude_total,currency,GBP,GBP,True
+DIQ-152,occlude_total,subtotal,117.40,117.40,True
+DIQ-152,occlude_total,tax,10.57,10.57,True
+DIQ-152,occlude_total,total,127.97,,False
+DIQ-153,crop_total,document_id,DI-305-A7,DI-305-A7,True
+DIQ-153,crop_total,date,2026-03-15,2026-03-15,True
+DIQ-153,crop_total,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-153,crop_total,currency,GBP,GBP,True
+DIQ-153,crop_total,subtotal,117.40,117.40,True
+DIQ-153,crop_total,tax,10.57,10.57,True
+DIQ-153,crop_total,total,127.97,,False
+DIQ-154,clean,document_id,DI-306-A8,DI-306-A8,True
+DIQ-154,clean,date,2026-03-18,2026-03-18,True
+DIQ-154,clean,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-154,clean,currency,GBP,GBP,True
+DIQ-154,clean,subtotal,147.06,147.06,True
+DIQ-154,clean,tax,13.24,13.24,True
+DIQ-154,clean,total,162.05,162.05,True
+DIQ-155,rotate,document_id,DI-306-A8,DI-306-A8,True
+DIQ-155,rotate,date,2026-03-18,2026-03-18,True
+DIQ-155,rotate,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-155,rotate,currency,GBP,GBP,True
+DIQ-155,rotate,subtotal,147.06,147.06,True
+DIQ-155,rotate,tax,13.24,13.24,True
+DIQ-155,rotate,total,162.05,162.05,True
+DIQ-156,downsample,document_id,DI-306-A8,DI-306-A8,True
+DIQ-156,downsample,date,2026-03-18,2026-03-18,True
+DIQ-156,downsample,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-156,downsample,currency,GBP,GBP,True
+DIQ-156,downsample,subtotal,147.06,,False
+DIQ-156,downsample,tax,13.24,13.24,True
+DIQ-156,downsample,total,162.05,162.05,True
+DIQ-157,low_contrast,document_id,DI-306-A8,DI-306-A8,True
+DIQ-157,low_contrast,date,2026-03-18,2026-03-18,True
+DIQ-157,low_contrast,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-157,low_contrast,currency,GBP,GBP,True
+DIQ-157,low_contrast,subtotal,147.06,147.06,True
+DIQ-157,low_contrast,tax,13.24,13.24,True
+DIQ-157,low_contrast,total,162.05,162.05,True
+DIQ-158,blur,document_id,DI-306-A8,DI-306-A8,True
+DIQ-158,blur,date,2026-03-18,2026-03-18,True
+DIQ-158,blur,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-158,blur,currency,GBP,GBP,True
+DIQ-158,blur,subtotal,147.06,147.06,True
+DIQ-158,blur,tax,13.24,13.24,True
+DIQ-158,blur,total,162.05,162.05,True
+DIQ-159,noise,document_id,DI-306-A8,DI-306-A8,True
+DIQ-159,noise,date,2026-03-18,2026-03-18,True
+DIQ-159,noise,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-159,noise,currency,GBP,GBP,True
+DIQ-159,noise,subtotal,147.06,147.06,True
+DIQ-159,noise,tax,13.24,13.24,True
+DIQ-159,noise,total,162.05,162.05,True
+DIQ-160,jpeg,document_id,DI-306-A8,DI-306-A8,True
+DIQ-160,jpeg,date,2026-03-18,2026-03-18,True
+DIQ-160,jpeg,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-160,jpeg,currency,GBP,GBP,True
+DIQ-160,jpeg,subtotal,147.06,147.06,True
+DIQ-160,jpeg,tax,13.24,13.24,True
+DIQ-160,jpeg,total,162.05,162.05,True
+DIQ-161,occlude_total,document_id,DI-306-A8,DI-306-A8,True
+DIQ-161,occlude_total,date,2026-03-18,2026-03-18,True
+DIQ-161,occlude_total,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-161,occlude_total,currency,GBP,GBP,True
+DIQ-161,occlude_total,subtotal,147.06,147.06,True
+DIQ-161,occlude_total,tax,13.24,13.24,True
+DIQ-161,occlude_total,total,162.05,,False
+DIQ-162,crop_total,document_id,DI-306-A8,DI-306-A8,True
+DIQ-162,crop_total,date,2026-03-18,2026-03-18,True
+DIQ-162,crop_total,seller,SYNTHETIC MAPLE LABS,SYNTHETIC MAPLE LABS,True
+DIQ-162,crop_total,currency,GBP,GBP,True
+DIQ-162,crop_total,subtotal,147.06,147.06,True
+DIQ-162,crop_total,tax,13.24,13.24,True
+DIQ-162,crop_total,total,162.05,,False
+DIQ-163,clean,document_id,DI-401-A4,DI-401-A4,True
+DIQ-163,clean,date,2026-04-03,2026-04-03,True
+DIQ-163,clean,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-163,clean,currency,CAD,CAD,True
+DIQ-163,clean,subtotal,21.53,21.53,True
+DIQ-163,clean,tax,2.37,2.37,True
+DIQ-163,clean,total,23.90,23.90,True
+DIQ-164,rotate,document_id,DI-401-A4,DI-401-A4,True
+DIQ-164,rotate,date,2026-04-03,2026-04-03,True
+DIQ-164,rotate,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-164,rotate,currency,CAD,CAD,True
+DIQ-164,rotate,subtotal,21.53,,False
+DIQ-164,rotate,tax,2.37,2.37,True
+DIQ-164,rotate,total,23.90,23.90,True
+DIQ-165,downsample,document_id,DI-401-A4,DI-401-A4,True
+DIQ-165,downsample,date,2026-04-03,2026-04-03,True
+DIQ-165,downsample,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-165,downsample,currency,CAD,CAD,True
+DIQ-165,downsample,subtotal,21.53,,False
+DIQ-165,downsample,tax,2.37,2.37,True
+DIQ-165,downsample,total,23.90,23.90,True
+DIQ-166,low_contrast,document_id,DI-401-A4,DI-401-A4,True
+DIQ-166,low_contrast,date,2026-04-03,2026-04-03,True
+DIQ-166,low_contrast,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-166,low_contrast,currency,CAD,CAD,True
+DIQ-166,low_contrast,subtotal,21.53,21.53,True
+DIQ-166,low_contrast,tax,2.37,2.37,True
+DIQ-166,low_contrast,total,23.90,23.90,True
+DIQ-167,blur,document_id,DI-401-A4,DI-401-A4,True
+DIQ-167,blur,date,2026-04-03,2026-04-03,True
+DIQ-167,blur,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-167,blur,currency,CAD,CAD,True
+DIQ-167,blur,subtotal,21.53,21.53,True
+DIQ-167,blur,tax,2.37,2.37,True
+DIQ-167,blur,total,23.90,23.90,True
+DIQ-168,noise,document_id,DI-401-A4,DI-401-A4,True
+DIQ-168,noise,date,2026-04-03,2026-04-03,True
+DIQ-168,noise,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-168,noise,currency,CAD,CAD,True
+DIQ-168,noise,subtotal,21.53,21.53,True
+DIQ-168,noise,tax,2.37,2.37,True
+DIQ-168,noise,total,23.90,23.90,True
+DIQ-169,jpeg,document_id,DI-401-A4,DI-401-A4,True
+DIQ-169,jpeg,date,2026-04-03,2026-04-03,True
+DIQ-169,jpeg,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-169,jpeg,currency,CAD,CAD,True
+DIQ-169,jpeg,subtotal,21.53,21.53,True
+DIQ-169,jpeg,tax,2.37,2.37,True
+DIQ-169,jpeg,total,23.90,23.90,True
+DIQ-170,occlude_total,document_id,DI-401-A4,DI-401-A4,True
+DIQ-170,occlude_total,date,2026-04-03,2026-04-03,True
+DIQ-170,occlude_total,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-170,occlude_total,currency,CAD,CAD,True
+DIQ-170,occlude_total,subtotal,21.53,21.53,True
+DIQ-170,occlude_total,tax,2.37,2.37,True
+DIQ-170,occlude_total,total,23.90,,False
+DIQ-171,crop_total,document_id,DI-401-A4,DI-401-A4,True
+DIQ-171,crop_total,date,2026-04-03,2026-04-03,True
+DIQ-171,crop_total,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-171,crop_total,currency,CAD,CAD,True
+DIQ-171,crop_total,subtotal,21.53,21.53,True
+DIQ-171,crop_total,tax,2.37,2.37,True
+DIQ-171,crop_total,total,23.90,,False
+DIQ-172,clean,document_id,DI-402-A5,DI-402-A5,True
+DIQ-172,clean,date,2026-04-06,2026-04-06,True
+DIQ-172,clean,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-172,clean,currency,CAD,CAD,True
+DIQ-172,clean,subtotal,45.12,45.12,True
+DIQ-172,clean,tax,4.96,4.96,True
+DIQ-172,clean,total,50.08,50.08,True
+DIQ-173,rotate,document_id,DI-402-A5,DI-402-A5,True
+DIQ-173,rotate,date,2026-04-06,2026-04-06,True
+DIQ-173,rotate,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-173,rotate,currency,CAD,CAD,True
+DIQ-173,rotate,subtotal,45.12,45.12,True
+DIQ-173,rotate,tax,4.96,4.96,True
+DIQ-173,rotate,total,50.08,50.08,True
+DIQ-174,downsample,document_id,DI-402-A5,DI-402-A5,True
+DIQ-174,downsample,date,2026-04-06,2026-04-06,True
+DIQ-174,downsample,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-174,downsample,currency,CAD,CAD,True
+DIQ-174,downsample,subtotal,45.12,45.12,True
+DIQ-174,downsample,tax,4.96,4.96,True
+DIQ-174,downsample,total,50.08,50.08,True
+DIQ-175,low_contrast,document_id,DI-402-A5,DI-402-A5,True
+DIQ-175,low_contrast,date,2026-04-06,2026-04-06,True
+DIQ-175,low_contrast,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-175,low_contrast,currency,CAD,CAD,True
+DIQ-175,low_contrast,subtotal,45.12,45.12,True
+DIQ-175,low_contrast,tax,4.96,4.96,True
+DIQ-175,low_contrast,total,50.08,50.08,True
+DIQ-176,blur,document_id,DI-402-A5,DI-402-A5,True
+DIQ-176,blur,date,2026-04-06,2026-04-06,True
+DIQ-176,blur,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-176,blur,currency,CAD,CAD,True
+DIQ-176,blur,subtotal,45.12,45.12,True
+DIQ-176,blur,tax,4.96,4.96,True
+DIQ-176,blur,total,50.08,50.08,True
+DIQ-177,noise,document_id,DI-402-A5,DI-402-A5,True
+DIQ-177,noise,date,2026-04-06,2026-04-06,True
+DIQ-177,noise,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-177,noise,currency,CAD,CAD,True
+DIQ-177,noise,subtotal,45.12,45.12,True
+DIQ-177,noise,tax,4.96,4.96,True
+DIQ-177,noise,total,50.08,50.08,True
+DIQ-178,jpeg,document_id,DI-402-A5,DI-402-A5,True
+DIQ-178,jpeg,date,2026-04-06,2026-04-06,True
+DIQ-178,jpeg,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-178,jpeg,currency,CAD,CAD,True
+DIQ-178,jpeg,subtotal,45.12,45.12,True
+DIQ-178,jpeg,tax,4.96,4.96,True
+DIQ-178,jpeg,total,50.08,50.08,True
+DIQ-179,occlude_total,document_id,DI-402-A5,DI-402-A5,True
+DIQ-179,occlude_total,date,2026-04-06,2026-04-06,True
+DIQ-179,occlude_total,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-179,occlude_total,currency,CAD,CAD,True
+DIQ-179,occlude_total,subtotal,45.12,45.12,True
+DIQ-179,occlude_total,tax,4.96,4.96,True
+DIQ-179,occlude_total,total,50.08,,False
+DIQ-180,crop_total,document_id,DI-402-A5,DI-402-A5,True
+DIQ-180,crop_total,date,2026-04-06,2026-04-06,True
+DIQ-180,crop_total,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-180,crop_total,currency,CAD,CAD,True
+DIQ-180,crop_total,subtotal,45.12,45.12,True
+DIQ-180,crop_total,tax,4.96,4.96,True
+DIQ-180,crop_total,total,50.08,,False
+DIQ-181,clean,document_id,DI-403-A6,DI-403-A6,True
+DIQ-181,clean,date,2026-04-09,2026-04-09,True
+DIQ-181,clean,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-181,clean,currency,CAD,CAD,True
+DIQ-181,clean,subtotal,70.77,70.77,True
+DIQ-181,clean,tax,7.78,7.78,True
+DIQ-181,clean,total,78.55,78.55,True
+DIQ-182,rotate,document_id,DI-403-A6,DI-403-A6,True
+DIQ-182,rotate,date,2026-04-09,2026-04-09,True
+DIQ-182,rotate,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-182,rotate,currency,CAD,CAD,True
+DIQ-182,rotate,subtotal,70.77,70.77,True
+DIQ-182,rotate,tax,7.78,7.78,True
+DIQ-182,rotate,total,78.55,78.55,True
+DIQ-183,downsample,document_id,DI-403-A6,DI-403-A6,True
+DIQ-183,downsample,date,2026-04-09,2026-04-09,True
+DIQ-183,downsample,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-183,downsample,currency,CAD,CAD,True
+DIQ-183,downsample,subtotal,70.77,,False
+DIQ-183,downsample,tax,7.78,7.78,True
+DIQ-183,downsample,total,78.55,78.55,True
+DIQ-184,low_contrast,document_id,DI-403-A6,DI-403-A6,True
+DIQ-184,low_contrast,date,2026-04-09,2026-04-09,True
+DIQ-184,low_contrast,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-184,low_contrast,currency,CAD,CAD,True
+DIQ-184,low_contrast,subtotal,70.77,70.77,True
+DIQ-184,low_contrast,tax,7.78,7.78,True
+DIQ-184,low_contrast,total,78.55,78.55,True
+DIQ-185,blur,document_id,DI-403-A6,DI-403-A6,True
+DIQ-185,blur,date,2026-04-09,2026-04-09,True
+DIQ-185,blur,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-185,blur,currency,CAD,CAD,True
+DIQ-185,blur,subtotal,70.77,70.77,True
+DIQ-185,blur,tax,7.78,7.78,True
+DIQ-185,blur,total,78.55,78.55,True
+DIQ-186,noise,document_id,DI-403-A6,DI-403-A6,True
+DIQ-186,noise,date,2026-04-09,2026-04-09,True
+DIQ-186,noise,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-186,noise,currency,CAD,CAD,True
+DIQ-186,noise,subtotal,70.77,70.77,True
+DIQ-186,noise,tax,7.78,7.78,True
+DIQ-186,noise,total,78.55,78.55,True
+DIQ-187,jpeg,document_id,DI-403-A6,DI-403-A6,True
+DIQ-187,jpeg,date,2026-04-09,2026-04-09,True
+DIQ-187,jpeg,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-187,jpeg,currency,CAD,CAD,True
+DIQ-187,jpeg,subtotal,70.77,70.77,True
+DIQ-187,jpeg,tax,7.78,7.78,True
+DIQ-187,jpeg,total,78.55,78.55,True
+DIQ-188,occlude_total,document_id,DI-403-A6,DI-403-A6,True
+DIQ-188,occlude_total,date,2026-04-09,2026-04-09,True
+DIQ-188,occlude_total,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-188,occlude_total,currency,CAD,CAD,True
+DIQ-188,occlude_total,subtotal,70.77,70.77,True
+DIQ-188,occlude_total,tax,7.78,7.78,True
+DIQ-188,occlude_total,total,78.55,,False
+DIQ-189,crop_total,document_id,DI-403-A6,DI-403-A6,True
+DIQ-189,crop_total,date,2026-04-09,2026-04-09,True
+DIQ-189,crop_total,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-189,crop_total,currency,CAD,CAD,True
+DIQ-189,crop_total,subtotal,70.77,70.77,True
+DIQ-189,crop_total,tax,7.78,7.78,True
+DIQ-189,crop_total,total,78.55,,False
+DIQ-190,clean,document_id,DI-404-A7,DI-404-A7,True
+DIQ-190,clean,date,2026-04-12,2026-04-12,True
+DIQ-190,clean,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-190,clean,currency,CAD,CAD,True
+DIQ-190,clean,subtotal,98.48,98.48,True
+DIQ-190,clean,tax,10.83,10.83,True
+DIQ-190,clean,total,109.31,109.31,True
+DIQ-191,rotate,document_id,DI-404-A7,DI-404-A7,True
+DIQ-191,rotate,date,2026-04-12,2026-04-12,True
+DIQ-191,rotate,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-191,rotate,currency,CAD,CAD,True
+DIQ-191,rotate,subtotal,98.48,98.48,True
+DIQ-191,rotate,tax,10.83,10.83,True
+DIQ-191,rotate,total,109.31,109.31,True
+DIQ-192,downsample,document_id,DI-404-A7,DI-404-A7,True
+DIQ-192,downsample,date,2026-04-12,2026-04-12,True
+DIQ-192,downsample,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-192,downsample,currency,CAD,CAD,True
+DIQ-192,downsample,subtotal,98.48,,False
+DIQ-192,downsample,tax,10.83,10.83,True
+DIQ-192,downsample,total,109.31,109.31,True
+DIQ-193,low_contrast,document_id,DI-404-A7,DI-404-A7,True
+DIQ-193,low_contrast,date,2026-04-12,2026-04-12,True
+DIQ-193,low_contrast,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-193,low_contrast,currency,CAD,CAD,True
+DIQ-193,low_contrast,subtotal,98.48,98.48,True
+DIQ-193,low_contrast,tax,10.83,10.83,True
+DIQ-193,low_contrast,total,109.31,109.31,True
+DIQ-194,blur,document_id,DI-404-A7,DI-404-A7,True
+DIQ-194,blur,date,2026-04-12,2026-04-12,True
+DIQ-194,blur,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-194,blur,currency,CAD,CAD,True
+DIQ-194,blur,subtotal,98.48,98.48,True
+DIQ-194,blur,tax,10.83,10.83,True
+DIQ-194,blur,total,109.31,109.31,True
+DIQ-195,noise,document_id,DI-404-A7,DI-404-A7,True
+DIQ-195,noise,date,2026-04-12,2026-04-12,True
+DIQ-195,noise,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-195,noise,currency,CAD,CAD,True
+DIQ-195,noise,subtotal,98.48,98.48,True
+DIQ-195,noise,tax,10.83,10.83,True
+DIQ-195,noise,total,109.31,109.31,True
+DIQ-196,jpeg,document_id,DI-404-A7,DI-404-A7,True
+DIQ-196,jpeg,date,2026-04-12,2026-04-12,True
+DIQ-196,jpeg,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-196,jpeg,currency,CAD,CAD,True
+DIQ-196,jpeg,subtotal,98.48,98.48,True
+DIQ-196,jpeg,tax,10.83,10.83,True
+DIQ-196,jpeg,total,109.31,109.31,True
+DIQ-197,occlude_total,document_id,DI-404-A7,DI-404-A7,True
+DIQ-197,occlude_total,date,2026-04-12,2026-04-12,True
+DIQ-197,occlude_total,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-197,occlude_total,currency,CAD,CAD,True
+DIQ-197,occlude_total,subtotal,98.48,98.48,True
+DIQ-197,occlude_total,tax,10.83,10.83,True
+DIQ-197,occlude_total,total,109.31,,False
+DIQ-198,crop_total,document_id,DI-404-A7,DI-404-A7,True
+DIQ-198,crop_total,date,2026-04-12,2026-04-12,True
+DIQ-198,crop_total,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-198,crop_total,currency,CAD,CAD,True
+DIQ-198,crop_total,subtotal,98.48,98.48,True
+DIQ-198,crop_total,tax,10.83,10.83,True
+DIQ-198,crop_total,total,109.31,,False
+DIQ-199,clean,document_id,DI-405-A8,DI-405-A8,True
+DIQ-199,clean,date,2026-04-15,2026-04-15,True
+DIQ-199,clean,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-199,clean,currency,CAD,CAD,True
+DIQ-199,clean,subtotal,128.25,128.25,True
+DIQ-199,clean,tax,14.11,14.11,True
+DIQ-199,clean,total,142.36,142.36,True
+DIQ-200,rotate,document_id,DI-405-A8,DI-405-A8,True
+DIQ-200,rotate,date,2026-04-15,2026-04-15,True
+DIQ-200,rotate,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-200,rotate,currency,CAD,CAD,True
+DIQ-200,rotate,subtotal,128.25,128.25,True
+DIQ-200,rotate,tax,14.11,14.11,True
+DIQ-200,rotate,total,142.36,142.36,True
+DIQ-201,downsample,document_id,DI-405-A8,DI-405-A8,True
+DIQ-201,downsample,date,2026-04-15,2026-04-15,True
+DIQ-201,downsample,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-201,downsample,currency,CAD,CAD,True
+DIQ-201,downsample,subtotal,128.25,128.25,True
+DIQ-201,downsample,tax,14.11,14.11,True
+DIQ-201,downsample,total,142.36,142.36,True
+DIQ-202,low_contrast,document_id,DI-405-A8,DI-405-A8,True
+DIQ-202,low_contrast,date,2026-04-15,2026-04-15,True
+DIQ-202,low_contrast,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-202,low_contrast,currency,CAD,CAD,True
+DIQ-202,low_contrast,subtotal,128.25,128.25,True
+DIQ-202,low_contrast,tax,14.11,14.11,True
+DIQ-202,low_contrast,total,142.36,142.36,True
+DIQ-203,blur,document_id,DI-405-A8,DI-405-A8,True
+DIQ-203,blur,date,2026-04-15,2026-04-15,True
+DIQ-203,blur,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-203,blur,currency,CAD,CAD,True
+DIQ-203,blur,subtotal,128.25,128.25,True
+DIQ-203,blur,tax,14.11,14.11,True
+DIQ-203,blur,total,142.36,142.36,True
+DIQ-204,noise,document_id,DI-405-A8,DI-405-A8,True
+DIQ-204,noise,date,2026-04-15,2026-04-15,True
+DIQ-204,noise,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-204,noise,currency,CAD,CAD,True
+DIQ-204,noise,subtotal,128.25,128.25,True
+DIQ-204,noise,tax,14.11,14.11,True
+DIQ-204,noise,total,142.36,142.36,True
+DIQ-205,jpeg,document_id,DI-405-A8,DI-405-A8,True
+DIQ-205,jpeg,date,2026-04-15,2026-04-15,True
+DIQ-205,jpeg,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-205,jpeg,currency,CAD,CAD,True
+DIQ-205,jpeg,subtotal,128.25,128.25,True
+DIQ-205,jpeg,tax,14.11,14.11,True
+DIQ-205,jpeg,total,142.36,142.36,True
+DIQ-206,occlude_total,document_id,DI-405-A8,DI-405-A8,True
+DIQ-206,occlude_total,date,2026-04-15,2026-04-15,True
+DIQ-206,occlude_total,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-206,occlude_total,currency,CAD,CAD,True
+DIQ-206,occlude_total,subtotal,128.25,128.25,True
+DIQ-206,occlude_total,tax,14.11,14.11,True
+DIQ-206,occlude_total,total,142.36,,False
+DIQ-207,crop_total,document_id,DI-405-A8,DI-405-A8,True
+DIQ-207,crop_total,date,2026-04-15,2026-04-15,True
+DIQ-207,crop_total,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-207,crop_total,currency,CAD,CAD,True
+DIQ-207,crop_total,subtotal,128.25,128.25,True
+DIQ-207,crop_total,tax,14.11,14.11,True
+DIQ-207,crop_total,total,142.36,,False
+DIQ-208,clean,document_id,DI-406-A0,DI-406-A0,True
+DIQ-208,clean,date,2026-04-18,2026-04-18,True
+DIQ-208,clean,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-208,clean,currency,CAD,CAD,True
+DIQ-208,clean,subtotal,160.08,160.08,True
+DIQ-208,clean,tax,17.61,17.61,True
+DIQ-208,clean,total,179.44,179.44,True
+DIQ-209,rotate,document_id,DI-406-A0,,False
+DIQ-209,rotate,date,2026-04-18,2026-04-18,True
+DIQ-209,rotate,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-209,rotate,currency,CAD,CAD,True
+DIQ-209,rotate,subtotal,160.08,160.08,True
+DIQ-209,rotate,tax,17.61,17.61,True
+DIQ-209,rotate,total,179.44,179.44,True
+DIQ-210,downsample,document_id,DI-406-A0,DI-406-A0,True
+DIQ-210,downsample,date,2026-04-18,2026-04-18,True
+DIQ-210,downsample,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-210,downsample,currency,CAD,CAD,True
+DIQ-210,downsample,subtotal,160.08,160.08,True
+DIQ-210,downsample,tax,17.61,17.61,True
+DIQ-210,downsample,total,179.44,179.44,True
+DIQ-211,low_contrast,document_id,DI-406-A0,DI-406-A0,True
+DIQ-211,low_contrast,date,2026-04-18,2026-04-18,True
+DIQ-211,low_contrast,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-211,low_contrast,currency,CAD,CAD,True
+DIQ-211,low_contrast,subtotal,160.08,160.08,True
+DIQ-211,low_contrast,tax,17.61,17.61,True
+DIQ-211,low_contrast,total,179.44,179.44,True
+DIQ-212,blur,document_id,DI-406-A0,DI-406-A0,True
+DIQ-212,blur,date,2026-04-18,2026-04-18,True
+DIQ-212,blur,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-212,blur,currency,CAD,CAD,True
+DIQ-212,blur,subtotal,160.08,160.08,True
+DIQ-212,blur,tax,17.61,17.61,True
+DIQ-212,blur,total,179.44,179.44,True
+DIQ-213,noise,document_id,DI-406-A0,DI-406-A0,True
+DIQ-213,noise,date,2026-04-18,2026-04-18,True
+DIQ-213,noise,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-213,noise,currency,CAD,CAD,True
+DIQ-213,noise,subtotal,160.08,160.08,True
+DIQ-213,noise,tax,17.61,17.61,True
+DIQ-213,noise,total,179.44,179.44,True
+DIQ-214,jpeg,document_id,DI-406-A0,DI-406-A0,True
+DIQ-214,jpeg,date,2026-04-18,2026-04-18,True
+DIQ-214,jpeg,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-214,jpeg,currency,CAD,CAD,True
+DIQ-214,jpeg,subtotal,160.08,160.08,True
+DIQ-214,jpeg,tax,17.61,17.61,True
+DIQ-214,jpeg,total,179.44,179.44,True
+DIQ-215,occlude_total,document_id,DI-406-A0,DI-406-A0,True
+DIQ-215,occlude_total,date,2026-04-18,2026-04-18,True
+DIQ-215,occlude_total,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-215,occlude_total,currency,CAD,CAD,True
+DIQ-215,occlude_total,subtotal,160.08,160.08,True
+DIQ-215,occlude_total,tax,17.61,17.61,True
+DIQ-215,occlude_total,total,179.44,,False
+DIQ-216,crop_total,document_id,DI-406-A0,DI-406-A0,True
+DIQ-216,crop_total,date,2026-04-18,2026-04-18,True
+DIQ-216,crop_total,seller,SYNTHETIC BLUE HARBOR SHOP,SYNTHETIC BLUE HARBOR SHOP,True
+DIQ-216,crop_total,currency,CAD,CAD,True
+DIQ-216,crop_total,subtotal,160.08,160.08,True
+DIQ-216,crop_total,tax,17.61,17.61,True
+DIQ-216,crop_total,total,179.44,,False

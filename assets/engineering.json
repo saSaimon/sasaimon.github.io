@@ -3,7 +3,7 @@
     {
       "id": "ai-reliability-lab",
       "title": "AI Reliability Lab",
-      "tag": "RAG · Agent reliability · API",
+      "tag": "RAG \u00b7 Agent reliability \u00b7 API",
       "summary": "Tenant-scoped retrieval, source precedence, citations, tool permissions, audit state and independent persistence checks.",
       "repo": "https://github.com/saSaimon/ai-reliability-lab",
       "status": "24/24 clean scenarios passed; 17/24 failed on faulty build; release blocked",
@@ -41,7 +41,7 @@
     {
       "id": "agentic-qa-lab",
       "title": "Agentic QA Lab",
-      "tag": "LLM evaluation · Policy guard · Python",
+      "tag": "LLM evaluation \u00b7 Policy guard \u00b7 Python",
       "summary": "Ticket-driven test orchestration, live HTTP/SQLite checks, local model evaluation and a release-risk dashboard.",
       "repo": "https://github.com/saSaimon/agentic-qa-lab",
       "status": "27 framework tests passed; 24 local API cases passed",
@@ -61,7 +61,7 @@
     {
       "id": "mobility-orchestrator",
       "title": "Mobility QA Orchestrator",
-      "tag": "Agent planning · API · State assertions",
+      "tag": "Agent planning \u00b7 API \u00b7 State assertions",
       "summary": "Fictional mobility system with ticket-to-test planning, authorization, idempotency and independent database validation.",
       "repo": "https://github.com/saSaimon/qa-career-evidence/tree/main/mobility-orchestrator",
       "status": "16 clean cases passed; 7 injected failures detected",
@@ -76,30 +76,172 @@
         ]
       ],
       "detail": "../projects/mobility-demo.html"
+    },
+    {
+      "id": "document-intelligence-qa",
+      "title": "Document Intelligence QA Lab",
+      "tag": "OCR \u00b7 Structured extraction \u00b7 Quality gates",
+      "summary": "Actual OCR across invoice and receipt layouts, acquisition degradation, field accuracy, financial consistency and safe abstention.",
+      "repo": "https://github.com/saSaimon/document-intelligence-qa",
+      "status": "216 actual OCR cases; candidate 202/216 passed vs baseline 183/216; release blocked",
+      "evidence": [
+        [
+          "Interactive evaluation report",
+          "../engineering/lab-evidence/document-intelligence-qa/"
+        ],
+        [
+          "Raw OCR observations",
+          "https://github.com/saSaimon/document-intelligence-qa/blob/main/evidence/ocr.jsonl"
+        ],
+        [
+          "Failure diagnosis",
+          "https://github.com/saSaimon/document-intelligence-qa/blob/main/evidence/findings.md"
+        ]
+      ],
+      "detail": "../projects/document-intelligence-qa.html",
+      "results": {
+        "Actual OCR cases": "216",
+        "Baseline strict pass": "183/216",
+        "Candidate replay pass": "202/216",
+        "Observed unsafe accepts": "0"
+      },
+      "problem": "A document can have high text similarity while an amount, date or invoice identifier is incorrect. OCR quality needs field-level evidence and an explicit release gate, including cases where the safest outcome is manual review.",
+      "implemented": [
+        "24 synthetic documents across four layouts and nine acquisition conditions; each image independently processed by Apple Vision OCR.",
+        "CER/WER, exact critical-field accuracy, confidence metadata, decimal reconciliation, inconsistent totals and missing-evidence controls.",
+        "Preserved actual OCR records and baseline errors. A narrow label-only normalization candidate handles Cyrillic lookalikes; numerical values and IDs are never silently rewritten."
+      ],
+      "limitations": "The candidate replay improved critical-field exact accuracy from 93.58% to 95.83% on the same OCR records; 14 strict failures remain, so release is BLOCKED. Zero unsafe accepts were observed on this fixture, not proof of general safety. This is OCR plus deterministic extraction, not generative VLM evaluation.",
+      "related": [
+        [
+          "Professional OCR benchmarking",
+          "ocr.html"
+        ],
+        [
+          "AI-generated reporting",
+          "ai-reports.html"
+        ]
+      ]
+    },
+    {
+      "id": "locator-recovery-qa",
+      "title": "Locator Recovery QA",
+      "tag": "Playwright \u00b7 Safe recovery \u00b7 SQLite oracle",
+      "summary": "Scriptless-style locator recovery with exact semantics, role and revision guards, outgoing-request identity validation and independent persisted-state verification.",
+      "repo": "https://github.com/saSaimon/locator-recovery-qa",
+      "status": "260/260 actual Chromium scenarios passed; zero unexpected persisted mutations",
+      "evidence": [
+        [
+          "Interactive case report",
+          "../engineering/lab-evidence/locator-recovery-qa/"
+        ],
+        [
+          "Case inventory",
+          "https://github.com/saSaimon/locator-recovery-qa/blob/main/tests/cases.json"
+        ],
+        [
+          "Persisted-state evidence",
+          "https://github.com/saSaimon/locator-recovery-qa/blob/main/evidence/public/state-evidence.json"
+        ]
+      ],
+      "detail": "../projects/locator-recovery-qa.html",
+      "results": {
+        "Executed logical cases": "260/260",
+        "Safe abstentions": "208",
+        "Recovered intended actions": "28",
+        "Unexpected persisted changes": "0"
+      },
+      "problem": "A stale test selector can point to the wrong action or the wrong customer record. A self-healing test should reject unsafe changes rather than blindly clicking a similar-looking button.",
+      "implemented": [
+        "15 controlled DOM variants, four distinct workflow actions and four authorization/state contexts (240 logical cases).",
+        "Twelve server-side race conditions and eight outgoing-request rebound cases; guard matches exact record, action and revision before allowing a mutation.",
+        "Actual Chromium tests plus an independent SQLite and audit oracle. Read-only legacy probes exposed 32 wrong-intent and 16 wrong-record bindings without executing unsafe naive actions."
+      ],
+      "limitations": "4 original locator actions and 28 recovered actions produced 32 intended persisted events. 208 cases abstained safely, 8 outgoing requests were blocked and 12 changed-state/role/revision mutations were rejected by the server. All 260 expectations passed locally. Recovery is deterministic, not an LLM inference claim.",
+      "related": [
+        [
+          "Professional autonomous QA orchestration",
+          "orchestrator.html"
+        ],
+        [
+          "Automation platform",
+          "../automation/"
+        ]
+      ]
+    },
+    {
+      "id": "support-ops-quality-lab",
+      "title": "SupportOps Quality Lab",
+      "tag": "Incident triage \u00b7 Product delivery \u00b7 SLA",
+      "summary": "Evidence-driven support triage and incident investigation, tenant permissions, SLA deadlines, product prioritization, and release readiness.",
+      "repo": "https://github.com/saSaimon/support-ops-quality-lab",
+      "status": "223/223 contract cases + 7/7 actual HTTP reproduction checks passed; illustrative release NO_GO",
+      "evidence": [
+        [
+          "Interactive support dashboard",
+          "../engineering/lab-evidence/support-ops-quality-lab/"
+        ],
+        [
+          "Incident / PRD / delivery plan",
+          "https://github.com/saSaimon/support-ops-quality-lab/blob/main/docs/DELIVERY-PLAN.md"
+        ],
+        [
+          "Case-level results",
+          "https://github.com/saSaimon/support-ops-quality-lab/blob/main/reports/test-cases.csv"
+        ]
+      ],
+      "detail": "../projects/support-ops-quality-lab.html",
+      "results": {
+        "Rule contract cases passed": "223/223",
+        "HTTP reproduction checks": "7/7",
+        "Synthetic incidents": "12",
+        "Linked product proposals": "6"
+      },
+      "problem": "Support should distinguish a gateway timeout from a failed write, preserve customer boundaries, give a useful next step, and turn persistent defects into prioritized delivery decisions.",
+      "implemented": [
+        "Actual local HTTP reproducer returns a controlled 504 after a write; authorized read and idempotent replay confirm the same persisted order.",
+        "223 independently identified rules covering impact severity, routing, tenant permissions, SLA deadlines/status, duplicate handling, RICE product prioritization and release approval.",
+        "12 fictional incidents, six linked product proposals, a sample incident command note, PRD, risk register and staged delivery plan."
+      ],
+      "limitations": "This independent lab uses deterministic policies, not an AI model or a historical employer ticket queue. The simulated release is NO_GO due to unresolved P0/P1 incidents and missing product approval, independently of the 223 passing implementation checks. No live deployment or customer contact.",
+      "related": [
+        [
+          "Technical support portfolio",
+          "../technical-support/"
+        ],
+        [
+          "Product management portfolio",
+          "../product-management/"
+        ],
+        [
+          "Project management portfolio",
+          "../project-management/"
+        ]
+      ]
     }
   ],
   "legacy": [
     {
       "title": "Python UI & API Automation",
-      "tag": "Python · Selenium · Pytest · API",
+      "tag": "Python \u00b7 Selenium \u00b7 Pytest \u00b7 API",
       "summary": "Page objects, UI and API modules, test suites and a dedicated runner.",
       "repo": "https://github.com/saSaimon/transmedia-test-automation-project"
     },
     {
       "title": "Distributed Load Testing",
-      "tag": "Locust · Python · Docker",
+      "tag": "Locust \u00b7 Python \u00b7 Docker",
       "summary": "Load profiles, distributed execution, parameterization, response checks and Docker examples.",
       "repo": "https://github.com/saSaimon/Load-Test"
     },
     {
       "title": "Java Selenium Framework",
-      "tag": "Java · Selenium · JUnit · Maven",
+      "tag": "Java \u00b7 Selenium \u00b7 JUnit \u00b7 Maven",
       "summary": "Browser automation source with Maven dependencies and JUnit test infrastructure.",
       "repo": "https://github.com/saSaimon/java-selenium"
     },
     {
       "title": "Cypress with TypeScript",
-      "tag": "Cypress · TypeScript",
+      "tag": "Cypress \u00b7 TypeScript",
       "summary": "Existing Cypress project with TypeScript configuration and browser test examples.",
       "repo": "https://github.com/saSaimon/Cypress-With-TypeScript"
     }

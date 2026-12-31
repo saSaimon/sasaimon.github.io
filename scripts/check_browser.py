@@ -22,7 +22,7 @@ def main():
             browser=p.chromium.launch(channel=args.channel or None)
             for width in (320,390,1440):
                 page=browser.new_page(viewport={"width":width,"height":900})
-                for route in ("/","/roles/","/project-management/","/product-management/","/technical-support/","/automation/","/engineering/","/research/","/certifications/"):
+                for route in ("/","/roles/","/project-management/","/product-management/","/technical-support/","/automation/","/engineering/","/research/","/certifications/","/projects/document-intelligence-qa.html","/projects/locator-recovery-qa.html","/projects/support-ops-quality-lab.html","/engineering/lab-evidence/document-intelligence-qa/","/engineering/lab-evidence/locator-recovery-qa/","/engineering/lab-evidence/support-ops-quality-lab/"):
                     errors=[]; page.on("pageerror",lambda exc:errors.append(str(exc)))
                     response=page.goto(base+route); assert response.status==200,route
                     assert page.locator("h1").count()==1,route

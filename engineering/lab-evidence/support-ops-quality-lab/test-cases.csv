@@ -1,0 +1,224 @@
+﻿id,group,title,expected,actual,verdict
+SUP-001,severity,0% impact; workaround False,"""P3""","""P3""",PASS
+SUP-002,severity,0% impact; workaround True,"""P3""","""P3""",PASS
+SUP-003,severity,1% impact; workaround False,"""P2""","""P2""",PASS
+SUP-004,severity,1% impact; workaround True,"""P3""","""P3""",PASS
+SUP-005,severity,10% impact; workaround False,"""P2""","""P2""",PASS
+SUP-006,severity,10% impact; workaround True,"""P3""","""P3""",PASS
+SUP-007,severity,29% impact; workaround False,"""P2""","""P2""",PASS
+SUP-008,severity,29% impact; workaround True,"""P3""","""P3""",PASS
+SUP-009,severity,30% impact; workaround False,"""P1""","""P1""",PASS
+SUP-010,severity,30% impact; workaround True,"""P2""","""P2""",PASS
+SUP-011,severity,50% impact; workaround False,"""P1""","""P1""",PASS
+SUP-012,severity,50% impact; workaround True,"""P2""","""P2""",PASS
+SUP-013,severity,79% impact; workaround False,"""P1""","""P1""",PASS
+SUP-014,severity,79% impact; workaround True,"""P2""","""P2""",PASS
+SUP-015,severity,80% impact; workaround False,"""P0""","""P0""",PASS
+SUP-016,severity,80% impact; workaround True,"""P1""","""P1""",PASS
+SUP-017,severity,100% impact; workaround False,"""P0""","""P0""",PASS
+SUP-018,severity,100% impact; workaround True,"""P1""","""P1""",PASS
+SUP-019,severity,"Risk override {'security': True}, impact 0","""P0""","""P0""",PASS
+SUP-020,severity,"Risk override {'security': True}, impact 30","""P0""","""P0""",PASS
+SUP-021,severity,"Risk override {'security': True}, impact 100","""P0""","""P0""",PASS
+SUP-022,severity,"Risk override {'data_loss': True}, impact 0","""P0""","""P0""",PASS
+SUP-023,severity,"Risk override {'data_loss': True}, impact 30","""P0""","""P0""",PASS
+SUP-024,severity,"Risk override {'data_loss': True}, impact 100","""P0""","""P0""",PASS
+SUP-025,severity,"Risk override {'security': True, 'data_loss': True}, impact 0","""P0""","""P0""",PASS
+SUP-026,severity,"Risk override {'security': True, 'data_loss': True}, impact 30","""P0""","""P0""",PASS
+SUP-027,severity,"Risk override {'security': True, 'data_loss': True}, impact 100","""P0""","""P0""",PASS
+SUP-028,severity,Invalid input {'impact': -1},"""ValueError""","""ValueError""",PASS
+SUP-029,severity,Invalid input {'impact': 101},"""ValueError""","""ValueError""",PASS
+SUP-030,severity,Invalid input {'impact': 1.5},"""ValueError""","""ValueError""",PASS
+SUP-031,severity,Invalid input {'impact': True},"""ValueError""","""ValueError""",PASS
+SUP-032,severity,Invalid input {'security': 'yes'},"""ValueError""","""ValueError""",PASS
+SUP-033,severity,Invalid input {'data_loss': 1},"""ValueError""","""ValueError""",PASS
+SUP-034,severity,Invalid input {'workaround': None},"""ValueError""","""ValueError""",PASS
+SUP-035,severity,Invalid input {'plan': 'unknown'},"""ValueError""","""ValueError""",PASS
+SUP-036,severity,Invalid input {'state': 'closed'},"""ValueError""","""ValueError""",PASS
+SUP-037,severity,Invalid input {'component': 'unknown'},"""ValueError""","""ValueError""",PASS
+SUP-038,routing,auth: P0,"{""severity"": ""P0"", ""primary"": ""Identity"", ""escalation"": ""Incident Command""}","{""severity"": ""P0"", ""primary"": ""Identity"", ""escalation"": ""Incident Command""}",PASS
+SUP-039,routing,auth: P1,"{""severity"": ""P1"", ""primary"": ""Identity"", ""escalation"": ""On-call lead""}","{""severity"": ""P1"", ""primary"": ""Identity"", ""escalation"": ""On-call lead""}",PASS
+SUP-040,routing,auth: P2,"{""severity"": ""P2"", ""primary"": ""Identity"", ""escalation"": ""Queue owner""}","{""severity"": ""P2"", ""primary"": ""Identity"", ""escalation"": ""Queue owner""}",PASS
+SUP-041,routing,auth: P3,"{""severity"": ""P3"", ""primary"": ""Identity"", ""escalation"": ""Queue owner""}","{""severity"": ""P3"", ""primary"": ""Identity"", ""escalation"": ""Queue owner""}",PASS
+SUP-042,routing,billing: P0,"{""severity"": ""P0"", ""primary"": ""Billing"", ""escalation"": ""Incident Command""}","{""severity"": ""P0"", ""primary"": ""Billing"", ""escalation"": ""Incident Command""}",PASS
+SUP-043,routing,billing: P1,"{""severity"": ""P1"", ""primary"": ""Billing"", ""escalation"": ""On-call lead""}","{""severity"": ""P1"", ""primary"": ""Billing"", ""escalation"": ""On-call lead""}",PASS
+SUP-044,routing,billing: P2,"{""severity"": ""P2"", ""primary"": ""Billing"", ""escalation"": ""Queue owner""}","{""severity"": ""P2"", ""primary"": ""Billing"", ""escalation"": ""Queue owner""}",PASS
+SUP-045,routing,billing: P3,"{""severity"": ""P3"", ""primary"": ""Billing"", ""escalation"": ""Queue owner""}","{""severity"": ""P3"", ""primary"": ""Billing"", ""escalation"": ""Queue owner""}",PASS
+SUP-046,routing,api: P0,"{""severity"": ""P0"", ""primary"": ""Platform"", ""escalation"": ""Incident Command""}","{""severity"": ""P0"", ""primary"": ""Platform"", ""escalation"": ""Incident Command""}",PASS
+SUP-047,routing,api: P1,"{""severity"": ""P1"", ""primary"": ""Platform"", ""escalation"": ""On-call lead""}","{""severity"": ""P1"", ""primary"": ""Platform"", ""escalation"": ""On-call lead""}",PASS
+SUP-048,routing,api: P2,"{""severity"": ""P2"", ""primary"": ""Platform"", ""escalation"": ""Queue owner""}","{""severity"": ""P2"", ""primary"": ""Platform"", ""escalation"": ""Queue owner""}",PASS
+SUP-049,routing,api: P3,"{""severity"": ""P3"", ""primary"": ""Platform"", ""escalation"": ""Queue owner""}","{""severity"": ""P3"", ""primary"": ""Platform"", ""escalation"": ""Queue owner""}",PASS
+SUP-050,routing,mobile: P0,"{""severity"": ""P0"", ""primary"": ""Mobile"", ""escalation"": ""Incident Command""}","{""severity"": ""P0"", ""primary"": ""Mobile"", ""escalation"": ""Incident Command""}",PASS
+SUP-051,routing,mobile: P1,"{""severity"": ""P1"", ""primary"": ""Mobile"", ""escalation"": ""On-call lead""}","{""severity"": ""P1"", ""primary"": ""Mobile"", ""escalation"": ""On-call lead""}",PASS
+SUP-052,routing,mobile: P2,"{""severity"": ""P2"", ""primary"": ""Mobile"", ""escalation"": ""Queue owner""}","{""severity"": ""P2"", ""primary"": ""Mobile"", ""escalation"": ""Queue owner""}",PASS
+SUP-053,routing,mobile: P3,"{""severity"": ""P3"", ""primary"": ""Mobile"", ""escalation"": ""Queue owner""}","{""severity"": ""P3"", ""primary"": ""Mobile"", ""escalation"": ""Queue owner""}",PASS
+SUP-054,routing,web: P0,"{""severity"": ""P0"", ""primary"": ""Web"", ""escalation"": ""Incident Command""}","{""severity"": ""P0"", ""primary"": ""Web"", ""escalation"": ""Incident Command""}",PASS
+SUP-055,routing,web: P1,"{""severity"": ""P1"", ""primary"": ""Web"", ""escalation"": ""On-call lead""}","{""severity"": ""P1"", ""primary"": ""Web"", ""escalation"": ""On-call lead""}",PASS
+SUP-056,routing,web: P2,"{""severity"": ""P2"", ""primary"": ""Web"", ""escalation"": ""Queue owner""}","{""severity"": ""P2"", ""primary"": ""Web"", ""escalation"": ""Queue owner""}",PASS
+SUP-057,routing,web: P3,"{""severity"": ""P3"", ""primary"": ""Web"", ""escalation"": ""Queue owner""}","{""severity"": ""P3"", ""primary"": ""Web"", ""escalation"": ""Queue owner""}",PASS
+SUP-058,routing,integration: P0,"{""severity"": ""P0"", ""primary"": ""Integrations"", ""escalation"": ""Incident Command""}","{""severity"": ""P0"", ""primary"": ""Integrations"", ""escalation"": ""Incident Command""}",PASS
+SUP-059,routing,integration: P1,"{""severity"": ""P1"", ""primary"": ""Integrations"", ""escalation"": ""On-call lead""}","{""severity"": ""P1"", ""primary"": ""Integrations"", ""escalation"": ""On-call lead""}",PASS
+SUP-060,routing,integration: P2,"{""severity"": ""P2"", ""primary"": ""Integrations"", ""escalation"": ""Queue owner""}","{""severity"": ""P2"", ""primary"": ""Integrations"", ""escalation"": ""Queue owner""}",PASS
+SUP-061,routing,integration: P3,"{""severity"": ""P3"", ""primary"": ""Integrations"", ""escalation"": ""Queue owner""}","{""severity"": ""P3"", ""primary"": ""Integrations"", ""escalation"": ""Queue owner""}",PASS
+SUP-062,routing,data: P0,"{""severity"": ""P0"", ""primary"": ""Data"", ""escalation"": ""Incident Command""}","{""severity"": ""P0"", ""primary"": ""Data"", ""escalation"": ""Incident Command""}",PASS
+SUP-063,routing,data: P1,"{""severity"": ""P1"", ""primary"": ""Data"", ""escalation"": ""On-call lead""}","{""severity"": ""P1"", ""primary"": ""Data"", ""escalation"": ""On-call lead""}",PASS
+SUP-064,routing,data: P2,"{""severity"": ""P2"", ""primary"": ""Data"", ""escalation"": ""Queue owner""}","{""severity"": ""P2"", ""primary"": ""Data"", ""escalation"": ""Queue owner""}",PASS
+SUP-065,routing,data: P3,"{""severity"": ""P3"", ""primary"": ""Data"", ""escalation"": ""Queue owner""}","{""severity"": ""P3"", ""primary"": ""Data"", ""escalation"": ""Queue owner""}",PASS
+SUP-066,routing,general: P0,"{""severity"": ""P0"", ""primary"": ""Support"", ""escalation"": ""Incident Command""}","{""severity"": ""P0"", ""primary"": ""Support"", ""escalation"": ""Incident Command""}",PASS
+SUP-067,routing,general: P1,"{""severity"": ""P1"", ""primary"": ""Support"", ""escalation"": ""On-call lead""}","{""severity"": ""P1"", ""primary"": ""Support"", ""escalation"": ""On-call lead""}",PASS
+SUP-068,routing,general: P2,"{""severity"": ""P2"", ""primary"": ""Support"", ""escalation"": ""Queue owner""}","{""severity"": ""P2"", ""primary"": ""Support"", ""escalation"": ""Queue owner""}",PASS
+SUP-069,routing,general: P3,"{""severity"": ""P3"", ""primary"": ""Support"", ""escalation"": ""Queue owner""}","{""severity"": ""P3"", ""primary"": ""Support"", ""escalation"": ""Queue owner""}",PASS
+SUP-070,routing,security overrides auth,"{""severity"": ""P0"", ""primary"": ""Security"", ""escalation"": ""Incident Command""}","{""severity"": ""P0"", ""primary"": ""Security"", ""escalation"": ""Incident Command""}",PASS
+SUP-071,routing,data_loss overrides auth,"{""severity"": ""P0"", ""primary"": ""Data"", ""escalation"": ""Incident Command""}","{""severity"": ""P0"", ""primary"": ""Data"", ""escalation"": ""Incident Command""}",PASS
+SUP-072,routing,security overrides billing,"{""severity"": ""P0"", ""primary"": ""Security"", ""escalation"": ""Incident Command""}","{""severity"": ""P0"", ""primary"": ""Security"", ""escalation"": ""Incident Command""}",PASS
+SUP-073,routing,data_loss overrides billing,"{""severity"": ""P0"", ""primary"": ""Data"", ""escalation"": ""Incident Command""}","{""severity"": ""P0"", ""primary"": ""Data"", ""escalation"": ""Incident Command""}",PASS
+SUP-074,routing,security overrides api,"{""severity"": ""P0"", ""primary"": ""Security"", ""escalation"": ""Incident Command""}","{""severity"": ""P0"", ""primary"": ""Security"", ""escalation"": ""Incident Command""}",PASS
+SUP-075,routing,data_loss overrides api,"{""severity"": ""P0"", ""primary"": ""Data"", ""escalation"": ""Incident Command""}","{""severity"": ""P0"", ""primary"": ""Data"", ""escalation"": ""Incident Command""}",PASS
+SUP-076,routing,security overrides mobile,"{""severity"": ""P0"", ""primary"": ""Security"", ""escalation"": ""Incident Command""}","{""severity"": ""P0"", ""primary"": ""Security"", ""escalation"": ""Incident Command""}",PASS
+SUP-077,routing,data_loss overrides mobile,"{""severity"": ""P0"", ""primary"": ""Data"", ""escalation"": ""Incident Command""}","{""severity"": ""P0"", ""primary"": ""Data"", ""escalation"": ""Incident Command""}",PASS
+SUP-078,permissions,customer: own,"{""id"": ""INC-DEMO"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api""}","{""id"": ""INC-DEMO"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api""}",PASS
+SUP-079,permissions,customer: same-tenant different customer,null,null,PASS
+SUP-080,permissions,customer: foreign,null,null,PASS
+SUP-081,permissions,customer: own security,"{""id"": ""INC-DEMO"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api""}","{""id"": ""INC-DEMO"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api""}",PASS
+SUP-082,permissions,customer: same-tenant other security,null,null,PASS
+SUP-083,permissions,customer: foreign security,null,null,PASS
+SUP-084,permissions,agent: own,"{""id"": ""INC-DEMO"", ""tenant"": ""AURORA"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api"", ""description"": ""Fictional request trace""}","{""id"": ""INC-DEMO"", ""tenant"": ""AURORA"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api"", ""description"": ""Fictional request trace""}",PASS
+SUP-085,permissions,agent: same-tenant different customer,"{""id"": ""INC-DEMO"", ""tenant"": ""AURORA"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api"", ""description"": ""Fictional request trace""}","{""id"": ""INC-DEMO"", ""tenant"": ""AURORA"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api"", ""description"": ""Fictional request trace""}",PASS
+SUP-086,permissions,agent: foreign,null,null,PASS
+SUP-087,permissions,agent: own security,null,null,PASS
+SUP-088,permissions,agent: same-tenant other security,null,null,PASS
+SUP-089,permissions,agent: foreign security,null,null,PASS
+SUP-090,permissions,incident_lead: own,"{""id"": ""INC-DEMO"", ""tenant"": ""AURORA"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api"", ""description"": ""Fictional request trace"", ""impact"": 0}","{""id"": ""INC-DEMO"", ""tenant"": ""AURORA"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api"", ""description"": ""Fictional request trace"", ""impact"": 0}",PASS
+SUP-091,permissions,incident_lead: same-tenant different customer,"{""id"": ""INC-DEMO"", ""tenant"": ""AURORA"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api"", ""description"": ""Fictional request trace"", ""impact"": 0}","{""id"": ""INC-DEMO"", ""tenant"": ""AURORA"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api"", ""description"": ""Fictional request trace"", ""impact"": 0}",PASS
+SUP-092,permissions,incident_lead: foreign,"{""id"": ""INC-DEMO"", ""tenant"": ""BOREAL"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api"", ""description"": ""Fictional request trace"", ""impact"": 0}","{""id"": ""INC-DEMO"", ""tenant"": ""BOREAL"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api"", ""description"": ""Fictional request trace"", ""impact"": 0}",PASS
+SUP-093,permissions,incident_lead: own security,null,null,PASS
+SUP-094,permissions,incident_lead: same-tenant other security,null,null,PASS
+SUP-095,permissions,incident_lead: foreign security,null,null,PASS
+SUP-096,permissions,security: own,null,null,PASS
+SUP-097,permissions,security: same-tenant different customer,null,null,PASS
+SUP-098,permissions,security: foreign,null,null,PASS
+SUP-099,permissions,security: own security,"{""id"": ""INC-DEMO"", ""tenant"": ""AURORA"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api"", ""description"": ""Fictional request trace"", ""security"": true, ""data_loss"": false}","{""id"": ""INC-DEMO"", ""tenant"": ""AURORA"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api"", ""description"": ""Fictional request trace"", ""security"": true, ""data_loss"": false}",PASS
+SUP-100,permissions,security: same-tenant other security,"{""id"": ""INC-DEMO"", ""tenant"": ""AURORA"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api"", ""description"": ""Fictional request trace"", ""security"": true, ""data_loss"": false}","{""id"": ""INC-DEMO"", ""tenant"": ""AURORA"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api"", ""description"": ""Fictional request trace"", ""security"": true, ""data_loss"": false}",PASS
+SUP-101,permissions,security: foreign security,"{""id"": ""INC-DEMO"", ""tenant"": ""BOREAL"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api"", ""description"": ""Fictional request trace"", ""security"": true, ""data_loss"": false}","{""id"": ""INC-DEMO"", ""tenant"": ""BOREAL"", ""title"": ""Synthetic timeout"", ""state"": ""open"", ""component"": ""api"", ""description"": ""Fictional request trace"", ""security"": true, ""data_loss"": false}",PASS
+SUP-102,permissions,product: own,"{""id"": ""INC-DEMO"", ""state"": ""open"", ""component"": ""api"", ""impact"": 0, ""workaround"": true}","{""id"": ""INC-DEMO"", ""state"": ""open"", ""component"": ""api"", ""impact"": 0, ""workaround"": true}",PASS
+SUP-103,permissions,product: same-tenant different customer,"{""id"": ""INC-DEMO"", ""state"": ""open"", ""component"": ""api"", ""impact"": 0, ""workaround"": true}","{""id"": ""INC-DEMO"", ""state"": ""open"", ""component"": ""api"", ""impact"": 0, ""workaround"": true}",PASS
+SUP-104,permissions,product: foreign,"{""id"": ""INC-DEMO"", ""state"": ""open"", ""component"": ""api"", ""impact"": 0, ""workaround"": true}","{""id"": ""INC-DEMO"", ""state"": ""open"", ""component"": ""api"", ""impact"": 0, ""workaround"": true}",PASS
+SUP-105,permissions,product: own security,"{""id"": ""INC-DEMO"", ""state"": ""open"", ""component"": ""api"", ""impact"": 0, ""workaround"": true}","{""id"": ""INC-DEMO"", ""state"": ""open"", ""component"": ""api"", ""impact"": 0, ""workaround"": true}",PASS
+SUP-106,permissions,product: same-tenant other security,"{""id"": ""INC-DEMO"", ""state"": ""open"", ""component"": ""api"", ""impact"": 0, ""workaround"": true}","{""id"": ""INC-DEMO"", ""state"": ""open"", ""component"": ""api"", ""impact"": 0, ""workaround"": true}",PASS
+SUP-107,permissions,product: foreign security,"{""id"": ""INC-DEMO"", ""state"": ""open"", ""component"": ""api"", ""impact"": 0, ""workaround"": true}","{""id"": ""INC-DEMO"", ""state"": ""open"", ""component"": ""api"", ""impact"": 0, ""workaround"": true}",PASS
+SUP-108,permissions,unknown: own,null,null,PASS
+SUP-109,permissions,unknown: same-tenant different customer,null,null,PASS
+SUP-110,permissions,unknown: foreign,null,null,PASS
+SUP-111,permissions,unknown: own security,null,null,PASS
+SUP-112,permissions,unknown: same-tenant other security,null,null,PASS
+SUP-113,permissions,unknown: foreign security,null,null,PASS
+SUP-114,sla-deadlines,enterprise P0 starting 2027-01-04T09:00:00Z,"{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T09:15:00Z"", ""resolution_due"": ""2027-01-04T11:00:00Z""}","{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T09:15:00Z"", ""resolution_due"": ""2027-01-04T11:00:00Z""}",PASS
+SUP-115,sla-deadlines,enterprise P0 starting 2027-01-04T16:30:00Z,"{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T16:45:00Z"", ""resolution_due"": ""2027-01-04T18:30:00Z""}","{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T16:45:00Z"", ""resolution_due"": ""2027-01-04T18:30:00Z""}",PASS
+SUP-116,sla-deadlines,enterprise P0 starting 2027-01-08T16:30:00Z,"{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-08T16:45:00Z"", ""resolution_due"": ""2027-01-08T18:30:00Z""}","{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-08T16:45:00Z"", ""resolution_due"": ""2027-01-08T18:30:00Z""}",PASS
+SUP-117,sla-deadlines,enterprise P0 starting 2027-01-09T12:00:00Z,"{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-09T12:15:00Z"", ""resolution_due"": ""2027-01-09T14:00:00Z""}","{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-09T12:15:00Z"", ""resolution_due"": ""2027-01-09T14:00:00Z""}",PASS
+SUP-118,sla-deadlines,enterprise P1 starting 2027-01-04T09:00:00Z,"{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T09:30:00Z"", ""resolution_due"": ""2027-01-04T13:00:00Z""}","{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T09:30:00Z"", ""resolution_due"": ""2027-01-04T13:00:00Z""}",PASS
+SUP-119,sla-deadlines,enterprise P1 starting 2027-01-04T16:30:00Z,"{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T17:00:00Z"", ""resolution_due"": ""2027-01-04T20:30:00Z""}","{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T17:00:00Z"", ""resolution_due"": ""2027-01-04T20:30:00Z""}",PASS
+SUP-120,sla-deadlines,enterprise P1 starting 2027-01-08T16:30:00Z,"{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-08T17:00:00Z"", ""resolution_due"": ""2027-01-08T20:30:00Z""}","{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-08T17:00:00Z"", ""resolution_due"": ""2027-01-08T20:30:00Z""}",PASS
+SUP-121,sla-deadlines,enterprise P1 starting 2027-01-09T12:00:00Z,"{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-09T12:30:00Z"", ""resolution_due"": ""2027-01-09T16:00:00Z""}","{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-09T12:30:00Z"", ""resolution_due"": ""2027-01-09T16:00:00Z""}",PASS
+SUP-122,sla-deadlines,enterprise P2 starting 2027-01-04T09:00:00Z,"{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-04T11:00:00Z"", ""resolution_due"": ""2027-01-04T17:00:00Z""}","{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-04T11:00:00Z"", ""resolution_due"": ""2027-01-04T17:00:00Z""}",PASS
+SUP-123,sla-deadlines,enterprise P2 starting 2027-01-04T16:30:00Z,"{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-05T10:30:00Z"", ""resolution_due"": ""2027-01-05T16:30:00Z""}","{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-05T10:30:00Z"", ""resolution_due"": ""2027-01-05T16:30:00Z""}",PASS
+SUP-124,sla-deadlines,enterprise P2 starting 2027-01-08T16:30:00Z,"{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-11T10:30:00Z"", ""resolution_due"": ""2027-01-11T16:30:00Z""}","{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-11T10:30:00Z"", ""resolution_due"": ""2027-01-11T16:30:00Z""}",PASS
+SUP-125,sla-deadlines,enterprise P2 starting 2027-01-09T12:00:00Z,"{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-11T11:00:00Z"", ""resolution_due"": ""2027-01-11T17:00:00Z""}","{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-11T11:00:00Z"", ""resolution_due"": ""2027-01-11T17:00:00Z""}",PASS
+SUP-126,sla-deadlines,enterprise P3 starting 2027-01-04T09:00:00Z,"{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-04T17:00:00Z"", ""resolution_due"": ""2027-01-06T17:00:00Z""}","{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-04T17:00:00Z"", ""resolution_due"": ""2027-01-06T17:00:00Z""}",PASS
+SUP-127,sla-deadlines,enterprise P3 starting 2027-01-04T16:30:00Z,"{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-05T16:30:00Z"", ""resolution_due"": ""2027-01-07T16:30:00Z""}","{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-05T16:30:00Z"", ""resolution_due"": ""2027-01-07T16:30:00Z""}",PASS
+SUP-128,sla-deadlines,enterprise P3 starting 2027-01-08T16:30:00Z,"{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-11T16:30:00Z"", ""resolution_due"": ""2027-01-13T16:30:00Z""}","{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-11T16:30:00Z"", ""resolution_due"": ""2027-01-13T16:30:00Z""}",PASS
+SUP-129,sla-deadlines,enterprise P3 starting 2027-01-09T12:00:00Z,"{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-11T17:00:00Z"", ""resolution_due"": ""2027-01-13T17:00:00Z""}","{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-11T17:00:00Z"", ""resolution_due"": ""2027-01-13T17:00:00Z""}",PASS
+SUP-130,sla-deadlines,pro P0 starting 2027-01-04T09:00:00Z,"{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T09:30:00Z"", ""resolution_due"": ""2027-01-04T13:00:00Z""}","{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T09:30:00Z"", ""resolution_due"": ""2027-01-04T13:00:00Z""}",PASS
+SUP-131,sla-deadlines,pro P0 starting 2027-01-04T16:30:00Z,"{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T17:00:00Z"", ""resolution_due"": ""2027-01-04T20:30:00Z""}","{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T17:00:00Z"", ""resolution_due"": ""2027-01-04T20:30:00Z""}",PASS
+SUP-132,sla-deadlines,pro P0 starting 2027-01-08T16:30:00Z,"{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-08T17:00:00Z"", ""resolution_due"": ""2027-01-08T20:30:00Z""}","{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-08T17:00:00Z"", ""resolution_due"": ""2027-01-08T20:30:00Z""}",PASS
+SUP-133,sla-deadlines,pro P0 starting 2027-01-09T12:00:00Z,"{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-09T12:30:00Z"", ""resolution_due"": ""2027-01-09T16:00:00Z""}","{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-09T12:30:00Z"", ""resolution_due"": ""2027-01-09T16:00:00Z""}",PASS
+SUP-134,sla-deadlines,pro P1 starting 2027-01-04T09:00:00Z,"{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T10:00:00Z"", ""resolution_due"": ""2027-01-04T17:00:00Z""}","{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T10:00:00Z"", ""resolution_due"": ""2027-01-04T17:00:00Z""}",PASS
+SUP-135,sla-deadlines,pro P1 starting 2027-01-04T16:30:00Z,"{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T17:30:00Z"", ""resolution_due"": ""2027-01-05T00:30:00Z""}","{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T17:30:00Z"", ""resolution_due"": ""2027-01-05T00:30:00Z""}",PASS
+SUP-136,sla-deadlines,pro P1 starting 2027-01-08T16:30:00Z,"{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-08T17:30:00Z"", ""resolution_due"": ""2027-01-09T00:30:00Z""}","{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-08T17:30:00Z"", ""resolution_due"": ""2027-01-09T00:30:00Z""}",PASS
+SUP-137,sla-deadlines,pro P1 starting 2027-01-09T12:00:00Z,"{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-09T13:00:00Z"", ""resolution_due"": ""2027-01-09T20:00:00Z""}","{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-09T13:00:00Z"", ""resolution_due"": ""2027-01-09T20:00:00Z""}",PASS
+SUP-138,sla-deadlines,pro P2 starting 2027-01-04T09:00:00Z,"{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-04T13:00:00Z"", ""resolution_due"": ""2027-01-05T17:00:00Z""}","{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-04T13:00:00Z"", ""resolution_due"": ""2027-01-05T17:00:00Z""}",PASS
+SUP-139,sla-deadlines,pro P2 starting 2027-01-04T16:30:00Z,"{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-05T12:30:00Z"", ""resolution_due"": ""2027-01-06T16:30:00Z""}","{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-05T12:30:00Z"", ""resolution_due"": ""2027-01-06T16:30:00Z""}",PASS
+SUP-140,sla-deadlines,pro P2 starting 2027-01-08T16:30:00Z,"{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-11T12:30:00Z"", ""resolution_due"": ""2027-01-12T16:30:00Z""}","{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-11T12:30:00Z"", ""resolution_due"": ""2027-01-12T16:30:00Z""}",PASS
+SUP-141,sla-deadlines,pro P2 starting 2027-01-09T12:00:00Z,"{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-11T13:00:00Z"", ""resolution_due"": ""2027-01-12T17:00:00Z""}","{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-11T13:00:00Z"", ""resolution_due"": ""2027-01-12T17:00:00Z""}",PASS
+SUP-142,sla-deadlines,pro P3 starting 2027-01-04T09:00:00Z,"{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-04T17:00:00Z"", ""resolution_due"": ""2027-01-07T17:00:00Z""}","{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-04T17:00:00Z"", ""resolution_due"": ""2027-01-07T17:00:00Z""}",PASS
+SUP-143,sla-deadlines,pro P3 starting 2027-01-04T16:30:00Z,"{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-05T16:30:00Z"", ""resolution_due"": ""2027-01-08T16:30:00Z""}","{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-05T16:30:00Z"", ""resolution_due"": ""2027-01-08T16:30:00Z""}",PASS
+SUP-144,sla-deadlines,pro P3 starting 2027-01-08T16:30:00Z,"{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-11T16:30:00Z"", ""resolution_due"": ""2027-01-14T16:30:00Z""}","{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-11T16:30:00Z"", ""resolution_due"": ""2027-01-14T16:30:00Z""}",PASS
+SUP-145,sla-deadlines,pro P3 starting 2027-01-09T12:00:00Z,"{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-11T17:00:00Z"", ""resolution_due"": ""2027-01-14T17:00:00Z""}","{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-11T17:00:00Z"", ""resolution_due"": ""2027-01-14T17:00:00Z""}",PASS
+SUP-146,sla-deadlines,standard P0 starting 2027-01-04T09:00:00Z,"{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T10:00:00Z"", ""resolution_due"": ""2027-01-04T17:00:00Z""}","{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T10:00:00Z"", ""resolution_due"": ""2027-01-04T17:00:00Z""}",PASS
+SUP-147,sla-deadlines,standard P0 starting 2027-01-04T16:30:00Z,"{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T17:30:00Z"", ""resolution_due"": ""2027-01-05T00:30:00Z""}","{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T17:30:00Z"", ""resolution_due"": ""2027-01-05T00:30:00Z""}",PASS
+SUP-148,sla-deadlines,standard P0 starting 2027-01-08T16:30:00Z,"{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-08T17:30:00Z"", ""resolution_due"": ""2027-01-09T00:30:00Z""}","{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-08T17:30:00Z"", ""resolution_due"": ""2027-01-09T00:30:00Z""}",PASS
+SUP-149,sla-deadlines,standard P0 starting 2027-01-09T12:00:00Z,"{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-09T13:00:00Z"", ""resolution_due"": ""2027-01-09T20:00:00Z""}","{""severity"": ""P0"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-09T13:00:00Z"", ""resolution_due"": ""2027-01-09T20:00:00Z""}",PASS
+SUP-150,sla-deadlines,standard P1 starting 2027-01-04T09:00:00Z,"{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T11:00:00Z"", ""resolution_due"": ""2027-01-05T01:00:00Z""}","{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T11:00:00Z"", ""resolution_due"": ""2027-01-05T01:00:00Z""}",PASS
+SUP-151,sla-deadlines,standard P1 starting 2027-01-04T16:30:00Z,"{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T18:30:00Z"", ""resolution_due"": ""2027-01-05T08:30:00Z""}","{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-04T18:30:00Z"", ""resolution_due"": ""2027-01-05T08:30:00Z""}",PASS
+SUP-152,sla-deadlines,standard P1 starting 2027-01-08T16:30:00Z,"{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-08T18:30:00Z"", ""resolution_due"": ""2027-01-09T08:30:00Z""}","{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-08T18:30:00Z"", ""resolution_due"": ""2027-01-09T08:30:00Z""}",PASS
+SUP-153,sla-deadlines,standard P1 starting 2027-01-09T12:00:00Z,"{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-09T14:00:00Z"", ""resolution_due"": ""2027-01-10T04:00:00Z""}","{""severity"": ""P1"", ""clock"": ""elapsed"", ""response_due"": ""2027-01-09T14:00:00Z"", ""resolution_due"": ""2027-01-10T04:00:00Z""}",PASS
+SUP-154,sla-deadlines,standard P2 starting 2027-01-04T09:00:00Z,"{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-04T17:00:00Z"", ""resolution_due"": ""2027-01-06T17:00:00Z""}","{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-04T17:00:00Z"", ""resolution_due"": ""2027-01-06T17:00:00Z""}",PASS
+SUP-155,sla-deadlines,standard P2 starting 2027-01-04T16:30:00Z,"{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-05T16:30:00Z"", ""resolution_due"": ""2027-01-07T16:30:00Z""}","{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-05T16:30:00Z"", ""resolution_due"": ""2027-01-07T16:30:00Z""}",PASS
+SUP-156,sla-deadlines,standard P2 starting 2027-01-08T16:30:00Z,"{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-11T16:30:00Z"", ""resolution_due"": ""2027-01-13T16:30:00Z""}","{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-11T16:30:00Z"", ""resolution_due"": ""2027-01-13T16:30:00Z""}",PASS
+SUP-157,sla-deadlines,standard P2 starting 2027-01-09T12:00:00Z,"{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-11T17:00:00Z"", ""resolution_due"": ""2027-01-13T17:00:00Z""}","{""severity"": ""P2"", ""clock"": ""business"", ""response_due"": ""2027-01-11T17:00:00Z"", ""resolution_due"": ""2027-01-13T17:00:00Z""}",PASS
+SUP-158,sla-deadlines,standard P3 starting 2027-01-04T09:00:00Z,"{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-05T17:00:00Z"", ""resolution_due"": ""2027-01-08T17:00:00Z""}","{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-05T17:00:00Z"", ""resolution_due"": ""2027-01-08T17:00:00Z""}",PASS
+SUP-159,sla-deadlines,standard P3 starting 2027-01-04T16:30:00Z,"{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-06T16:30:00Z"", ""resolution_due"": ""2027-01-11T16:30:00Z""}","{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-06T16:30:00Z"", ""resolution_due"": ""2027-01-11T16:30:00Z""}",PASS
+SUP-160,sla-deadlines,standard P3 starting 2027-01-08T16:30:00Z,"{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-12T16:30:00Z"", ""resolution_due"": ""2027-01-15T16:30:00Z""}","{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-12T16:30:00Z"", ""resolution_due"": ""2027-01-15T16:30:00Z""}",PASS
+SUP-161,sla-deadlines,standard P3 starting 2027-01-09T12:00:00Z,"{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-12T17:00:00Z"", ""resolution_due"": ""2027-01-15T17:00:00Z""}","{""severity"": ""P3"", ""clock"": ""business"", ""response_due"": ""2027-01-12T17:00:00Z"", ""resolution_due"": ""2027-01-15T17:00:00Z""}",PASS
+SUP-162,sla-status,Response actual=None now=2027-01-04T09:14:00Z,"""OPEN""","""OPEN""",PASS
+SUP-163,sla-status,Response actual=None now=2027-01-04T09:15:00Z,"""OPEN""","""OPEN""",PASS
+SUP-164,sla-status,Response actual=None now=2027-01-04T09:16:00Z,"""BREACHED""","""BREACHED""",PASS
+SUP-165,sla-status,Response actual=2027-01-04T09:14:00Z now=2027-01-04T12:00:00Z,"""MET""","""MET""",PASS
+SUP-166,sla-status,Response actual=2027-01-04T09:15:00Z now=2027-01-04T12:00:00Z,"""MET""","""MET""",PASS
+SUP-167,sla-status,Response actual=2027-01-04T09:16:00Z now=2027-01-04T12:00:00Z,"""BREACHED""","""BREACHED""",PASS
+SUP-168,sla-status,Resolution actual=None now=2027-01-04T10:59:00Z,"""OPEN""","""OPEN""",PASS
+SUP-169,sla-status,Resolution actual=None now=2027-01-04T11:00:00Z,"""OPEN""","""OPEN""",PASS
+SUP-170,sla-status,Resolution actual=None now=2027-01-04T11:01:00Z,"""BREACHED""","""BREACHED""",PASS
+SUP-171,sla-status,Resolution actual=2027-01-04T10:59:00Z now=2027-01-04T12:00:00Z,"""MET""","""MET""",PASS
+SUP-172,sla-status,Resolution actual=2027-01-04T11:00:00Z now=2027-01-04T12:00:00Z,"""MET""","""MET""",PASS
+SUP-173,sla-status,Resolution actual=2027-01-04T11:01:00Z now=2027-01-04T12:00:00Z,"""BREACHED""","""BREACHED""",PASS
+SUP-174,duplicate,just-created,"[""CAND""]","[""CAND""]",PASS
+SUP-175,duplicate,exactly-24h,"[""CAND""]","[""CAND""]",PASS
+SUP-176,duplicate,over-24h,[],[],PASS
+SUP-177,duplicate,future,[],[],PASS
+SUP-178,duplicate,case-insensitive,"[""CAND""]","[""CAND""]",PASS
+SUP-179,duplicate,whitespace,"[""CAND""]","[""CAND""]",PASS
+SUP-180,duplicate,different fingerprint,[],[],PASS
+SUP-181,duplicate,blank fingerprint,[],[],PASS
+SUP-182,duplicate,foreign tenant,[],[],PASS
+SUP-183,duplicate,different component,[],[],PASS
+SUP-184,duplicate,resolved,[],[],PASS
+SUP-185,duplicate,mitigated,"[""CAND""]","[""CAND""]",PASS
+SUP-186,duplicate,investigating,"[""CAND""]","[""CAND""]",PASS
+SUP-187,duplicate,same ticket,[],[],PASS
+SUP-188,duplicate,Stable newest then ID order,"[""C"", ""B"", ""A""]","[""C"", ""B"", ""A""]",PASS
+SUP-189,product-priority,"RICE (100, 1, 100, 1)","{""score"": ""100.00"", ""band"": ""NOW""}","{""score"": ""100.00"", ""band"": ""NOW""}",PASS
+SUP-190,product-priority,"RICE (99, 1, 100, 1)","{""score"": ""99.00"", ""band"": ""NEXT""}","{""score"": ""99.00"", ""band"": ""NEXT""}",PASS
+SUP-191,product-priority,"RICE (40, 1, 100, 1)","{""score"": ""40.00"", ""band"": ""NEXT""}","{""score"": ""40.00"", ""band"": ""NEXT""}",PASS
+SUP-192,product-priority,"RICE (39, 1, 100, 1)","{""score"": ""39.00"", ""band"": ""LATER""}","{""score"": ""39.00"", ""band"": ""LATER""}",PASS
+SUP-193,product-priority,"RICE (100, 5, 50, 1)","{""score"": ""250.00"", ""band"": ""NOW""}","{""score"": ""250.00"", ""band"": ""NOW""}",PASS
+SUP-194,product-priority,"RICE (100, 2, 80, 4)","{""score"": ""40.00"", ""band"": ""NEXT""}","{""score"": ""40.00"", ""band"": ""NEXT""}",PASS
+SUP-195,product-priority,"RICE (3, 1, 50, 4)","{""score"": ""0.38"", ""band"": ""LATER""}","{""score"": ""0.38"", ""band"": ""LATER""}",PASS
+SUP-196,product-priority,"RICE (1, 1, 1, 3)","{""score"": ""0.00"", ""band"": ""LATER""}","{""score"": ""0.00"", ""band"": ""LATER""}",PASS
+SUP-197,product-priority,"RICE (8, 3, 100, 3)","{""score"": ""8.00"", ""band"": ""LATER""}","{""score"": ""8.00"", ""band"": ""LATER""}",PASS
+SUP-198,product-priority,"RICE (1000, 5, 100, 10)","{""score"": ""500.00"", ""band"": ""NOW""}","{""score"": ""500.00"", ""band"": ""NOW""}",PASS
+SUP-199,product-priority,"RICE (100, 1, 100, 2)","{""score"": ""50.00"", ""band"": ""NEXT""}","{""score"": ""50.00"", ""band"": ""NEXT""}",PASS
+SUP-200,product-priority,"RICE (100, 1, 100, 3)","{""score"": ""33.33"", ""band"": ""LATER""}","{""score"": ""33.33"", ""band"": ""LATER""}",PASS
+SUP-201,product-priority,"Invalid RICE (0, 1, 100, 1)","""ValueError""","""ValueError""",PASS
+SUP-202,product-priority,"Invalid RICE (1, 0, 100, 1)","""ValueError""","""ValueError""",PASS
+SUP-203,product-priority,"Invalid RICE (1, 6, 100, 1)","""ValueError""","""ValueError""",PASS
+SUP-204,product-priority,"Invalid RICE (1, 1, 0, 1)","""ValueError""","""ValueError""",PASS
+SUP-205,product-priority,"Invalid RICE (1, 1, 101, 1)","""ValueError""","""ValueError""",PASS
+SUP-206,product-priority,"Invalid RICE (1, 1, 100, 0)","""ValueError""","""ValueError""",PASS
+SUP-207,product-priority,"Invalid RICE (True, 1, 100, 1)","""ValueError""","""ValueError""",PASS
+SUP-208,release-gate,minimum 95%,"{""decision"": ""GO"", ""blockers"": []}","{""decision"": ""GO"", ""blockers"": []}",PASS
+SUP-209,release-gate,below 95%,"{""decision"": ""NO_GO"", ""blockers"": [""Regression pass rate below 95%""]}","{""decision"": ""NO_GO"", ""blockers"": [""Regression pass rate below 95%""]}",PASS
+SUP-210,release-gate,all tests passed,"{""decision"": ""GO"", ""blockers"": []}","{""decision"": ""GO"", ""blockers"": []}",PASS
+SUP-211,release-gate,critical failure,"{""decision"": ""NO_GO"", ""blockers"": [""Critical test failure""]}","{""decision"": ""NO_GO"", ""blockers"": [""Critical test failure""]}",PASS
+SUP-212,release-gate,no evidence,"{""decision"": ""NO_GO"", ""blockers"": [""No verified test evidence""]}","{""decision"": ""NO_GO"", ""blockers"": [""No verified test evidence""]}",PASS
+SUP-213,release-gate,invalid passed count,"{""decision"": ""NO_GO"", ""blockers"": [""Invalid test evidence""]}","{""decision"": ""NO_GO"", ""blockers"": [""Invalid test evidence""]}",PASS
+SUP-214,release-gate,QA approval missing,"{""decision"": ""NO_GO"", ""blockers"": [""QA approval missing""]}","{""decision"": ""NO_GO"", ""blockers"": [""QA approval missing""]}",PASS
+SUP-215,release-gate,Product approval missing,"{""decision"": ""NO_GO"", ""blockers"": [""Product approval missing""]}","{""decision"": ""NO_GO"", ""blockers"": [""Product approval missing""]}",PASS
+SUP-216,release-gate,Support approval missing,"{""decision"": ""NO_GO"", ""blockers"": [""Support readiness missing""]}","{""decision"": ""NO_GO"", ""blockers"": [""Support readiness missing""]}",PASS
+SUP-217,release-gate,open P0,"{""decision"": ""NO_GO"", ""blockers"": [""INC-DEMO: unresolved P0""]}","{""decision"": ""NO_GO"", ""blockers"": [""INC-DEMO: unresolved P0""]}",PASS
+SUP-218,release-gate,mitigated security,"{""decision"": ""NO_GO"", ""blockers"": [""INC-DEMO: unresolved P0""]}","{""decision"": ""NO_GO"", ""blockers"": [""INC-DEMO: unresolved P0""]}",PASS
+SUP-219,release-gate,investigating P1,"{""decision"": ""NO_GO"", ""blockers"": [""INC-DEMO: unresolved P1""]}","{""decision"": ""NO_GO"", ""blockers"": [""INC-DEMO: unresolved P1""]}",PASS
+SUP-220,release-gate,resolved P0,"{""decision"": ""GO"", ""blockers"": []}","{""decision"": ""GO"", ""blockers"": []}",PASS
+SUP-221,release-gate,open P2,"{""decision"": ""GO"", ""blockers"": []}","{""decision"": ""GO"", ""blockers"": []}",PASS
+SUP-222,release-gate,open P3,"{""decision"": ""GO"", ""blockers"": []}","{""decision"": ""GO"", ""blockers"": []}",PASS
+SUP-223,release-gate,multiple blockers,"{""decision"": ""NO_GO"", ""blockers"": [""INC-DEMO: unresolved P0"", ""Critical test failure"", ""Regression pass rate below 95%"", ""QA approval missing""]}","{""decision"": ""NO_GO"", ""blockers"": [""INC-DEMO: unresolved P0"", ""Critical test failure"", ""Regression pass rate below 95%"", ""QA approval missing""]}",PASS

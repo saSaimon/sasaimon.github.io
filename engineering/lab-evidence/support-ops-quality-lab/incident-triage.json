@@ -1,0 +1,208 @@
+[
+  {
+    "id": "INC-101",
+    "tenant": "AURORA",
+    "title": "Checkout API timeout region east",
+    "state": "investigating",
+    "severity": "P0",
+    "primary": "Platform",
+    "escalation": "Incident Command",
+    "clock": "elapsed",
+    "response_due": "2027-01-08T14:15:00Z",
+    "resolution_due": "2027-01-08T16:00:00Z",
+    "sla": {
+      "response": "MET",
+      "resolution": "BREACHED"
+    },
+    "duplicates": []
+  },
+  {
+    "id": "INC-102",
+    "tenant": "AURORA",
+    "title": "Second customer reports checkout timeouts",
+    "state": "open",
+    "severity": "P1",
+    "primary": "Platform",
+    "escalation": "On-call lead",
+    "clock": "elapsed",
+    "response_due": "2027-01-08T15:42:00Z",
+    "resolution_due": "2027-01-08T19:12:00Z",
+    "sla": {
+      "response": "MET",
+      "resolution": "OPEN"
+    },
+    "duplicates": [
+      "INC-101"
+    ]
+  },
+  {
+    "id": "INC-103",
+    "tenant": "BOREAL",
+    "title": "Checkout 504 reported by separate fictional tenant",
+    "state": "investigating",
+    "severity": "P1",
+    "primary": "Platform",
+    "escalation": "On-call lead",
+    "clock": "elapsed",
+    "response_due": "2027-01-08T16:00:00Z",
+    "resolution_due": "2027-01-08T23:00:00Z",
+    "sla": {
+      "response": "MET",
+      "resolution": "OPEN"
+    },
+    "duplicates": []
+  },
+  {
+    "id": "INC-104",
+    "tenant": "BOREAL",
+    "title": "Invoice export columns misaligned",
+    "state": "investigating",
+    "severity": "P3",
+    "primary": "Billing",
+    "escalation": "Queue owner",
+    "clock": "business",
+    "response_due": "2027-01-08T14:00:00Z",
+    "resolution_due": "2027-01-13T14:00:00Z",
+    "sla": {
+      "response": "MET",
+      "resolution": "OPEN"
+    },
+    "duplicates": []
+  },
+  {
+    "id": "INC-105",
+    "tenant": "CIRRUS",
+    "title": "Single sign-on redirect loop",
+    "state": "resolved",
+    "severity": "P2",
+    "primary": "Identity",
+    "escalation": "Queue owner",
+    "clock": "business",
+    "response_due": "2027-01-08T10:00:00Z",
+    "resolution_due": "2027-01-12T10:00:00Z",
+    "sla": {
+      "response": "MET",
+      "resolution": "MET"
+    },
+    "duplicates": []
+  },
+  {
+    "id": "INC-106",
+    "tenant": "CIRRUS",
+    "title": "Synthetic restricted-data access alert",
+    "state": "investigating",
+    "severity": "P0",
+    "primary": "Security",
+    "escalation": "Incident Command",
+    "clock": "elapsed",
+    "response_due": "2027-01-08T15:15:00Z",
+    "resolution_due": "2027-01-08T17:00:00Z",
+    "sla": {
+      "response": "MET",
+      "resolution": "OPEN"
+    },
+    "duplicates": []
+  },
+  {
+    "id": "INC-107",
+    "tenant": "DELTA",
+    "title": "Delayed event reconciliation",
+    "state": "mitigated",
+    "severity": "P2",
+    "primary": "Data",
+    "escalation": "Queue owner",
+    "clock": "business",
+    "response_due": "2027-01-07T12:00:00Z",
+    "resolution_due": "2027-01-08T16:00:00Z",
+    "sla": {
+      "response": "MET",
+      "resolution": "BREACHED"
+    },
+    "duplicates": []
+  },
+  {
+    "id": "INC-108",
+    "tenant": "DELTA",
+    "title": "Android settings save not reflected after restart",
+    "state": "open",
+    "severity": "P3",
+    "primary": "Mobile",
+    "escalation": "Queue owner",
+    "clock": "business",
+    "response_due": "2027-01-12T15:30:00Z",
+    "resolution_due": "2027-01-15T15:30:00Z",
+    "sla": {
+      "response": "OPEN",
+      "resolution": "OPEN"
+    },
+    "duplicates": []
+  },
+  {
+    "id": "INC-109",
+    "tenant": "AURORA",
+    "title": "Webhook delivery stuck after provider retry",
+    "state": "resolved",
+    "severity": "P2",
+    "primary": "Integrations",
+    "escalation": "Queue owner",
+    "clock": "business",
+    "response_due": "2027-01-08T12:00:00Z",
+    "resolution_due": "2027-01-11T10:00:00Z",
+    "sla": {
+      "response": "MET",
+      "resolution": "MET"
+    },
+    "duplicates": []
+  },
+  {
+    "id": "INC-110",
+    "tenant": "BOREAL",
+    "title": "Dashboard date filter loses timezone",
+    "state": "open",
+    "severity": "P2",
+    "primary": "Web",
+    "escalation": "Queue owner",
+    "clock": "business",
+    "response_due": "2027-01-08T12:00:00Z",
+    "resolution_due": "2027-01-11T16:00:00Z",
+    "sla": {
+      "response": "MET",
+      "resolution": "OPEN"
+    },
+    "duplicates": []
+  },
+  {
+    "id": "INC-111",
+    "tenant": "CIRRUS",
+    "title": "How to download a monthly order report",
+    "state": "resolved",
+    "severity": "P3",
+    "primary": "Support",
+    "escalation": "Queue owner",
+    "clock": "business",
+    "response_due": "2027-01-11T17:00:00Z",
+    "resolution_due": "2027-01-14T17:00:00Z",
+    "sla": {
+      "response": "MET",
+      "resolution": "MET"
+    },
+    "duplicates": []
+  },
+  {
+    "id": "INC-112",
+    "tenant": "DELTA",
+    "title": "Fictional data-loss simulation",
+    "state": "resolved",
+    "severity": "P0",
+    "primary": "Data",
+    "escalation": "Incident Command",
+    "clock": "elapsed",
+    "response_due": "2027-01-07T12:15:00Z",
+    "resolution_due": "2027-01-07T14:00:00Z",
+    "sla": {
+      "response": "MET",
+      "resolution": "MET"
+    },
+    "duplicates": []
+  }
+]

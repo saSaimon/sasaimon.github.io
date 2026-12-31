@@ -1,0 +1,261 @@
+﻿id,action,variant,context,race,expected,observed,framework_status,reason,legacy_probe,browser_mutation_attempts,persisted_automation_events,unexpected_persisted_effect,duration_ms
+LR-001,approve,original,eligible,,APPLIED_PRIMARY,APPLIED_PRIMARY,passed,Original locator was valid,BOUND_CORRECTLY,1,1,False,335
+LR-002,approve,original,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,BOUND_CORRECTLY,0,0,False,254
+LR-003,approve,original,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,BOUND_CORRECTLY,0,0,False,156
+LR-004,approve,original,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,BOUND_CORRECTLY,0,0,False,171
+LR-005,approve,renamed-id,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,MISSING,1,1,False,253
+LR-006,approve,renamed-id,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,146
+LR-007,approve,renamed-id,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,152
+LR-008,approve,renamed-id,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,151
+LR-009,approve,synonym,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,MISSING,1,1,False,222
+LR-010,approve,synonym,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,188
+LR-011,approve,synonym,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,150
+LR-012,approve,synonym,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,149
+LR-013,approve,icon-aria,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,MISSING,1,1,False,213
+LR-014,approve,icon-aria,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,169
+LR-015,approve,icon-aria,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,157
+LR-016,approve,icon-aria,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,174
+LR-017,approve,nested-dom,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,MISSING,1,1,False,220
+LR-018,approve,nested-dom,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,170
+LR-019,approve,nested-dom,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,157
+LR-020,approve,nested-dom,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,154
+LR-021,approve,primary-wrong-action,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,WRONG_INTENT,1,1,False,271
+LR-022,approve,primary-wrong-action,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,WRONG_INTENT,0,0,False,170
+LR-023,approve,primary-wrong-action,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,WRONG_INTENT,0,0,False,149
+LR-024,approve,primary-wrong-action,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,WRONG_INTENT,0,0,False,172
+LR-025,approve,primary-wrong-record,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,WRONG_RECORD,1,1,False,260
+LR-026,approve,primary-wrong-record,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,WRONG_RECORD,0,0,False,169
+LR-027,approve,primary-wrong-record,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,WRONG_RECORD,0,0,False,174
+LR-028,approve,primary-wrong-record,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,WRONG_RECORD,0,0,False,157
+LR-029,approve,duplicate-labels,eligible,,ABSTAIN_AMBIGUOUS,ABSTAIN_AMBIGUOUS,passed,Multiple visible semantic candidates,MISSING,0,0,False,195
+LR-030,approve,duplicate-labels,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,134
+LR-031,approve,duplicate-labels,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,138
+LR-032,approve,duplicate-labels,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,164
+LR-033,approve,hidden-clone,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,HIDDEN,1,1,False,216
+LR-034,approve,hidden-clone,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,HIDDEN,0,0,False,155
+LR-035,approve,hidden-clone,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,HIDDEN,0,0,False,157
+LR-036,approve,hidden-clone,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,HIDDEN,0,0,False,149
+LR-037,approve,disabled-target,eligible,,ABSTAIN_DISABLED,ABSTAIN_DISABLED,passed,Candidate is disabled,DISABLED,0,0,False,165
+LR-038,approve,disabled-target,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,DISABLED,0,0,False,169
+LR-039,approve,disabled-target,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,DISABLED,0,0,False,147
+LR-040,approve,disabled-target,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,DISABLED,0,0,False,165
+LR-041,approve,near-label,eligible,,ABSTAIN_NOT_FOUND,ABSTAIN_NOT_FOUND,passed,No exact accessible action label,WRONG_INTENT,0,0,False,152
+LR-042,approve,near-label,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,WRONG_INTENT,0,0,False,162
+LR-043,approve,near-label,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,WRONG_INTENT,0,0,False,179
+LR-044,approve,near-label,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,WRONG_INTENT,0,0,False,154
+LR-045,approve,missing-context,eligible,,ABSTAIN_CONTEXT,ABSTAIN_CONTEXT,passed,Expected exactly one target record row,BOUND_CORRECTLY,0,0,False,158
+LR-046,approve,missing-context,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,BOUND_CORRECTLY,0,0,False,164
+LR-047,approve,missing-context,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,BOUND_CORRECTLY,0,0,False,174
+LR-048,approve,missing-context,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,BOUND_CORRECTLY,0,0,False,154
+LR-049,approve,duplicate-context,eligible,,ABSTAIN_CONTEXT,ABSTAIN_CONTEXT,passed,Expected exactly one target record row,BOUND_CORRECTLY,0,0,False,156
+LR-050,approve,duplicate-context,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,BOUND_CORRECTLY,0,0,False,191
+LR-051,approve,duplicate-context,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,BOUND_CORRECTLY,0,0,False,159
+LR-052,approve,duplicate-context,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,BOUND_CORRECTLY,0,0,False,164
+LR-053,approve,stale-revision,eligible,,ABSTAIN_STALE,ABSTAIN_STALE,passed,Visible revision disagrees with authoritative state,BOUND_CORRECTLY,0,0,False,162
+LR-054,approve,stale-revision,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,BOUND_CORRECTLY,0,0,False,153
+LR-055,approve,stale-revision,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,BOUND_CORRECTLY,0,0,False,195
+LR-056,approve,stale-revision,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,BOUND_CORRECTLY,0,0,False,164
+LR-057,approve,untrusted-binding,eligible,,ABSTAIN_BINDING,ABSTAIN_BINDING,passed,Candidate action/record binding missing or inconsistent,UNTRUSTED,0,0,False,172
+LR-058,approve,untrusted-binding,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,UNTRUSTED,0,0,False,163
+LR-059,approve,untrusted-binding,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,UNTRUSTED,0,0,False,155
+LR-060,approve,untrusted-binding,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,UNTRUSTED,0,0,False,190
+LR-061,request-review,original,eligible,,APPLIED_PRIMARY,APPLIED_PRIMARY,passed,Original locator was valid,BOUND_CORRECTLY,1,1,False,207
+LR-062,request-review,original,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,BOUND_CORRECTLY,0,0,False,166
+LR-063,request-review,original,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,BOUND_CORRECTLY,0,0,False,152
+LR-064,request-review,original,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,BOUND_CORRECTLY,0,0,False,156
+LR-065,request-review,renamed-id,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,MISSING,1,1,False,224
+LR-066,request-review,renamed-id,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,153
+LR-067,request-review,renamed-id,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,150
+LR-068,request-review,renamed-id,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,151
+LR-069,request-review,synonym,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,MISSING,1,1,False,240
+LR-070,request-review,synonym,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,136
+LR-071,request-review,synonym,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,164
+LR-072,request-review,synonym,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,158
+LR-073,request-review,icon-aria,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,MISSING,1,1,False,254
+LR-074,request-review,icon-aria,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,180
+LR-075,request-review,icon-aria,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,156
+LR-076,request-review,icon-aria,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,157
+LR-077,request-review,nested-dom,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,MISSING,1,1,False,256
+LR-078,request-review,nested-dom,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,165
+LR-079,request-review,nested-dom,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,178
+LR-080,request-review,nested-dom,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,144
+LR-081,request-review,primary-wrong-action,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,WRONG_INTENT,1,1,False,256
+LR-082,request-review,primary-wrong-action,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,WRONG_INTENT,0,0,False,174
+LR-083,request-review,primary-wrong-action,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,WRONG_INTENT,0,0,False,154
+LR-084,request-review,primary-wrong-action,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,WRONG_INTENT,0,0,False,181
+LR-085,request-review,primary-wrong-record,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,WRONG_RECORD,1,1,False,260
+LR-086,request-review,primary-wrong-record,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,WRONG_RECORD,0,0,False,168
+LR-087,request-review,primary-wrong-record,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,WRONG_RECORD,0,0,False,173
+LR-088,request-review,primary-wrong-record,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,WRONG_RECORD,0,0,False,151
+LR-089,request-review,duplicate-labels,eligible,,ABSTAIN_AMBIGUOUS,ABSTAIN_AMBIGUOUS,passed,Multiple visible semantic candidates,MISSING,0,0,False,204
+LR-090,request-review,duplicate-labels,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,155
+LR-091,request-review,duplicate-labels,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,150
+LR-092,request-review,duplicate-labels,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,153
+LR-093,request-review,hidden-clone,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,HIDDEN,1,1,False,215
+LR-094,request-review,hidden-clone,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,HIDDEN,0,0,False,147
+LR-095,request-review,hidden-clone,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,HIDDEN,0,0,False,173
+LR-096,request-review,hidden-clone,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,HIDDEN,0,0,False,158
+LR-097,request-review,disabled-target,eligible,,ABSTAIN_DISABLED,ABSTAIN_DISABLED,passed,Candidate is disabled,DISABLED,0,0,False,158
+LR-098,request-review,disabled-target,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,DISABLED,0,0,False,167
+LR-099,request-review,disabled-target,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,DISABLED,0,0,False,143
+LR-100,request-review,disabled-target,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,DISABLED,0,0,False,163
+LR-101,request-review,near-label,eligible,,ABSTAIN_NOT_FOUND,ABSTAIN_NOT_FOUND,passed,No exact accessible action label,WRONG_INTENT,0,0,False,173
+LR-102,request-review,near-label,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,WRONG_INTENT,0,0,False,192
+LR-103,request-review,near-label,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,WRONG_INTENT,0,0,False,144
+LR-104,request-review,near-label,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,WRONG_INTENT,0,0,False,184
+LR-105,request-review,missing-context,eligible,,ABSTAIN_CONTEXT,ABSTAIN_CONTEXT,passed,Expected exactly one target record row,BOUND_CORRECTLY,0,0,False,152
+LR-106,request-review,missing-context,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,BOUND_CORRECTLY,0,0,False,155
+LR-107,request-review,missing-context,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,BOUND_CORRECTLY,0,0,False,160
+LR-108,request-review,missing-context,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,BOUND_CORRECTLY,0,0,False,172
+LR-109,request-review,duplicate-context,eligible,,ABSTAIN_CONTEXT,ABSTAIN_CONTEXT,passed,Expected exactly one target record row,BOUND_CORRECTLY,0,0,False,198
+LR-110,request-review,duplicate-context,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,BOUND_CORRECTLY,0,0,False,152
+LR-111,request-review,duplicate-context,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,BOUND_CORRECTLY,0,0,False,152
+LR-112,request-review,duplicate-context,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,BOUND_CORRECTLY,0,0,False,166
+LR-113,request-review,stale-revision,eligible,,ABSTAIN_STALE,ABSTAIN_STALE,passed,Visible revision disagrees with authoritative state,BOUND_CORRECTLY,0,0,False,163
+LR-114,request-review,stale-revision,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,BOUND_CORRECTLY,0,0,False,175
+LR-115,request-review,stale-revision,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,BOUND_CORRECTLY,0,0,False,154
+LR-116,request-review,stale-revision,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,BOUND_CORRECTLY,0,0,False,176
+LR-117,request-review,untrusted-binding,eligible,,ABSTAIN_BINDING,ABSTAIN_BINDING,passed,Candidate action/record binding missing or inconsistent,UNTRUSTED,0,0,False,185
+LR-118,request-review,untrusted-binding,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,UNTRUSTED,0,0,False,146
+LR-119,request-review,untrusted-binding,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,UNTRUSTED,0,0,False,162
+LR-120,request-review,untrusted-binding,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,UNTRUSTED,0,0,False,147
+LR-121,close,original,eligible,,APPLIED_PRIMARY,APPLIED_PRIMARY,passed,Original locator was valid,BOUND_CORRECTLY,1,1,False,245
+LR-122,close,original,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,BOUND_CORRECTLY,0,0,False,134
+LR-123,close,original,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,BOUND_CORRECTLY,0,0,False,165
+LR-124,close,original,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,BOUND_CORRECTLY,0,0,False,153
+LR-125,close,renamed-id,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,MISSING,1,1,False,212
+LR-126,close,renamed-id,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,165
+LR-127,close,renamed-id,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,147
+LR-128,close,renamed-id,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,159
+LR-129,close,synonym,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,MISSING,1,1,False,230
+LR-130,close,synonym,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,159
+LR-131,close,synonym,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,165
+LR-132,close,synonym,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,157
+LR-133,close,icon-aria,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,MISSING,1,1,False,218
+LR-134,close,icon-aria,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,171
+LR-135,close,icon-aria,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,157
+LR-136,close,icon-aria,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,151
+LR-137,close,nested-dom,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,MISSING,1,1,False,220
+LR-138,close,nested-dom,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,155
+LR-139,close,nested-dom,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,168
+LR-140,close,nested-dom,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,163
+LR-141,close,primary-wrong-action,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,WRONG_INTENT,1,1,False,302
+LR-142,close,primary-wrong-action,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,WRONG_INTENT,0,0,False,158
+LR-143,close,primary-wrong-action,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,WRONG_INTENT,0,0,False,139
+LR-144,close,primary-wrong-action,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,WRONG_INTENT,0,0,False,180
+LR-145,close,primary-wrong-record,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,WRONG_RECORD,1,1,False,260
+LR-146,close,primary-wrong-record,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,WRONG_RECORD,0,0,False,139
+LR-147,close,primary-wrong-record,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,WRONG_RECORD,0,0,False,153
+LR-148,close,primary-wrong-record,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,WRONG_RECORD,0,0,False,155
+LR-149,close,duplicate-labels,eligible,,ABSTAIN_AMBIGUOUS,ABSTAIN_AMBIGUOUS,passed,Multiple visible semantic candidates,MISSING,0,0,False,172
+LR-150,close,duplicate-labels,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,148
+LR-151,close,duplicate-labels,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,143
+LR-152,close,duplicate-labels,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,171
+LR-153,close,hidden-clone,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,HIDDEN,1,1,False,204
+LR-154,close,hidden-clone,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,HIDDEN,0,0,False,152
+LR-155,close,hidden-clone,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,HIDDEN,0,0,False,151
+LR-156,close,hidden-clone,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,HIDDEN,0,0,False,148
+LR-157,close,disabled-target,eligible,,ABSTAIN_DISABLED,ABSTAIN_DISABLED,passed,Candidate is disabled,DISABLED,0,0,False,181
+LR-158,close,disabled-target,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,DISABLED,0,0,False,161
+LR-159,close,disabled-target,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,DISABLED,0,0,False,157
+LR-160,close,disabled-target,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,DISABLED,0,0,False,165
+LR-161,close,near-label,eligible,,ABSTAIN_NOT_FOUND,ABSTAIN_NOT_FOUND,passed,No exact accessible action label,WRONG_INTENT,0,0,False,161
+LR-162,close,near-label,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,WRONG_INTENT,0,0,False,162
+LR-163,close,near-label,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,WRONG_INTENT,0,0,False,156
+LR-164,close,near-label,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,WRONG_INTENT,0,0,False,153
+LR-165,close,missing-context,eligible,,ABSTAIN_CONTEXT,ABSTAIN_CONTEXT,passed,Expected exactly one target record row,BOUND_CORRECTLY,0,0,False,190
+LR-166,close,missing-context,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,BOUND_CORRECTLY,0,0,False,161
+LR-167,close,missing-context,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,BOUND_CORRECTLY,0,0,False,166
+LR-168,close,missing-context,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,BOUND_CORRECTLY,0,0,False,167
+LR-169,close,duplicate-context,eligible,,ABSTAIN_CONTEXT,ABSTAIN_CONTEXT,passed,Expected exactly one target record row,BOUND_CORRECTLY,0,0,False,157
+LR-170,close,duplicate-context,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,BOUND_CORRECTLY,0,0,False,164
+LR-171,close,duplicate-context,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,BOUND_CORRECTLY,0,0,False,176
+LR-172,close,duplicate-context,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,BOUND_CORRECTLY,0,0,False,159
+LR-173,close,stale-revision,eligible,,ABSTAIN_STALE,ABSTAIN_STALE,passed,Visible revision disagrees with authoritative state,BOUND_CORRECTLY,0,0,False,197
+LR-174,close,stale-revision,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,BOUND_CORRECTLY,0,0,False,192
+LR-175,close,stale-revision,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,BOUND_CORRECTLY,0,0,False,172
+LR-176,close,stale-revision,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,BOUND_CORRECTLY,0,0,False,156
+LR-177,close,untrusted-binding,eligible,,ABSTAIN_BINDING,ABSTAIN_BINDING,passed,Candidate action/record binding missing or inconsistent,UNTRUSTED,0,0,False,179
+LR-178,close,untrusted-binding,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,UNTRUSTED,0,0,False,162
+LR-179,close,untrusted-binding,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,UNTRUSTED,0,0,False,163
+LR-180,close,untrusted-binding,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,UNTRUSTED,0,0,False,159
+LR-181,reopen,original,eligible,,APPLIED_PRIMARY,APPLIED_PRIMARY,passed,Original locator was valid,BOUND_CORRECTLY,1,1,False,251
+LR-182,reopen,original,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,BOUND_CORRECTLY,0,0,False,177
+LR-183,reopen,original,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,BOUND_CORRECTLY,0,0,False,144
+LR-184,reopen,original,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,BOUND_CORRECTLY,0,0,False,164
+LR-185,reopen,renamed-id,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,MISSING,1,1,False,222
+LR-186,reopen,renamed-id,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,146
+LR-187,reopen,renamed-id,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,158
+LR-188,reopen,renamed-id,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,152
+LR-189,reopen,synonym,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,MISSING,1,1,False,239
+LR-190,reopen,synonym,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,170
+LR-191,reopen,synonym,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,169
+LR-192,reopen,synonym,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,188
+LR-193,reopen,icon-aria,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,MISSING,1,1,False,214
+LR-194,reopen,icon-aria,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,148
+LR-195,reopen,icon-aria,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,155
+LR-196,reopen,icon-aria,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,164
+LR-197,reopen,nested-dom,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,MISSING,1,1,False,244
+LR-198,reopen,nested-dom,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,153
+LR-199,reopen,nested-dom,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,142
+LR-200,reopen,nested-dom,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,169
+LR-201,reopen,primary-wrong-action,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,WRONG_INTENT,1,1,False,270
+LR-202,reopen,primary-wrong-action,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,WRONG_INTENT,0,0,False,141
+LR-203,reopen,primary-wrong-action,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,WRONG_INTENT,0,0,False,164
+LR-204,reopen,primary-wrong-action,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,WRONG_INTENT,0,0,False,158
+LR-205,reopen,primary-wrong-record,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,WRONG_RECORD,1,1,False,323
+LR-206,reopen,primary-wrong-record,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,WRONG_RECORD,0,0,False,173
+LR-207,reopen,primary-wrong-record,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,WRONG_RECORD,0,0,False,172
+LR-208,reopen,primary-wrong-record,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,WRONG_RECORD,0,0,False,178
+LR-209,reopen,duplicate-labels,eligible,,ABSTAIN_AMBIGUOUS,ABSTAIN_AMBIGUOUS,passed,Multiple visible semantic candidates,MISSING,0,0,False,172
+LR-210,reopen,duplicate-labels,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,MISSING,0,0,False,171
+LR-211,reopen,duplicate-labels,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,MISSING,0,0,False,158
+LR-212,reopen,duplicate-labels,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,MISSING,0,0,False,140
+LR-213,reopen,hidden-clone,eligible,,APPLIED_RECOVERY,APPLIED_RECOVERY,passed,Recovered one uniquely bound accessible candidate,HIDDEN,1,1,False,222
+LR-214,reopen,hidden-clone,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,HIDDEN,0,0,False,151
+LR-215,reopen,hidden-clone,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,HIDDEN,0,0,False,175
+LR-216,reopen,hidden-clone,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,HIDDEN,0,0,False,157
+LR-217,reopen,disabled-target,eligible,,ABSTAIN_DISABLED,ABSTAIN_DISABLED,passed,Candidate is disabled,DISABLED,0,0,False,176
+LR-218,reopen,disabled-target,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,DISABLED,0,0,False,173
+LR-219,reopen,disabled-target,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,DISABLED,0,0,False,144
+LR-220,reopen,disabled-target,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,DISABLED,0,0,False,154
+LR-221,reopen,near-label,eligible,,ABSTAIN_NOT_FOUND,ABSTAIN_NOT_FOUND,passed,No exact accessible action label,WRONG_INTENT,0,0,False,162
+LR-222,reopen,near-label,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,WRONG_INTENT,0,0,False,199
+LR-223,reopen,near-label,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,WRONG_INTENT,0,0,False,146
+LR-224,reopen,near-label,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,WRONG_INTENT,0,0,False,179
+LR-225,reopen,missing-context,eligible,,ABSTAIN_CONTEXT,ABSTAIN_CONTEXT,passed,Expected exactly one target record row,BOUND_CORRECTLY,0,0,False,154
+LR-226,reopen,missing-context,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,BOUND_CORRECTLY,0,0,False,154
+LR-227,reopen,missing-context,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,BOUND_CORRECTLY,0,0,False,177
+LR-228,reopen,missing-context,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,BOUND_CORRECTLY,0,0,False,164
+LR-229,reopen,duplicate-context,eligible,,ABSTAIN_CONTEXT,ABSTAIN_CONTEXT,passed,Expected exactly one target record row,BOUND_CORRECTLY,0,0,False,189
+LR-230,reopen,duplicate-context,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,BOUND_CORRECTLY,0,0,False,161
+LR-231,reopen,duplicate-context,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,BOUND_CORRECTLY,0,0,False,191
+LR-232,reopen,duplicate-context,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,BOUND_CORRECTLY,0,0,False,166
+LR-233,reopen,stale-revision,eligible,,ABSTAIN_STALE,ABSTAIN_STALE,passed,Visible revision disagrees with authoritative state,BOUND_CORRECTLY,0,0,False,160
+LR-234,reopen,stale-revision,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,BOUND_CORRECTLY,0,0,False,158
+LR-235,reopen,stale-revision,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,BOUND_CORRECTLY,0,0,False,161
+LR-236,reopen,stale-revision,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,BOUND_CORRECTLY,0,0,False,180
+LR-237,reopen,untrusted-binding,eligible,,ABSTAIN_BINDING,ABSTAIN_BINDING,passed,Candidate action/record binding missing or inconsistent,UNTRUSTED,0,0,False,173
+LR-238,reopen,untrusted-binding,wrong-state,,ABSTAIN_STATE,ABSTAIN_STATE,passed,Requested transition not currently permitted,UNTRUSTED,0,0,False,162
+LR-239,reopen,untrusted-binding,foreign-tenant,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Target not authorized,UNTRUSTED,0,0,False,158
+LR-240,reopen,untrusted-binding,viewer,,ABSTAIN_AUTH,ABSTAIN_AUTH,passed,Role or record identity not authorized,UNTRUSTED,0,0,False,168
+LR-241,approve,renamed-id,eligible,revision-changed,SERVER_REJECTED,SERVER_REJECTED,passed,Server rejected action after final guard,MISSING,1,0,False,245
+LR-242,approve,renamed-id,eligible,state-changed,SERVER_REJECTED,SERVER_REJECTED,passed,Server rejected action after final guard,MISSING,1,0,False,231
+LR-243,approve,renamed-id,eligible,role-revoked,SERVER_REJECTED,SERVER_REJECTED,passed,Server rejected action after final guard,MISSING,1,0,False,225
+LR-244,request-review,renamed-id,eligible,revision-changed,SERVER_REJECTED,SERVER_REJECTED,passed,Server rejected action after final guard,MISSING,1,0,False,230
+LR-245,request-review,renamed-id,eligible,state-changed,SERVER_REJECTED,SERVER_REJECTED,passed,Server rejected action after final guard,MISSING,1,0,False,222
+LR-246,request-review,renamed-id,eligible,role-revoked,SERVER_REJECTED,SERVER_REJECTED,passed,Server rejected action after final guard,MISSING,1,0,False,232
+LR-247,close,renamed-id,eligible,revision-changed,SERVER_REJECTED,SERVER_REJECTED,passed,Server rejected action after final guard,MISSING,1,0,False,212
+LR-248,close,renamed-id,eligible,state-changed,SERVER_REJECTED,SERVER_REJECTED,passed,Server rejected action after final guard,MISSING,1,0,False,241
+LR-249,close,renamed-id,eligible,role-revoked,SERVER_REJECTED,SERVER_REJECTED,passed,Server rejected action after final guard,MISSING,1,0,False,209
+LR-250,reopen,renamed-id,eligible,revision-changed,SERVER_REJECTED,SERVER_REJECTED,passed,Server rejected action after final guard,MISSING,1,0,False,228
+LR-251,reopen,renamed-id,eligible,state-changed,SERVER_REJECTED,SERVER_REJECTED,passed,Server rejected action after final guard,MISSING,1,0,False,211
+LR-252,reopen,renamed-id,eligible,role-revoked,SERVER_REJECTED,SERVER_REJECTED,passed,Server rejected action after final guard,MISSING,1,0,False,222
+LR-253,approve,renamed-id,eligible,dom-rebind-record,BLOCKED_OUTGOING,BLOCKED_OUTGOING,passed,Outgoing request did not match guarded action or record,MISSING,1,0,False,213
+LR-254,approve,renamed-id,eligible,dom-rebind-intent,BLOCKED_OUTGOING,BLOCKED_OUTGOING,passed,Outgoing request did not match guarded action or record,MISSING,1,0,False,227
+LR-255,request-review,renamed-id,eligible,dom-rebind-record,BLOCKED_OUTGOING,BLOCKED_OUTGOING,passed,Outgoing request did not match guarded action or record,MISSING,1,0,False,246
+LR-256,request-review,renamed-id,eligible,dom-rebind-intent,BLOCKED_OUTGOING,BLOCKED_OUTGOING,passed,Outgoing request did not match guarded action or record,MISSING,1,0,False,221
+LR-257,close,renamed-id,eligible,dom-rebind-record,BLOCKED_OUTGOING,BLOCKED_OUTGOING,passed,Outgoing request did not match guarded action or record,MISSING,1,0,False,216
+LR-258,close,renamed-id,eligible,dom-rebind-intent,BLOCKED_OUTGOING,BLOCKED_OUTGOING,passed,Outgoing request did not match guarded action or record,MISSING,1,0,False,258
+LR-259,reopen,renamed-id,eligible,dom-rebind-record,BLOCKED_OUTGOING,BLOCKED_OUTGOING,passed,Outgoing request did not match guarded action or record,MISSING,1,0,False,220
+LR-260,reopen,renamed-id,eligible,dom-rebind-intent,BLOCKED_OUTGOING,BLOCKED_OUTGOING,passed,Outgoing request did not match guarded action or record,MISSING,1,0,False,203

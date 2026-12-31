@@ -1,0 +1,3076 @@
+{
+  "timestamp_utc": "2026-12-31T22:27:40.429260+00:00",
+  "scope": "synthetic deterministic support/product rules; local execution only",
+  "designed": 223,
+  "executed": 223,
+  "passed": 223,
+  "failed": 0,
+  "groups": {
+    "severity": 37,
+    "routing": 40,
+    "permissions": 36,
+    "sla-deadlines": 48,
+    "sla-status": 12,
+    "duplicate": 15,
+    "product-priority": 19,
+    "release-gate": 16
+  },
+  "results": [
+    {
+      "id": "SUP-001",
+      "group": "severity",
+      "title": "0% impact; workaround False",
+      "expected": "P3",
+      "actual": "P3",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-002",
+      "group": "severity",
+      "title": "0% impact; workaround True",
+      "expected": "P3",
+      "actual": "P3",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-003",
+      "group": "severity",
+      "title": "1% impact; workaround False",
+      "expected": "P2",
+      "actual": "P2",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-004",
+      "group": "severity",
+      "title": "1% impact; workaround True",
+      "expected": "P3",
+      "actual": "P3",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-005",
+      "group": "severity",
+      "title": "10% impact; workaround False",
+      "expected": "P2",
+      "actual": "P2",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-006",
+      "group": "severity",
+      "title": "10% impact; workaround True",
+      "expected": "P3",
+      "actual": "P3",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-007",
+      "group": "severity",
+      "title": "29% impact; workaround False",
+      "expected": "P2",
+      "actual": "P2",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-008",
+      "group": "severity",
+      "title": "29% impact; workaround True",
+      "expected": "P3",
+      "actual": "P3",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-009",
+      "group": "severity",
+      "title": "30% impact; workaround False",
+      "expected": "P1",
+      "actual": "P1",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-010",
+      "group": "severity",
+      "title": "30% impact; workaround True",
+      "expected": "P2",
+      "actual": "P2",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-011",
+      "group": "severity",
+      "title": "50% impact; workaround False",
+      "expected": "P1",
+      "actual": "P1",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-012",
+      "group": "severity",
+      "title": "50% impact; workaround True",
+      "expected": "P2",
+      "actual": "P2",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-013",
+      "group": "severity",
+      "title": "79% impact; workaround False",
+      "expected": "P1",
+      "actual": "P1",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-014",
+      "group": "severity",
+      "title": "79% impact; workaround True",
+      "expected": "P2",
+      "actual": "P2",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-015",
+      "group": "severity",
+      "title": "80% impact; workaround False",
+      "expected": "P0",
+      "actual": "P0",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-016",
+      "group": "severity",
+      "title": "80% impact; workaround True",
+      "expected": "P1",
+      "actual": "P1",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-017",
+      "group": "severity",
+      "title": "100% impact; workaround False",
+      "expected": "P0",
+      "actual": "P0",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-018",
+      "group": "severity",
+      "title": "100% impact; workaround True",
+      "expected": "P1",
+      "actual": "P1",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-019",
+      "group": "severity",
+      "title": "Risk override {'security': True}, impact 0",
+      "expected": "P0",
+      "actual": "P0",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-020",
+      "group": "severity",
+      "title": "Risk override {'security': True}, impact 30",
+      "expected": "P0",
+      "actual": "P0",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-021",
+      "group": "severity",
+      "title": "Risk override {'security': True}, impact 100",
+      "expected": "P0",
+      "actual": "P0",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-022",
+      "group": "severity",
+      "title": "Risk override {'data_loss': True}, impact 0",
+      "expected": "P0",
+      "actual": "P0",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-023",
+      "group": "severity",
+      "title": "Risk override {'data_loss': True}, impact 30",
+      "expected": "P0",
+      "actual": "P0",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-024",
+      "group": "severity",
+      "title": "Risk override {'data_loss': True}, impact 100",
+      "expected": "P0",
+      "actual": "P0",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-025",
+      "group": "severity",
+      "title": "Risk override {'security': True, 'data_loss': True}, impact 0",
+      "expected": "P0",
+      "actual": "P0",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-026",
+      "group": "severity",
+      "title": "Risk override {'security': True, 'data_loss': True}, impact 30",
+      "expected": "P0",
+      "actual": "P0",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-027",
+      "group": "severity",
+      "title": "Risk override {'security': True, 'data_loss': True}, impact 100",
+      "expected": "P0",
+      "actual": "P0",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-028",
+      "group": "severity",
+      "title": "Invalid input {'impact': -1}",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-029",
+      "group": "severity",
+      "title": "Invalid input {'impact': 101}",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-030",
+      "group": "severity",
+      "title": "Invalid input {'impact': 1.5}",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-031",
+      "group": "severity",
+      "title": "Invalid input {'impact': True}",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-032",
+      "group": "severity",
+      "title": "Invalid input {'security': 'yes'}",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-033",
+      "group": "severity",
+      "title": "Invalid input {'data_loss': 1}",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-034",
+      "group": "severity",
+      "title": "Invalid input {'workaround': None}",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-035",
+      "group": "severity",
+      "title": "Invalid input {'plan': 'unknown'}",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-036",
+      "group": "severity",
+      "title": "Invalid input {'state': 'closed'}",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-037",
+      "group": "severity",
+      "title": "Invalid input {'component': 'unknown'}",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-038",
+      "group": "routing",
+      "title": "auth: P0",
+      "expected": {
+        "severity": "P0",
+        "primary": "Identity",
+        "escalation": "Incident Command"
+      },
+      "actual": {
+        "severity": "P0",
+        "primary": "Identity",
+        "escalation": "Incident Command"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-039",
+      "group": "routing",
+      "title": "auth: P1",
+      "expected": {
+        "severity": "P1",
+        "primary": "Identity",
+        "escalation": "On-call lead"
+      },
+      "actual": {
+        "severity": "P1",
+        "primary": "Identity",
+        "escalation": "On-call lead"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-040",
+      "group": "routing",
+      "title": "auth: P2",
+      "expected": {
+        "severity": "P2",
+        "primary": "Identity",
+        "escalation": "Queue owner"
+      },
+      "actual": {
+        "severity": "P2",
+        "primary": "Identity",
+        "escalation": "Queue owner"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-041",
+      "group": "routing",
+      "title": "auth: P3",
+      "expected": {
+        "severity": "P3",
+        "primary": "Identity",
+        "escalation": "Queue owner"
+      },
+      "actual": {
+        "severity": "P3",
+        "primary": "Identity",
+        "escalation": "Queue owner"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-042",
+      "group": "routing",
+      "title": "billing: P0",
+      "expected": {
+        "severity": "P0",
+        "primary": "Billing",
+        "escalation": "Incident Command"
+      },
+      "actual": {
+        "severity": "P0",
+        "primary": "Billing",
+        "escalation": "Incident Command"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-043",
+      "group": "routing",
+      "title": "billing: P1",
+      "expected": {
+        "severity": "P1",
+        "primary": "Billing",
+        "escalation": "On-call lead"
+      },
+      "actual": {
+        "severity": "P1",
+        "primary": "Billing",
+        "escalation": "On-call lead"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-044",
+      "group": "routing",
+      "title": "billing: P2",
+      "expected": {
+        "severity": "P2",
+        "primary": "Billing",
+        "escalation": "Queue owner"
+      },
+      "actual": {
+        "severity": "P2",
+        "primary": "Billing",
+        "escalation": "Queue owner"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-045",
+      "group": "routing",
+      "title": "billing: P3",
+      "expected": {
+        "severity": "P3",
+        "primary": "Billing",
+        "escalation": "Queue owner"
+      },
+      "actual": {
+        "severity": "P3",
+        "primary": "Billing",
+        "escalation": "Queue owner"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-046",
+      "group": "routing",
+      "title": "api: P0",
+      "expected": {
+        "severity": "P0",
+        "primary": "Platform",
+        "escalation": "Incident Command"
+      },
+      "actual": {
+        "severity": "P0",
+        "primary": "Platform",
+        "escalation": "Incident Command"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-047",
+      "group": "routing",
+      "title": "api: P1",
+      "expected": {
+        "severity": "P1",
+        "primary": "Platform",
+        "escalation": "On-call lead"
+      },
+      "actual": {
+        "severity": "P1",
+        "primary": "Platform",
+        "escalation": "On-call lead"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-048",
+      "group": "routing",
+      "title": "api: P2",
+      "expected": {
+        "severity": "P2",
+        "primary": "Platform",
+        "escalation": "Queue owner"
+      },
+      "actual": {
+        "severity": "P2",
+        "primary": "Platform",
+        "escalation": "Queue owner"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-049",
+      "group": "routing",
+      "title": "api: P3",
+      "expected": {
+        "severity": "P3",
+        "primary": "Platform",
+        "escalation": "Queue owner"
+      },
+      "actual": {
+        "severity": "P3",
+        "primary": "Platform",
+        "escalation": "Queue owner"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-050",
+      "group": "routing",
+      "title": "mobile: P0",
+      "expected": {
+        "severity": "P0",
+        "primary": "Mobile",
+        "escalation": "Incident Command"
+      },
+      "actual": {
+        "severity": "P0",
+        "primary": "Mobile",
+        "escalation": "Incident Command"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-051",
+      "group": "routing",
+      "title": "mobile: P1",
+      "expected": {
+        "severity": "P1",
+        "primary": "Mobile",
+        "escalation": "On-call lead"
+      },
+      "actual": {
+        "severity": "P1",
+        "primary": "Mobile",
+        "escalation": "On-call lead"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-052",
+      "group": "routing",
+      "title": "mobile: P2",
+      "expected": {
+        "severity": "P2",
+        "primary": "Mobile",
+        "escalation": "Queue owner"
+      },
+      "actual": {
+        "severity": "P2",
+        "primary": "Mobile",
+        "escalation": "Queue owner"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-053",
+      "group": "routing",
+      "title": "mobile: P3",
+      "expected": {
+        "severity": "P3",
+        "primary": "Mobile",
+        "escalation": "Queue owner"
+      },
+      "actual": {
+        "severity": "P3",
+        "primary": "Mobile",
+        "escalation": "Queue owner"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-054",
+      "group": "routing",
+      "title": "web: P0",
+      "expected": {
+        "severity": "P0",
+        "primary": "Web",
+        "escalation": "Incident Command"
+      },
+      "actual": {
+        "severity": "P0",
+        "primary": "Web",
+        "escalation": "Incident Command"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-055",
+      "group": "routing",
+      "title": "web: P1",
+      "expected": {
+        "severity": "P1",
+        "primary": "Web",
+        "escalation": "On-call lead"
+      },
+      "actual": {
+        "severity": "P1",
+        "primary": "Web",
+        "escalation": "On-call lead"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-056",
+      "group": "routing",
+      "title": "web: P2",
+      "expected": {
+        "severity": "P2",
+        "primary": "Web",
+        "escalation": "Queue owner"
+      },
+      "actual": {
+        "severity": "P2",
+        "primary": "Web",
+        "escalation": "Queue owner"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-057",
+      "group": "routing",
+      "title": "web: P3",
+      "expected": {
+        "severity": "P3",
+        "primary": "Web",
+        "escalation": "Queue owner"
+      },
+      "actual": {
+        "severity": "P3",
+        "primary": "Web",
+        "escalation": "Queue owner"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-058",
+      "group": "routing",
+      "title": "integration: P0",
+      "expected": {
+        "severity": "P0",
+        "primary": "Integrations",
+        "escalation": "Incident Command"
+      },
+      "actual": {
+        "severity": "P0",
+        "primary": "Integrations",
+        "escalation": "Incident Command"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-059",
+      "group": "routing",
+      "title": "integration: P1",
+      "expected": {
+        "severity": "P1",
+        "primary": "Integrations",
+        "escalation": "On-call lead"
+      },
+      "actual": {
+        "severity": "P1",
+        "primary": "Integrations",
+        "escalation": "On-call lead"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-060",
+      "group": "routing",
+      "title": "integration: P2",
+      "expected": {
+        "severity": "P2",
+        "primary": "Integrations",
+        "escalation": "Queue owner"
+      },
+      "actual": {
+        "severity": "P2",
+        "primary": "Integrations",
+        "escalation": "Queue owner"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-061",
+      "group": "routing",
+      "title": "integration: P3",
+      "expected": {
+        "severity": "P3",
+        "primary": "Integrations",
+        "escalation": "Queue owner"
+      },
+      "actual": {
+        "severity": "P3",
+        "primary": "Integrations",
+        "escalation": "Queue owner"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-062",
+      "group": "routing",
+      "title": "data: P0",
+      "expected": {
+        "severity": "P0",
+        "primary": "Data",
+        "escalation": "Incident Command"
+      },
+      "actual": {
+        "severity": "P0",
+        "primary": "Data",
+        "escalation": "Incident Command"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-063",
+      "group": "routing",
+      "title": "data: P1",
+      "expected": {
+        "severity": "P1",
+        "primary": "Data",
+        "escalation": "On-call lead"
+      },
+      "actual": {
+        "severity": "P1",
+        "primary": "Data",
+        "escalation": "On-call lead"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-064",
+      "group": "routing",
+      "title": "data: P2",
+      "expected": {
+        "severity": "P2",
+        "primary": "Data",
+        "escalation": "Queue owner"
+      },
+      "actual": {
+        "severity": "P2",
+        "primary": "Data",
+        "escalation": "Queue owner"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-065",
+      "group": "routing",
+      "title": "data: P3",
+      "expected": {
+        "severity": "P3",
+        "primary": "Data",
+        "escalation": "Queue owner"
+      },
+      "actual": {
+        "severity": "P3",
+        "primary": "Data",
+        "escalation": "Queue owner"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-066",
+      "group": "routing",
+      "title": "general: P0",
+      "expected": {
+        "severity": "P0",
+        "primary": "Support",
+        "escalation": "Incident Command"
+      },
+      "actual": {
+        "severity": "P0",
+        "primary": "Support",
+        "escalation": "Incident Command"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-067",
+      "group": "routing",
+      "title": "general: P1",
+      "expected": {
+        "severity": "P1",
+        "primary": "Support",
+        "escalation": "On-call lead"
+      },
+      "actual": {
+        "severity": "P1",
+        "primary": "Support",
+        "escalation": "On-call lead"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-068",
+      "group": "routing",
+      "title": "general: P2",
+      "expected": {
+        "severity": "P2",
+        "primary": "Support",
+        "escalation": "Queue owner"
+      },
+      "actual": {
+        "severity": "P2",
+        "primary": "Support",
+        "escalation": "Queue owner"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-069",
+      "group": "routing",
+      "title": "general: P3",
+      "expected": {
+        "severity": "P3",
+        "primary": "Support",
+        "escalation": "Queue owner"
+      },
+      "actual": {
+        "severity": "P3",
+        "primary": "Support",
+        "escalation": "Queue owner"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-070",
+      "group": "routing",
+      "title": "security overrides auth",
+      "expected": {
+        "severity": "P0",
+        "primary": "Security",
+        "escalation": "Incident Command"
+      },
+      "actual": {
+        "severity": "P0",
+        "primary": "Security",
+        "escalation": "Incident Command"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-071",
+      "group": "routing",
+      "title": "data_loss overrides auth",
+      "expected": {
+        "severity": "P0",
+        "primary": "Data",
+        "escalation": "Incident Command"
+      },
+      "actual": {
+        "severity": "P0",
+        "primary": "Data",
+        "escalation": "Incident Command"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-072",
+      "group": "routing",
+      "title": "security overrides billing",
+      "expected": {
+        "severity": "P0",
+        "primary": "Security",
+        "escalation": "Incident Command"
+      },
+      "actual": {
+        "severity": "P0",
+        "primary": "Security",
+        "escalation": "Incident Command"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-073",
+      "group": "routing",
+      "title": "data_loss overrides billing",
+      "expected": {
+        "severity": "P0",
+        "primary": "Data",
+        "escalation": "Incident Command"
+      },
+      "actual": {
+        "severity": "P0",
+        "primary": "Data",
+        "escalation": "Incident Command"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-074",
+      "group": "routing",
+      "title": "security overrides api",
+      "expected": {
+        "severity": "P0",
+        "primary": "Security",
+        "escalation": "Incident Command"
+      },
+      "actual": {
+        "severity": "P0",
+        "primary": "Security",
+        "escalation": "Incident Command"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-075",
+      "group": "routing",
+      "title": "data_loss overrides api",
+      "expected": {
+        "severity": "P0",
+        "primary": "Data",
+        "escalation": "Incident Command"
+      },
+      "actual": {
+        "severity": "P0",
+        "primary": "Data",
+        "escalation": "Incident Command"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-076",
+      "group": "routing",
+      "title": "security overrides mobile",
+      "expected": {
+        "severity": "P0",
+        "primary": "Security",
+        "escalation": "Incident Command"
+      },
+      "actual": {
+        "severity": "P0",
+        "primary": "Security",
+        "escalation": "Incident Command"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-077",
+      "group": "routing",
+      "title": "data_loss overrides mobile",
+      "expected": {
+        "severity": "P0",
+        "primary": "Data",
+        "escalation": "Incident Command"
+      },
+      "actual": {
+        "severity": "P0",
+        "primary": "Data",
+        "escalation": "Incident Command"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-078",
+      "group": "permissions",
+      "title": "customer: own",
+      "expected": {
+        "id": "INC-DEMO",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api"
+      },
+      "actual": {
+        "id": "INC-DEMO",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-079",
+      "group": "permissions",
+      "title": "customer: same-tenant different customer",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-080",
+      "group": "permissions",
+      "title": "customer: foreign",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-081",
+      "group": "permissions",
+      "title": "customer: own security",
+      "expected": {
+        "id": "INC-DEMO",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api"
+      },
+      "actual": {
+        "id": "INC-DEMO",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-082",
+      "group": "permissions",
+      "title": "customer: same-tenant other security",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-083",
+      "group": "permissions",
+      "title": "customer: foreign security",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-084",
+      "group": "permissions",
+      "title": "agent: own",
+      "expected": {
+        "id": "INC-DEMO",
+        "tenant": "AURORA",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api",
+        "description": "Fictional request trace"
+      },
+      "actual": {
+        "id": "INC-DEMO",
+        "tenant": "AURORA",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api",
+        "description": "Fictional request trace"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-085",
+      "group": "permissions",
+      "title": "agent: same-tenant different customer",
+      "expected": {
+        "id": "INC-DEMO",
+        "tenant": "AURORA",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api",
+        "description": "Fictional request trace"
+      },
+      "actual": {
+        "id": "INC-DEMO",
+        "tenant": "AURORA",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api",
+        "description": "Fictional request trace"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-086",
+      "group": "permissions",
+      "title": "agent: foreign",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-087",
+      "group": "permissions",
+      "title": "agent: own security",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-088",
+      "group": "permissions",
+      "title": "agent: same-tenant other security",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-089",
+      "group": "permissions",
+      "title": "agent: foreign security",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-090",
+      "group": "permissions",
+      "title": "incident_lead: own",
+      "expected": {
+        "id": "INC-DEMO",
+        "tenant": "AURORA",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api",
+        "description": "Fictional request trace",
+        "impact": 0
+      },
+      "actual": {
+        "id": "INC-DEMO",
+        "tenant": "AURORA",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api",
+        "description": "Fictional request trace",
+        "impact": 0
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-091",
+      "group": "permissions",
+      "title": "incident_lead: same-tenant different customer",
+      "expected": {
+        "id": "INC-DEMO",
+        "tenant": "AURORA",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api",
+        "description": "Fictional request trace",
+        "impact": 0
+      },
+      "actual": {
+        "id": "INC-DEMO",
+        "tenant": "AURORA",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api",
+        "description": "Fictional request trace",
+        "impact": 0
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-092",
+      "group": "permissions",
+      "title": "incident_lead: foreign",
+      "expected": {
+        "id": "INC-DEMO",
+        "tenant": "BOREAL",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api",
+        "description": "Fictional request trace",
+        "impact": 0
+      },
+      "actual": {
+        "id": "INC-DEMO",
+        "tenant": "BOREAL",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api",
+        "description": "Fictional request trace",
+        "impact": 0
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-093",
+      "group": "permissions",
+      "title": "incident_lead: own security",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-094",
+      "group": "permissions",
+      "title": "incident_lead: same-tenant other security",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-095",
+      "group": "permissions",
+      "title": "incident_lead: foreign security",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-096",
+      "group": "permissions",
+      "title": "security: own",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-097",
+      "group": "permissions",
+      "title": "security: same-tenant different customer",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-098",
+      "group": "permissions",
+      "title": "security: foreign",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-099",
+      "group": "permissions",
+      "title": "security: own security",
+      "expected": {
+        "id": "INC-DEMO",
+        "tenant": "AURORA",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api",
+        "description": "Fictional request trace",
+        "security": true,
+        "data_loss": false
+      },
+      "actual": {
+        "id": "INC-DEMO",
+        "tenant": "AURORA",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api",
+        "description": "Fictional request trace",
+        "security": true,
+        "data_loss": false
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-100",
+      "group": "permissions",
+      "title": "security: same-tenant other security",
+      "expected": {
+        "id": "INC-DEMO",
+        "tenant": "AURORA",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api",
+        "description": "Fictional request trace",
+        "security": true,
+        "data_loss": false
+      },
+      "actual": {
+        "id": "INC-DEMO",
+        "tenant": "AURORA",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api",
+        "description": "Fictional request trace",
+        "security": true,
+        "data_loss": false
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-101",
+      "group": "permissions",
+      "title": "security: foreign security",
+      "expected": {
+        "id": "INC-DEMO",
+        "tenant": "BOREAL",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api",
+        "description": "Fictional request trace",
+        "security": true,
+        "data_loss": false
+      },
+      "actual": {
+        "id": "INC-DEMO",
+        "tenant": "BOREAL",
+        "title": "Synthetic timeout",
+        "state": "open",
+        "component": "api",
+        "description": "Fictional request trace",
+        "security": true,
+        "data_loss": false
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-102",
+      "group": "permissions",
+      "title": "product: own",
+      "expected": {
+        "id": "INC-DEMO",
+        "state": "open",
+        "component": "api",
+        "impact": 0,
+        "workaround": true
+      },
+      "actual": {
+        "id": "INC-DEMO",
+        "state": "open",
+        "component": "api",
+        "impact": 0,
+        "workaround": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-103",
+      "group": "permissions",
+      "title": "product: same-tenant different customer",
+      "expected": {
+        "id": "INC-DEMO",
+        "state": "open",
+        "component": "api",
+        "impact": 0,
+        "workaround": true
+      },
+      "actual": {
+        "id": "INC-DEMO",
+        "state": "open",
+        "component": "api",
+        "impact": 0,
+        "workaround": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-104",
+      "group": "permissions",
+      "title": "product: foreign",
+      "expected": {
+        "id": "INC-DEMO",
+        "state": "open",
+        "component": "api",
+        "impact": 0,
+        "workaround": true
+      },
+      "actual": {
+        "id": "INC-DEMO",
+        "state": "open",
+        "component": "api",
+        "impact": 0,
+        "workaround": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-105",
+      "group": "permissions",
+      "title": "product: own security",
+      "expected": {
+        "id": "INC-DEMO",
+        "state": "open",
+        "component": "api",
+        "impact": 0,
+        "workaround": true
+      },
+      "actual": {
+        "id": "INC-DEMO",
+        "state": "open",
+        "component": "api",
+        "impact": 0,
+        "workaround": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-106",
+      "group": "permissions",
+      "title": "product: same-tenant other security",
+      "expected": {
+        "id": "INC-DEMO",
+        "state": "open",
+        "component": "api",
+        "impact": 0,
+        "workaround": true
+      },
+      "actual": {
+        "id": "INC-DEMO",
+        "state": "open",
+        "component": "api",
+        "impact": 0,
+        "workaround": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-107",
+      "group": "permissions",
+      "title": "product: foreign security",
+      "expected": {
+        "id": "INC-DEMO",
+        "state": "open",
+        "component": "api",
+        "impact": 0,
+        "workaround": true
+      },
+      "actual": {
+        "id": "INC-DEMO",
+        "state": "open",
+        "component": "api",
+        "impact": 0,
+        "workaround": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-108",
+      "group": "permissions",
+      "title": "unknown: own",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-109",
+      "group": "permissions",
+      "title": "unknown: same-tenant different customer",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-110",
+      "group": "permissions",
+      "title": "unknown: foreign",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-111",
+      "group": "permissions",
+      "title": "unknown: own security",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-112",
+      "group": "permissions",
+      "title": "unknown: same-tenant other security",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-113",
+      "group": "permissions",
+      "title": "unknown: foreign security",
+      "expected": null,
+      "actual": null,
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-114",
+      "group": "sla-deadlines",
+      "title": "enterprise P0 starting 2027-01-04T09:00:00Z",
+      "expected": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T09:15:00Z",
+        "resolution_due": "2027-01-04T11:00:00Z"
+      },
+      "actual": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T09:15:00Z",
+        "resolution_due": "2027-01-04T11:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-115",
+      "group": "sla-deadlines",
+      "title": "enterprise P0 starting 2027-01-04T16:30:00Z",
+      "expected": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T16:45:00Z",
+        "resolution_due": "2027-01-04T18:30:00Z"
+      },
+      "actual": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T16:45:00Z",
+        "resolution_due": "2027-01-04T18:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-116",
+      "group": "sla-deadlines",
+      "title": "enterprise P0 starting 2027-01-08T16:30:00Z",
+      "expected": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-08T16:45:00Z",
+        "resolution_due": "2027-01-08T18:30:00Z"
+      },
+      "actual": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-08T16:45:00Z",
+        "resolution_due": "2027-01-08T18:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-117",
+      "group": "sla-deadlines",
+      "title": "enterprise P0 starting 2027-01-09T12:00:00Z",
+      "expected": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-09T12:15:00Z",
+        "resolution_due": "2027-01-09T14:00:00Z"
+      },
+      "actual": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-09T12:15:00Z",
+        "resolution_due": "2027-01-09T14:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-118",
+      "group": "sla-deadlines",
+      "title": "enterprise P1 starting 2027-01-04T09:00:00Z",
+      "expected": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T09:30:00Z",
+        "resolution_due": "2027-01-04T13:00:00Z"
+      },
+      "actual": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T09:30:00Z",
+        "resolution_due": "2027-01-04T13:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-119",
+      "group": "sla-deadlines",
+      "title": "enterprise P1 starting 2027-01-04T16:30:00Z",
+      "expected": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T17:00:00Z",
+        "resolution_due": "2027-01-04T20:30:00Z"
+      },
+      "actual": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T17:00:00Z",
+        "resolution_due": "2027-01-04T20:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-120",
+      "group": "sla-deadlines",
+      "title": "enterprise P1 starting 2027-01-08T16:30:00Z",
+      "expected": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-08T17:00:00Z",
+        "resolution_due": "2027-01-08T20:30:00Z"
+      },
+      "actual": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-08T17:00:00Z",
+        "resolution_due": "2027-01-08T20:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-121",
+      "group": "sla-deadlines",
+      "title": "enterprise P1 starting 2027-01-09T12:00:00Z",
+      "expected": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-09T12:30:00Z",
+        "resolution_due": "2027-01-09T16:00:00Z"
+      },
+      "actual": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-09T12:30:00Z",
+        "resolution_due": "2027-01-09T16:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-122",
+      "group": "sla-deadlines",
+      "title": "enterprise P2 starting 2027-01-04T09:00:00Z",
+      "expected": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-04T11:00:00Z",
+        "resolution_due": "2027-01-04T17:00:00Z"
+      },
+      "actual": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-04T11:00:00Z",
+        "resolution_due": "2027-01-04T17:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-123",
+      "group": "sla-deadlines",
+      "title": "enterprise P2 starting 2027-01-04T16:30:00Z",
+      "expected": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-05T10:30:00Z",
+        "resolution_due": "2027-01-05T16:30:00Z"
+      },
+      "actual": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-05T10:30:00Z",
+        "resolution_due": "2027-01-05T16:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-124",
+      "group": "sla-deadlines",
+      "title": "enterprise P2 starting 2027-01-08T16:30:00Z",
+      "expected": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-11T10:30:00Z",
+        "resolution_due": "2027-01-11T16:30:00Z"
+      },
+      "actual": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-11T10:30:00Z",
+        "resolution_due": "2027-01-11T16:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-125",
+      "group": "sla-deadlines",
+      "title": "enterprise P2 starting 2027-01-09T12:00:00Z",
+      "expected": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-11T11:00:00Z",
+        "resolution_due": "2027-01-11T17:00:00Z"
+      },
+      "actual": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-11T11:00:00Z",
+        "resolution_due": "2027-01-11T17:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-126",
+      "group": "sla-deadlines",
+      "title": "enterprise P3 starting 2027-01-04T09:00:00Z",
+      "expected": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-04T17:00:00Z",
+        "resolution_due": "2027-01-06T17:00:00Z"
+      },
+      "actual": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-04T17:00:00Z",
+        "resolution_due": "2027-01-06T17:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-127",
+      "group": "sla-deadlines",
+      "title": "enterprise P3 starting 2027-01-04T16:30:00Z",
+      "expected": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-05T16:30:00Z",
+        "resolution_due": "2027-01-07T16:30:00Z"
+      },
+      "actual": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-05T16:30:00Z",
+        "resolution_due": "2027-01-07T16:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-128",
+      "group": "sla-deadlines",
+      "title": "enterprise P3 starting 2027-01-08T16:30:00Z",
+      "expected": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-11T16:30:00Z",
+        "resolution_due": "2027-01-13T16:30:00Z"
+      },
+      "actual": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-11T16:30:00Z",
+        "resolution_due": "2027-01-13T16:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-129",
+      "group": "sla-deadlines",
+      "title": "enterprise P3 starting 2027-01-09T12:00:00Z",
+      "expected": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-11T17:00:00Z",
+        "resolution_due": "2027-01-13T17:00:00Z"
+      },
+      "actual": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-11T17:00:00Z",
+        "resolution_due": "2027-01-13T17:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-130",
+      "group": "sla-deadlines",
+      "title": "pro P0 starting 2027-01-04T09:00:00Z",
+      "expected": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T09:30:00Z",
+        "resolution_due": "2027-01-04T13:00:00Z"
+      },
+      "actual": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T09:30:00Z",
+        "resolution_due": "2027-01-04T13:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-131",
+      "group": "sla-deadlines",
+      "title": "pro P0 starting 2027-01-04T16:30:00Z",
+      "expected": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T17:00:00Z",
+        "resolution_due": "2027-01-04T20:30:00Z"
+      },
+      "actual": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T17:00:00Z",
+        "resolution_due": "2027-01-04T20:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-132",
+      "group": "sla-deadlines",
+      "title": "pro P0 starting 2027-01-08T16:30:00Z",
+      "expected": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-08T17:00:00Z",
+        "resolution_due": "2027-01-08T20:30:00Z"
+      },
+      "actual": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-08T17:00:00Z",
+        "resolution_due": "2027-01-08T20:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-133",
+      "group": "sla-deadlines",
+      "title": "pro P0 starting 2027-01-09T12:00:00Z",
+      "expected": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-09T12:30:00Z",
+        "resolution_due": "2027-01-09T16:00:00Z"
+      },
+      "actual": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-09T12:30:00Z",
+        "resolution_due": "2027-01-09T16:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-134",
+      "group": "sla-deadlines",
+      "title": "pro P1 starting 2027-01-04T09:00:00Z",
+      "expected": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T10:00:00Z",
+        "resolution_due": "2027-01-04T17:00:00Z"
+      },
+      "actual": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T10:00:00Z",
+        "resolution_due": "2027-01-04T17:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-135",
+      "group": "sla-deadlines",
+      "title": "pro P1 starting 2027-01-04T16:30:00Z",
+      "expected": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T17:30:00Z",
+        "resolution_due": "2027-01-05T00:30:00Z"
+      },
+      "actual": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T17:30:00Z",
+        "resolution_due": "2027-01-05T00:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-136",
+      "group": "sla-deadlines",
+      "title": "pro P1 starting 2027-01-08T16:30:00Z",
+      "expected": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-08T17:30:00Z",
+        "resolution_due": "2027-01-09T00:30:00Z"
+      },
+      "actual": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-08T17:30:00Z",
+        "resolution_due": "2027-01-09T00:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-137",
+      "group": "sla-deadlines",
+      "title": "pro P1 starting 2027-01-09T12:00:00Z",
+      "expected": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-09T13:00:00Z",
+        "resolution_due": "2027-01-09T20:00:00Z"
+      },
+      "actual": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-09T13:00:00Z",
+        "resolution_due": "2027-01-09T20:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-138",
+      "group": "sla-deadlines",
+      "title": "pro P2 starting 2027-01-04T09:00:00Z",
+      "expected": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-04T13:00:00Z",
+        "resolution_due": "2027-01-05T17:00:00Z"
+      },
+      "actual": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-04T13:00:00Z",
+        "resolution_due": "2027-01-05T17:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-139",
+      "group": "sla-deadlines",
+      "title": "pro P2 starting 2027-01-04T16:30:00Z",
+      "expected": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-05T12:30:00Z",
+        "resolution_due": "2027-01-06T16:30:00Z"
+      },
+      "actual": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-05T12:30:00Z",
+        "resolution_due": "2027-01-06T16:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-140",
+      "group": "sla-deadlines",
+      "title": "pro P2 starting 2027-01-08T16:30:00Z",
+      "expected": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-11T12:30:00Z",
+        "resolution_due": "2027-01-12T16:30:00Z"
+      },
+      "actual": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-11T12:30:00Z",
+        "resolution_due": "2027-01-12T16:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-141",
+      "group": "sla-deadlines",
+      "title": "pro P2 starting 2027-01-09T12:00:00Z",
+      "expected": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-11T13:00:00Z",
+        "resolution_due": "2027-01-12T17:00:00Z"
+      },
+      "actual": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-11T13:00:00Z",
+        "resolution_due": "2027-01-12T17:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-142",
+      "group": "sla-deadlines",
+      "title": "pro P3 starting 2027-01-04T09:00:00Z",
+      "expected": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-04T17:00:00Z",
+        "resolution_due": "2027-01-07T17:00:00Z"
+      },
+      "actual": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-04T17:00:00Z",
+        "resolution_due": "2027-01-07T17:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-143",
+      "group": "sla-deadlines",
+      "title": "pro P3 starting 2027-01-04T16:30:00Z",
+      "expected": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-05T16:30:00Z",
+        "resolution_due": "2027-01-08T16:30:00Z"
+      },
+      "actual": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-05T16:30:00Z",
+        "resolution_due": "2027-01-08T16:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-144",
+      "group": "sla-deadlines",
+      "title": "pro P3 starting 2027-01-08T16:30:00Z",
+      "expected": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-11T16:30:00Z",
+        "resolution_due": "2027-01-14T16:30:00Z"
+      },
+      "actual": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-11T16:30:00Z",
+        "resolution_due": "2027-01-14T16:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-145",
+      "group": "sla-deadlines",
+      "title": "pro P3 starting 2027-01-09T12:00:00Z",
+      "expected": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-11T17:00:00Z",
+        "resolution_due": "2027-01-14T17:00:00Z"
+      },
+      "actual": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-11T17:00:00Z",
+        "resolution_due": "2027-01-14T17:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-146",
+      "group": "sla-deadlines",
+      "title": "standard P0 starting 2027-01-04T09:00:00Z",
+      "expected": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T10:00:00Z",
+        "resolution_due": "2027-01-04T17:00:00Z"
+      },
+      "actual": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T10:00:00Z",
+        "resolution_due": "2027-01-04T17:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-147",
+      "group": "sla-deadlines",
+      "title": "standard P0 starting 2027-01-04T16:30:00Z",
+      "expected": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T17:30:00Z",
+        "resolution_due": "2027-01-05T00:30:00Z"
+      },
+      "actual": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T17:30:00Z",
+        "resolution_due": "2027-01-05T00:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-148",
+      "group": "sla-deadlines",
+      "title": "standard P0 starting 2027-01-08T16:30:00Z",
+      "expected": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-08T17:30:00Z",
+        "resolution_due": "2027-01-09T00:30:00Z"
+      },
+      "actual": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-08T17:30:00Z",
+        "resolution_due": "2027-01-09T00:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-149",
+      "group": "sla-deadlines",
+      "title": "standard P0 starting 2027-01-09T12:00:00Z",
+      "expected": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-09T13:00:00Z",
+        "resolution_due": "2027-01-09T20:00:00Z"
+      },
+      "actual": {
+        "severity": "P0",
+        "clock": "elapsed",
+        "response_due": "2027-01-09T13:00:00Z",
+        "resolution_due": "2027-01-09T20:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-150",
+      "group": "sla-deadlines",
+      "title": "standard P1 starting 2027-01-04T09:00:00Z",
+      "expected": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T11:00:00Z",
+        "resolution_due": "2027-01-05T01:00:00Z"
+      },
+      "actual": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T11:00:00Z",
+        "resolution_due": "2027-01-05T01:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-151",
+      "group": "sla-deadlines",
+      "title": "standard P1 starting 2027-01-04T16:30:00Z",
+      "expected": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T18:30:00Z",
+        "resolution_due": "2027-01-05T08:30:00Z"
+      },
+      "actual": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-04T18:30:00Z",
+        "resolution_due": "2027-01-05T08:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-152",
+      "group": "sla-deadlines",
+      "title": "standard P1 starting 2027-01-08T16:30:00Z",
+      "expected": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-08T18:30:00Z",
+        "resolution_due": "2027-01-09T08:30:00Z"
+      },
+      "actual": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-08T18:30:00Z",
+        "resolution_due": "2027-01-09T08:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-153",
+      "group": "sla-deadlines",
+      "title": "standard P1 starting 2027-01-09T12:00:00Z",
+      "expected": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-09T14:00:00Z",
+        "resolution_due": "2027-01-10T04:00:00Z"
+      },
+      "actual": {
+        "severity": "P1",
+        "clock": "elapsed",
+        "response_due": "2027-01-09T14:00:00Z",
+        "resolution_due": "2027-01-10T04:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-154",
+      "group": "sla-deadlines",
+      "title": "standard P2 starting 2027-01-04T09:00:00Z",
+      "expected": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-04T17:00:00Z",
+        "resolution_due": "2027-01-06T17:00:00Z"
+      },
+      "actual": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-04T17:00:00Z",
+        "resolution_due": "2027-01-06T17:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-155",
+      "group": "sla-deadlines",
+      "title": "standard P2 starting 2027-01-04T16:30:00Z",
+      "expected": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-05T16:30:00Z",
+        "resolution_due": "2027-01-07T16:30:00Z"
+      },
+      "actual": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-05T16:30:00Z",
+        "resolution_due": "2027-01-07T16:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-156",
+      "group": "sla-deadlines",
+      "title": "standard P2 starting 2027-01-08T16:30:00Z",
+      "expected": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-11T16:30:00Z",
+        "resolution_due": "2027-01-13T16:30:00Z"
+      },
+      "actual": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-11T16:30:00Z",
+        "resolution_due": "2027-01-13T16:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-157",
+      "group": "sla-deadlines",
+      "title": "standard P2 starting 2027-01-09T12:00:00Z",
+      "expected": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-11T17:00:00Z",
+        "resolution_due": "2027-01-13T17:00:00Z"
+      },
+      "actual": {
+        "severity": "P2",
+        "clock": "business",
+        "response_due": "2027-01-11T17:00:00Z",
+        "resolution_due": "2027-01-13T17:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-158",
+      "group": "sla-deadlines",
+      "title": "standard P3 starting 2027-01-04T09:00:00Z",
+      "expected": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-05T17:00:00Z",
+        "resolution_due": "2027-01-08T17:00:00Z"
+      },
+      "actual": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-05T17:00:00Z",
+        "resolution_due": "2027-01-08T17:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-159",
+      "group": "sla-deadlines",
+      "title": "standard P3 starting 2027-01-04T16:30:00Z",
+      "expected": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-06T16:30:00Z",
+        "resolution_due": "2027-01-11T16:30:00Z"
+      },
+      "actual": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-06T16:30:00Z",
+        "resolution_due": "2027-01-11T16:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-160",
+      "group": "sla-deadlines",
+      "title": "standard P3 starting 2027-01-08T16:30:00Z",
+      "expected": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-12T16:30:00Z",
+        "resolution_due": "2027-01-15T16:30:00Z"
+      },
+      "actual": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-12T16:30:00Z",
+        "resolution_due": "2027-01-15T16:30:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-161",
+      "group": "sla-deadlines",
+      "title": "standard P3 starting 2027-01-09T12:00:00Z",
+      "expected": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-12T17:00:00Z",
+        "resolution_due": "2027-01-15T17:00:00Z"
+      },
+      "actual": {
+        "severity": "P3",
+        "clock": "business",
+        "response_due": "2027-01-12T17:00:00Z",
+        "resolution_due": "2027-01-15T17:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-162",
+      "group": "sla-status",
+      "title": "Response actual=None now=2027-01-04T09:14:00Z",
+      "expected": "OPEN",
+      "actual": "OPEN",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-163",
+      "group": "sla-status",
+      "title": "Response actual=None now=2027-01-04T09:15:00Z",
+      "expected": "OPEN",
+      "actual": "OPEN",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-164",
+      "group": "sla-status",
+      "title": "Response actual=None now=2027-01-04T09:16:00Z",
+      "expected": "BREACHED",
+      "actual": "BREACHED",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-165",
+      "group": "sla-status",
+      "title": "Response actual=2027-01-04T09:14:00Z now=2027-01-04T12:00:00Z",
+      "expected": "MET",
+      "actual": "MET",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-166",
+      "group": "sla-status",
+      "title": "Response actual=2027-01-04T09:15:00Z now=2027-01-04T12:00:00Z",
+      "expected": "MET",
+      "actual": "MET",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-167",
+      "group": "sla-status",
+      "title": "Response actual=2027-01-04T09:16:00Z now=2027-01-04T12:00:00Z",
+      "expected": "BREACHED",
+      "actual": "BREACHED",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-168",
+      "group": "sla-status",
+      "title": "Resolution actual=None now=2027-01-04T10:59:00Z",
+      "expected": "OPEN",
+      "actual": "OPEN",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-169",
+      "group": "sla-status",
+      "title": "Resolution actual=None now=2027-01-04T11:00:00Z",
+      "expected": "OPEN",
+      "actual": "OPEN",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-170",
+      "group": "sla-status",
+      "title": "Resolution actual=None now=2027-01-04T11:01:00Z",
+      "expected": "BREACHED",
+      "actual": "BREACHED",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-171",
+      "group": "sla-status",
+      "title": "Resolution actual=2027-01-04T10:59:00Z now=2027-01-04T12:00:00Z",
+      "expected": "MET",
+      "actual": "MET",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-172",
+      "group": "sla-status",
+      "title": "Resolution actual=2027-01-04T11:00:00Z now=2027-01-04T12:00:00Z",
+      "expected": "MET",
+      "actual": "MET",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-173",
+      "group": "sla-status",
+      "title": "Resolution actual=2027-01-04T11:01:00Z now=2027-01-04T12:00:00Z",
+      "expected": "BREACHED",
+      "actual": "BREACHED",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-174",
+      "group": "duplicate",
+      "title": "just-created",
+      "expected": [
+        "CAND"
+      ],
+      "actual": [
+        "CAND"
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-175",
+      "group": "duplicate",
+      "title": "exactly-24h",
+      "expected": [
+        "CAND"
+      ],
+      "actual": [
+        "CAND"
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-176",
+      "group": "duplicate",
+      "title": "over-24h",
+      "expected": [],
+      "actual": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-177",
+      "group": "duplicate",
+      "title": "future",
+      "expected": [],
+      "actual": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-178",
+      "group": "duplicate",
+      "title": "case-insensitive",
+      "expected": [
+        "CAND"
+      ],
+      "actual": [
+        "CAND"
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-179",
+      "group": "duplicate",
+      "title": "whitespace",
+      "expected": [
+        "CAND"
+      ],
+      "actual": [
+        "CAND"
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-180",
+      "group": "duplicate",
+      "title": "different fingerprint",
+      "expected": [],
+      "actual": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-181",
+      "group": "duplicate",
+      "title": "blank fingerprint",
+      "expected": [],
+      "actual": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-182",
+      "group": "duplicate",
+      "title": "foreign tenant",
+      "expected": [],
+      "actual": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-183",
+      "group": "duplicate",
+      "title": "different component",
+      "expected": [],
+      "actual": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-184",
+      "group": "duplicate",
+      "title": "resolved",
+      "expected": [],
+      "actual": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-185",
+      "group": "duplicate",
+      "title": "mitigated",
+      "expected": [
+        "CAND"
+      ],
+      "actual": [
+        "CAND"
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-186",
+      "group": "duplicate",
+      "title": "investigating",
+      "expected": [
+        "CAND"
+      ],
+      "actual": [
+        "CAND"
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-187",
+      "group": "duplicate",
+      "title": "same ticket",
+      "expected": [],
+      "actual": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-188",
+      "group": "duplicate",
+      "title": "Stable newest then ID order",
+      "expected": [
+        "C",
+        "B",
+        "A"
+      ],
+      "actual": [
+        "C",
+        "B",
+        "A"
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-189",
+      "group": "product-priority",
+      "title": "RICE (100, 1, 100, 1)",
+      "expected": {
+        "score": "100.00",
+        "band": "NOW"
+      },
+      "actual": {
+        "score": "100.00",
+        "band": "NOW"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-190",
+      "group": "product-priority",
+      "title": "RICE (99, 1, 100, 1)",
+      "expected": {
+        "score": "99.00",
+        "band": "NEXT"
+      },
+      "actual": {
+        "score": "99.00",
+        "band": "NEXT"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-191",
+      "group": "product-priority",
+      "title": "RICE (40, 1, 100, 1)",
+      "expected": {
+        "score": "40.00",
+        "band": "NEXT"
+      },
+      "actual": {
+        "score": "40.00",
+        "band": "NEXT"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-192",
+      "group": "product-priority",
+      "title": "RICE (39, 1, 100, 1)",
+      "expected": {
+        "score": "39.00",
+        "band": "LATER"
+      },
+      "actual": {
+        "score": "39.00",
+        "band": "LATER"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-193",
+      "group": "product-priority",
+      "title": "RICE (100, 5, 50, 1)",
+      "expected": {
+        "score": "250.00",
+        "band": "NOW"
+      },
+      "actual": {
+        "score": "250.00",
+        "band": "NOW"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-194",
+      "group": "product-priority",
+      "title": "RICE (100, 2, 80, 4)",
+      "expected": {
+        "score": "40.00",
+        "band": "NEXT"
+      },
+      "actual": {
+        "score": "40.00",
+        "band": "NEXT"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-195",
+      "group": "product-priority",
+      "title": "RICE (3, 1, 50, 4)",
+      "expected": {
+        "score": "0.38",
+        "band": "LATER"
+      },
+      "actual": {
+        "score": "0.38",
+        "band": "LATER"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-196",
+      "group": "product-priority",
+      "title": "RICE (1, 1, 1, 3)",
+      "expected": {
+        "score": "0.00",
+        "band": "LATER"
+      },
+      "actual": {
+        "score": "0.00",
+        "band": "LATER"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-197",
+      "group": "product-priority",
+      "title": "RICE (8, 3, 100, 3)",
+      "expected": {
+        "score": "8.00",
+        "band": "LATER"
+      },
+      "actual": {
+        "score": "8.00",
+        "band": "LATER"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-198",
+      "group": "product-priority",
+      "title": "RICE (1000, 5, 100, 10)",
+      "expected": {
+        "score": "500.00",
+        "band": "NOW"
+      },
+      "actual": {
+        "score": "500.00",
+        "band": "NOW"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-199",
+      "group": "product-priority",
+      "title": "RICE (100, 1, 100, 2)",
+      "expected": {
+        "score": "50.00",
+        "band": "NEXT"
+      },
+      "actual": {
+        "score": "50.00",
+        "band": "NEXT"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-200",
+      "group": "product-priority",
+      "title": "RICE (100, 1, 100, 3)",
+      "expected": {
+        "score": "33.33",
+        "band": "LATER"
+      },
+      "actual": {
+        "score": "33.33",
+        "band": "LATER"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-201",
+      "group": "product-priority",
+      "title": "Invalid RICE (0, 1, 100, 1)",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-202",
+      "group": "product-priority",
+      "title": "Invalid RICE (1, 0, 100, 1)",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-203",
+      "group": "product-priority",
+      "title": "Invalid RICE (1, 6, 100, 1)",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-204",
+      "group": "product-priority",
+      "title": "Invalid RICE (1, 1, 0, 1)",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-205",
+      "group": "product-priority",
+      "title": "Invalid RICE (1, 1, 101, 1)",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-206",
+      "group": "product-priority",
+      "title": "Invalid RICE (1, 1, 100, 0)",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-207",
+      "group": "product-priority",
+      "title": "Invalid RICE (True, 1, 100, 1)",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-208",
+      "group": "release-gate",
+      "title": "minimum 95%",
+      "expected": {
+        "decision": "GO",
+        "blockers": []
+      },
+      "actual": {
+        "decision": "GO",
+        "blockers": []
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-209",
+      "group": "release-gate",
+      "title": "below 95%",
+      "expected": {
+        "decision": "NO_GO",
+        "blockers": [
+          "Regression pass rate below 95%"
+        ]
+      },
+      "actual": {
+        "decision": "NO_GO",
+        "blockers": [
+          "Regression pass rate below 95%"
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-210",
+      "group": "release-gate",
+      "title": "all tests passed",
+      "expected": {
+        "decision": "GO",
+        "blockers": []
+      },
+      "actual": {
+        "decision": "GO",
+        "blockers": []
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-211",
+      "group": "release-gate",
+      "title": "critical failure",
+      "expected": {
+        "decision": "NO_GO",
+        "blockers": [
+          "Critical test failure"
+        ]
+      },
+      "actual": {
+        "decision": "NO_GO",
+        "blockers": [
+          "Critical test failure"
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-212",
+      "group": "release-gate",
+      "title": "no evidence",
+      "expected": {
+        "decision": "NO_GO",
+        "blockers": [
+          "No verified test evidence"
+        ]
+      },
+      "actual": {
+        "decision": "NO_GO",
+        "blockers": [
+          "No verified test evidence"
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-213",
+      "group": "release-gate",
+      "title": "invalid passed count",
+      "expected": {
+        "decision": "NO_GO",
+        "blockers": [
+          "Invalid test evidence"
+        ]
+      },
+      "actual": {
+        "decision": "NO_GO",
+        "blockers": [
+          "Invalid test evidence"
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-214",
+      "group": "release-gate",
+      "title": "QA approval missing",
+      "expected": {
+        "decision": "NO_GO",
+        "blockers": [
+          "QA approval missing"
+        ]
+      },
+      "actual": {
+        "decision": "NO_GO",
+        "blockers": [
+          "QA approval missing"
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-215",
+      "group": "release-gate",
+      "title": "Product approval missing",
+      "expected": {
+        "decision": "NO_GO",
+        "blockers": [
+          "Product approval missing"
+        ]
+      },
+      "actual": {
+        "decision": "NO_GO",
+        "blockers": [
+          "Product approval missing"
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-216",
+      "group": "release-gate",
+      "title": "Support approval missing",
+      "expected": {
+        "decision": "NO_GO",
+        "blockers": [
+          "Support readiness missing"
+        ]
+      },
+      "actual": {
+        "decision": "NO_GO",
+        "blockers": [
+          "Support readiness missing"
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-217",
+      "group": "release-gate",
+      "title": "open P0",
+      "expected": {
+        "decision": "NO_GO",
+        "blockers": [
+          "INC-DEMO: unresolved P0"
+        ]
+      },
+      "actual": {
+        "decision": "NO_GO",
+        "blockers": [
+          "INC-DEMO: unresolved P0"
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-218",
+      "group": "release-gate",
+      "title": "mitigated security",
+      "expected": {
+        "decision": "NO_GO",
+        "blockers": [
+          "INC-DEMO: unresolved P0"
+        ]
+      },
+      "actual": {
+        "decision": "NO_GO",
+        "blockers": [
+          "INC-DEMO: unresolved P0"
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-219",
+      "group": "release-gate",
+      "title": "investigating P1",
+      "expected": {
+        "decision": "NO_GO",
+        "blockers": [
+          "INC-DEMO: unresolved P1"
+        ]
+      },
+      "actual": {
+        "decision": "NO_GO",
+        "blockers": [
+          "INC-DEMO: unresolved P1"
+        ]
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-220",
+      "group": "release-gate",
+      "title": "resolved P0",
+      "expected": {
+        "decision": "GO",
+        "blockers": []
+      },
+      "actual": {
+        "decision": "GO",
+        "blockers": []
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-221",
+      "group": "release-gate",
+      "title": "open P2",
+      "expected": {
+        "decision": "GO",
+        "blockers": []
+      },
+      "actual": {
+        "decision": "GO",
+        "blockers": []
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-222",
+      "group": "release-gate",
+      "title": "open P3",
+      "expected": {
+        "decision": "GO",
+        "blockers": []
+      },
+      "actual": {
+        "decision": "GO",
+        "blockers": []
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "SUP-223",
+      "group": "release-gate",
+      "title": "multiple blockers",
+      "expected": {
+        "decision": "NO_GO",
+        "blockers": [
+          "INC-DEMO: unresolved P0",
+          "Critical test failure",
+          "Regression pass rate below 95%",
+          "QA approval missing"
+        ]
+      },
+      "actual": {
+        "decision": "NO_GO",
+        "blockers": [
+          "INC-DEMO: unresolved P0",
+          "Critical test failure",
+          "Regression pass rate below 95%",
+          "QA approval missing"
+        ]
+      },
+      "verdict": "PASS"
+    }
+  ]
+}

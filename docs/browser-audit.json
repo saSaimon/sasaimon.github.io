@@ -1,7 +1,7 @@
 {
   "scope": "local actual Chromium responsive navigation smoke",
-  "case_count": 33,
-  "passed": 33,
+  "case_count": 51,
+  "passed": 51,
   "cases": [
     {
       "viewport": 320,
@@ -50,6 +50,36 @@
     },
     {
       "viewport": 320,
+      "route": "/projects/document-intelligence-qa.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/projects/locator-recovery-qa.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/projects/support-ops-quality-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/engineering/lab-evidence/document-intelligence-qa/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/engineering/lab-evidence/locator-recovery-qa/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/engineering/lab-evidence/support-ops-quality-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -105,6 +135,36 @@
     },
     {
       "viewport": 390,
+      "route": "/projects/document-intelligence-qa.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/projects/locator-recovery-qa.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/projects/support-ops-quality-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/engineering/lab-evidence/document-intelligence-qa/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/engineering/lab-evidence/locator-recovery-qa/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/engineering/lab-evidence/support-ops-quality-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -156,6 +216,36 @@
     {
       "viewport": 1440,
       "route": "/certifications/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/projects/document-intelligence-qa.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/projects/locator-recovery-qa.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/projects/support-ops-quality-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/engineering/lab-evidence/document-intelligence-qa/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/engineering/lab-evidence/locator-recovery-qa/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/engineering/lab-evidence/support-ops-quality-lab/",
       "status": "PASS"
     },
     {
