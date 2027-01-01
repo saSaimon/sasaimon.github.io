@@ -1,0 +1,16 @@
+﻿timestamp_utc,client_trace_id,method,route,tenant_scope,handler_status_before_candidate,emitted_status,record_count_at_response,response_code,mode
+2027-01-01T00:13:47.942116+00:00,IR-01,POST,/orders,AURORA,504,504,1,synthetic_post_commit_timeout,baseline
+2027-01-01T00:13:47.942434+00:00,IR-02,GET,/orders/reconcile,AURORA,200,200,1,handler_response,baseline
+2027-01-01T00:13:47.942761+00:00,IR-03,POST,/orders,AURORA,200,200,1,handler_response,baseline
+2027-01-01T00:13:47.943000+00:00,IR-04,POST,/orders,AURORA,409,409,1,handler_response,baseline
+2027-01-01T00:13:47.943200+00:00,IR-05,GET,/orders/reconcile,BOREAL,404,404,1,handler_response,baseline
+2027-01-01T00:13:47.943392+00:00,IR-06,GET,/orders/reconcile,UNAUTHENTICATED,401,401,1,handler_response,baseline
+2027-01-01T00:13:47.957292+00:00,IR-07,POST,/orders,AURORA,504,504,1,synthetic_post_commit_timeout,unsafe_retry_demo
+2027-01-01T00:13:47.957556+00:00,IR-08,POST,/orders,AURORA,504,504,2,synthetic_post_commit_timeout,unsafe_retry_demo
+2027-01-01T00:13:47.957832+00:00,IR-09,GET,/orders/reconcile,AURORA,200,200,2,handler_response,unsafe_retry_demo
+2027-01-01T00:13:47.958182+00:00,IR-10,GET,/orders/reconcile,AURORA,200,200,2,handler_response,unsafe_retry_demo
+2027-01-01T00:13:47.972138+00:00,IR-11,POST,/orders,AURORA,504,201,1,synthetic_post_commit_timeout,candidate
+2027-01-01T00:13:47.972456+00:00,IR-12,GET,/orders/reconcile,AURORA,200,200,1,handler_response,candidate
+2027-01-01T00:13:47.972764+00:00,IR-13,POST,/orders,AURORA,200,200,1,handler_response,candidate
+2027-01-01T00:13:47.973088+00:00,IR-14,POST,/orders,AURORA,409,409,1,handler_response,candidate
+2027-01-01T00:13:47.973348+00:00,IR-15,GET,/orders/reconcile,BOREAL,404,404,1,handler_response,candidate

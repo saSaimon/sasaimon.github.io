@@ -17,9 +17,9 @@
       "cases": [
         {
           "title": "QA team leadership across multiple companies",
-          "context": "QA Harbor \u00b7 Ekopii \u00b7 TulipTech",
+          "context": "QA Harbor · Ekopii · TulipTech",
           "problem": "Coordinate QA responsibilities and priorities across teams with different product and delivery needs.",
-          "contribution": "Led teams of up to 10 at QA Harbor, approximately 7\u20138 at Ekopii, and 4 at TulipTech. Responsibilities included team coordination, QA management and project delivery alongside hands-on quality work.",
+          "contribution": "Led teams of up to 10 at QA Harbor, approximately 7–8 at Ekopii, and 4 at TulipTech. Responsibilities included team coordination, QA management and project delivery alongside hands-on quality work.",
           "outcome": "Leadership scope is specific; no invented productivity savings, headcount totals or release metrics.",
           "evidence": "Team sizes and responsibilities personally confirmed by Saimon.",
           "links": [
@@ -35,7 +35,7 @@
         },
         {
           "title": "Manual-first and automated cross-surface quality",
-          "context": "Mobility \u00b7 IoT \u00b7 mobile AI \u00b7 business systems",
+          "context": "Mobility · IoT · mobile AI · business systems",
           "problem": "Cover high-risk product workflows across native apps, web, API and connected devices; distinguish application defects, test failures and environment blockers.",
           "contribution": "Combined practical exploratory/functional testing and automation coverage, investigated release risks and coordinated with stakeholders. Product experience includes mobility, AI notetaker and connected-device workflows.",
           "outcome": "Public case studies show work scope; independent synthetic framework results demonstrate executable risk coverage without exposing employer data.",
@@ -57,7 +57,7 @@
         },
         {
           "title": "Autonomous QA and evidence-gated AI quality",
-          "context": "AI-driven QA orchestration \u00b7 knowledge-assisted testing",
+          "context": "AI-driven QA orchestration · knowledge-assisted testing",
           "problem": "Reduce repetitive test execution work while ensuring AI actions, claims and verdicts can be reviewed.",
           "contribution": "Designed a knowledge-based ticket-to-test workflow integrating development assistants and ticket/collaboration context, with test generation and Android emulator/ADB execution.",
           "outcome": "A user-confirmed professional milestone, illustrated by independent synthetic agentic and model-evaluation projects. No production time savings or full-autonomy success rate is claimed.",
@@ -84,7 +84,7 @@
         "summary": "Review actual independent synthetic QA outcomes across frameworks, native device risks, AI model evaluation and fault injection. A release reviewer separates product quality, test infrastructure, unexecuted work and human sign-off rather than relying on a pass percentage.",
         "metrics": {
           "Appium full matrix": "219/219",
-          "Walker first attempt": "110 P \u00b7 54 F \u00b7 55 NR",
+          "Walker first attempt": "110 P · 54 F · 55 NR",
           "Real model holdout": "80 generations",
           "Release": "No implied sign-off"
         },
@@ -111,7 +111,7 @@
       "cases": [
         {
           "title": "Mobility platform functional and IoT QA",
-          "context": "OTORide \u00b7 Skootel white-label experience",
+          "context": "OTORide · Skootel white-label experience",
           "problem": "Ensure rider, operator and dashboard state remains consistent through ride, device and service-area workflows.",
           "contribution": "Worked as active QA across the applications, dashboard, IoT backend and associated product surfaces, including the Skootel white-label system.",
           "outcome": "Real product experience confirmed by Saimon; original employer logs and customer data withheld. Independent synthetic mobility demonstrations remain separate.",
@@ -129,7 +129,7 @@
         },
         {
           "title": "Mobile AI notes and connected device QA",
-          "context": "Raycon \u00b7 AI NoteTaker and Tunes",
+          "context": "Raycon · AI NoteTaker and Tunes",
           "problem": "Validate app state, hardware interaction, generated AI content, and cross-platform regression under realistic usage.",
           "contribution": "Manual and exploratory QA across AI note workflows, recording and device-connected experiences, plus companion Tunes product. Used reproducible evidence to investigate behavior differences.",
           "outcome": "Professional scope is grounded in actual work; no confidential issue IDs, recordings, customer traces or release metrics disclosed.",
@@ -151,7 +151,7 @@
         },
         {
           "title": "Functional QA across regulated and business platforms",
-          "context": "Qvin \u00b7 Canvas8 \u00b7 WTV Global",
+          "context": "Qvin · Canvas8 · WTV Global",
           "problem": "Cover heterogeneous client applications without relying solely on automated checks.",
           "contribution": "Tested Qvin across Android, iOS, iPad and dashboard; performed QA for Canvas8 and WTV Global systems. Prioritized functional behavior, negative paths, UI evidence and cross-platform consistency.",
           "outcome": "User-confirmed product coverage; no unsupported case counts, outcomes, or claims of ownership.",
@@ -179,7 +179,7 @@
         "metrics": {
           "Designed cases": "42",
           "Actual observations": "30",
-          "Observed pass/fail": "28 P \u00b7 2 F",
+          "Observed pass/fail": "28 P · 2 F",
           "Not run": "12"
         },
         "report": "../roles/work-samples/manual-qa/",
@@ -206,7 +206,7 @@
       "cases": [
         {
           "title": "AI no-code QA platform delivery",
-          "context": "AI-powered test automation \u00b7 QA Harbor",
+          "context": "AI-powered test automation · QA Harbor",
           "problem": "Translate client QA requests and technical escalations into an achievable delivery plan across product, engineering and QA.",
           "contribution": "Coordinated discovery, scope, prioritization, delivery schedule, resource and risk conversations, and release-status reporting. Tracked delivery and quality signals such as test-building effort, stability and adoption.",
           "outcome": "Supported release planning with explicit priorities, ownership and quality evidence. No internal adoption or delivery-rate metrics are disclosed.",
@@ -224,7 +224,7 @@
         },
         {
           "title": "Shared mobility release coordination",
-          "context": "OTORide \u00b7 Mobility and IoT",
+          "context": "OTORide · Mobility and IoT",
           "problem": "Coordinate changes across rider, operator and administration experiences where pricing, service-area geofences and vehicle state must remain aligned.",
           "contribution": "Participated in requirements discovery, prioritization and release coordination for geofencing, pricing, maintenance history and trip validation. Worked across engineering, QA and operational stakeholders to align scope and readiness.",
           "outcome": "Release work was organized across interconnected product surfaces; technical risk and acceptance criteria were tracked without publishing confidential operational details.",
@@ -242,7 +242,7 @@
         },
         {
           "title": "Healthcare ERP and CRM delivery",
-          "context": "Anonymized healthcare and business systems \u00b7 Ekopii",
+          "context": "Anonymized healthcare and business systems · Ekopii",
           "problem": "Balance operational requests and release dependencies across concurrent products.",
           "contribution": "Facilitated scope and requirement discussions, sprint planning, risk reviews and prioritization with clinical operations, business and engineering stakeholders. Used QA readiness information to inform delivery tradeoffs.",
           "outcome": "A structured cross-functional planning and escalation approach. Historical release metrics, original client records and internal roadmaps remain private.",
@@ -283,7 +283,7 @@
       "cases": [
         {
           "title": "AI-assisted no-code testing product",
-          "context": "AI QA SaaS \u00b7 QA Harbor functional product work",
+          "context": "AI QA SaaS · QA Harbor functional product work",
           "problem": "Make test creation and maintenance simpler while maintaining credible, reproducible test outcomes.",
           "contribution": "Translated QA lead and engineering feedback into backlog items and requirements. Prioritized new capabilities and reliability improvements using usage, test-creation effort and failure patterns as product signals.",
           "outcome": "Requirements and release decisions were connected to actual quality and usability questions; no unverified product revenue, time savings or adoption claims are made.",
@@ -309,7 +309,7 @@
         },
         {
           "title": "Mobility geofencing, pricing and trip workflows",
-          "context": "OTORide \u00b7 IoT and SaaS",
+          "context": "OTORide · IoT and SaaS",
           "problem": "Discover how operators and riders need zone rules, vehicle availability, trip proximity checks and accurate ride calculations to work together.",
           "contribution": "Contributed to discovery, backlog definition and release coordination around geofencing, pricing and rider/operator/admin workflows. Applied functional QA knowledge to clarify acceptance criteria, edge cases and expected system behavior.",
           "outcome": "Translated operational requirements into coordinated feature and quality work; no internal configurations or client metrics are published.",
@@ -368,7 +368,7 @@
       "cases": [
         {
           "title": "Technical support for QA automation learners",
-          "context": "Careerist \u00b7 Remote US-based EdTech \u00b7 Mar 2023\u2013Sep 2024",
+          "context": "Careerist · Remote US-based EdTech · Mar 2023–Sep 2024",
           "problem": "Help remote learners and users resolve environment setup, Python and Selenium test failures rather than leaving them to debug alone.",
           "contribution": "Provided live troubleshooting and guidance, triaged issues through Zendesk, HubSpot, Jira Service Management, Slack and Zoom, and created knowledge-base materials. Escalated repeat product issues with reproducible evidence.",
           "outcome": "Supported customer resolution and self-service documentation; exact ticket volume, response times and NPS are not published or estimated.",
@@ -390,7 +390,7 @@
         },
         {
           "title": "Client-facing automation and product support",
-          "context": "QA Harbor \u00b7 Remote client project work",
+          "context": "QA Harbor · Remote client project work",
           "problem": "Separate real product defects from environment configuration, test automation or usage issues before escalating them to engineering.",
           "contribution": "Investigated customer-reported issues, reproduced behavior, checked APIs and regression coverage, communicated findings in ticketing and collaboration tools, and routed confirmed defects with evidence.",
           "outcome": "Clearer technical escalation and follow-through across teams; no internal client tickets or SLA figures disclosed.",
@@ -428,7 +428,7 @@
       "sample": "support-incident-runbook",
       "lab": {
         "title": "SupportOps Quality Lab",
-        "summary": "A reproducible support workflow with a controlled gateway timeout, authorized order reconciliation, duplicate protection, SLA/incident triage and product feedback. Includes incident command, escalation and release evidence.",
+        "summary": "A reproducible support workflow with a controlled gateway timeout, authorized order reconciliation, duplicate protection, SLA/incident triage and product feedback. Includes incident command, escalation and release evidence. A separate investigation reproduces the timeout-after-commit hazard, adjudicates duplicate-intent risk and verifies controlled candidate recovery (23/23 checks).",
         "metrics": {
           "Rule cases": "223/223",
           "HTTP reproduction": "7/7",
@@ -438,7 +438,9 @@
         "report": "../engineering/lab-evidence/support-ops-quality-lab/",
         "repo": "https://github.com/saSaimon/support-ops-quality-lab",
         "note": "Fictional support incidents and deterministic policy; not an actual customer queue or production SLA. The blocked illustrative release gate remains separate from passed implementation checks.",
-        "ci": "https://github.com/saSaimon/support-ops-quality-lab/actions/runs/53048544925"
+        "ci": "https://github.com/saSaimon/support-ops-quality-lab/actions/runs/53060756665",
+        "secondary_report": "../roles/work-samples/support-incident/",
+        "secondary_label": "Actual incident investigation and recovery"
       }
     }
   ]

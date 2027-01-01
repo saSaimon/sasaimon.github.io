@@ -1,0 +1,8 @@
+{
+  "traces": 15,
+  "structured_logs": 15,
+  "checks": 23,
+  "all_checks_pass": true,
+  "artifact_links_verified": 5,
+  "gate": "PASS"
+}

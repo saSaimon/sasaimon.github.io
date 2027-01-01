@@ -218,5 +218,62 @@
     "sha256": "064aca985fdcf9c50f89faee3fe301d60ad47b383561f988c5ce83dfea6a1927",
     "workflow": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993841",
     "full_previous_source_workflow": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53054415080"
+  },
+  "selected_native_retest": {
+    "source_commit": "0c1ef6dc24e635dbed8472a7ad09c7dc1b973f58",
+    "workflow": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066709",
+    "environment": "AOSP Android 34 default pixel_2",
+    "suites": [
+      {
+        "suite": "appium-selenium",
+        "selected": 13,
+        "passed": 13,
+        "logical_cases": 219,
+        "full_not_executed": 206,
+        "artifact_file": "appium-risk/report.json",
+        "sha256": "7f0a838aa81c702524e5c7d64419c975d6067295b7a802a69c6f895e81ed44ee",
+        "selected_ids": [
+          "AS-RISK-212",
+          "AS-RISK-001",
+          "AS-RISK-010",
+          "AS-RISK-063",
+          "AS-RISK-079",
+          "AS-RISK-084",
+          "AS-RISK-099",
+          "AS-RISK-102",
+          "AS-RISK-151",
+          "AS-RISK-152",
+          "AS-RISK-160",
+          "AS-RISK-174",
+          "AS-RISK-199"
+        ]
+      },
+      {
+        "suite": "playwright-mobile-walker",
+        "selected": 13,
+        "passed": 13,
+        "logical_cases": 219,
+        "full_not_executed": 206,
+        "artifact_file": "walker-risk/report.json",
+        "sha256": "9c12a072b4252c4858b45c8ac7f096210ed23642ac6e836110c747608b53b813",
+        "selected_ids": [
+          "PW-RISK-212",
+          "PW-RISK-001",
+          "PW-RISK-010",
+          "PW-RISK-063",
+          "PW-RISK-079",
+          "PW-RISK-084",
+          "PW-RISK-099",
+          "PW-RISK-102",
+          "PW-RISK-151",
+          "PW-RISK-152",
+          "PW-RISK-160",
+          "PW-RISK-174",
+          "PW-RISK-199"
+        ]
+      }
+    ],
+    "legacy_appium_passed": 4,
+    "legacy_walker_passed": 3
   }
 }

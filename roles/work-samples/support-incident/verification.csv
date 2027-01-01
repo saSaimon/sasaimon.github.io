@@ -1,0 +1,24 @@
+﻿id,description,passed,expected,actual
+IR-01,Expected HTTP status: Initial order reports timeout,True,504,504
+IR-02,Expected HTTP status: Read-only same-tenant reconcile,True,200,200
+IR-03,Expected HTTP status: Controlled same-key original-payload replay,True,200,200
+IR-04,Expected HTTP status: Reject changed payload with existing key,True,409,409
+IR-05,Expected HTTP status: Deny other tenant reconciliation,True,404,404
+IR-06,Expected HTTP status: Deny unauthenticated reconciliation,True,401,401
+ORACLE-01,Original order persisted exactly once despite 504,True,"{""count"": 1, ""payload"": {""quantity"": 1, ""sku"": ""DEMO-LAMP""}}","{""count"": 1, ""payload"": {""quantity"": 1, ""sku"": ""DEMO-LAMP""}}"
+ORACLE-02,Reconciliation and replay IDs equal persisted ID,True,"{""replay"": true, ""same"": true}","{""persisted"": ""SYN-ORD-1"", ""reconciled"": ""SYN-ORD-1"", ""replay"": true, ""replayed"": ""SYN-ORD-1""}"
+ORACLE-03,Foreign/unauth response contains no order details,True,False,False
+IR-07,Expected HTTP status: Original request timeout on first key,True,504,504
+IR-08,Expected HTTP status: Naive new-key retry represents same business intent,True,504,504
+IR-09,Expected HTTP status: Reconcile first distinct key,True,200,200
+IR-10,Expected HTTP status: Reconcile second distinct key,True,200,200
+ORACLE-04,New-key repeat actually creates two separate synthetic records,True,"{""count"": 2, ""different_order_ids"": true}","{""count"": 2, ""ids"": [""SYN-ORD-1"", ""SYN-ORD-2""]}"
+IR-11,Expected HTTP status: Candidate returns durable created status,True,201,201
+IR-12,Expected HTTP status: Confirm durable state through authorized reconcile,True,200,200
+IR-13,Expected HTTP status: Replay original payload remains idempotent,True,200,200
+IR-14,Expected HTTP status: Reject changed payload,True,409,409
+IR-15,Expected HTTP status: Deny foreign tenant,True,404,404
+ORACLE-05,"Candidate created, reconciled and replayed IDs match exactly one record",True,"{""count"": 1, ""same_ids"": true}","{""count"": 1, ""ids"": [""SYN-ORD-1"", ""SYN-ORD-1"", ""SYN-ORD-1""]}"
+ORACLE-06,Candidate preserves tenant boundary,True,False,False
+ORACLE-07,Structured logs correspond one-to-one to actual HTTP trace and response statuses,True,15,15
+ORACLE-08,Post-commit timeout distinction is visible at response boundary,True,"{""baseline"": 504, ""candidate"": 201, ""committed"": true}","{""baseline"": {""client_trace_id"": ""IR-01"", ""emitted_status"": 504, ""handler_status_before_candidate"": 504, ""method"": ""POST"", ""mode"": ""baseline"", ""record_count_at_response"": 1, ""response_code"": ""synthetic_post_commit_timeout"", ""route"": ""/orders"", ""tenant_scope"": ""AURORA"", ""timestamp_utc"": ""2027-01-01T00:13:47.942116+00:00""}, ""candidate"": {""client_trace_id"": ""IR-11"", ""emitted_status"": 201, ""handler_status_before_candidate"": 504, ""method"": ""POST"", ""mode"": ""candidate"", ""record_count_at_response"": 1, ""response_code"": ""synthetic_post_commit_timeout"", ""route"": ""/orders"", ""tenant_scope"": ""AURORA"", ""timestamp_utc"": ""2027-01-01T00:13:47.972138+00:00""}}"

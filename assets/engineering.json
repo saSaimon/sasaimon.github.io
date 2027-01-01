@@ -3,7 +3,7 @@
     {
       "id": "ai-reliability-lab",
       "title": "AI Reliability Lab",
-      "tag": "RAG \u00b7 Agent reliability \u00b7 API",
+      "tag": "RAG · Agent reliability · API",
       "summary": "Tenant-scoped retrieval, source precedence, citations, tool permissions, audit state and independent persistence checks.",
       "repo": "https://github.com/saSaimon/ai-reliability-lab",
       "status": "240/240 new deterministic contract cases passed; 7/7 fault families detected; combined 144 failures block release",
@@ -61,7 +61,7 @@
     {
       "id": "agentic-qa-lab",
       "title": "Agentic QA Lab",
-      "tag": "LLM evaluation \u00b7 Policy guard \u00b7 Python",
+      "tag": "LLM evaluation · Policy guard · Python",
       "summary": "Ticket-driven test orchestration, live HTTP/SQLite checks, local model evaluation and a release-risk dashboard.",
       "repo": "https://github.com/saSaimon/agentic-qa-lab",
       "status": "268/268 deterministic scenarios passed on Python 3.14 and 3.15; 9/9 fault mutations detected; human review required",
@@ -93,7 +93,7 @@
     {
       "id": "mobility-orchestrator",
       "title": "Mobility QA Orchestrator",
-      "tag": "Agent planning \u00b7 API \u00b7 State assertions",
+      "tag": "Agent planning · API · State assertions",
       "summary": "Fictional mobility system with ticket-to-test planning, authorization, idempotency and independent database validation.",
       "repo": "https://github.com/saSaimon/qa-career-evidence/tree/main/mobility-orchestrator",
       "status": "262/262 deterministic local API cases passed; 1,995 checks; 5/5 fault families detected",
@@ -124,7 +124,7 @@
     {
       "id": "document-intelligence-qa",
       "title": "Document Intelligence QA Lab",
-      "tag": "OCR \u00b7 Structured extraction \u00b7 Quality gates",
+      "tag": "OCR · Structured extraction · Quality gates",
       "summary": "Actual OCR across invoice and receipt layouts, acquisition degradation, field accuracy, financial consistency and safe abstention.",
       "repo": "https://github.com/saSaimon/document-intelligence-qa",
       "status": "216 actual OCR cases; candidate 202/216 passed vs baseline 183/216; release blocked",
@@ -174,7 +174,7 @@
     {
       "id": "locator-recovery-qa",
       "title": "Locator Recovery QA",
-      "tag": "Playwright \u00b7 Safe recovery \u00b7 SQLite oracle",
+      "tag": "Playwright · Safe recovery · SQLite oracle",
       "summary": "Scriptless-style locator recovery with exact semantics, role and revision guards, outgoing-request identity validation and independent persisted-state verification.",
       "repo": "https://github.com/saSaimon/locator-recovery-qa",
       "status": "260/260 actual Chromium scenarios passed; zero unexpected persisted mutations",
@@ -224,11 +224,19 @@
     {
       "id": "support-ops-quality-lab",
       "title": "SupportOps Quality Lab",
-      "tag": "Incident triage \u00b7 Product delivery \u00b7 SLA",
+      "tag": "Incident triage · Product delivery · SLA",
       "summary": "Evidence-driven support triage and incident investigation, tenant permissions, SLA deadlines, product prioritization, and release readiness.",
       "repo": "https://github.com/saSaimon/support-ops-quality-lab",
       "status": "223/223 contract cases + 7/7 actual HTTP reproduction checks passed; illustrative release NO_GO",
       "evidence": [
+        [
+          "Hosted incident and rule verification",
+          "https://github.com/saSaimon/support-ops-quality-lab/actions/runs/53060756665"
+        ],
+        [
+          "Actual incident investigation and recovery",
+          "../roles/work-samples/support-incident/"
+        ],
         [
           "Interactive support dashboard",
           "../engineering/lab-evidence/support-ops-quality-lab/"
@@ -257,7 +265,8 @@
       "implemented": [
         "Actual local HTTP reproducer returns a controlled 504 after a write; authorized read and idempotent replay confirm the same persisted order.",
         "223 independently identified rules covering impact severity, routing, tenant permissions, SLA deadlines/status, duplicate handling, RICE product prioritization and release approval.",
-        "12 fictional incidents, six linked product proposals, a sample incident command note, PRD, risk register and staged delivery plan."
+        "12 fictional incidents, six linked product proposals, a sample incident command note, PRD, risk register and staged delivery plan.",
+        "Separate three-fixture technical support investigation: actual HTTP trace, correlated logs, safe recovery, customer draft, escalation and postmortem; 15/15 HTTP and 8/8 record/log checks passed."
       ],
       "limitations": "This independent lab uses deterministic policies, not an AI model or a historical employer ticket queue. The simulated release is NO_GO due to unresolved P0/P1 incidents and missing product approval, independently of the 223 passing implementation checks. No live deployment or customer contact.",
       "related": [
@@ -278,7 +287,7 @@
     {
       "id": "meeting-notes-quality-lab",
       "title": "Meeting Notes Quality Lab",
-      "tag": "AI notes \u00b7 Transcript grounding \u00b7 Lifecycle QA",
+      "tag": "AI notes · Transcript grounding · Lifecycle QA",
       "summary": "Fictional meeting summaries and action items evaluated against source timestamps, attribution, ownership, privacy, revision and processing state.",
       "repo": "https://github.com/saSaimon/meeting-notes-quality-lab",
       "status": "293/293 deterministic cases passed; real local model 0/3 strict holdout passed, release blocked",
@@ -336,7 +345,7 @@
     {
       "id": "secure-saas-quality-gate",
       "title": "Secure SaaS Quality Gate",
-      "tag": "Defensive security QA \u00b7 API \u00b7 SQLite",
+      "tag": "Defensive security QA · API · SQLite",
       "summary": "Local educational security regression for fictional tenants, roles, session boundaries, literal search, input/output validation and independent persisted state.",
       "repo": "https://github.com/saSaimon/secure-saas-quality-gate",
       "status": "246/246 clean contracts passed locally and hosted; 8/8 controlled fault families detected",
@@ -390,7 +399,7 @@
     {
       "id": "microservice-quality-lab",
       "title": "Microservice Quality Lab",
-      "tag": "Gateway \u00b7 HTTP integration \u00b7 distributed state",
+      "tag": "Gateway · HTTP integration · distributed state",
       "summary": "Independent three-service QA fixture with inventory, order and gateway processes, separate SQLite stores, concurrent idempotency, failure compensation and recovery.",
       "repo": "https://github.com/saSaimon/microservice-quality-lab",
       "status": "225/225 standalone cases passed; actual hosted Docker Compose and disposable Kubernetes smoke each 6/6",
@@ -467,25 +476,25 @@
   "legacy": [
     {
       "title": "Python UI & API Automation",
-      "tag": "Python \u00b7 Selenium \u00b7 Pytest \u00b7 API",
+      "tag": "Python · Selenium · Pytest · API",
       "summary": "Page objects, UI and API modules, test suites and a dedicated runner.",
       "repo": "https://github.com/saSaimon/transmedia-test-automation-project"
     },
     {
       "title": "Distributed Load Testing",
-      "tag": "Locust \u00b7 Python \u00b7 Docker",
+      "tag": "Locust · Python · Docker",
       "summary": "Load profiles, distributed execution, parameterization, response checks and Docker examples.",
       "repo": "https://github.com/saSaimon/Load-Test"
     },
     {
       "title": "Java Selenium Framework",
-      "tag": "Java \u00b7 Selenium \u00b7 JUnit \u00b7 Maven",
+      "tag": "Java · Selenium · JUnit · Maven",
       "summary": "Browser automation source with Maven dependencies and JUnit test infrastructure.",
       "repo": "https://github.com/saSaimon/java-selenium"
     },
     {
       "title": "Cypress with TypeScript",
-      "tag": "Cypress \u00b7 TypeScript",
+      "tag": "Cypress · TypeScript",
       "summary": "Existing Cypress project with TypeScript configuration and browser test examples.",
       "repo": "https://github.com/saSaimon/Cypress-With-TypeScript"
     }

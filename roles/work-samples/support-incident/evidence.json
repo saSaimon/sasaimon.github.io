@@ -1,0 +1,715 @@
+{
+  "generated_utc": "2027-01-01T00:13:47.985557+00:00",
+  "scope": "ACTUAL isolated localhost HTTP exercise; original handler and explicitly modified candidate response-boundary variant. No external system, customer, payment, actual commercial SLA or deployment.",
+  "summary": {
+    "http_requests": 15,
+    "http_status_matches": 15,
+    "oracle_checks": 8,
+    "checks": 23,
+    "passed": 23,
+    "gate": "PASS"
+  },
+  "source_fixture": {
+    "label": "fictional scenario not measured support impact",
+    "incident": "INC-101",
+    "impact_percent_assumption": 85,
+    "as_of": "2027-01-08T16:30:00Z",
+    "created_at": "2027-01-08T14:00:00Z",
+    "ack_at": "2027-01-08T14:12:00Z",
+    "severity": {
+      "severity": "P0",
+      "primary": "Platform",
+      "escalation": "Incident Command"
+    },
+    "deadlines": {
+      "severity": "P0",
+      "clock": "elapsed",
+      "response_due": "2027-01-08T14:15:00Z",
+      "resolution_due": "2027-01-08T16:00:00Z"
+    },
+    "sla_state": {
+      "response": "MET",
+      "resolution": "BREACHED"
+    }
+  },
+  "fixtures": [
+    {
+      "mode": "baseline",
+      "final_records": 1
+    },
+    {
+      "mode": "unsafe_retry_demo",
+      "final_records": 2
+    },
+    {
+      "mode": "candidate",
+      "final_records": 1
+    }
+  ],
+  "requests": [
+    {
+      "trace_id": "IR-01",
+      "fixture": "baseline",
+      "step": "Initial order reports timeout",
+      "start_utc": "2027-01-01T00:13:47.941694+00:00",
+      "duration_ms": 0.458,
+      "method": "POST",
+      "path": "/orders",
+      "expected_status": 504,
+      "actual_status": 504,
+      "response": {
+        "error": "simulated upstream timeout",
+        "request_id": "SYN-TRACE-1"
+      },
+      "record_count_after": 1,
+      "status_match": true
+    },
+    {
+      "trace_id": "IR-02",
+      "fixture": "baseline",
+      "step": "Read-only same-tenant reconcile",
+      "start_utc": "2027-01-01T00:13:47.942252+00:00",
+      "duration_ms": 0.321,
+      "method": "GET",
+      "path": "/orders/reconcile?key=ir-stable-key",
+      "expected_status": 200,
+      "actual_status": 200,
+      "response": {
+        "order_id": "SYN-ORD-1",
+        "state": "processing"
+      },
+      "record_count_after": 1,
+      "status_match": true
+    },
+    {
+      "trace_id": "IR-03",
+      "fixture": "baseline",
+      "step": "Controlled same-key original-payload replay",
+      "start_utc": "2027-01-01T00:13:47.942583+00:00",
+      "duration_ms": 0.264,
+      "method": "POST",
+      "path": "/orders",
+      "expected_status": 200,
+      "actual_status": 200,
+      "response": {
+        "order_id": "SYN-ORD-1",
+        "replay": true
+      },
+      "record_count_after": 1,
+      "status_match": true
+    },
+    {
+      "trace_id": "IR-04",
+      "fixture": "baseline",
+      "step": "Reject changed payload with existing key",
+      "start_utc": "2027-01-01T00:13:47.942854+00:00",
+      "duration_ms": 0.223,
+      "method": "POST",
+      "path": "/orders",
+      "expected_status": 409,
+      "actual_status": 409,
+      "response": {
+        "error": "key reused with changed payload"
+      },
+      "record_count_after": 1,
+      "status_match": true
+    },
+    {
+      "trace_id": "IR-05",
+      "fixture": "baseline",
+      "step": "Deny other tenant reconciliation",
+      "start_utc": "2027-01-01T00:13:47.943082+00:00",
+      "duration_ms": 0.198,
+      "method": "GET",
+      "path": "/orders/reconcile?key=ir-stable-key",
+      "expected_status": 404,
+      "actual_status": 404,
+      "response": {
+        "error": "not found"
+      },
+      "record_count_after": 1,
+      "status_match": true
+    },
+    {
+      "trace_id": "IR-06",
+      "fixture": "baseline",
+      "step": "Deny unauthenticated reconciliation",
+      "start_utc": "2027-01-01T00:13:47.943284+00:00",
+      "duration_ms": 0.165,
+      "method": "GET",
+      "path": "/orders/reconcile?key=ir-stable-key",
+      "expected_status": 401,
+      "actual_status": 401,
+      "response": {
+        "error": "unauthenticated"
+      },
+      "record_count_after": 1,
+      "status_match": true
+    },
+    {
+      "trace_id": "IR-07",
+      "fixture": "unsafe_retry_demo",
+      "step": "Original request timeout on first key",
+      "start_utc": "2027-01-01T00:13:47.957048+00:00",
+      "duration_ms": 0.329,
+      "method": "POST",
+      "path": "/orders",
+      "expected_status": 504,
+      "actual_status": 504,
+      "response": {
+        "error": "simulated upstream timeout",
+        "request_id": "SYN-TRACE-1"
+      },
+      "record_count_after": 1,
+      "status_match": true
+    },
+    {
+      "trace_id": "IR-08",
+      "fixture": "unsafe_retry_demo",
+      "step": "Naive new-key retry represents same business intent",
+      "start_utc": "2027-01-01T00:13:47.957383+00:00",
+      "duration_ms": 0.271,
+      "method": "POST",
+      "path": "/orders",
+      "expected_status": 504,
+      "actual_status": 504,
+      "response": {
+        "error": "simulated upstream timeout",
+        "request_id": "SYN-TRACE-2"
+      },
+      "record_count_after": 2,
+      "status_match": true
+    },
+    {
+      "trace_id": "IR-09",
+      "fixture": "unsafe_retry_demo",
+      "step": "Reconcile first distinct key",
+      "start_utc": "2027-01-01T00:13:47.957658+00:00",
+      "duration_ms": 0.258,
+      "method": "GET",
+      "path": "/orders/reconcile?key=lab-key-1",
+      "expected_status": 200,
+      "actual_status": 200,
+      "response": {
+        "order_id": "SYN-ORD-1",
+        "state": "processing"
+      },
+      "record_count_after": 2,
+      "status_match": true
+    },
+    {
+      "trace_id": "IR-10",
+      "fixture": "unsafe_retry_demo",
+      "step": "Reconcile second distinct key",
+      "start_utc": "2027-01-01T00:13:47.957924+00:00",
+      "duration_ms": 0.346,
+      "method": "GET",
+      "path": "/orders/reconcile?key=lab-key-2",
+      "expected_status": 200,
+      "actual_status": 200,
+      "response": {
+        "order_id": "SYN-ORD-2",
+        "state": "processing"
+      },
+      "record_count_after": 2,
+      "status_match": true
+    },
+    {
+      "trace_id": "IR-11",
+      "fixture": "candidate",
+      "step": "Candidate returns durable created status",
+      "start_utc": "2027-01-01T00:13:47.971889+00:00",
+      "duration_ms": 0.36,
+      "method": "POST",
+      "path": "/orders",
+      "expected_status": 201,
+      "actual_status": 201,
+      "response": {
+        "order_id": "SYN-ORD-1",
+        "state": "processing",
+        "replay": false
+      },
+      "record_count_after": 1,
+      "status_match": true
+    },
+    {
+      "trace_id": "IR-12",
+      "fixture": "candidate",
+      "step": "Confirm durable state through authorized reconcile",
+      "start_utc": "2027-01-01T00:13:47.972257+00:00",
+      "duration_ms": 0.28,
+      "method": "GET",
+      "path": "/orders/reconcile?key=candidate-key",
+      "expected_status": 200,
+      "actual_status": 200,
+      "response": {
+        "order_id": "SYN-ORD-1",
+        "state": "processing"
+      },
+      "record_count_after": 1,
+      "status_match": true
+    },
+    {
+      "trace_id": "IR-13",
+      "fixture": "candidate",
+      "step": "Replay original payload remains idempotent",
+      "start_utc": "2027-01-01T00:13:47.972542+00:00",
+      "duration_ms": 0.306,
+      "method": "POST",
+      "path": "/orders",
+      "expected_status": 200,
+      "actual_status": 200,
+      "response": {
+        "order_id": "SYN-ORD-1",
+        "replay": true
+      },
+      "record_count_after": 1,
+      "status_match": true
+    },
+    {
+      "trace_id": "IR-14",
+      "fixture": "candidate",
+      "step": "Reject changed payload",
+      "start_utc": "2027-01-01T00:13:47.972854+00:00",
+      "duration_ms": 0.315,
+      "method": "POST",
+      "path": "/orders",
+      "expected_status": 409,
+      "actual_status": 409,
+      "response": {
+        "error": "key reused with changed payload"
+      },
+      "record_count_after": 1,
+      "status_match": true
+    },
+    {
+      "trace_id": "IR-15",
+      "fixture": "candidate",
+      "step": "Deny foreign tenant",
+      "start_utc": "2027-01-01T00:13:47.973173+00:00",
+      "duration_ms": 0.254,
+      "method": "GET",
+      "path": "/orders/reconcile?key=candidate-key",
+      "expected_status": 404,
+      "actual_status": 404,
+      "response": {
+        "error": "not found"
+      },
+      "record_count_after": 1,
+      "status_match": true
+    }
+  ],
+  "logs": [
+    {
+      "timestamp_utc": "2027-01-01T00:13:47.942116+00:00",
+      "client_trace_id": "IR-01",
+      "method": "POST",
+      "route": "/orders",
+      "tenant_scope": "AURORA",
+      "handler_status_before_candidate": 504,
+      "emitted_status": 504,
+      "record_count_at_response": 1,
+      "response_code": "synthetic_post_commit_timeout",
+      "mode": "baseline"
+    },
+    {
+      "timestamp_utc": "2027-01-01T00:13:47.942434+00:00",
+      "client_trace_id": "IR-02",
+      "method": "GET",
+      "route": "/orders/reconcile",
+      "tenant_scope": "AURORA",
+      "handler_status_before_candidate": 200,
+      "emitted_status": 200,
+      "record_count_at_response": 1,
+      "response_code": "handler_response",
+      "mode": "baseline"
+    },
+    {
+      "timestamp_utc": "2027-01-01T00:13:47.942761+00:00",
+      "client_trace_id": "IR-03",
+      "method": "POST",
+      "route": "/orders",
+      "tenant_scope": "AURORA",
+      "handler_status_before_candidate": 200,
+      "emitted_status": 200,
+      "record_count_at_response": 1,
+      "response_code": "handler_response",
+      "mode": "baseline"
+    },
+    {
+      "timestamp_utc": "2027-01-01T00:13:47.943000+00:00",
+      "client_trace_id": "IR-04",
+      "method": "POST",
+      "route": "/orders",
+      "tenant_scope": "AURORA",
+      "handler_status_before_candidate": 409,
+      "emitted_status": 409,
+      "record_count_at_response": 1,
+      "response_code": "handler_response",
+      "mode": "baseline"
+    },
+    {
+      "timestamp_utc": "2027-01-01T00:13:47.943200+00:00",
+      "client_trace_id": "IR-05",
+      "method": "GET",
+      "route": "/orders/reconcile",
+      "tenant_scope": "BOREAL",
+      "handler_status_before_candidate": 404,
+      "emitted_status": 404,
+      "record_count_at_response": 1,
+      "response_code": "handler_response",
+      "mode": "baseline"
+    },
+    {
+      "timestamp_utc": "2027-01-01T00:13:47.943392+00:00",
+      "client_trace_id": "IR-06",
+      "method": "GET",
+      "route": "/orders/reconcile",
+      "tenant_scope": "UNAUTHENTICATED",
+      "handler_status_before_candidate": 401,
+      "emitted_status": 401,
+      "record_count_at_response": 1,
+      "response_code": "handler_response",
+      "mode": "baseline"
+    },
+    {
+      "timestamp_utc": "2027-01-01T00:13:47.957292+00:00",
+      "client_trace_id": "IR-07",
+      "method": "POST",
+      "route": "/orders",
+      "tenant_scope": "AURORA",
+      "handler_status_before_candidate": 504,
+      "emitted_status": 504,
+      "record_count_at_response": 1,
+      "response_code": "synthetic_post_commit_timeout",
+      "mode": "unsafe_retry_demo"
+    },
+    {
+      "timestamp_utc": "2027-01-01T00:13:47.957556+00:00",
+      "client_trace_id": "IR-08",
+      "method": "POST",
+      "route": "/orders",
+      "tenant_scope": "AURORA",
+      "handler_status_before_candidate": 504,
+      "emitted_status": 504,
+      "record_count_at_response": 2,
+      "response_code": "synthetic_post_commit_timeout",
+      "mode": "unsafe_retry_demo"
+    },
+    {
+      "timestamp_utc": "2027-01-01T00:13:47.957832+00:00",
+      "client_trace_id": "IR-09",
+      "method": "GET",
+      "route": "/orders/reconcile",
+      "tenant_scope": "AURORA",
+      "handler_status_before_candidate": 200,
+      "emitted_status": 200,
+      "record_count_at_response": 2,
+      "response_code": "handler_response",
+      "mode": "unsafe_retry_demo"
+    },
+    {
+      "timestamp_utc": "2027-01-01T00:13:47.958182+00:00",
+      "client_trace_id": "IR-10",
+      "method": "GET",
+      "route": "/orders/reconcile",
+      "tenant_scope": "AURORA",
+      "handler_status_before_candidate": 200,
+      "emitted_status": 200,
+      "record_count_at_response": 2,
+      "response_code": "handler_response",
+      "mode": "unsafe_retry_demo"
+    },
+    {
+      "timestamp_utc": "2027-01-01T00:13:47.972138+00:00",
+      "client_trace_id": "IR-11",
+      "method": "POST",
+      "route": "/orders",
+      "tenant_scope": "AURORA",
+      "handler_status_before_candidate": 504,
+      "emitted_status": 201,
+      "record_count_at_response": 1,
+      "response_code": "synthetic_post_commit_timeout",
+      "mode": "candidate"
+    },
+    {
+      "timestamp_utc": "2027-01-01T00:13:47.972456+00:00",
+      "client_trace_id": "IR-12",
+      "method": "GET",
+      "route": "/orders/reconcile",
+      "tenant_scope": "AURORA",
+      "handler_status_before_candidate": 200,
+      "emitted_status": 200,
+      "record_count_at_response": 1,
+      "response_code": "handler_response",
+      "mode": "candidate"
+    },
+    {
+      "timestamp_utc": "2027-01-01T00:13:47.972764+00:00",
+      "client_trace_id": "IR-13",
+      "method": "POST",
+      "route": "/orders",
+      "tenant_scope": "AURORA",
+      "handler_status_before_candidate": 200,
+      "emitted_status": 200,
+      "record_count_at_response": 1,
+      "response_code": "handler_response",
+      "mode": "candidate"
+    },
+    {
+      "timestamp_utc": "2027-01-01T00:13:47.973088+00:00",
+      "client_trace_id": "IR-14",
+      "method": "POST",
+      "route": "/orders",
+      "tenant_scope": "AURORA",
+      "handler_status_before_candidate": 409,
+      "emitted_status": 409,
+      "record_count_at_response": 1,
+      "response_code": "handler_response",
+      "mode": "candidate"
+    },
+    {
+      "timestamp_utc": "2027-01-01T00:13:47.973348+00:00",
+      "client_trace_id": "IR-15",
+      "method": "GET",
+      "route": "/orders/reconcile",
+      "tenant_scope": "BOREAL",
+      "handler_status_before_candidate": 404,
+      "emitted_status": 404,
+      "record_count_at_response": 1,
+      "response_code": "handler_response",
+      "mode": "candidate"
+    }
+  ],
+  "checks": [
+    {
+      "id": "IR-01",
+      "description": "Expected HTTP status: Initial order reports timeout",
+      "passed": true,
+      "expected": 504,
+      "actual": 504
+    },
+    {
+      "id": "IR-02",
+      "description": "Expected HTTP status: Read-only same-tenant reconcile",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "id": "IR-03",
+      "description": "Expected HTTP status: Controlled same-key original-payload replay",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "id": "IR-04",
+      "description": "Expected HTTP status: Reject changed payload with existing key",
+      "passed": true,
+      "expected": 409,
+      "actual": 409
+    },
+    {
+      "id": "IR-05",
+      "description": "Expected HTTP status: Deny other tenant reconciliation",
+      "passed": true,
+      "expected": 404,
+      "actual": 404
+    },
+    {
+      "id": "IR-06",
+      "description": "Expected HTTP status: Deny unauthenticated reconciliation",
+      "passed": true,
+      "expected": 401,
+      "actual": 401
+    },
+    {
+      "id": "ORACLE-01",
+      "description": "Original order persisted exactly once despite 504",
+      "passed": true,
+      "expected": {
+        "count": 1,
+        "payload": {
+          "sku": "DEMO-LAMP",
+          "quantity": 1
+        }
+      },
+      "actual": {
+        "count": 1,
+        "payload": {
+          "sku": "DEMO-LAMP",
+          "quantity": 1
+        }
+      }
+    },
+    {
+      "id": "ORACLE-02",
+      "description": "Reconciliation and replay IDs equal persisted ID",
+      "passed": true,
+      "expected": {
+        "same": true,
+        "replay": true
+      },
+      "actual": {
+        "reconciled": "SYN-ORD-1",
+        "replayed": "SYN-ORD-1",
+        "persisted": "SYN-ORD-1",
+        "replay": true
+      }
+    },
+    {
+      "id": "ORACLE-03",
+      "description": "Foreign/unauth response contains no order details",
+      "passed": true,
+      "expected": false,
+      "actual": false
+    },
+    {
+      "id": "IR-07",
+      "description": "Expected HTTP status: Original request timeout on first key",
+      "passed": true,
+      "expected": 504,
+      "actual": 504
+    },
+    {
+      "id": "IR-08",
+      "description": "Expected HTTP status: Naive new-key retry represents same business intent",
+      "passed": true,
+      "expected": 504,
+      "actual": 504
+    },
+    {
+      "id": "IR-09",
+      "description": "Expected HTTP status: Reconcile first distinct key",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "id": "IR-10",
+      "description": "Expected HTTP status: Reconcile second distinct key",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "id": "ORACLE-04",
+      "description": "New-key repeat actually creates two separate synthetic records",
+      "passed": true,
+      "expected": {
+        "count": 2,
+        "different_order_ids": true
+      },
+      "actual": {
+        "count": 2,
+        "ids": [
+          "SYN-ORD-1",
+          "SYN-ORD-2"
+        ]
+      }
+    },
+    {
+      "id": "IR-11",
+      "description": "Expected HTTP status: Candidate returns durable created status",
+      "passed": true,
+      "expected": 201,
+      "actual": 201
+    },
+    {
+      "id": "IR-12",
+      "description": "Expected HTTP status: Confirm durable state through authorized reconcile",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "id": "IR-13",
+      "description": "Expected HTTP status: Replay original payload remains idempotent",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "id": "IR-14",
+      "description": "Expected HTTP status: Reject changed payload",
+      "passed": true,
+      "expected": 409,
+      "actual": 409
+    },
+    {
+      "id": "IR-15",
+      "description": "Expected HTTP status: Deny foreign tenant",
+      "passed": true,
+      "expected": 404,
+      "actual": 404
+    },
+    {
+      "id": "ORACLE-05",
+      "description": "Candidate created, reconciled and replayed IDs match exactly one record",
+      "passed": true,
+      "expected": {
+        "count": 1,
+        "same_ids": true
+      },
+      "actual": {
+        "count": 1,
+        "ids": [
+          "SYN-ORD-1",
+          "SYN-ORD-1",
+          "SYN-ORD-1"
+        ]
+      }
+    },
+    {
+      "id": "ORACLE-06",
+      "description": "Candidate preserves tenant boundary",
+      "passed": true,
+      "expected": false,
+      "actual": false
+    },
+    {
+      "id": "ORACLE-07",
+      "description": "Structured logs correspond one-to-one to actual HTTP trace and response statuses",
+      "passed": true,
+      "expected": 15,
+      "actual": 15
+    },
+    {
+      "id": "ORACLE-08",
+      "description": "Post-commit timeout distinction is visible at response boundary",
+      "passed": true,
+      "expected": {
+        "baseline": 504,
+        "candidate": 201,
+        "committed": true
+      },
+      "actual": {
+        "baseline": {
+          "timestamp_utc": "2027-01-01T00:13:47.942116+00:00",
+          "client_trace_id": "IR-01",
+          "method": "POST",
+          "route": "/orders",
+          "tenant_scope": "AURORA",
+          "handler_status_before_candidate": 504,
+          "emitted_status": 504,
+          "record_count_at_response": 1,
+          "response_code": "synthetic_post_commit_timeout",
+          "mode": "baseline"
+        },
+        "candidate": {
+          "timestamp_utc": "2027-01-01T00:13:47.972138+00:00",
+          "client_trace_id": "IR-11",
+          "method": "POST",
+          "route": "/orders",
+          "tenant_scope": "AURORA",
+          "handler_status_before_candidate": 504,
+          "emitted_status": 201,
+          "record_count_at_response": 1,
+          "response_code": "synthetic_post_commit_timeout",
+          "mode": "candidate"
+        }
+      }
+    }
+  ]
+}

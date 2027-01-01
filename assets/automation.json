@@ -137,8 +137,12 @@
       "tag": "Android · Appium · Selenium",
       "summary": "Native mobile interaction paired with browser and independent API verification of the same order lifecycle.",
       "path": "suites/appium-selenium",
-      "status": "219/219 full hosted mixed native/browser/API risk cases passed, four isolated shards Latest selected run blocked by external launcher ANR; new full AOSP run pending.",
+      "status": "219/219 full hosted mixed native/browser/API risk cases passed, four isolated shards Latest AOSP selected rerun 13/13 passed after external launcher ANR; new full run pending.",
       "evidence": [
+        [
+          "Passing AOSP selected rerun",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066709"
+        ],
         [
           "Current full native rerun",
           "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849"
@@ -192,8 +196,12 @@
       "tag": "Python · Appium · YAML · Playwright",
       "summary": "Declarative mobile steps, accessibility locators and web-to-mobile state verification using a clean-room Walker.",
       "path": "suites/playwright-mobile-walker",
-      "status": "219 unique IDs observed PASS across initial 110 passes and 109/109 targeted AOSP retest; first run 54 FAIL/55 NOT_RUN retained. Not a single full clean run. Latest selected run blocked by external launcher ANR; new full AOSP run pending.",
+      "status": "219 unique IDs observed PASS across initial 110 passes and 109/109 targeted AOSP retest; first run 54 FAIL/55 NOT_RUN retained. Not a single full clean run. Latest AOSP selected rerun 13/13 passed after external launcher ANR; new full run pending.",
       "evidence": [
+        [
+          "Passing AOSP selected rerun",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066709"
+        ],
         [
           "Current full native rerun",
           "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849"

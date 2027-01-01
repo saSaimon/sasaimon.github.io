@@ -34,7 +34,7 @@
     "group": "Mobile automation",
     "logical_cases": 219,
     "result": "219/219 full hosted cases passed",
-    "scope": "Four isolated shards; mixed native/browser/API risk cases. Latest selected run blocked by external launcher ANR; lean AOSP full rerun pending.",
+    "scope": "Four isolated shards; mixed native/browser/API risk cases. Latest selected AOSP rerun 13/13 passed after external launcher ANR; full clean rerun pending.",
     "report": "../automation/reports/native-full-initial/",
     "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53049470830",
     "status": "Executed"
@@ -44,7 +44,7 @@
     "group": "Mobile automation",
     "logical_cases": 219,
     "result": "219/219 unique IDs observed PASS across two runs",
-    "scope": "110 initial passes + 109/109 exact targeted AOSP retest; initial 54 source FAIL and 55 NOT_RUN preserved. Not a single full clean run or one-environment pass. Latest selected run blocked by external launcher ANR; lean AOSP full rerun pending.",
+    "scope": "110 initial passes + 109/109 exact targeted AOSP retest; initial 54 source FAIL and 55 NOT_RUN preserved. Not a single full clean run or one-environment pass. Latest selected AOSP rerun 13/13 passed after external launcher ANR; full clean rerun pending.",
     "report": "../automation/reports/walker-retest/",
     "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53054817666",
     "status": "Executed"

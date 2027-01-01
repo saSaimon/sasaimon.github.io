@@ -1,7 +1,7 @@
 {
   "scope": "public personal GitHub source/evidence URL audit",
-  "unique_urls": 162,
-  "verified": 162,
+  "unique_urls": 166,
+  "verified": 166,
   "review": 0,
   "review_links": [],
   "results": [
@@ -337,6 +337,11 @@
     },
     {
       "url": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993899",
+      "status": "PASS",
+      "method": "Exact public Actions run"
+    },
+    {
+      "url": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066709",
       "status": "PASS",
       "method": "Exact public Actions run"
     },
@@ -801,12 +806,27 @@
       "method": "Exact public Actions run"
     },
     {
+      "url": "https://github.com/saSaimon/support-ops-quality-lab/actions/runs/53060756665",
+      "status": "PASS",
+      "method": "Exact public Actions run"
+    },
+    {
       "url": "https://github.com/saSaimon/support-ops-quality-lab/blob/main/docs/DELIVERY-PLAN.md",
       "status": "PASS",
       "method": "Exact public Git tree path"
     },
     {
+      "url": "https://github.com/saSaimon/support-ops-quality-lab/blob/main/reports/incident-response/README.md",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
       "url": "https://github.com/saSaimon/support-ops-quality-lab/blob/main/reports/test-cases.csv",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/support-ops-quality-lab/blob/main/supportlab/incident_response.py",
       "status": "PASS",
       "method": "Exact public Git tree path"
     },

@@ -1,0 +1,16 @@
+﻿trace_id,fixture,step,start_utc,duration_ms,method,path,expected_status,actual_status,response,record_count_after,status_match
+IR-01,baseline,Initial order reports timeout,2027-01-01T00:13:47.941694+00:00,0.458,POST,/orders,504,504,"{""error"": ""simulated upstream timeout"", ""request_id"": ""SYN-TRACE-1""}",1,True
+IR-02,baseline,Read-only same-tenant reconcile,2027-01-01T00:13:47.942252+00:00,0.321,GET,/orders/reconcile?key=ir-stable-key,200,200,"{""order_id"": ""SYN-ORD-1"", ""state"": ""processing""}",1,True
+IR-03,baseline,Controlled same-key original-payload replay,2027-01-01T00:13:47.942583+00:00,0.264,POST,/orders,200,200,"{""order_id"": ""SYN-ORD-1"", ""replay"": true}",1,True
+IR-04,baseline,Reject changed payload with existing key,2027-01-01T00:13:47.942854+00:00,0.223,POST,/orders,409,409,"{""error"": ""key reused with changed payload""}",1,True
+IR-05,baseline,Deny other tenant reconciliation,2027-01-01T00:13:47.943082+00:00,0.198,GET,/orders/reconcile?key=ir-stable-key,404,404,"{""error"": ""not found""}",1,True
+IR-06,baseline,Deny unauthenticated reconciliation,2027-01-01T00:13:47.943284+00:00,0.165,GET,/orders/reconcile?key=ir-stable-key,401,401,"{""error"": ""unauthenticated""}",1,True
+IR-07,unsafe_retry_demo,Original request timeout on first key,2027-01-01T00:13:47.957048+00:00,0.329,POST,/orders,504,504,"{""error"": ""simulated upstream timeout"", ""request_id"": ""SYN-TRACE-1""}",1,True
+IR-08,unsafe_retry_demo,Naive new-key retry represents same business intent,2027-01-01T00:13:47.957383+00:00,0.271,POST,/orders,504,504,"{""error"": ""simulated upstream timeout"", ""request_id"": ""SYN-TRACE-2""}",2,True
+IR-09,unsafe_retry_demo,Reconcile first distinct key,2027-01-01T00:13:47.957658+00:00,0.258,GET,/orders/reconcile?key=lab-key-1,200,200,"{""order_id"": ""SYN-ORD-1"", ""state"": ""processing""}",2,True
+IR-10,unsafe_retry_demo,Reconcile second distinct key,2027-01-01T00:13:47.957924+00:00,0.346,GET,/orders/reconcile?key=lab-key-2,200,200,"{""order_id"": ""SYN-ORD-2"", ""state"": ""processing""}",2,True
+IR-11,candidate,Candidate returns durable created status,2027-01-01T00:13:47.971889+00:00,0.36,POST,/orders,201,201,"{""order_id"": ""SYN-ORD-1"", ""replay"": false, ""state"": ""processing""}",1,True
+IR-12,candidate,Confirm durable state through authorized reconcile,2027-01-01T00:13:47.972257+00:00,0.28,GET,/orders/reconcile?key=candidate-key,200,200,"{""order_id"": ""SYN-ORD-1"", ""state"": ""processing""}",1,True
+IR-13,candidate,Replay original payload remains idempotent,2027-01-01T00:13:47.972542+00:00,0.306,POST,/orders,200,200,"{""order_id"": ""SYN-ORD-1"", ""replay"": true}",1,True
+IR-14,candidate,Reject changed payload,2027-01-01T00:13:47.972854+00:00,0.315,POST,/orders,409,409,"{""error"": ""key reused with changed payload""}",1,True
+IR-15,candidate,Deny foreign tenant,2027-01-01T00:13:47.973173+00:00,0.254,GET,/orders/reconcile?key=candidate-key,404,404,"{""error"": ""not found""}",1,True
