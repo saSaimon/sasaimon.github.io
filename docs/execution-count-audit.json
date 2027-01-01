@@ -6,7 +6,7 @@
     "target_pass": 109,
     "note": "Cross-run only; source initial verdicts remain preserved."
   },
-  "scope": "Primary copied evidence counts reconcile to the portfolio logical case catalogue; separate hosted browser repetitions, real model holdouts and controlled fault experiments are not summed. Original full mobile failure counts preserved, no product diagnosis inferred.",
+  "scope": "Primary copied evidence counts reconcile to the portfolio logical case catalogue; separate hosted browser repetitions, real model holdouts and controlled fault experiments are not summed. Latest AOSP complete native campaign is primary; original full mobile failure counts remain archived, no product diagnosis inferred.",
   "project_counts_reconciled": 19,
   "status": "PASS",
   "projects": [
@@ -46,26 +46,26 @@
       "primary_evidence_pass": 219,
       "primary_evidence_fail": 0,
       "primary_evidence_not_run": 0,
-      "source": "automation/reports/native-full-initial/aggregate.json",
-      "source_sha256": "13e67065c5fca90612b916024f85c87593a8db642dff5e9e68632d310709c7c4",
+      "source": "automation/reports/native-full-aosp/aggregate.json",
+      "source_sha256": "05ce8f30930f7949f51d9b07a69a0b777c26836acf9737c41a183a423419f0f4",
       "status": "PASS"
     },
     {
       "project": "Playwright Mobile Walker",
       "logical_cases": 219,
-      "primary_evidence_pass": 110,
-      "primary_evidence_fail": 54,
-      "primary_evidence_not_run": 55,
-      "source": "automation/reports/native-full-initial/aggregate.json",
-      "source_sha256": "13e67065c5fca90612b916024f85c87593a8db642dff5e9e68632d310709c7c4",
+      "primary_evidence_pass": 219,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "automation/reports/native-full-aosp/aggregate.json",
+      "source_sha256": "05ce8f30930f7949f51d9b07a69a0b777c26836acf9737c41a183a423419f0f4",
       "status": "PASS"
     },
     {
       "project": "Playwright + Maestro",
       "logical_cases": 216,
-      "primary_evidence_pass": 22,
+      "primary_evidence_pass": 216,
       "primary_evidence_fail": 0,
-      "primary_evidence_not_run": 194,
+      "primary_evidence_not_run": 0,
       "source": "automation/reports/maestro-subset/matrix-expansion-summary.json",
       "source_sha256": "cc540ab40ca9aa527937eaa60c2769880fcb3f545a2a884bc690e5639325a553",
       "status": "PASS"

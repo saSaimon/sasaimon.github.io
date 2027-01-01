@@ -1,7 +1,7 @@
 {
   "scope": "local actual Chromium responsive navigation smoke",
-  "case_count": 138,
-  "passed": 138,
+  "case_count": 153,
+  "passed": 153,
   "cases": [
     {
       "viewport": 320,
@@ -215,6 +215,31 @@
     },
     {
       "viewport": 320,
+      "route": "/automation/reports/native-full-aosp/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/automation/reports/maestro-full-native/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/engineering/lab-evidence/microservice-quality-lab/hosted-compose-full/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/engineering/lab-evidence/microservice-quality-lab/hosted-kind-full/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/roles/work-samples/quality-release-decision/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -445,6 +470,31 @@
     },
     {
       "viewport": 390,
+      "route": "/automation/reports/native-full-aosp/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/automation/reports/maestro-full-native/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/engineering/lab-evidence/microservice-quality-lab/hosted-compose-full/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/engineering/lab-evidence/microservice-quality-lab/hosted-kind-full/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/roles/work-samples/quality-release-decision/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -671,6 +721,31 @@
     {
       "viewport": 1440,
       "route": "/engineering/lab-evidence/microservice-quality-lab/deployment-local-bridge/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/automation/reports/native-full-aosp/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/automation/reports/maestro-full-native/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/engineering/lab-evidence/microservice-quality-lab/hosted-compose-full/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/engineering/lab-evidence/microservice-quality-lab/hosted-kind-full/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/roles/work-samples/quality-release-decision/",
       "status": "PASS"
     },
     {

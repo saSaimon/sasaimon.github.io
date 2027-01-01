@@ -1,7 +1,7 @@
 {
   "scope": "public personal GitHub source/evidence URL audit",
-  "unique_urls": 172,
-  "verified": 172,
+  "unique_urls": 176,
+  "verified": 176,
   "review": 0,
   "review_links": [],
   "results": [
@@ -216,7 +216,7 @@
       "method": "Exact public Actions run"
     },
     {
-      "url": "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53061054014",
+      "url": "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53068529273",
       "status": "PASS",
       "method": "Exact public Actions run"
     },
@@ -237,6 +237,11 @@
     },
     {
       "url": "https://github.com/saSaimon/microservice-quality-lab/blob/main/evidence/deployment-static.json",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/microservice-quality-lab/blob/main/evidence/kind-readiness-diagnosis.md",
       "status": "PASS",
       "method": "Exact public Git tree path"
     },
@@ -381,6 +386,11 @@
       "method": "Exact public Actions run"
     },
     {
+      "url": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53068296701",
+      "status": "PASS",
+      "method": "Exact public Actions run"
+    },
+    {
       "url": "https://github.com/saSaimon/orderflow-quality-platform/actions/workflows/orderflow-maestro.yml",
       "status": "PASS",
       "method": "Workflow source file"
@@ -392,6 +402,11 @@
     },
     {
       "url": "https://github.com/saSaimon/orderflow-quality-platform/blob/main/docs/PORTFOLIO_RESULTS.md",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/orderflow-quality-platform/blob/main/evidence/hosted-native-53060066849/raw-shard-reports.zip",
       "status": "PASS",
       "method": "Exact public Git tree path"
     },
@@ -462,6 +477,11 @@
     },
     {
       "url": "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-maestro/evidence/hosted-53048245065-failure.json",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/orderflow-quality-platform/blob/main/suites/playwright-maestro/evidence/hosted-full-53054415080/raw-shard-junit.zip",
       "status": "PASS",
       "method": "Exact public Git tree path"
     },

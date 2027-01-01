@@ -1,0 +1,42 @@
+{
+  "source_commit": "ba73da281d99d5aaa901c13a6bffc7ce30c7fe72",
+  "run_id": 53061054014,
+  "summary": {
+    "project": "Microservice Quality Lab deployment integration",
+    "timestamp_utc": "2027-01-01T00:31:31.566656+00:00",
+    "python": "3.14.11",
+    "manifest_sha256": "34ab9b52fe2afccda62c4b55a0e0970874a5b3a742a68e134198f7df98704845",
+    "deployment_mode": "kind",
+    "scope": "Real disposable kind/Kubernetes pods and mounted PVCs",
+    "full_catalogue": 225,
+    "scheduled": 217,
+    "executed": 217,
+    "passed": 216,
+    "failed": 1,
+    "errors": 0,
+    "not_scheduled_local_mutation_cases": 8,
+    "excluded_case_ids": [
+      "MSQ-218",
+      "MSQ-219",
+      "MSQ-220",
+      "MSQ-221",
+      "MSQ-222",
+      "MSQ-223",
+      "MSQ-224",
+      "MSQ-225"
+    ],
+    "actual_client_http_calls": 432,
+    "final_cross_service_invariants": {
+      "stock_balance": true,
+      "no_orphan_active_reservation": true,
+      "order_reservation_alignment": true
+    },
+    "automation_gate": "BLOCKED"
+  },
+  "report_sha256": "c6005e1b72ec7cb7fefb9a06cfa47b1a290ee89dc9f6826b2af00d57bee25f39",
+  "junit_sha256": "aa9e5af959d0916b5cabb2dcf160922d986eb142de31e821429e8529469f7519",
+  "failed_cases": [
+    "MSQ-213"
+  ],
+  "exact_junit_ids": 217
+}

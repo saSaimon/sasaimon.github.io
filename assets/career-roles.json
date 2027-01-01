@@ -83,15 +83,17 @@
         "title": "Evidence-Based Quality Gate",
         "summary": "Review actual independent synthetic QA outcomes across frameworks, native device risks, AI model evaluation and fault injection. A release reviewer separates product quality, test infrastructure, unexecuted work and human sign-off rather than relying on a pass percentage.",
         "metrics": {
-          "Appium full matrix": "219/219",
-          "Walker first attempt": "110 P · 54 F · 55 NR",
-          "Real model holdout": "80 generations",
-          "Release": "No implied sign-off"
+          "Full Appium AOSP": "219/219",
+          "Full Walker AOSP": "219/219",
+          "Full Maestro prior source": "198/198",
+          "Decision": "HOLD / NO-GO by scope"
         },
-        "report": "../evidence/",
+        "report": "../roles/work-samples/quality-release-decision/",
         "repo": "https://github.com/saSaimon/orderflow-quality-platform",
-        "note": "Illustrative QA leadership decision based on observed synthetic demo results. Walker first attempt is a historical snapshot; see the current evidence directory for targeted retest. Not an actual employer release decision or assertion of product defect.",
-        "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53049470830"
+        "note": "Actual synthetic outcomes and illustrative gates, not a previous employer release decision. Earlier mobile setup failures remain archived; latest native full retests completed as scoped. No product sign-off inferred.",
+        "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849",
+        "secondary_report": "../evidence/",
+        "secondary_label": "All test evidence"
       }
     },
     {

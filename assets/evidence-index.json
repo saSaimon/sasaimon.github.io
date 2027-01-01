@@ -33,31 +33,31 @@
     "title": "Appium + Selenium",
     "group": "Mobile automation",
     "logical_cases": 219,
-    "result": "219/219 full hosted cases passed",
-    "scope": "Four isolated shards; mixed native/browser/API risk cases. Latest selected AOSP rerun 13/13 passed after external launcher ANR; full clean rerun pending.",
-    "report": "../automation/reports/native-full-initial/",
-    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53049470830",
+    "result": "219/219 exact cases in one complete hosted AOSP campaign",
+    "scope": "Four isolated shards per suite, same source and AOSP 34 image family. Mixed Android native/browser/API coverage. Earlier failed Walker first run is preserved.",
+    "report": "../automation/reports/native-full-aosp/",
+    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849",
     "status": "Executed"
   },
   {
     "title": "Playwright Mobile Walker",
     "group": "Mobile automation",
     "logical_cases": 219,
-    "result": "219/219 unique IDs observed PASS across two runs",
-    "scope": "110 initial passes + 109/109 exact targeted AOSP retest; initial 54 source FAIL and 55 NOT_RUN preserved. Not a single full clean run or one-environment pass. Latest selected AOSP rerun 13/13 passed after external launcher ANR; full clean rerun pending.",
-    "report": "../automation/reports/walker-retest/",
-    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53054817666",
+    "result": "219/219 exact cases in one complete hosted AOSP campaign",
+    "scope": "Four isolated shards per suite, same source and AOSP 34 image family. Mixed Android native/browser/API coverage. Earlier failed Walker first run is preserved.",
+    "report": "../automation/reports/native-full-aosp/",
+    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849",
     "status": "Executed"
   },
   {
     "title": "Playwright + Maestro",
     "group": "Mobile automation",
     "logical_cases": 216,
-    "result": "18/18 hosted web/API + 4/4 selected native passed",
-    "scope": "194 expanded native cases unexecuted in corrected subset. Full 198-case hosted matrix now running.",
-    "report": "../automation/#playwright-maestro",
+    "result": "198/198 actual native + separate 18/18 web/API",
+    "scope": "216 genuine native JUnit attachments nested in 198 cases, not extra unique cases. Native full prior source; full post-fix campaign pending.",
+    "report": "../automation/reports/maestro-full-native/",
     "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53054415080",
-    "status": "Partial"
+    "status": "Executed"
   },
   {
     "title": "REST API automation",
@@ -183,10 +183,10 @@
     "title": "Microservice Quality Lab",
     "group": "API & integration",
     "logical_cases": 225,
-    "result": "225/225 standalone cases passed; Compose + kind each 6/6",
-    "scope": "456 HTTP steps standalone. Two separate actual hosted in-network smoke runs with 10 HTTP steps each; not a full container/cluster matrix.",
-    "report": "../engineering/lab-evidence/microservice-quality-lab/",
-    "ci": "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53056178211",
+    "result": "225/225 standalone; Compose 217/217; kind 216/217",
+    "scope": "432 actual HTTP calls per original deployment matrix; 8 standalone-only mutations excluded. Kind MSQ-213 readiness failure retained; bounded readiness correction and full retest pending.",
+    "report": "../engineering/lab-evidence/microservice-quality-lab/hosted-compose-full/",
+    "ci": "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53061053755",
     "status": "Executed"
   }
 ]

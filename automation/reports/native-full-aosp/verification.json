@@ -1,0 +1,171 @@
+{
+  "source_commit": "0c1ef6dc24e635dbed8472a7ad09c7dc1b973f58",
+  "run_id": 53060066849,
+  "suite_summary": {
+    "appium-selenium": {
+      "designed": 219,
+      "passed": 219,
+      "failed": 0,
+      "not_run": 0,
+      "infrastructure_blocked": 0
+    },
+    "playwright-mobile-walker": {
+      "designed": 219,
+      "passed": 219,
+      "failed": 0,
+      "not_run": 0,
+      "infrastructure_blocked": 0
+    }
+  },
+  "aggregate_sha256": "05ce8f30930f7949f51d9b07a69a0b777c26836acf9737c41a183a423419f0f4",
+  "raw_zip_sha256": "472815e22127a359cd91e430647e0ddbd75114101dc3fc3498e73ec82e6fb30d",
+  "shards": [
+    {
+      "suite": "appium-selenium",
+      "shard": 0,
+      "case_count": 55,
+      "manifest_sha256": "87020e550cd5f775ba185e430a6e8e396b49c8b8583aba44aea0ba69973b146d",
+      "report_sha256": "f6f6aa82776c7e72beca63e5cac88091735e4464154ed424aa351c79ada51c6b",
+      "junit_sha256": "578cb7e4d6aad986a593867e7fde691d7d8e18f528e4703896f8e6508e23ae2e",
+      "native_readiness": {
+        "session_attempts": [
+          {
+            "attempt": 1,
+            "result": "READY"
+          }
+        ],
+        "external_launcher_anr_observed": false,
+        "stable_login_samples": 2
+      }
+    },
+    {
+      "suite": "appium-selenium",
+      "shard": 1,
+      "case_count": 55,
+      "manifest_sha256": "87020e550cd5f775ba185e430a6e8e396b49c8b8583aba44aea0ba69973b146d",
+      "report_sha256": "944d9fd5b614b95667acfcc0040492aef27af88aae8de436eb8d8c4699e0670f",
+      "junit_sha256": "bbf2166a48b9c96df2860e02b31f183827000fd8a6d0cfcbe71658f9ae5a84e2",
+      "native_readiness": {
+        "session_attempts": [
+          {
+            "attempt": 1,
+            "result": "READY"
+          }
+        ],
+        "external_launcher_anr_observed": false,
+        "stable_login_samples": 2
+      }
+    },
+    {
+      "suite": "appium-selenium",
+      "shard": 2,
+      "case_count": 55,
+      "manifest_sha256": "87020e550cd5f775ba185e430a6e8e396b49c8b8583aba44aea0ba69973b146d",
+      "report_sha256": "2ee756203754a1caf2aaf79fd19b93fe818cedd92fb756ad8343c1350cc5bacb",
+      "junit_sha256": "87351ece66998c7ba442e812121f0b6782c3bc015fb5d9cca17226247296047a",
+      "native_readiness": {
+        "session_attempts": [
+          {
+            "attempt": 1,
+            "result": "READY"
+          }
+        ],
+        "external_launcher_anr_observed": false,
+        "stable_login_samples": 2
+      }
+    },
+    {
+      "suite": "appium-selenium",
+      "shard": 3,
+      "case_count": 54,
+      "manifest_sha256": "87020e550cd5f775ba185e430a6e8e396b49c8b8583aba44aea0ba69973b146d",
+      "report_sha256": "a877c5acac87a42169be669cec96eb4f72fdc525d0d8509771872a9496879fb4",
+      "junit_sha256": "5a504580fce16ba7d16bb12de190c70bfee05ad2d1b0f9ff9ea02038498918fa",
+      "native_readiness": {
+        "session_attempts": [
+          {
+            "attempt": 1,
+            "result": "READY"
+          }
+        ],
+        "external_launcher_anr_observed": false,
+        "stable_login_samples": 2
+      }
+    },
+    {
+      "suite": "playwright-mobile-walker",
+      "shard": 0,
+      "case_count": 55,
+      "manifest_sha256": "810b43f2d6116c6a2ed5100e3dfc4d66c492d38541fac5bf70d14df5d34ba8ef",
+      "report_sha256": "c5a37aa472d8c2810f06755a62064966038c3c952dde5bb0da3c08bf6063387d",
+      "junit_sha256": "fca653c631a8da28615752e0d403096983265c2d6d933e9b34a7be98dd175410",
+      "native_readiness": {
+        "session_attempts": [
+          {
+            "attempt": 1,
+            "result": "READY"
+          }
+        ],
+        "external_launcher_anr_observed": false,
+        "stable_login_samples": 2
+      }
+    },
+    {
+      "suite": "playwright-mobile-walker",
+      "shard": 1,
+      "case_count": 55,
+      "manifest_sha256": "810b43f2d6116c6a2ed5100e3dfc4d66c492d38541fac5bf70d14df5d34ba8ef",
+      "report_sha256": "ab6d48ae34aa05c2d635569bac4e5c9270a168d6839f15833b7e2143628403f1",
+      "junit_sha256": "fef556414be5767edb97ed4a75bcbd334566acb43e6e08317e684d3533068c4f",
+      "native_readiness": {
+        "session_attempts": [
+          {
+            "attempt": 1,
+            "result": "READY"
+          }
+        ],
+        "external_launcher_anr_observed": false,
+        "stable_login_samples": 2
+      }
+    },
+    {
+      "suite": "playwright-mobile-walker",
+      "shard": 2,
+      "case_count": 55,
+      "manifest_sha256": "810b43f2d6116c6a2ed5100e3dfc4d66c492d38541fac5bf70d14df5d34ba8ef",
+      "report_sha256": "fc10603ce385c77f8e263649187e128b1a49f740261fcbc6b45d8c3a4d90b6ea",
+      "junit_sha256": "6b2aed80e5db87004dc89a067c754c1e6c75b6e8ef1642b6168f037fe54d81c5",
+      "native_readiness": {
+        "session_attempts": [
+          {
+            "attempt": 1,
+            "result": "READY"
+          }
+        ],
+        "external_launcher_anr_observed": false,
+        "stable_login_samples": 2
+      }
+    },
+    {
+      "suite": "playwright-mobile-walker",
+      "shard": 3,
+      "case_count": 54,
+      "manifest_sha256": "810b43f2d6116c6a2ed5100e3dfc4d66c492d38541fac5bf70d14df5d34ba8ef",
+      "report_sha256": "0c50f505eea2f51f94de7ed8d0d4ac24cb2b53a708d1b47972ea61ea7150eef7",
+      "junit_sha256": "8d263d855dd9f829cff6bc25cde2f76ecf4fce8da2c7601059d43304f222e077",
+      "native_readiness": {
+        "session_attempts": [
+          {
+            "attempt": 1,
+            "result": "READY"
+          }
+        ],
+        "external_launcher_anr_observed": false,
+        "stable_login_samples": 2
+      }
+    }
+  ],
+  "verified_exact_ids": 438,
+  "verified_junit_testcases": 438,
+  "scope": "Eight isolated hosted AOSP 34 shards; same source and image family. Original historical failure/retest retained. Mixed native/browser/API contract coverage, not 438 unique physical-device UI flows."
+}

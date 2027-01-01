@@ -406,19 +406,27 @@
       "tag": "Gateway · HTTP integration · distributed state",
       "summary": "Independent three-service QA fixture with inventory, order and gateway processes, separate SQLite stores, concurrent idempotency, failure compensation and recovery.",
       "repo": "https://github.com/saSaimon/microservice-quality-lab",
-      "status": "225/225 standalone cases passed; actual hosted Docker Compose and disposable Kubernetes smoke each 6/6",
+      "status": "225/225 standalone, 217/217 actual Compose, 216/217 actual kind (one readiness failure; corrected retest pending).",
       "evidence": [
+        [
+          "Actual Docker Compose full matrix 217/217",
+          "../engineering/lab-evidence/microservice-quality-lab/hosted-compose-full/"
+        ],
+        [
+          "Actual kind full matrix 216/217 · retained failure",
+          "../engineering/lab-evidence/microservice-quality-lab/hosted-kind-full/"
+        ],
+        [
+          "Diagnosis of MSQ-213",
+          "https://github.com/saSaimon/microservice-quality-lab/blob/main/evidence/kind-readiness-diagnosis.md"
+        ],
+        [
+          "Corrected kind full rerun",
+          "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53068529273"
+        ],
         [
           "217/217 locally verified deployment adapter (not Kubernetes)",
           "../engineering/lab-evidence/microservice-quality-lab/deployment-local-bridge/"
-        ],
-        [
-          "Full Compose workflow (pending)",
-          "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53061053755"
-        ],
-        [
-          "Full kind workflow (pending)",
-          "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53061054014"
         ],
         [
           "Interactive 225-case report",
@@ -475,9 +483,9 @@
         "Three real separate local HTTP subprocesses: gateway, orders and inventory; orders and inventory own separate SQLite stores. Independently reconciled stock balances, active reservation ownership and order alignment.",
         "Actual local dependency stop/restart, timeout before and after commit, controlled compensation on ambiguous responses, failed writes, concurrent eight-request same-key probes and competing final-stock requests.",
         "Scoped Docker Compose services and a single-replica disposable kind Kubernetes cluster. Both hosted in-network smoke runs passed 6/6 distinct checks and 10 HTTP steps each, verifying health, create, replay, stock reservation, tenant isolation and cancellation/release.",
-        "217 deployment-compatible existing case IDs verified through local external-probe adapter (432 HTTP calls), with eight local-only mutation cases explicitly excluded. Actual full hosted Compose and kind matrix execution pending; previous six-check deployment smokes remain distinct."
+        "217 deployment-compatible existing case IDs verified through local external-probe adapter (432 HTTP calls), with eight local-only mutation cases explicitly excluded. Actual hosted Compose 217/217, initial kind 216/217; 432 HTTP calls each. Kind case MSQ-213 found gateway not-ready after dependency rollout; a bounded end-to-end readiness correction is locally verified, hosted retest pending. Prior six-check deployment smokes remain distinct."
       ],
-      "limitations": "225/225 standalone cases passed on Python 3.14 and 3.15 locally and hosted, 456 client-facing HTTP steps per run. Actual Docker Compose and isolated kind Kubernetes smokes are separate 6/6 tests with 10 requests each, not the full 225 cases in a cluster. Three deployments observed ready; disposable cluster deleted. Educational synthetic sample, not production deployment, prior Kubernetes employment, distributed transaction or SLA.",
+      "limitations": "225/225 standalone cases passed on Python 3.14 and 3.15 locally and hosted, 456 client-facing HTTP steps per run. Actual Docker Compose and isolated kind Kubernetes smokes are separate 6/6 tests with 10 requests each, not the full 225 cases in a cluster. Three deployments observed ready; disposable cluster deleted. Educational synthetic sample, not production deployment, prior Kubernetes employment, distributed transaction or SLA. The original full kind matrix failed one recovery case, despite all final cross-service invariants passing. No product or production sign-off inferred from correction before hosted retest.",
       "related": [
         [
           "Automation evidence",

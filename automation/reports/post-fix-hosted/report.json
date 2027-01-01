@@ -204,7 +204,7 @@
   "blocked_run": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993806",
   "infra_correction_commit": "0c1ef6dc24e635dbed8472a7ad09c7dc1b973f58",
   "native_rerun": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849",
-  "release_gate": "HOLD: fresh native environment result pending; no production sign-off.",
+  "release_gate": "HOLD: current source full Maestro retest pending, no production sign-off.",
   "maestro_selected_native": {
     "selected_ids": [
       "XM-020",
@@ -275,5 +275,13 @@
     ],
     "legacy_appium_passed": 4,
     "legacy_walker_passed": 3
+  },
+  "subsequent_native_full_campaign": {
+    "run": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849",
+    "source_commit": "0c1ef6dc24e635dbed8472a7ad09c7dc1b973f58",
+    "appium_selenium_passed": 219,
+    "walker_passed": 219,
+    "independent_shards": 8,
+    "scope": "Latest full AOSP campaign passed, original Google APIs environment failure preserved."
   }
 }

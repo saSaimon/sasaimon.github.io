@@ -137,15 +137,19 @@
       "tag": "Android · Appium · Selenium",
       "summary": "Native mobile interaction paired with browser and independent API verification of the same order lifecycle.",
       "path": "suites/appium-selenium",
-      "status": "219/219 full hosted mixed native/browser/API risk cases passed, four isolated shards Latest AOSP selected rerun 13/13 passed after external launcher ANR; new full run pending.",
+      "status": "219/219 full single-campaign hosted AOSP mixed native/browser/API logical cases passed; four isolated shards per framework. Historical initial failure/retest retained separately.",
       "evidence": [
+        [
+          "Verified full AOSP matrix & raw artifact index",
+          "reports/native-full-aosp/"
+        ],
+        [
+          "Successful full 438-case hosted campaign",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849"
+        ],
         [
           "Passing AOSP selected rerun",
           "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066709"
-        ],
-        [
-          "Current full native rerun",
-          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849"
         ],
         [
           "Post-fix setup diagnosis",
@@ -196,15 +200,19 @@
       "tag": "Python · Appium · YAML · Playwright",
       "summary": "Declarative mobile steps, accessibility locators and web-to-mobile state verification using a clean-room Walker.",
       "path": "suites/playwright-mobile-walker",
-      "status": "219 unique IDs observed PASS across initial 110 passes and 109/109 targeted AOSP retest; first run 54 FAIL/55 NOT_RUN retained. Not a single full clean run. Latest AOSP selected rerun 13/13 passed after external launcher ANR; new full run pending.",
+      "status": "219/219 full single-campaign hosted AOSP mixed native/browser/API logical cases passed; four isolated shards per framework. Historical initial failure/retest retained separately.",
       "evidence": [
+        [
+          "Verified full AOSP matrix & raw artifact index",
+          "reports/native-full-aosp/"
+        ],
+        [
+          "Successful full 438-case hosted campaign",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849"
+        ],
         [
           "Passing AOSP selected rerun",
           "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066709"
-        ],
-        [
-          "Current full native rerun",
-          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849"
         ],
         [
           "Post-fix setup diagnosis",
@@ -263,11 +271,19 @@
       "tag": "TypeScript · Playwright · Maestro",
       "summary": "Browser-created order verified and cancelled through a native mobile flow, reconciled through API and browser.",
       "path": "suites/playwright-maestro",
-      "status": "216 new logical cases; 18/18 hosted web/API and 4/4 selected native passed after Android readiness fix; 194 native not yet run",
+      "status": "198/198 full hosted native cross-surface cases; 216 actual native JUnit attachments. Separate 18/18 browser/API cases; full post-fix rerun pending.",
       "evidence": [
         [
-          "Full native campaign (running)",
+          "Verified full 198 native case matrix",
+          "reports/maestro-full-native/"
+        ],
+        [
+          "Successful prior-source full campaign",
           "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53054415080"
+        ],
+        [
+          "Post-fix full campaign",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53068296701"
         ],
         [
           "Case inventory",
