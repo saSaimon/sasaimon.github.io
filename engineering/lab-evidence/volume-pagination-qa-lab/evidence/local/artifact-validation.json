@@ -1,0 +1,10 @@
+{
+  "json_csv_junit_agree": true,
+  "unique_cases": 243,
+  "baseline_checks": 1371,
+  "indexed_checks": 1371,
+  "adjacent_pairs": 6,
+  "detected_mutations": 6,
+  "html_artifact_links": 9,
+  "gate": "PASS"
+}

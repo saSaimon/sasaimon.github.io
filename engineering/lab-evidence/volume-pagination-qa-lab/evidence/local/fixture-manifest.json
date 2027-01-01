@@ -1,0 +1,21 @@
+{
+  "synthetic": true,
+  "seed_version": "deterministic-v1",
+  "total": 100003,
+  "tenant_status": {
+    "A": {
+      "active": 26668,
+      "inactive": 6667
+    },
+    "B": {
+      "active": 26667,
+      "inactive": 6667
+    },
+    "C": {
+      "active": 26667,
+      "inactive": 6667
+    }
+  },
+  "seed_sha256": "b941dbc534d026d116176ba8244619275fa0be14453fe36e2d16b2912855b0f5",
+  "schema": "id, tenant, status, label, rank"
+}

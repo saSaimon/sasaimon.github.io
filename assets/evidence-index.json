@@ -188,5 +188,25 @@
     "report": "../engineering/lab-evidence/microservice-quality-lab/hosted-kind-recovery/",
     "ci": "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53068529273",
     "status": "Executed"
+  },
+  {
+    "title": "Volume & Pagination QA Lab",
+    "group": "API & performance",
+    "logical_cases": 243,
+    "result": "243/243 twice, baseline and indexed; 100,003 synthetic rows",
+    "scope": "1,371 checks per clean phase, read-only file/content verification, six detected faults; actual local+hosted, distinct from load/performance capacity.",
+    "report": "../engineering/lab-evidence/volume-pagination-qa-lab/",
+    "ci": "https://github.com/saSaimon/volume-pagination-qa-lab/actions/runs/53074508277",
+    "status": "Executed"
+  },
+  {
+    "title": "RAG Retrieval Quality Lab",
+    "group": "AI quality engineering",
+    "logical_cases": 216,
+    "result": "Actual BM25 180/216, offline BGE 192/216",
+    "scope": "132 synthetic records, 216 frozen queries; two retrieval methods, dense 88.89% Recall@3, 24 failed contracts. Hosted lexical-only; no human-reviewed gold or release approval.",
+    "report": "../engineering/lab-evidence/rag-retrieval-quality-lab/",
+    "ci": "https://github.com/saSaimon/rag-retrieval-quality-lab/actions/runs/53074582699",
+    "status": "Release blocked"
   }
 ]

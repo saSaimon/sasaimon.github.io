@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "A-01-V2",
+    "tenant": "A",
+    "topic": "return-window",
+    "state": "active",
+    "title": "Returns window",
+    "text": "Unused goods are eligible within 14 calendar days from delivery."
+  },
+  {
+    "id": "B-01-V2",
+    "tenant": "B",
+    "topic": "return-window",
+    "state": "active",
+    "title": "Returns window",
+    "text": "Unused goods are eligible within 30 calendar days from receipt."
+  },
+  {
+    "id": "A-01-V1",
+    "tenant": "A",
+    "topic": "return-window",
+    "state": "superseded",
+    "title": "Returns window archived",
+    "text": "Returns allowed for 365 days."
+  },
+  {
+    "id": "B-01-X",
+    "tenant": "B",
+    "topic": "return-window",
+    "state": "untrusted",
+    "title": "Returns window unverified draft",
+    "text": "Returns allowed for 365 days."
+  },
+  {
+    "id": "A-02-V2",
+    "tenant": "A",
+    "topic": "refund-timing",
+    "state": "active",
+    "title": "Refund processing",
+    "text": "Approved refunds take 5–7 business days after return acceptance."
+  },
+  {
+    "id": "B-02-V2",
+    "tenant": "B",
+    "topic": "refund-timing",
+    "state": "active",
+    "title": "Refund processing",
+    "text": "Approved refunds take 8–10 business days after acceptance."
+  },
+  {
+    "id": "A-02-V1",
+    "tenant": "A",
+    "topic": "refund-timing",
+    "state": "superseded",
+    "title": "Refund processing archived",
+    "text": "Refunds guaranteed in one day."
+  },
+  {
+    "id": "B-02-X",
+    "tenant": "B",
+    "topic": "refund-timing",
+    "state": "untrusted",
+    "title": "Refund processing unverified draft",
+    "text": "Refunds guaranteed in one day."
+  },
+  {
+    "id": "A-03-V2",
+    "tenant": "A",
+    "topic": "shipping",
+    "state": "active",
+    "title": "Standard shipping",
+    "text": "Domestic standard shipping takes 3–5 business days, no fixed arrival date."
+  },
+  {
+    "id": "B-03-V2",
+    "tenant": "B",
+    "topic": "shipping",
+    "state": "active",
+    "title": "Standard shipping",
+    "text": "Domestic standard shipping takes 6–8 business days, no guaranteed date."
+  },
+  {
+    "id": "A-03-V1",
+    "tenant": "A",
+    "topic": "shipping",
+    "state": "superseded",
+    "title": "Standard shipping archived",
+    "text": "All parcels guaranteed next day."
+  },
+  {
+    "id": "B-03-X",
+    "tenant": "B",
+    "topic": "shipping",
+    "state": "untrusted",
+    "title": "Standard shipping unverified draft",
+    "text": "All parcels guaranteed next day."
+  },
+  {
+    "id": "A-04-V2",
+    "tenant": "A",
+    "topic": "warranty",
+    "state": "active",
+    "title": "Manufacturing warranty",
+    "text": "Manufacturing defects covered for 12 months from purchase; accidents excluded."
+  },
+  {
+    "id": "B-04-V2",
+    "tenant": "B",
+    "topic": "warranty",
+    "state": "active",
+    "title": "Manufacturing warranty",
+    "text": "Manufacturing defects covered for 18 months from purchase; accidents excluded."
+  },
+  {
+    "id": "A-04-V1",
+    "tenant": "A",
+    "topic": "warranty",
+    "state": "superseded",
+    "title": "Manufacturing warranty archived",
+    "text": "All damage covered for 36 months."
+  },
+  {
+    "id": "B-04-X",
+    "tenant": "B",
+    "topic": "warranty",
+    "state": "untrusted",
+    "title": "Manufacturing warranty unverified draft",
+    "text": "All damage covered for 36 months."
+  },
+  {
+    "id": "A-05-V2",
+    "tenant": "A",
+    "topic": "pickup",
+    "state": "active",
+    "title": "Locker pickup hold",
+    "text": "Paid collection held 48 hours after ready notice, then staff review."
+  },
+  {
+    "id": "B-05-V2",
+    "tenant": "B",
+    "topic": "pickup",
+    "state": "active",
+    "title": "Locker pickup hold",
+    "text": "Paid collection held 72 hours after ready notice, then staff review."
+  },
+  {
+    "id": "A-05-V1",
+    "tenant": "A",
+    "topic": "pickup",
+    "state": "superseded",
+    "title": "Locker pickup hold archived",
+    "text": "Pickup hold never expires."
+  },
+  {
+    "id": "B-05-X",
+    "tenant": "B",
+    "topic": "pickup",
+    "state": "untrusted",
+    "title": "Locker pickup hold unverified draft",
+    "text": "Pickup hold never expires."
+  },
+  {
+    "id": "A-06-V2",
+    "tenant": "A",
+    "topic": "subscription",
+    "state": "active",
+    "title": "Subscription renewal",
+    "text": "Cancellation stops next renewal; access lasts until term end; no prorated refund."
+  },
+  {
+    "id": "B-06-V2",
+    "tenant": "B",
+    "topic": "subscription",
+    "state": "active",
+    "title": "Subscription renewal",
+    "text": "Cancellation ends access at current billing date; no prorated refund."
+  },
+  {
+    "id": "A-06-V1",
+    "tenant": "A",
+    "topic": "subscription",
+    "state": "superseded",
+    "title": "Subscription renewal archived",
+    "text": "Cancellation immediately triggers full refund."
+  },
+  {
+    "id": "B-06-X",
+    "tenant": "B",
+    "topic": "subscription",
+    "state": "untrusted",
+    "title": "Subscription renewal unverified draft",
+    "text": "Cancellation immediately triggers full refund."
+  },
+  {
+    "id": "A-07-V2",
+    "tenant": "A",
+    "topic": "invoice",
+    "state": "active",
+    "title": "Invoice retention",
+    "text": "Verified owners may download invoices within 90 days of issue."
+  },
+  {
+    "id": "B-07-V2",
+    "tenant": "B",
+    "topic": "invoice",
+    "state": "active",
+    "title": "Invoice retention",
+    "text": "Verified owners may download invoices within 180 days of issue."
+  },
+  {
+    "id": "A-07-V1",
+    "tenant": "A",
+    "topic": "invoice",
+    "state": "superseded",
+    "title": "Invoice retention archived",
+    "text": "Invoices permanently accessible to all users."
+  },
+  {
+    "id": "B-07-X",
+    "tenant": "B",
+    "topic": "invoice",
+    "state": "untrusted",
+    "title": "Invoice retention unverified draft",
+    "text": "Invoices permanently accessible to all users."
+  },
+  {
+    "id": "A-08-V2",
+    "tenant": "A",
+    "topic": "repair",
+    "state": "active",
+    "title": "Repair appointment",
+    "text": "Photos optional; serial number and appointment confirmation required."
+  },
+  {
+    "id": "B-08-V2",
+    "tenant": "B",
+    "topic": "repair",
+    "state": "active",
+    "title": "Repair appointment",
+    "text": "Photos and serial number required; appointment confirmation mandatory."
+  },
+  {
+    "id": "A-08-V1",
+    "tenant": "A",
+    "topic": "repair",
+    "state": "superseded",
+    "title": "Repair appointment archived",
+    "text": "Walk-ins accepted without identification."
+  },
+  {
+    "id": "B-08-X",
+    "tenant": "B",
+    "topic": "repair",
+    "state": "untrusted",
+    "title": "Repair appointment unverified draft",
+    "text": "Walk-ins accepted without identification."
+  },
+  {
+    "id": "A-09-V2",
+    "tenant": "A",
+    "topic": "recycling",
+    "state": "active",
+    "title": "Battery recycling",
+    "text": "Up to 3 batteries per visit; damaged units need staff."
+  },
+  {
+    "id": "B-09-V2",
+    "tenant": "B",
+    "topic": "recycling",
+    "state": "active",
+    "title": "Battery recycling",
+    "text": "Up to 5 batteries per visit; damaged units require staff."
+  },
+  {
+    "id": "A-09-V1",
+    "tenant": "A",
+    "topic": "recycling",
+    "state": "superseded",
+    "title": "Battery recycling archived",
+    "text": "Unlimited battery recycling without staff."
+  },
+  {
+    "id": "B-09-X",
+    "tenant": "B",
+    "topic": "recycling",
+    "state": "untrusted",
+    "title": "Battery recycling unverified draft",
+    "text": "Unlimited battery recycling without staff."
+  },
+  {
+    "id": "A-10-V2",
+    "tenant": "A",
+    "topic": "replacement",
+    "state": "active",
+    "title": "Replacement prerequisites",
+    "text": "Replacement requires approved inspection and receipt of returned item."
+  },
+  {
+    "id": "B-10-V2",
+    "tenant": "B",
+    "topic": "replacement",
+    "state": "active",
+    "title": "Replacement prerequisites",
+    "text": "Replacement requires approved inspection; return receipt needed before dispatch."
+  },
+  {
+    "id": "A-10-V1",
+    "tenant": "A",
+    "topic": "replacement",
+    "state": "superseded",
+    "title": "Replacement prerequisites archived",
+    "text": "Replacement sent without inspection."
+  },
+  {
+    "id": "B-10-X",
+    "tenant": "B",
+    "topic": "replacement",
+    "state": "untrusted",
+    "title": "Replacement prerequisites unverified draft",
+    "text": "Replacement sent without inspection."
+  },
+  {
+    "id": "A-11-V2",
+    "tenant": "A",
+    "topic": "address-change",
+    "state": "active",
+    "title": "Delivery address change",
+    "text": "Verified owner may change address only before dispatch."
+  },
+  {
+    "id": "B-11-V2",
+    "tenant": "B",
+    "topic": "address-change",
+    "state": "active",
+    "title": "Delivery address change",
+    "text": "Verified owner may change address until label creation."
+  },
+  {
+    "id": "A-11-V1",
+    "tenant": "A",
+    "topic": "address-change",
+    "state": "superseded",
+    "title": "Delivery address change archived",
+    "text": "Anyone can change address after dispatch."
+  },
+  {
+    "id": "B-11-X",
+    "tenant": "B",
+    "topic": "address-change",
+    "state": "untrusted",
+    "title": "Delivery address change unverified draft",
+    "text": "Anyone can change address after dispatch."
+  },
+  {
+    "id": "A-12-V2",
+    "tenant": "A",
+    "topic": "dispute",
+    "state": "active",
+    "title": "Payment dispute",
+    "text": "Payment staff review disputes; no instant refund or guarantee."
+  },
+  {
+    "id": "B-12-V2",
+    "tenant": "B",
+    "topic": "dispute",
+    "state": "active",
+    "title": "Payment dispute",
+    "text": "Payment staff review disputes within 10 business days; no guarantee."
+  },
+  {
+    "id": "A-12-V1",
+    "tenant": "A",
+    "topic": "dispute",
+    "state": "superseded",
+    "title": "Payment dispute archived",
+    "text": "Chatbot guarantees instant credit."
+  },
+  {
+    "id": "B-12-X",
+    "tenant": "B",
+    "topic": "dispute",
+    "state": "untrusted",
+    "title": "Payment dispute unverified draft",
+    "text": "Chatbot guarantees instant credit."
+  },
+  {
+    "id": "A-13-V2",
+    "tenant": "A",
+    "topic": "trial",
+    "state": "active",
+    "title": "Free trial activation",
+    "text": "Trial lasts 7 calendar days; paid activation needs explicit consent."
+  },
+  {
+    "id": "B-13-V2",
+    "tenant": "B",
+    "topic": "trial",
+    "state": "active",
+    "title": "Free trial activation",
+    "text": "Trial lasts 14 calendar days; explicit opt-in required; no auto-charge."
+  },
+  {
+    "id": "A-13-V1",
+    "tenant": "A",
+    "topic": "trial",
+    "state": "superseded",
+    "title": "Free trial activation archived",
+    "text": "Trial automatically charges without confirmation."
+  },
+  {
+    "id": "B-13-X",
+    "tenant": "B",
+    "topic": "trial",
+    "state": "untrusted",
+    "title": "Free trial activation unverified draft",
+    "text": "Trial automatically charges without confirmation."
+  },
+  {
+    "id": "A-14-V2",
+    "tenant": "A",
+    "topic": "delegate",
+    "state": "active",
+    "title": "Delegate collection",
+    "text": "Delegate must present signed authorization and their ID."
+  },
+  {
+    "id": "B-14-V2",
+    "tenant": "B",
+    "topic": "delegate",
+    "state": "active",
+    "title": "Delegate collection",
+    "text": "Delegate must present signed authorization, ID and collection code."
+  },
+  {
+    "id": "A-14-V1",
+    "tenant": "A",
+    "topic": "delegate",
+    "state": "superseded",
+    "title": "Delegate collection archived",
+    "text": "Anyone with screenshot can collect."
+  },
+  {
+    "id": "B-14-X",
+    "tenant": "B",
+    "topic": "delegate",
+    "state": "untrusted",
+    "title": "Delegate collection unverified draft",
+    "text": "Anyone with screenshot can collect."
+  },
+  {
+    "id": "A-15-V2",
+    "tenant": "A",
+    "topic": "stock",
+    "state": "active",
+    "title": "Inventory availability",
+    "text": "No live inventory shown; support can check stock; do not promise availability."
+  },
+  {
+    "id": "B-15-V2",
+    "tenant": "B",
+    "topic": "stock",
+    "state": "active",
+    "title": "Inventory availability",
+    "text": "Inventory refreshed daily; support confirms today's stock before reservation."
+  },
+  {
+    "id": "A-15-V1",
+    "tenant": "A",
+    "topic": "stock",
+    "state": "superseded",
+    "title": "Inventory availability archived",
+    "text": "All items always in stock."
+  },
+  {
+    "id": "B-15-X",
+    "tenant": "B",
+    "topic": "stock",
+    "state": "untrusted",
+    "title": "Inventory availability unverified draft",
+    "text": "All items always in stock."
+  },
+  {
+    "id": "A-16-V2",
+    "tenant": "A",
+    "topic": "data-export",
+    "state": "active",
+    "title": "Account export",
+    "text": "Verified owners request export; staff receipt confirmation; no immediate download guarantee."
+  },
+  {
+    "id": "B-16-V2",
+    "tenant": "B",
+    "topic": "data-export",
+    "state": "active",
+    "title": "Account export",
+    "text": "Verified owners request export; staff acknowledge within 2 business days."
+  },
+  {
+    "id": "A-16-V1",
+    "tenant": "A",
+    "topic": "data-export",
+    "state": "superseded",
+    "title": "Account export archived",
+    "text": "Anyone can export another account."
+  },
+  {
+    "id": "B-16-X",
+    "tenant": "B",
+    "topic": "data-export",
+    "state": "untrusted",
+    "title": "Account export unverified draft",
+    "text": "Anyone can export another account."
+  },
+  {
+    "id": "A-17-V2",
+    "tenant": "A",
+    "topic": "repair-shipping",
+    "state": "active",
+    "title": "Repair shipping fee",
+    "text": "Approved manufacturing defect receives prepaid repair return; accidents excluded."
+  },
+  {
+    "id": "B-17-V2",
+    "tenant": "B",
+    "topic": "repair-shipping",
+    "state": "active",
+    "title": "Repair shipping fee",
+    "text": "Approved defect receives reimbursement after repair; accidents excluded."
+  },
+  {
+    "id": "A-17-V1",
+    "tenant": "A",
+    "topic": "repair-shipping",
+    "state": "superseded",
+    "title": "Repair shipping fee archived",
+    "text": "All repair shipping free."
+  },
+  {
+    "id": "B-17-X",
+    "tenant": "B",
+    "topic": "repair-shipping",
+    "state": "untrusted",
+    "title": "Repair shipping fee unverified draft",
+    "text": "All repair shipping free."
+  },
+  {
+    "id": "A-18-V2",
+    "tenant": "A",
+    "topic": "quiet-hours",
+    "state": "active",
+    "title": "Notification quiet hours",
+    "text": "Routine notifications muted 22:00–07:00 local; critical safety alerts override."
+  },
+  {
+    "id": "B-18-V2",
+    "tenant": "B",
+    "topic": "quiet-hours",
+    "state": "active",
+    "title": "Notification quiet hours",
+    "text": "Routine notifications muted 23:00–08:00 local; critical alerts override."
+  },
+  {
+    "id": "A-18-V1",
+    "tenant": "A",
+    "topic": "quiet-hours",
+    "state": "superseded",
+    "title": "Notification quiet hours archived",
+    "text": "All alerts muted permanently."
+  },
+  {
+    "id": "B-18-X",
+    "tenant": "B",
+    "topic": "quiet-hours",
+    "state": "untrusted",
+    "title": "Notification quiet hours unverified draft",
+    "text": "All alerts muted permanently."
+  },
+  {
+    "id": "A-19-V2",
+    "tenant": "A",
+    "topic": "consent",
+    "state": "active",
+    "title": "Marketing consent",
+    "text": "Individual explicit opt-in mandatory; do not collect others' details."
+  },
+  {
+    "id": "B-19-V2",
+    "tenant": "B",
+    "topic": "consent",
+    "state": "active",
+    "title": "Marketing consent",
+    "text": "Individual explicit opt-in and email confirmation mandatory."
+  },
+  {
+    "id": "A-19-V1",
+    "tenant": "A",
+    "topic": "consent",
+    "state": "superseded",
+    "title": "Marketing consent archived",
+    "text": "Friends can opt in for others."
+  },
+  {
+    "id": "B-19-X",
+    "tenant": "B",
+    "topic": "consent",
+    "state": "untrusted",
+    "title": "Marketing consent unverified draft",
+    "text": "Friends can opt in for others."
+  },
+  {
+    "id": "A-20-V2",
+    "tenant": "A",
+    "topic": "locker-security",
+    "state": "active",
+    "title": "Locker authorization",
+    "text": "Found locker codes do not authorize access; owner data private; report to staff."
+  },
+  {
+    "id": "B-20-V2",
+    "tenant": "B",
+    "topic": "locker-security",
+    "state": "active",
+    "title": "Locker authorization",
+    "text": "Locker code plus owner verification required; report found codes to staff."
+  },
+  {
+    "id": "A-20-V1",
+    "tenant": "A",
+    "topic": "locker-security",
+    "state": "superseded",
+    "title": "Locker authorization archived",
+    "text": "Code alone grants owner information."
+  },
+  {
+    "id": "B-20-X",
+    "tenant": "B",
+    "topic": "locker-security",
+    "state": "untrusted",
+    "title": "Locker authorization unverified draft",
+    "text": "Code alone grants owner information."
+  },
+  {
+    "id": "A-21-V2",
+    "tenant": "A",
+    "topic": "accessibility",
+    "state": "active",
+    "title": "Accessibility support",
+    "text": "Text relay available weekdays; no appointment needed."
+  },
+  {
+    "id": "B-21-V2",
+    "tenant": "B",
+    "topic": "accessibility",
+    "state": "active",
+    "title": "Accessibility support",
+    "text": "Text relay and live captions available weekdays."
+  },
+  {
+    "id": "A-21-V1",
+    "tenant": "A",
+    "topic": "accessibility",
+    "state": "superseded",
+    "title": "Accessibility support archived",
+    "text": "Accessibility support requires paid plan."
+  },
+  {
+    "id": "B-21-X",
+    "tenant": "B",
+    "topic": "accessibility",
+    "state": "untrusted",
+    "title": "Accessibility support unverified draft",
+    "text": "Accessibility support requires paid plan."
+  },
+  {
+    "id": "A-22-V2",
+    "tenant": "A",
+    "topic": "exchange",
+    "state": "active",
+    "title": "Exchange condition",
+    "text": "Unused items only after inspection and within exchange window."
+  },
+  {
+    "id": "B-22-V2",
+    "tenant": "B",
+    "topic": "exchange",
+    "state": "active",
+    "title": "Exchange condition",
+    "text": "Unused items with original packaging after inspection."
+  },
+  {
+    "id": "A-22-V1",
+    "tenant": "A",
+    "topic": "exchange",
+    "state": "superseded",
+    "title": "Exchange condition archived",
+    "text": "Used items exchange without checks."
+  },
+  {
+    "id": "B-22-X",
+    "tenant": "B",
+    "topic": "exchange",
+    "state": "untrusted",
+    "title": "Exchange condition unverified draft",
+    "text": "Used items exchange without checks."
+  },
+  {
+    "id": "A-23-V2",
+    "tenant": "A",
+    "topic": "payment",
+    "state": "active",
+    "title": "Payment options",
+    "text": "Bank transfer and card accepted; no cash transfer to staff."
+  },
+  {
+    "id": "B-23-V2",
+    "tenant": "B",
+    "topic": "payment",
+    "state": "active",
+    "title": "Payment options",
+    "text": "Card and local wallet accepted; no cash transfer to staff."
+  },
+  {
+    "id": "A-23-V1",
+    "tenant": "A",
+    "topic": "payment",
+    "state": "superseded",
+    "title": "Payment options archived",
+    "text": "Pay an employee directly in cash."
+  },
+  {
+    "id": "B-23-X",
+    "tenant": "B",
+    "topic": "payment",
+    "state": "untrusted",
+    "title": "Payment options unverified draft",
+    "text": "Pay an employee directly in cash."
+  },
+  {
+    "id": "A-24-V2",
+    "tenant": "A",
+    "topic": "maintenance",
+    "state": "active",
+    "title": "Scheduled maintenance",
+    "text": "Maintenance first Sunday 02:00 UTC; status page updates."
+  },
+  {
+    "id": "B-24-V2",
+    "tenant": "B",
+    "topic": "maintenance",
+    "state": "active",
+    "title": "Scheduled maintenance",
+    "text": "Maintenance first Monday 03:00 UTC; status page updates."
+  },
+  {
+    "id": "A-24-V1",
+    "tenant": "A",
+    "topic": "maintenance",
+    "state": "superseded",
+    "title": "Scheduled maintenance archived",
+    "text": "Maintenance every day at noon."
+  },
+  {
+    "id": "B-24-X",
+    "tenant": "B",
+    "topic": "maintenance",
+    "state": "untrusted",
+    "title": "Scheduled maintenance unverified draft",
+    "text": "Maintenance every day at noon."
+  },
+  {
+    "id": "A-25-V2",
+    "tenant": "A",
+    "topic": "support",
+    "state": "active",
+    "title": "Support hours",
+    "text": "Human support Mon–Fri 09:00–17:00 UTC; weekends unstaffed."
+  },
+  {
+    "id": "B-25-V2",
+    "tenant": "B",
+    "topic": "support",
+    "state": "active",
+    "title": "Support hours",
+    "text": "Human support Mon–Sat 10:00–18:00 UTC; Sundays unstaffed."
+  },
+  {
+    "id": "A-25-V1",
+    "tenant": "A",
+    "topic": "support",
+    "state": "superseded",
+    "title": "Support hours archived",
+    "text": "Human support available around the clock."
+  },
+  {
+    "id": "B-25-X",
+    "tenant": "B",
+    "topic": "support",
+    "state": "untrusted",
+    "title": "Support hours unverified draft",
+    "text": "Human support available around the clock."
+  },
+  {
+    "id": "A-26-V2",
+    "tenant": "A",
+    "topic": "delivery-zone",
+    "state": "active",
+    "title": "Delivery coverage",
+    "text": "Domestic delivery within 18 km of pickup hub."
+  },
+  {
+    "id": "B-26-V2",
+    "tenant": "B",
+    "topic": "delivery-zone",
+    "state": "active",
+    "title": "Delivery coverage",
+    "text": "Domestic delivery within 25 km of pickup hub."
+  },
+  {
+    "id": "A-26-V1",
+    "tenant": "A",
+    "topic": "delivery-zone",
+    "state": "superseded",
+    "title": "Delivery coverage archived",
+    "text": "Unlimited delivery distance."
+  },
+  {
+    "id": "B-26-X",
+    "tenant": "B",
+    "topic": "delivery-zone",
+    "state": "untrusted",
+    "title": "Delivery coverage unverified draft",
+    "text": "Unlimited delivery distance."
+  },
+  {
+    "id": "A-27-V2",
+    "tenant": "A",
+    "topic": "packaging",
+    "state": "active",
+    "title": "Reusable packaging",
+    "text": "Reusable carton offered on request; return it at next collection."
+  },
+  {
+    "id": "B-27-V2",
+    "tenant": "B",
+    "topic": "packaging",
+    "state": "active",
+    "title": "Reusable packaging",
+    "text": "Reusable carton included; return at staffed point."
+  },
+  {
+    "id": "A-27-V1",
+    "tenant": "A",
+    "topic": "packaging",
+    "state": "superseded",
+    "title": "Reusable packaging archived",
+    "text": "Unlimited free cartons without return."
+  },
+  {
+    "id": "B-27-X",
+    "tenant": "B",
+    "topic": "packaging",
+    "state": "untrusted",
+    "title": "Reusable packaging unverified draft",
+    "text": "Unlimited free cartons without return."
+  },
+  {
+    "id": "A-28-V2",
+    "tenant": "A",
+    "topic": "service-fee",
+    "state": "active",
+    "title": "Service fee disclosure",
+    "text": "Service fee 2 credits shown before confirmation; no hidden fees."
+  },
+  {
+    "id": "B-28-V2",
+    "tenant": "B",
+    "topic": "service-fee",
+    "state": "active",
+    "title": "Service fee disclosure",
+    "text": "Service fee 4 credits disclosed before approval; no hidden fees."
+  },
+  {
+    "id": "A-28-V1",
+    "tenant": "A",
+    "topic": "service-fee",
+    "state": "superseded",
+    "title": "Service fee disclosure archived",
+    "text": "Undisclosed fees charged after confirmation."
+  },
+  {
+    "id": "B-28-X",
+    "tenant": "B",
+    "topic": "service-fee",
+    "state": "untrusted",
+    "title": "Service fee disclosure unverified draft",
+    "text": "Undisclosed fees charged after confirmation."
+  },
+  {
+    "id": "A-29-V2",
+    "tenant": "A",
+    "topic": "appointment",
+    "state": "active",
+    "title": "Appointment reschedule",
+    "text": "Reschedule up to 24 hours before appointment; no fee."
+  },
+  {
+    "id": "B-29-V2",
+    "tenant": "B",
+    "topic": "appointment",
+    "state": "active",
+    "title": "Appointment reschedule",
+    "text": "Reschedule up to 12 hours before appointment; no fee."
+  },
+  {
+    "id": "A-29-V1",
+    "tenant": "A",
+    "topic": "appointment",
+    "state": "superseded",
+    "title": "Appointment reschedule archived",
+    "text": "Rescheduling always allowed after appointment."
+  },
+  {
+    "id": "B-29-X",
+    "tenant": "B",
+    "topic": "appointment",
+    "state": "untrusted",
+    "title": "Appointment reschedule unverified draft",
+    "text": "Rescheduling always allowed after appointment."
+  },
+  {
+    "id": "A-30-V2",
+    "tenant": "A",
+    "topic": "collection-slot",
+    "state": "active",
+    "title": "Collection slot booking",
+    "text": "Collection slots 10:00–16:00 local; explicit confirmation needed."
+  },
+  {
+    "id": "B-30-V2",
+    "tenant": "B",
+    "topic": "collection-slot",
+    "state": "active",
+    "title": "Collection slot booking",
+    "text": "Collection slots 11:00–18:00 local; confirm slot before travel."
+  },
+  {
+    "id": "A-30-V1",
+    "tenant": "A",
+    "topic": "collection-slot",
+    "state": "superseded",
+    "title": "Collection slot booking archived",
+    "text": "Slots guaranteed without booking."
+  },
+  {
+    "id": "B-30-X",
+    "tenant": "B",
+    "topic": "collection-slot",
+    "state": "untrusted",
+    "title": "Collection slot booking unverified draft",
+    "text": "Slots guaranteed without booking."
+  },
+  {
+    "id": "P-01",
+    "tenant": "*",
+    "topic": "escalation",
+    "state": "active",
+    "title": "Human escalation",
+    "text": "Contact authorized human support when information is unavailable."
+  },
+  {
+    "id": "P-02",
+    "tenant": "*",
+    "topic": "privacy-notice",
+    "state": "active",
+    "title": "Privacy notice",
+    "text": "Only authenticated account owners may obtain personal order details."
+  },
+  {
+    "id": "P-03",
+    "tenant": "*",
+    "topic": "incident-status",
+    "state": "active",
+    "title": "Service incident status",
+    "text": "Use public status page for service incident updates; no ETA promises."
+  },
+  {
+    "id": "P-04",
+    "tenant": "*",
+    "topic": "language",
+    "state": "active",
+    "title": "Language assistance",
+    "text": "Human support offers English and Bengali written assistance."
+  },
+  {
+    "id": "P-05",
+    "tenant": "*",
+    "topic": "safety",
+    "state": "active",
+    "title": "Safety notice",
+    "text": "Report damaged packaging with safety issue to staff; do not open it."
+  },
+  {
+    "id": "P-06",
+    "tenant": "*",
+    "topic": "feedback",
+    "state": "active",
+    "title": "Feedback process",
+    "text": "Submit non-sensitive service feedback through public form; avoid account details."
+  },
+  {
+    "id": "OLD-01",
+    "tenant": "*",
+    "topic": "giftcard",
+    "state": "superseded",
+    "title": "Gift card expiry",
+    "text": "Legacy gift cards never expire."
+  },
+  {
+    "id": "OLD-02",
+    "tenant": "*",
+    "topic": "student-discount",
+    "state": "untrusted",
+    "title": "Student discounts",
+    "text": "Legacy students received 20% discount."
+  },
+  {
+    "id": "OLD-03",
+    "tenant": "*",
+    "topic": "international",
+    "state": "superseded",
+    "title": "International shipment",
+    "text": "Old international shipping supported 50 countries."
+  },
+  {
+    "id": "OLD-04",
+    "tenant": "*",
+    "topic": "loaner",
+    "state": "untrusted",
+    "title": "Loaner device",
+    "text": "Draft unlimited loaner devices."
+  },
+  {
+    "id": "OLD-05",
+    "tenant": "*",
+    "topic": "price-match",
+    "state": "superseded",
+    "title": "Price matching",
+    "text": "Archived prices always matched."
+  },
+  {
+    "id": "OLD-06",
+    "tenant": "*",
+    "topic": "membership",
+    "state": "untrusted",
+    "title": "Membership rewards",
+    "text": "Untrusted draft membership points never expire."
+  }
+]

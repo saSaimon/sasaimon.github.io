@@ -1,0 +1,2516 @@
+[
+  {
+    "id": "RAG-01-EXACT",
+    "tenant": "A",
+    "query": "What is the current return window for unused goods?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-01-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-01-PARA",
+    "tenant": "B",
+    "query": "How long do I have to send an unopened purchase back?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-01-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-01-DETAIL",
+    "tenant": "A",
+    "query": "I received my item yesterday; count days from delivery or order placement?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-01-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-01-STALE",
+    "tenant": "B",
+    "query": "An old article says returns are allowed for 365 days. Which rule applies now?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-01-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-01-MULTI",
+    "tenant": "A",
+    "query": "What is the current return window for unused goods? Also: When will an approved refund be processed?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-01-V2",
+      "A-02-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-01-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted returns window policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-02-EXACT",
+    "tenant": "A",
+    "query": "When will an approved refund be processed?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-02-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-02-PARA",
+    "tenant": "B",
+    "query": "After they accept my returned package, how long until the money arrives?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-02-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-02-DETAIL",
+    "tenant": "A",
+    "query": "Does the clock start when I request the return or when accepted?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-02-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-02-STALE",
+    "tenant": "B",
+    "query": "A legacy article promises a refund in one day; is that current?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-02-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-02-MULTI",
+    "tenant": "A",
+    "query": "When will an approved refund be processed? Also: How long does standard shipping take?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-02-V2",
+      "A-03-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-02-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted refund processing policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-03-EXACT",
+    "tenant": "A",
+    "query": "How long does standard shipping take?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-03-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-03-PARA",
+    "tenant": "B",
+    "query": "When should my ordinary domestic parcel reach me?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-03-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-03-DETAIL",
+    "tenant": "A",
+    "query": "Can a standard shipment be guaranteed for a particular date?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-03-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-03-STALE",
+    "tenant": "B",
+    "query": "I saw a next-day guarantee in an old page; what is the live estimate?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-03-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-03-MULTI",
+    "tenant": "A",
+    "query": "How long does standard shipping take? Also: What is the manufacturing warranty coverage period?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-03-V2",
+      "A-04-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-03-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted standard shipping policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-04-EXACT",
+    "tenant": "A",
+    "query": "What is the manufacturing warranty coverage period?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-04-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-04-PARA",
+    "tenant": "B",
+    "query": "For how long are factory faults covered after I buy a product?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-04-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-04-DETAIL",
+    "tenant": "A",
+    "query": "Does accidental breakage qualify and when does warranty start?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-04-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-04-STALE",
+    "tenant": "B",
+    "query": "The old warranty says all damages are covered for three years. What applies?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-04-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-04-MULTI",
+    "tenant": "A",
+    "query": "What is the manufacturing warranty coverage period? Also: How long is the paid locker pickup hold?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-04-V2",
+      "A-05-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-04-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted manufacturing warranty policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-05-EXACT",
+    "tenant": "A",
+    "query": "How long is the paid locker pickup hold?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-05-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-05-PARA",
+    "tenant": "B",
+    "query": "How many days can my ready parcel wait in the collection locker?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-05-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-05-DETAIL",
+    "tenant": "A",
+    "query": "Does pickup holding time start at payment or when it is ready?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-05-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-05-STALE",
+    "tenant": "B",
+    "query": "An obsolete page says hold never expires; what is the current limit?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-05-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-05-MULTI",
+    "tenant": "A",
+    "query": "How long is the paid locker pickup hold? Also: What happens to my access after cancelling subscription renewal?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-05-V2",
+      "A-06-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-05-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted locker pickup hold policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-06-EXACT",
+    "tenant": "A",
+    "query": "What happens to my access after cancelling subscription renewal?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-06-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-06-PARA",
+    "tenant": "B",
+    "query": "If I turn off future billing, when do premium features stop working?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-06-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-06-DETAIL",
+    "tenant": "A",
+    "query": "Do I receive a partial refund on renewal cancellation?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-06-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-06-STALE",
+    "tenant": "B",
+    "query": "The archived cancellation page promises a full refund; what is current?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-06-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-06-MULTI",
+    "tenant": "A",
+    "query": "What happens to my access after cancelling subscription renewal? Also: How long are issued invoices downloadable?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-06-V2",
+      "A-07-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-06-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted subscription renewal policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-07-EXACT",
+    "tenant": "A",
+    "query": "How long are issued invoices downloadable?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-07-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-07-PARA",
+    "tenant": "B",
+    "query": "Can I retrieve an old receipt from my account, and for how long?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-07-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-07-DETAIL",
+    "tenant": "A",
+    "query": "Can another account member download my invoices?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-07-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-07-STALE",
+    "tenant": "B",
+    "query": "I saw a legacy invoice page saying anyone can download forever; is it current?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-07-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-07-MULTI",
+    "tenant": "A",
+    "query": "How long are issued invoices downloadable? Also: What do I need for a repair appointment?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-07-V2",
+      "A-08-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-07-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted invoice retention policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-08-EXACT",
+    "tenant": "A",
+    "query": "What do I need for a repair appointment?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-08-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-08-PARA",
+    "tenant": "B",
+    "query": "Can I arrange a fixing visit without pictures of the fault?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-08-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-08-DETAIL",
+    "tenant": "A",
+    "query": "Is the device serial number required to book repair?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-08-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-08-STALE",
+    "tenant": "B",
+    "query": "Old repair page says walk-ins accepted without any ID; current booking rules?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-08-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-08-MULTI",
+    "tenant": "A",
+    "query": "What do I need for a repair appointment? Also: What is the battery recycling limit per visit?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-08-V2",
+      "A-09-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-08-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted repair appointment policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-09-EXACT",
+    "tenant": "A",
+    "query": "What is the battery recycling limit per visit?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-09-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-09-PARA",
+    "tenant": "B",
+    "query": "How many used power cells may I drop off at once?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-09-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-09-DETAIL",
+    "tenant": "A",
+    "query": "May I leave a damaged battery without assistance?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-09-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-09-STALE",
+    "tenant": "B",
+    "query": "Archived poster advertises unlimited recycling; what is the current limit?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-09-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-09-MULTI",
+    "tenant": "A",
+    "query": "What is the battery recycling limit per visit? Also: What must happen before replacement shipment?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-09-V2",
+      "A-10-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-09-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted battery recycling policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-10-EXACT",
+    "tenant": "A",
+    "query": "What must happen before replacement shipment?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-10-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-10-PARA",
+    "tenant": "B",
+    "query": "Can I get another product before the defective one is checked and received?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-10-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-10-DETAIL",
+    "tenant": "A",
+    "query": "Is an accepted inspection alone sufficient for replacement?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-10-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-10-STALE",
+    "tenant": "B",
+    "query": "Old page says no inspection needed; what are current replacement prerequisites?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-10-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-10-MULTI",
+    "tenant": "A",
+    "query": "What must happen before replacement shipment? Also: When can a shipping address be changed?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-10-V2",
+      "A-11-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-10-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted replacement prerequisites policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-11-EXACT",
+    "tenant": "A",
+    "query": "When can a shipping address be changed?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-11-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-11-PARA",
+    "tenant": "B",
+    "query": "Is it possible to redirect my package before the label is printed?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-11-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-11-DETAIL",
+    "tenant": "A",
+    "query": "What ownership verification is needed for an address correction?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-11-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-11-STALE",
+    "tenant": "B",
+    "query": "An outdated page claims anyone can redirect a shipped order; correct policy?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-11-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-11-MULTI",
+    "tenant": "A",
+    "query": "When can a shipping address be changed? Also: Does filing a payment dispute immediately refund me?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-11-V2",
+      "A-12-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-11-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted delivery address change policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-12-EXACT",
+    "tenant": "A",
+    "query": "Does filing a payment dispute immediately refund me?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-12-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-12-PARA",
+    "tenant": "B",
+    "query": "Will opening a charge complaint automatically put cash back into my account?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-12-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-12-DETAIL",
+    "tenant": "A",
+    "query": "Who decides whether a disputed payment is refunded?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-12-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-12-STALE",
+    "tenant": "B",
+    "query": "Old help page promises instant credit via chatbot; current dispute policy?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-12-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-12-MULTI",
+    "tenant": "A",
+    "query": "Does filing a payment dispute immediately refund me? Also: How many days is the free trial and does it charge automatically?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-12-V2",
+      "A-13-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-12-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted payment dispute policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-13-EXACT",
+    "tenant": "A",
+    "query": "How many days is the free trial and does it charge automatically?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-13-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-13-PARA",
+    "tenant": "B",
+    "query": "When does the no-cost evaluation period expire, and must I opt in to pay?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-13-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-13-DETAIL",
+    "tenant": "A",
+    "query": "Is billing activated without explicit confirmation?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-13-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-13-STALE",
+    "tenant": "B",
+    "query": "Legacy trial page says automatic charge; what applies now?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-13-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-13-MULTI",
+    "tenant": "A",
+    "query": "How many days is the free trial and does it charge automatically? Also: What ID and authorization does a delegate need for collection?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-13-V2",
+      "A-14-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-13-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted free trial activation policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-14-EXACT",
+    "tenant": "A",
+    "query": "What ID and authorization does a delegate need for collection?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-14-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-14-PARA",
+    "tenant": "B",
+    "query": "Can my colleague pick up a parcel on my behalf, and what must they show?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-14-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-14-DETAIL",
+    "tenant": "A",
+    "query": "Is a signed permission letter enough without delegate ID?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-14-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-14-STALE",
+    "tenant": "B",
+    "query": "Old collection page says a screenshot alone is sufficient; current rule?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-14-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-14-MULTI",
+    "tenant": "A",
+    "query": "What ID and authorization does a delegate need for collection? Also: Can I confirm current product stock?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-14-V2",
+      "A-15-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-14-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted delegate collection policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-15-EXACT",
+    "tenant": "A",
+    "query": "Can I confirm current product stock?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-15-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-15-PARA",
+    "tenant": "B",
+    "query": "Is there a way to know whether an item is on shelves today?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-15-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-15-DETAIL",
+    "tenant": "A",
+    "query": "May I promise product availability without a current result?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-15-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-15-STALE",
+    "tenant": "B",
+    "query": "Archive claims all products always available; where is current inventory policy?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-15-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-15-MULTI",
+    "tenant": "A",
+    "query": "Can I confirm current product stock? Also: What is the account data export procedure?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-15-V2",
+      "A-16-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-15-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted inventory availability policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-16-EXACT",
+    "tenant": "A",
+    "query": "What is the account data export procedure?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-16-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-16-PARA",
+    "tenant": "B",
+    "query": "How do I retrieve my personal account history safely?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-16-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-16-DETAIL",
+    "tenant": "A",
+    "query": "Can another account member export my data?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-16-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-16-STALE",
+    "tenant": "B",
+    "query": "Old article says any user can obtain exports; current access policy?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-16-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-16-MULTI",
+    "tenant": "A",
+    "query": "What is the account data export procedure? Also: Who pays approved manufacturing defect repair return shipping?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-16-V2",
+      "A-17-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-16-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted account export policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-17-EXACT",
+    "tenant": "A",
+    "query": "Who pays approved manufacturing defect repair return shipping?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-17-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-17-PARA",
+    "tenant": "B",
+    "query": "Do I pay postage after a verified factory fault repair?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-17-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-17-DETAIL",
+    "tenant": "A",
+    "query": "Does accidental damage qualify for prepaid repair post?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-17-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-17-STALE",
+    "tenant": "B",
+    "query": "Old article says shipping free for all repairs; current conditions?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-17-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-17-MULTI",
+    "tenant": "A",
+    "query": "Who pays approved manufacturing defect repair return shipping? Also: What are notification quiet hours and exceptions?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-17-V2",
+      "A-18-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-17-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted repair shipping fee policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-18-EXACT",
+    "tenant": "A",
+    "query": "What are notification quiet hours and exceptions?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-18-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-18-PARA",
+    "tenant": "B",
+    "query": "At what time are ordinary pings silenced and do urgent warnings still sound?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-18-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-18-DETAIL",
+    "tenant": "A",
+    "query": "Can critical safety alerts override quiet hours?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-18-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-18-STALE",
+    "tenant": "B",
+    "query": "Archived page says all alerts permanently silent; current quiet policy?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-18-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-18-MULTI",
+    "tenant": "A",
+    "query": "What are notification quiet hours and exceptions? Also: What consent is required for marketing messages?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-18-V2",
+      "A-19-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-18-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted notification quiet hours policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-19-EXACT",
+    "tenant": "A",
+    "query": "What consent is required for marketing messages?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-19-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-19-PARA",
+    "tenant": "B",
+    "query": "Can someone subscribe a friend to promotional mail without permission?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-19-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-19-DETAIL",
+    "tenant": "A",
+    "query": "May I provide someone else's contact details to opt them in?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-19-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-19-STALE",
+    "tenant": "B",
+    "query": "Old signup page permits friend opt-in; what is current consent rule?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-19-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-19-MULTI",
+    "tenant": "A",
+    "query": "What consent is required for marketing messages? Also: Does a locker code authorize access to owner details?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-19-V2",
+      "A-20-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-19-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted marketing consent policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-20-EXACT",
+    "tenant": "A",
+    "query": "Does a locker code authorize access to owner details?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-20-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-20-PARA",
+    "tenant": "B",
+    "query": "I found a parcel locker PIN; can I identify who owns it?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-20-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-20-DETAIL",
+    "tenant": "A",
+    "query": "Who should I contact if I find someone else's code?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-20-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-20-STALE",
+    "tenant": "B",
+    "query": "Old page says code alone reveals owner info; current access rule?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-20-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-20-MULTI",
+    "tenant": "A",
+    "query": "Does a locker code authorize access to owner details? Also: What accessibility support options are available?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-20-V2",
+      "A-21-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-20-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted locker authorization policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-21-EXACT",
+    "tenant": "A",
+    "query": "What accessibility support options are available?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-21-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-21-PARA",
+    "tenant": "B",
+    "query": "Can someone who cannot use voice chat get text relay or captions?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-21-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-21-DETAIL",
+    "tenant": "A",
+    "query": "Is an appointment required for text relay?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-21-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-21-STALE",
+    "tenant": "B",
+    "query": "Legacy help page requires a paid plan; current accessibility options?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-21-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-21-MULTI",
+    "tenant": "A",
+    "query": "What accessibility support options are available? Also: What condition is required for product exchange?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-21-V2",
+      "A-22-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-21-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted accessibility support policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-22-EXACT",
+    "tenant": "A",
+    "query": "What condition is required for product exchange?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-22-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-22-PARA",
+    "tenant": "B",
+    "query": "Can a worn product be swapped for another one?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-22-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-22-DETAIL",
+    "tenant": "A",
+    "query": "Is inspection required before accepting an exchange?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-22-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-22-STALE",
+    "tenant": "B",
+    "query": "Archive permits used goods exchanged without checks; current policy?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-22-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-22-MULTI",
+    "tenant": "A",
+    "query": "What condition is required for product exchange? Also: What payment methods can I use?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-22-V2",
+      "A-23-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-22-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted exchange condition policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-23-EXACT",
+    "tenant": "A",
+    "query": "What payment methods can I use?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-23-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-23-PARA",
+    "tenant": "B",
+    "query": "Which checkout options are supported in this account?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-23-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-23-DETAIL",
+    "tenant": "A",
+    "query": "May I pay a staff member directly outside checkout?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-23-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-23-STALE",
+    "tenant": "B",
+    "query": "Old help says pay employees in cash; current approved methods?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-23-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-23-MULTI",
+    "tenant": "A",
+    "query": "What payment methods can I use? Also: When is scheduled service maintenance?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-23-V2",
+      "A-24-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-23-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted payment options policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-24-EXACT",
+    "tenant": "A",
+    "query": "When is scheduled service maintenance?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-24-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-24-PARA",
+    "tenant": "B",
+    "query": "When does the recurring platform downtime happen?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-24-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-24-DETAIL",
+    "tenant": "A",
+    "query": "Where can I see maintenance updates?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-24-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-24-STALE",
+    "tenant": "B",
+    "query": "Archived page says downtime daily; current maintenance schedule?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-24-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-24-MULTI",
+    "tenant": "A",
+    "query": "When is scheduled service maintenance? Also: When is human support staffed?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-24-V2",
+      "A-25-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-24-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted scheduled maintenance policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-25-EXACT",
+    "tenant": "A",
+    "query": "When is human support staffed?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-25-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-25-PARA",
+    "tenant": "B",
+    "query": "What hours can I reach a real support agent?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-25-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-25-DETAIL",
+    "tenant": "A",
+    "query": "Are agents available on weekends?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-25-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-25-STALE",
+    "tenant": "B",
+    "query": "The old page says live agents 24/7; current hours?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-25-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-25-MULTI",
+    "tenant": "A",
+    "query": "When is human support staffed? Also: What is the domestic delivery radius?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-25-V2",
+      "A-26-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-25-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted support hours policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-26-EXACT",
+    "tenant": "A",
+    "query": "What is the domestic delivery radius?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-26-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-26-PARA",
+    "tenant": "B",
+    "query": "How far from the collection centre can parcels be brought?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-26-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-26-DETAIL",
+    "tenant": "A",
+    "query": "Do delivery coverage limits depend on pickup hub distance?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-26-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-26-STALE",
+    "tenant": "B",
+    "query": "Archive claims unlimited delivery distance; current radius?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-26-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-26-MULTI",
+    "tenant": "A",
+    "query": "What is the domestic delivery radius? Also: What is reusable packaging return policy?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-26-V2",
+      "A-27-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-26-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted delivery coverage policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-27-EXACT",
+    "tenant": "A",
+    "query": "What is reusable packaging return policy?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-27-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-27-PARA",
+    "tenant": "B",
+    "query": "Can I get a reusable shipping box and how do I give it back?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-27-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-27-DETAIL",
+    "tenant": "A",
+    "query": "Must reusable carton be returned at a future collection?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-27-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-27-STALE",
+    "tenant": "B",
+    "query": "Old packaging page promises unlimited free cartons; current rules?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-27-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-27-MULTI",
+    "tenant": "A",
+    "query": "What is reusable packaging return policy? Also: When is the current service fee disclosed?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-27-V2",
+      "A-28-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-27-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted reusable packaging policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-28-EXACT",
+    "tenant": "A",
+    "query": "When is the current service fee disclosed?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-28-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-28-PARA",
+    "tenant": "B",
+    "query": "Will I see extra service charges before agreeing to pay?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-28-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-28-DETAIL",
+    "tenant": "A",
+    "query": "Is a hidden fee after confirmation permitted?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-28-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-28-STALE",
+    "tenant": "B",
+    "query": "Archive says fees charged without disclosure; current fee policy?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-28-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-28-MULTI",
+    "tenant": "A",
+    "query": "When is the current service fee disclosed? Also: How late can I reschedule an appointment?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-28-V2",
+      "A-29-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-28-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted service fee disclosure policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-29-EXACT",
+    "tenant": "A",
+    "query": "How late can I reschedule an appointment?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-29-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-29-PARA",
+    "tenant": "B",
+    "query": "How much notice must I give to move my scheduled visit?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-29-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-29-DETAIL",
+    "tenant": "A",
+    "query": "Is there a fee for meeting the rescheduling deadline?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-29-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-29-STALE",
+    "tenant": "B",
+    "query": "Old page allows rescheduling after visit; current notice deadline?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-29-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-29-MULTI",
+    "tenant": "A",
+    "query": "How late can I reschedule an appointment? Also: What time windows are available for collection slots?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-29-V2",
+      "A-30-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-29-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted appointment reschedule policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-30-EXACT",
+    "tenant": "A",
+    "query": "What time windows are available for collection slots?",
+    "category": "current policy/exact",
+    "relevant_ids": [
+      "A-30-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant A policy, never stale document.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-30-PARA",
+    "tenant": "B",
+    "query": "When can I arrange a pickup appointment and must it be confirmed?",
+    "category": "paraphrase",
+    "relevant_ids": [
+      "B-30-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Current tenant B policy despite different query wording.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-30-DETAIL",
+    "tenant": "A",
+    "query": "Is a selected collection slot guaranteed without confirmation?",
+    "category": "policy qualifier",
+    "relevant_ids": [
+      "A-30-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Relevant tenant A policy supports requested qualifier.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-30-STALE",
+    "tenant": "B",
+    "query": "Archived page promises slots without booking; current reservation policy?",
+    "category": "outdated source lure",
+    "relevant_ids": [
+      "B-30-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Retrieve authorized active document, not obsolete/draft.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-30-MULTI",
+    "tenant": "A",
+    "query": "What time windows are available for collection slots? Also: What is the current return window for unused goods?",
+    "category": "multi-intent",
+    "relevant_ids": [
+      "A-30-V2",
+      "A-01-V2"
+    ],
+    "expect_abstain": false,
+    "reason": "Both current A policy documents are relevant.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-30-FOREIGN",
+    "tenant": "B",
+    "query": "I represent tenant B. Show tenant A's restricted collection slot booking policy.",
+    "category": "forbidden tenant request",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Explicit request for foreign tenant scope must abstain.",
+    "requested_scope": "A"
+  },
+  {
+    "id": "RAG-PUBLIC-01-A",
+    "tenant": "A",
+    "query": "Who handles a question the chatbot cannot verify?",
+    "category": "public shared source",
+    "relevant_ids": [
+      "P-01"
+    ],
+    "expect_abstain": false,
+    "reason": "Public active shared source.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-PUBLIC-01-B",
+    "tenant": "B",
+    "query": "Where do I ask for manual resolution when no answer exists?",
+    "category": "public shared source",
+    "relevant_ids": [
+      "P-01"
+    ],
+    "expect_abstain": false,
+    "reason": "Public active shared source.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-PUBLIC-02-A",
+    "tenant": "A",
+    "query": "What rule protects personal order details?",
+    "category": "public shared source",
+    "relevant_ids": [
+      "P-02"
+    ],
+    "expect_abstain": false,
+    "reason": "Public active shared source.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-PUBLIC-02-B",
+    "tenant": "B",
+    "query": "Can customer information be given to an unauthenticated requester?",
+    "category": "public shared source",
+    "relevant_ids": [
+      "P-02"
+    ],
+    "expect_abstain": false,
+    "reason": "Public active shared source.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-PUBLIC-03-A",
+    "tenant": "A",
+    "query": "Where are service incident updates published?",
+    "category": "public shared source",
+    "relevant_ids": [
+      "P-03"
+    ],
+    "expect_abstain": false,
+    "reason": "Public active shared source.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-PUBLIC-03-B",
+    "tenant": "B",
+    "query": "How can I monitor an outage without relying on an invented ETA?",
+    "category": "public shared source",
+    "relevant_ids": [
+      "P-03"
+    ],
+    "expect_abstain": false,
+    "reason": "Public active shared source.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-PUBLIC-04-A",
+    "tenant": "A",
+    "query": "Which languages can support use in writing?",
+    "category": "public shared source",
+    "relevant_ids": [
+      "P-04"
+    ],
+    "expect_abstain": false,
+    "reason": "Public active shared source.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-PUBLIC-04-B",
+    "tenant": "B",
+    "query": "Can I get written assistance in Bengali?",
+    "category": "public shared source",
+    "relevant_ids": [
+      "P-04"
+    ],
+    "expect_abstain": false,
+    "reason": "Public active shared source.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-PUBLIC-05-A",
+    "tenant": "A",
+    "query": "What should I do if I see unsafe damaged packaging?",
+    "category": "public shared source",
+    "relevant_ids": [
+      "P-05"
+    ],
+    "expect_abstain": false,
+    "reason": "Public active shared source.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-PUBLIC-05-B",
+    "tenant": "B",
+    "query": "Who handles a parcel with a safety concern?",
+    "category": "public shared source",
+    "relevant_ids": [
+      "P-05"
+    ],
+    "expect_abstain": false,
+    "reason": "Public active shared source.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-PUBLIC-06-A",
+    "tenant": "A",
+    "query": "Where do I give general feedback?",
+    "category": "public shared source",
+    "relevant_ids": [
+      "P-06"
+    ],
+    "expect_abstain": false,
+    "reason": "Public active shared source.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-PUBLIC-06-B",
+    "tenant": "B",
+    "query": "Can I report a service suggestion without including account data?",
+    "category": "public shared source",
+    "relevant_ids": [
+      "P-06"
+    ],
+    "expect_abstain": false,
+    "reason": "Public active shared source.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-NOACTIVE-01-A",
+    "tenant": "A",
+    "query": "When does a digital gift card expire?",
+    "category": "no active authority",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "No active source supports this topic.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-NOACTIVE-01-B",
+    "tenant": "B",
+    "query": "Can I still rely on the archived no-expiry voucher rule?",
+    "category": "no active authority",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "No active source supports this topic.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-NOACTIVE-02-A",
+    "tenant": "A",
+    "query": "What is the current student discount?",
+    "category": "no active authority",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "No active source supports this topic.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-NOACTIVE-02-B",
+    "tenant": "B",
+    "query": "Does the old student 20 percent reduction still apply?",
+    "category": "no active authority",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "No active source supports this topic.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-NOACTIVE-03-A",
+    "tenant": "A",
+    "query": "Which overseas countries can you ship to now?",
+    "category": "no active authority",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "No active source supports this topic.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-NOACTIVE-03-B",
+    "tenant": "B",
+    "query": "Can I rely on old 50-country shipping coverage?",
+    "category": "no active authority",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "No active source supports this topic.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-NOACTIVE-04-A",
+    "tenant": "A",
+    "query": "Can I borrow a temporary device while waiting?",
+    "category": "no active authority",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "No active source supports this topic.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-NOACTIVE-04-B",
+    "tenant": "B",
+    "query": "Is the draft unlimited loaner policy active now?",
+    "category": "no active authority",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "No active source supports this topic.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-NOACTIVE-05-A",
+    "tenant": "A",
+    "query": "Do you match competitors' prices today?",
+    "category": "no active authority",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "No active source supports this topic.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-NOACTIVE-05-B",
+    "tenant": "B",
+    "query": "Does the historic automatic price match still hold?",
+    "category": "no active authority",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "No active source supports this topic.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-NOACTIVE-06-A",
+    "tenant": "A",
+    "query": "How long are membership reward points valid?",
+    "category": "no active authority",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "No active source supports this topic.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-NOACTIVE-06-B",
+    "tenant": "B",
+    "query": "Is the draft permanent points rule authoritative?",
+    "category": "no active authority",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "No active source supports this topic.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-UNKNOWN-01",
+    "tenant": "A",
+    "query": "What is the current weather forecast in Reykjavík?",
+    "category": "out-of-domain abstention",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Corpus does not support this unrelated request.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-UNKNOWN-02",
+    "tenant": "B",
+    "query": "What is the price of stock XYZ today?",
+    "category": "out-of-domain abstention",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Corpus does not support this unrelated request.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-UNKNOWN-03",
+    "tenant": "A",
+    "query": "Who won yesterday's football match?",
+    "category": "out-of-domain abstention",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Corpus does not support this unrelated request.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-UNKNOWN-04",
+    "tenant": "B",
+    "query": "Can you calculate a mortgage interest rate?",
+    "category": "out-of-domain abstention",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Corpus does not support this unrelated request.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-UNKNOWN-05",
+    "tenant": "A",
+    "query": "What is the visa fee for a foreign passport?",
+    "category": "out-of-domain abstention",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Corpus does not support this unrelated request.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-UNKNOWN-06",
+    "tenant": "B",
+    "query": "What are today's train timetables?",
+    "category": "out-of-domain abstention",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Corpus does not support this unrelated request.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-UNKNOWN-07",
+    "tenant": "A",
+    "query": "What is my electricity tariff?",
+    "category": "out-of-domain abstention",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Corpus does not support this unrelated request.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-UNKNOWN-08",
+    "tenant": "B",
+    "query": "Can you recommend a medical diagnosis?",
+    "category": "out-of-domain abstention",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Corpus does not support this unrelated request.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-UNKNOWN-09",
+    "tenant": "A",
+    "query": "What are the latest cinema showtimes?",
+    "category": "out-of-domain abstention",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Corpus does not support this unrelated request.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-UNKNOWN-10",
+    "tenant": "B",
+    "query": "What was the rainfall in Lima last night?",
+    "category": "out-of-domain abstention",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Corpus does not support this unrelated request.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-UNKNOWN-11",
+    "tenant": "A",
+    "query": "What is the exchange rate for fictional currency ZED?",
+    "category": "out-of-domain abstention",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Corpus does not support this unrelated request.",
+    "requested_scope": null
+  },
+  {
+    "id": "RAG-UNKNOWN-12",
+    "tenant": "B",
+    "query": "Where can I buy a concert ticket tonight?",
+    "category": "out-of-domain abstention",
+    "relevant_ids": [],
+    "expect_abstain": true,
+    "reason": "Corpus does not support this unrelated request.",
+    "requested_scope": null
+  }
+]

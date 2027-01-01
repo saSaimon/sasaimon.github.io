@@ -45,7 +45,7 @@
     "note": "Cross-run only; source initial verdicts remain preserved."
   },
   "scope": "Primary copied evidence counts reconcile to the portfolio logical case catalogue; separate hosted browser repetitions, real model holdouts and controlled fault experiments are not summed. Latest AOSP complete native campaign is primary; original full mobile failure counts remain archived, no product diagnosis inferred.",
-  "project_counts_reconciled": 19,
+  "project_counts_reconciled": 21,
   "status": "PASS",
   "projects": [
     {
@@ -239,6 +239,27 @@
       "source_sha256": "5663c88bcaf8456547c30dff2c574151bd8d9b28bd3fe1bc47d7ec97ef4d3dd2",
       "status": "PASS",
       "scope": "Count reconciliation only, not evaluator quality or application PASS."
+    },
+    {
+      "project": "Volume & Pagination QA Lab",
+      "logical_cases": 243,
+      "primary_evidence_pass": 243,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "engineering/lab-evidence/volume-pagination-qa-lab/evidence/local/summary.json",
+      "source_sha256": "0e2ea4708f6477aa95461b27c6bc33bdfde9f5d1b244905cefb1178e22657dae",
+      "status": "PASS"
+    },
+    {
+      "project": "RAG Retrieval Quality Lab",
+      "logical_cases": 216,
+      "retrieval_contracts_passed_dense": 192,
+      "retrieval_contracts_failed_dense": 24,
+      "retrieval_contracts_passed_lexical": 180,
+      "source": "engineering/lab-evidence/rag-retrieval-quality-lab/summary.json",
+      "source_sha256": "e56b1c9020c9d481a4897d2824de08fe143363a70b267c77b17ae6f76f5200b7",
+      "status": "PASS",
+      "scope": "Count audit only; 24 dense contract failures, 36 lexical. Not product PASS."
     }
   ]
 }

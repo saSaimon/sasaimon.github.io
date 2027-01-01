@@ -1,7 +1,7 @@
 {
   "scope": "local actual Chromium responsive navigation smoke",
-  "case_count": 195,
-  "passed": 195,
+  "case_count": 207,
+  "passed": 207,
   "cases": [
     {
       "viewport": 320,
@@ -250,6 +250,26 @@
     },
     {
       "viewport": 320,
+      "route": "/projects/volume-pagination-qa-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/projects/rag-retrieval-quality-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/engineering/lab-evidence/volume-pagination-qa-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/engineering/lab-evidence/rag-retrieval-quality-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -599,6 +619,26 @@
     },
     {
       "viewport": 390,
+      "route": "/projects/volume-pagination-qa-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/projects/rag-retrieval-quality-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/engineering/lab-evidence/volume-pagination-qa-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/engineering/lab-evidence/rag-retrieval-quality-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -944,6 +984,26 @@
     {
       "viewport": 1440,
       "route": "/engineering/lab-evidence/microservice-quality-lab/hosted-kind-recovery/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/projects/volume-pagination-qa-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/projects/rag-retrieval-quality-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/engineering/lab-evidence/volume-pagination-qa-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/engineering/lab-evidence/rag-retrieval-quality-lab/",
       "status": "PASS"
     },
     {

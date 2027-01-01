@@ -1,0 +1,4 @@
+﻿ID,Category,Scenario,Method,Path,Expected status,Actual status,Expected total,Actual total,Expected ordered IDs,Actual ordered IDs,Failed checks,Duration ms,Verdict
+VOL-055,DEFAULT,Tenant A: default query,GET,/members,200,200,33335,33336,"[1, 4, 7, 10, 13, 16, 19, 22, 25, 28, 31, 34, 37, 40, 43, 46, 49, 52, 55, 58]","[1, 4, 7, 10, 13, 16, 19, 22, 25, 28, 31, 34, 37, 40, 43, 46, 49, 52, 55, 58]","exact_response,total",1.1528,FAIL
+VOL-128,DEFAULT,Tenant B: default query,GET,/members,200,200,33334,33335,"[2, 5, 8, 11, 14, 17, 20, 23, 26, 29, 32, 35, 38, 41, 44, 47, 50, 53, 56, 59]","[2, 5, 8, 11, 14, 17, 20, 23, 26, 29, 32, 35, 38, 41, 44, 47, 50, 53, 56, 59]","exact_response,total",0.9958,FAIL
+VOL-201,DEFAULT,Tenant C: default query,GET,/members,200,200,33334,33335,"[3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60]","[3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60]","exact_response,total",0.9485,FAIL

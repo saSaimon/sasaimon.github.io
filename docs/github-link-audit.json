@@ -1,7 +1,7 @@
 {
   "scope": "public personal GitHub source/evidence URL audit",
-  "unique_urls": 175,
-  "verified": 175,
+  "unique_urls": 182,
+  "verified": 182,
   "review": 0,
   "review_links": [],
   "results": [
@@ -816,6 +816,21 @@
       "method": "Exact public Git tree path"
     },
     {
+      "url": "https://github.com/saSaimon/rag-retrieval-quality-lab",
+      "status": "PASS",
+      "method": "Public repository"
+    },
+    {
+      "url": "https://github.com/saSaimon/rag-retrieval-quality-lab/actions/runs/53074582699",
+      "status": "PASS",
+      "method": "Exact public Actions run"
+    },
+    {
+      "url": "https://github.com/saSaimon/rag-retrieval-quality-lab/blob/main/retrieve.py",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
       "url": "https://github.com/saSaimon/secure-saas-quality-gate",
       "status": "PASS",
       "method": "Public repository"
@@ -879,6 +894,26 @@
       "url": "https://github.com/saSaimon/transmedia-test-automation-project",
       "status": "PASS",
       "method": "Public repository"
+    },
+    {
+      "url": "https://github.com/saSaimon/volume-pagination-qa-lab",
+      "status": "PASS",
+      "method": "Public repository"
+    },
+    {
+      "url": "https://github.com/saSaimon/volume-pagination-qa-lab/actions/runs/53074508277",
+      "status": "PASS",
+      "method": "Exact public Actions run"
+    },
+    {
+      "url": "https://github.com/saSaimon/volume-pagination-qa-lab/blob/main/README.md",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/volume-pagination-qa-lab/blob/main/volume_cases.py",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
     }
   ]
 }

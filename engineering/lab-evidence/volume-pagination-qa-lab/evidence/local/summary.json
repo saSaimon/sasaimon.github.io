@@ -1,0 +1,658 @@
+{
+  "synthetic": true,
+  "execution_utc": "2027-01-01T02:13:28.943000+00:00",
+  "environment": {
+    "system": "Darwin",
+    "architecture": "arm64",
+    "release": "27.3.0",
+    "python": "3.15.3",
+    "sqlite": "3.55.0",
+    "logical_cpu_count": 10
+  },
+  "unique_cases": 243,
+  "category_counts": {
+    "FILTER_PAGE": 36,
+    "SEARCH": 54,
+    "SORT": 54,
+    "PAGE_SIZE": 18,
+    "DEFAULT": 3,
+    "INVALID": 48,
+    "READ_ONLY": 3,
+    "ROUTE": 3,
+    "AUTH": 12,
+    "ADJACENT": 12
+  },
+  "baseline_and_indexed_runs": {
+    "baseline": {
+      "scheduled": 243,
+      "executed": 243,
+      "passed": 243,
+      "failed": 0,
+      "errors": 0,
+      "checks_passed": 1371,
+      "checks_total": 1371,
+      "gate": "PASS"
+    },
+    "indexed": {
+      "scheduled": 243,
+      "executed": 243,
+      "passed": 243,
+      "failed": 0,
+      "errors": 0,
+      "checks_passed": 1371,
+      "checks_total": 1371,
+      "gate": "PASS"
+    }
+  },
+  "fixture_before": {
+    "total": 100003,
+    "tenant_status": {
+      "A": {
+        "active": 26668,
+        "inactive": 6667
+      },
+      "B": {
+        "active": 26667,
+        "inactive": 6667
+      },
+      "C": {
+        "active": 26667,
+        "inactive": 6667
+      }
+    },
+    "seed_sha256": "b941dbc534d026d116176ba8244619275fa0be14453fe36e2d16b2912855b0f5",
+    "match": true
+  },
+  "fixture_after": {
+    "total": 100003,
+    "tenant_status": {
+      "A": {
+        "active": 26668,
+        "inactive": 6667
+      },
+      "B": {
+        "active": 26667,
+        "inactive": 6667
+      },
+      "C": {
+        "active": 26667,
+        "inactive": 6667
+      }
+    },
+    "seed_sha256": "b941dbc534d026d116176ba8244619275fa0be14453fe36e2d16b2912855b0f5",
+    "match": true
+  },
+  "read_only_db_file_hashes": {
+    "baseline": {
+      "before": "db150bbe70c39cb8c4153cf524256c7f65767743eafa753bb73cf401b41c173a",
+      "after": "db150bbe70c39cb8c4153cf524256c7f65767743eafa753bb73cf401b41c173a",
+      "unchanged": true
+    },
+    "indexed": {
+      "before": "3ed82b149517d03eea3c288ea29f50980d5d29d63d63292a8a1e41aeccf4eae5",
+      "after": "3ed82b149517d03eea3c288ea29f50980d5d29d63d63292a8a1e41aeccf4eae5",
+      "unchanged": true
+    }
+  },
+  "read_only_verified": true,
+  "adjacent_cross_page_checks": [
+    {
+      "tenant": "A",
+      "status": "active",
+      "unique": true,
+      "ordered": true,
+      "equal_total": true
+    },
+    {
+      "tenant": "A",
+      "status": "inactive",
+      "unique": true,
+      "ordered": true,
+      "equal_total": true
+    },
+    {
+      "tenant": "B",
+      "status": "active",
+      "unique": true,
+      "ordered": true,
+      "equal_total": true
+    },
+    {
+      "tenant": "B",
+      "status": "inactive",
+      "unique": true,
+      "ordered": true,
+      "equal_total": true
+    },
+    {
+      "tenant": "C",
+      "status": "active",
+      "unique": true,
+      "ordered": true,
+      "equal_total": true
+    },
+    {
+      "tenant": "C",
+      "status": "inactive",
+      "unique": true,
+      "ordered": true,
+      "equal_total": true
+    }
+  ],
+  "mutation_probes": {
+    "tenant_leak": {
+      "scheduled": 3,
+      "executed": 3,
+      "passed": 0,
+      "failed": 3,
+      "errors": 0,
+      "checks_passed": 9,
+      "checks_total": 21,
+      "gate": "BLOCKED"
+    },
+    "ignore_status": {
+      "scheduled": 3,
+      "executed": 3,
+      "passed": 0,
+      "failed": 3,
+      "errors": 0,
+      "checks_passed": 12,
+      "checks_total": 21,
+      "gate": "BLOCKED"
+    },
+    "wildcard": {
+      "scheduled": 3,
+      "executed": 3,
+      "passed": 0,
+      "failed": 3,
+      "errors": 0,
+      "checks_passed": 12,
+      "checks_total": 21,
+      "gate": "BLOCKED"
+    },
+    "reverse_sort": {
+      "scheduled": 3,
+      "executed": 3,
+      "passed": 0,
+      "failed": 3,
+      "errors": 0,
+      "checks_passed": 15,
+      "checks_total": 21,
+      "gate": "BLOCKED"
+    },
+    "offset_shift": {
+      "scheduled": 3,
+      "executed": 3,
+      "passed": 0,
+      "failed": 3,
+      "errors": 0,
+      "checks_passed": 15,
+      "checks_total": 21,
+      "gate": "BLOCKED"
+    },
+    "wrong_count": {
+      "scheduled": 3,
+      "executed": 3,
+      "passed": 0,
+      "failed": 3,
+      "errors": 0,
+      "checks_passed": 15,
+      "checks_total": 21,
+      "gate": "BLOCKED"
+    }
+  },
+  "timing": {
+    "scope": "sequential warm local loopback HTTP, 2 warmup + 9 timed samples per shape, includes count + page + HTTP/JSON overhead; not load or production capacity",
+    "results": {
+      "baseline": [
+        {
+          "name": "tenant_first",
+          "path": "/members?limit=20",
+          "warmups": 2,
+          "samples_ms": [
+            1.9885,
+            2.1598,
+            2.0566,
+            2.0085,
+            1.9968,
+            2.0072,
+            2.0223,
+            2.047,
+            2.0472
+          ],
+          "median_ms": 2.0223,
+          "min_ms": 1.9885,
+          "max_ms": 2.1598,
+          "count_plan": [
+            [
+              3,
+              0,
+              216,
+              "SCAN members"
+            ]
+          ],
+          "page_plan": [
+            [
+              7,
+              0,
+              216,
+              "SCAN members"
+            ]
+          ],
+          "response_total": 33335
+        },
+        {
+          "name": "active_first",
+          "path": "/members?status=active&limit=20",
+          "warmups": 2,
+          "samples_ms": [
+            2.4949,
+            2.5001,
+            2.4398,
+            2.5533,
+            2.4363,
+            2.636,
+            2.4325,
+            2.4661,
+            2.43
+          ],
+          "median_ms": 2.4661,
+          "min_ms": 2.43,
+          "max_ms": 2.636,
+          "count_plan": [
+            [
+              3,
+              0,
+              216,
+              "SCAN members"
+            ]
+          ],
+          "page_plan": [
+            [
+              7,
+              0,
+              216,
+              "SCAN members"
+            ]
+          ],
+          "response_total": 26668
+        },
+        {
+          "name": "inactive_deep",
+          "path": "/members?status=inactive&offset=6000&limit=50",
+          "warmups": 2,
+          "samples_ms": [
+            4.0947,
+            4.0419,
+            4.0823,
+            4.2992,
+            3.9903,
+            4.2698,
+            4.2942,
+            4.1139,
+            4.1537
+          ],
+          "median_ms": 4.1139,
+          "min_ms": 3.9903,
+          "max_ms": 4.2992,
+          "count_plan": [
+            [
+              3,
+              0,
+              216,
+              "SCAN members"
+            ]
+          ],
+          "page_plan": [
+            [
+              7,
+              0,
+              216,
+              "SCAN members"
+            ]
+          ],
+          "response_total": 6667
+        },
+        {
+          "name": "rank_deep",
+          "path": "/members?sort=rank&offset=25000&limit=50",
+          "warmups": 2,
+          "samples_ms": [
+            13.003,
+            13.0285,
+            12.634,
+            12.9803,
+            12.9431,
+            12.893,
+            12.7358,
+            12.7742,
+            12.9733
+          ],
+          "median_ms": 12.9431,
+          "min_ms": 12.634,
+          "max_ms": 13.0285,
+          "count_plan": [
+            [
+              3,
+              0,
+              216,
+              "SCAN members"
+            ]
+          ],
+          "page_plan": [
+            [
+              7,
+              0,
+              216,
+              "SCAN members"
+            ],
+            [
+              24,
+              0,
+              0,
+              "USE TEMP B-TREE FOR ORDER BY"
+            ]
+          ],
+          "response_total": 33335
+        },
+        {
+          "name": "label_deep",
+          "path": "/members?sort=label&offset=20000&limit=50",
+          "warmups": 2,
+          "samples_ms": [
+            13.8,
+            13.9645,
+            13.857,
+            13.8347,
+            13.8461,
+            13.9086,
+            13.8554,
+            13.8465,
+            17.5069
+          ],
+          "median_ms": 13.8554,
+          "min_ms": 13.8,
+          "max_ms": 17.5069,
+          "count_plan": [
+            [
+              3,
+              0,
+              216,
+              "SCAN members"
+            ]
+          ],
+          "page_plan": [
+            [
+              7,
+              0,
+              216,
+              "SCAN members"
+            ],
+            [
+              24,
+              0,
+              0,
+              "USE TEMP B-TREE FOR ORDER BY"
+            ]
+          ],
+          "response_total": 33335
+        },
+        {
+          "name": "literal_search",
+          "path": "/members?q=Demo-005&limit=20",
+          "warmups": 2,
+          "samples_ms": [
+            4.1385,
+            4.2268,
+            4.2136,
+            4.1847,
+            4.1786,
+            4.0737,
+            4.2202,
+            4.184,
+            4.1105
+          ],
+          "median_ms": 4.184,
+          "min_ms": 4.0737,
+          "max_ms": 4.2268,
+          "count_plan": [
+            [
+              3,
+              0,
+              216,
+              "SCAN members"
+            ]
+          ],
+          "page_plan": [
+            [
+              7,
+              0,
+              216,
+              "SCAN members"
+            ]
+          ],
+          "response_total": 308
+        }
+      ],
+      "indexed": [
+        {
+          "name": "tenant_first",
+          "path": "/members?limit=20",
+          "warmups": 2,
+          "samples_ms": [
+            0.6659,
+            0.7037,
+            0.7195,
+            0.7155,
+            0.6744,
+            0.6844,
+            0.6961,
+            0.694,
+            0.714
+          ],
+          "median_ms": 0.6961,
+          "min_ms": 0.6659,
+          "max_ms": 0.7195,
+          "count_plan": [
+            [
+              3,
+              0,
+              55,
+              "SEARCH members USING COVERING INDEX idx_tenant_rank_id (tenant=?)"
+            ]
+          ],
+          "page_plan": [
+            [
+              8,
+              0,
+              62,
+              "SEARCH members USING INDEX idx_tenant_id (tenant=?)"
+            ]
+          ],
+          "response_total": 33335
+        },
+        {
+          "name": "active_first",
+          "path": "/members?status=active&limit=20",
+          "warmups": 2,
+          "samples_ms": [
+            0.736,
+            0.7414,
+            0.7348,
+            0.7436,
+            0.764,
+            0.7347,
+            0.7203,
+            0.7433,
+            0.7461
+          ],
+          "median_ms": 0.7414,
+          "min_ms": 0.7203,
+          "max_ms": 0.764,
+          "count_plan": [
+            [
+              3,
+              0,
+              55,
+              "SEARCH members USING COVERING INDEX idx_tenant_status_id (tenant=? AND status=?)"
+            ]
+          ],
+          "page_plan": [
+            [
+              8,
+              0,
+              62,
+              "SEARCH members USING INDEX idx_tenant_status_id (tenant=? AND status=?)"
+            ]
+          ],
+          "response_total": 26668
+        },
+        {
+          "name": "inactive_deep",
+          "path": "/members?status=inactive&offset=6000&limit=50",
+          "warmups": 2,
+          "samples_ms": [
+            0.5684,
+            0.5557,
+            0.5303,
+            0.5767,
+            0.5679,
+            0.5626,
+            0.5545,
+            0.543,
+            0.5468
+          ],
+          "median_ms": 0.5557,
+          "min_ms": 0.5303,
+          "max_ms": 0.5767,
+          "count_plan": [
+            [
+              3,
+              0,
+              55,
+              "SEARCH members USING COVERING INDEX idx_tenant_status_id (tenant=? AND status=?)"
+            ]
+          ],
+          "page_plan": [
+            [
+              8,
+              0,
+              62,
+              "SEARCH members USING INDEX idx_tenant_status_id (tenant=? AND status=?)"
+            ]
+          ],
+          "response_total": 6667
+        },
+        {
+          "name": "rank_deep",
+          "path": "/members?sort=rank&offset=25000&limit=50",
+          "warmups": 2,
+          "samples_ms": [
+            1.0662,
+            1.1238,
+            1.0826,
+            1.0739,
+            1.1063,
+            1.0843,
+            1.0743,
+            1.0707,
+            1.1797
+          ],
+          "median_ms": 1.0826,
+          "min_ms": 1.0662,
+          "max_ms": 1.1797,
+          "count_plan": [
+            [
+              3,
+              0,
+              55,
+              "SEARCH members USING COVERING INDEX idx_tenant_rank_id (tenant=?)"
+            ]
+          ],
+          "page_plan": [
+            [
+              8,
+              0,
+              62,
+              "SEARCH members USING INDEX idx_tenant_rank_id (tenant=?)"
+            ]
+          ],
+          "response_total": 33335
+        },
+        {
+          "name": "label_deep",
+          "path": "/members?sort=label&offset=20000&limit=50",
+          "warmups": 2,
+          "samples_ms": [
+            1.0938,
+            1.1229,
+            1.1234,
+            1.084,
+            1.0915,
+            1.1129,
+            1.1007,
+            1.0968,
+            1.1183
+          ],
+          "median_ms": 1.1007,
+          "min_ms": 1.084,
+          "max_ms": 1.1234,
+          "count_plan": [
+            [
+              3,
+              0,
+              55,
+              "SEARCH members USING COVERING INDEX idx_tenant_rank_id (tenant=?)"
+            ]
+          ],
+          "page_plan": [
+            [
+              8,
+              0,
+              63,
+              "SEARCH members USING INDEX idx_tenant_label_id (tenant=?)"
+            ]
+          ],
+          "response_total": 33335
+        },
+        {
+          "name": "literal_search",
+          "path": "/members?q=Demo-005&limit=20",
+          "warmups": 2,
+          "samples_ms": [
+            2.797,
+            2.719,
+            2.728,
+            2.6973,
+            2.7922,
+            2.7979,
+            3.0708,
+            2.8446,
+            2.7659
+          ],
+          "median_ms": 2.7922,
+          "min_ms": 2.6973,
+          "max_ms": 3.0708,
+          "count_plan": [
+            [
+              3,
+              0,
+              56,
+              "SEARCH members USING COVERING INDEX idx_tenant_label_id (tenant=?)"
+            ]
+          ],
+          "page_plan": [
+            [
+              8,
+              0,
+              62,
+              "SEARCH members USING INDEX idx_tenant_id (tenant=?)"
+            ]
+          ],
+          "response_total": 308
+        }
+      ]
+    }
+  },
+  "gate": "PASS"
+}

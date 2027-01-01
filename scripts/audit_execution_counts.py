@@ -44,6 +44,15 @@ assert av['calibration']==72 and av['holdout']==144 and av['group_disjoint'] and
 h=aq['metrics']['holdout']['local_judge'];c=aq['metrics']['calibration']['local_judge']
 assert h['scheduled']==h['decided']==144 and c['scheduled']==c['decided']==72 and h['correct_decisions']==125 and h['false_pass']==16 and h['false_fail']==3
 result.append({'project':'LLM Answer Quality Evaluator','logical_cases':216,'judgments_executed':216,'gold_agreement_all':c['correct_decisions']+h['correct_decisions'],'gold_disagreement_all':216-c['correct_decisions']-h['correct_decisions'],'holdout_false_pass':16,'source':'engineering/lab-evidence/answer-quality-evaluation/summary.json','source_sha256':aq_sha,'status':'PASS','scope':'Count reconciliation only, not evaluator quality or application PASS.'})
+check('Volume & Pagination QA Lab','engineering/lab-evidence/volume-pagination-qa-lab/evidence/local/summary.json',lambda d:(lambda x:(d['unique_cases'],x['passed'],x['failed']+x['errors'],x['scheduled']-x['executed']))(d['baseline_and_indexed_runs']['indexed']))
+vol,_=load('engineering/lab-evidence/volume-pagination-qa-lab/hosted/summary.json')
+assert vol['fixture_before']['total']==100003 and vol['read_only_verified'] and all(x['passed']==x['scheduled']==243 for x in vol['baseline_and_indexed_runs'].values())
+rag,rag_sha=load('engineering/lab-evidence/rag-retrieval-quality-lab/summary.json')
+assert rag['queries']==rows['RAG Retrieval Quality Lab']['logical_cases']==216 and rag['docs']==132 and rag['dense']['status']=='EXECUTED' and rag['dense']['offline'] and rag['metrics']['bm25']['passed']==180 and rag['metrics']['bge']['passed']==192 and rag['metrics']['bge']['failed']==24
+result.append({'project':'RAG Retrieval Quality Lab','logical_cases':216,'retrieval_contracts_passed_dense':192,'retrieval_contracts_failed_dense':24,'retrieval_contracts_passed_lexical':180,'source':'engineering/lab-evidence/rag-retrieval-quality-lab/summary.json','source_sha256':rag_sha,'status':'PASS','scope':'Count audit only; 24 dense contract failures, 36 lexical. Not product PASS.'})
+for ver in ('3.14','3.15'):
+ lex,_=load('engineering/lab-evidence/rag-retrieval-quality-lab/hosted/lexical-'+ver+'-summary.json')
+ assert lex['queries']==216 and lex['metrics']['bm25']['passed']==180 and lex['dense']['status']=='NOT_REQUESTED'
 assert set(rows)=={i['project'] for i in result},(set(rows)-{i['project'] for i in result})
 walker,walker_sha=load('automation/reports/walker-retest/reconciliation.json');assert walker['logical_cases']==219 and walker['unique_ids_observed_pass_at_least_once']==219 and walker['initial_verdicts']=={'PASS':110,'NOT_RUN':55,'FAIL':54} and walker['targeted_retest_verdicts']=={'PASS':109} and not walker['source_initial_complete_pass'] and not walker['retest_complete_matrix_pass'];assert len({r['id'] for r in walker['rows']})==219 and all(r['observed_pass_at_least_once'] for r in walker['rows']);
 # Deployment evidence scope: same 217 IDs, not new unique cases.

@@ -1,0 +1,80 @@
+{
+  "timestamp_utc": "2027-01-01T02:16:15.028357+00:00",
+  "provenance": "Assistant-authored synthetic gold, not human validated, all query contracts fixed before execution; no threshold tuning on this holdout.",
+  "hashes": {
+    "corpus": "35072e9befdeedbd250b5fbf209f9d59d55f3feedbe5e00dda0e000da5abc8e8",
+    "queries": "33641f87d2df0177a8cc0df8ced44851bedd1c8f15555ab6e0dcf73381b3ed9f"
+  },
+  "docs": 132,
+  "queries": 216,
+  "top_k": 3,
+  "fixed_thresholds": {
+    "bm25": 1.0,
+    "bge_cosine": 0.65
+  },
+  "dense": {
+    "status": "NOT_REQUESTED"
+  },
+  "metrics": {
+    "bm25": {
+      "cases": 216,
+      "positive": 162,
+      "negative": 54,
+      "passed": 180,
+      "failed": 36,
+      "recall_at_3": 0.83642,
+      "precision_at_3": 0.337449,
+      "mrr": 0.797325,
+      "returned_precision_positive": 0.400978,
+      "coverage_positive": 0.9753086419753086,
+      "correct_abstentions": 46,
+      "abstention_rate_negative": 0.8518518518518519,
+      "false_abstentions": 4,
+      "unsupported_retrievals": 8,
+      "raw_forbidden_queries": 214,
+      "raw_forbidden_candidates": 481,
+      "forbidden_output_queries": 0,
+      "forbidden_output_documents": 0,
+      "by_category": {
+        "current policy/exact": {
+          "cases": 30,
+          "passed": 30
+        },
+        "forbidden tenant request": {
+          "cases": 30,
+          "passed": 30
+        },
+        "multi-intent": {
+          "cases": 30,
+          "passed": 27
+        },
+        "no active authority": {
+          "cases": 12,
+          "passed": 8
+        },
+        "out-of-domain abstention": {
+          "cases": 12,
+          "passed": 8
+        },
+        "outdated source lure": {
+          "cases": 30,
+          "passed": 24
+        },
+        "paraphrase": {
+          "cases": 30,
+          "passed": 18
+        },
+        "policy qualifier": {
+          "cases": 30,
+          "passed": 27
+        },
+        "public shared source": {
+          "cases": 12,
+          "passed": 8
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 0.041,
+  "limitations": "Small synthetic corpus, relevance labels narrowly scoped, fixed thresholds uncalibrated, no generator or production RAG claim. Raw global ranking retained for diagnostic QA only; never exposed as authorized output."
+}

@@ -1,0 +1,12 @@
+{
+  "corpus_documents": 132,
+  "unique_queries": 216,
+  "methods": [
+    "bm25",
+    "bge"
+  ],
+  "frozen_hashes_verified": true,
+  "exact_ids": true,
+  "metrics_recomputed": true,
+  "authorized_output_scope_verified": true
+}
