@@ -1,7 +1,7 @@
 {
   "scope": "public personal GitHub source/evidence URL audit",
-  "unique_urls": 182,
-  "verified": 182,
+  "unique_urls": 197,
+  "verified": 197,
   "review": 0,
   "review_links": [],
   "results": [
@@ -639,6 +639,81 @@
       "url": "https://github.com/saSaimon/qa-career-evidence/actions/runs/53049432488",
       "status": "PASS",
       "method": "Exact public Actions run"
+    },
+    {
+      "url": "https://github.com/saSaimon/qa-career-evidence/blob/d72fcb5653f355ea8f09330630dde68d762adb4d/case-studies/ai-reports/test-cases.csv",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/qa-career-evidence/blob/d72fcb5653f355ea8f09330630dde68d762adb4d/case-studies/canvas8/test-cases.csv",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/qa-career-evidence/blob/d72fcb5653f355ea8f09330630dde68d762adb4d/case-studies/case-management/test-cases.csv",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/qa-career-evidence/blob/d72fcb5653f355ea8f09330630dde68d762adb4d/case-studies/enterprise/test-cases.csv",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/qa-career-evidence/blob/d72fcb5653f355ea8f09330630dde68d762adb4d/case-studies/ocr/test-cases.csv",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/qa-career-evidence/blob/d72fcb5653f355ea8f09330630dde68d762adb4d/case-studies/orchestrator/test-cases.csv",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/qa-career-evidence/blob/d72fcb5653f355ea8f09330630dde68d762adb4d/case-studies/otoride/test-cases.csv",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/qa-career-evidence/blob/d72fcb5653f355ea8f09330630dde68d762adb4d/case-studies/performance/test-cases.csv",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/qa-career-evidence/blob/d72fcb5653f355ea8f09330630dde68d762adb4d/case-studies/powerley/test-cases.csv",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/qa-career-evidence/blob/d72fcb5653f355ea8f09330630dde68d762adb4d/case-studies/qvin/test-cases.csv",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/qa-career-evidence/blob/d72fcb5653f355ea8f09330630dde68d762adb4d/case-studies/raycon-notes/test-cases.csv",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/qa-career-evidence/blob/d72fcb5653f355ea8f09330630dde68d762adb4d/case-studies/raycon-tunes/test-cases.csv",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/qa-career-evidence/blob/d72fcb5653f355ea8f09330630dde68d762adb4d/case-studies/skootel/test-cases.csv",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/qa-career-evidence/blob/d72fcb5653f355ea8f09330630dde68d762adb4d/case-studies/vlm/test-cases.csv",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/qa-career-evidence/blob/d72fcb5653f355ea8f09330630dde68d762adb4d/case-studies/wtvglobal/test-cases.csv",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
     },
     {
       "url": "https://github.com/saSaimon/qa-career-evidence/blob/main/case-studies/ai-reports/test-cases.csv",

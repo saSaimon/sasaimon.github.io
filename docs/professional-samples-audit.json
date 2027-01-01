@@ -1,0 +1,146 @@
+{
+  "scope": "Already-public reconstructed conceptual sample cases, NOT RUN. Independent runnable proof links are separate systems; no employer execution or additional automated case coverage is inferred.",
+  "source_commit": "d72fcb5653f355ea8f09330630dde68d762adb4d",
+  "professional_case_studies": 15,
+  "unexecuted_design_examples": 88,
+  "related_proof_link_placements": 22,
+  "turing_has_no_fabricated_cases": true,
+  "status": "PASS",
+  "cases": [
+    {
+      "case_study": "ai-reports",
+      "design_examples": 6,
+      "executed": 0,
+      "status": "NOT RUN",
+      "sha256": "cf36271e896aa5f26adba66e17da8f51e314eeeede56b1c9228c9c8793977199",
+      "related_independent_proof_links": 2,
+      "source_matches": true
+    },
+    {
+      "case_study": "canvas8",
+      "design_examples": 5,
+      "executed": 0,
+      "status": "NOT RUN",
+      "sha256": "ed132e6b8e0cd3cf6a4598b415b063dfc9af280e5c1cdec086e549f9ec4193cc",
+      "related_independent_proof_links": 1,
+      "source_matches": true
+    },
+    {
+      "case_study": "case-management",
+      "design_examples": 5,
+      "executed": 0,
+      "status": "NOT RUN",
+      "sha256": "ccbc71118e9748c802ad05052fea57d7c34101b16de60df2b1752f02f428482e",
+      "related_independent_proof_links": 2,
+      "source_matches": true
+    },
+    {
+      "case_study": "enterprise",
+      "design_examples": 6,
+      "executed": 0,
+      "status": "NOT RUN",
+      "sha256": "071b622f39873994b495efc2dfdf89e234ff87baf1e92d98b85449825d653e4e",
+      "related_independent_proof_links": 2,
+      "source_matches": true
+    },
+    {
+      "case_study": "ocr",
+      "design_examples": 5,
+      "executed": 0,
+      "status": "NOT RUN",
+      "sha256": "61cdcfd1d0369af45ccc7230c060c56dce7ef5f14a5eb82ac6233f5acc06fd54",
+      "related_independent_proof_links": 1,
+      "source_matches": true
+    },
+    {
+      "case_study": "orchestrator",
+      "design_examples": 7,
+      "executed": 0,
+      "status": "NOT RUN",
+      "sha256": "0f278974e9a6fa8cc1e05555c50d19f340392bcc03c739298df6f3a515c68a41",
+      "related_independent_proof_links": 2,
+      "source_matches": true
+    },
+    {
+      "case_study": "otoride",
+      "design_examples": 8,
+      "executed": 0,
+      "status": "NOT RUN",
+      "sha256": "9f2027427a75a6d84775e42bb7669d0f5568b2c652d30437310b7e385a43f055",
+      "related_independent_proof_links": 1,
+      "source_matches": true
+    },
+    {
+      "case_study": "performance",
+      "design_examples": 6,
+      "executed": 0,
+      "status": "NOT RUN",
+      "sha256": "7244e1802c535dc793bddd056b3e64cabb62bbb8b4209c0c20ff19a76542e106",
+      "related_independent_proof_links": 2,
+      "source_matches": true
+    },
+    {
+      "case_study": "powerley",
+      "design_examples": 5,
+      "executed": 0,
+      "status": "NOT RUN",
+      "sha256": "b7437a3fda58f72382d2c7342fc6a7abe4d9ef400a965b8a8f36534bd2527f2b",
+      "related_independent_proof_links": 1,
+      "source_matches": true
+    },
+    {
+      "case_study": "qvin",
+      "design_examples": 6,
+      "executed": 0,
+      "status": "NOT RUN",
+      "sha256": "fda1f564fc0820ecd4fe18ec9b820acc834012b83c3510f870593227c31b0a73",
+      "related_independent_proof_links": 1,
+      "source_matches": true
+    },
+    {
+      "case_study": "raycon-notes",
+      "design_examples": 8,
+      "executed": 0,
+      "status": "NOT RUN",
+      "sha256": "b8d7169124c072d4887639bc6e68dde3bde2eb7706745088c7eaf685f96ebe50",
+      "related_independent_proof_links": 2,
+      "source_matches": true
+    },
+    {
+      "case_study": "raycon-tunes",
+      "design_examples": 6,
+      "executed": 0,
+      "status": "NOT RUN",
+      "sha256": "83f9df9c7d0f3bd36c3fe7ba5dc13d7e2315d6b3f7946feb3d5a26a9d218c4c8",
+      "related_independent_proof_links": 1,
+      "source_matches": true
+    },
+    {
+      "case_study": "skootel",
+      "design_examples": 5,
+      "executed": 0,
+      "status": "NOT RUN",
+      "sha256": "98544e13ae1ad1b5c865a58f613be13cc6f48988039cb9754acfa3f2ef1e437e",
+      "related_independent_proof_links": 1,
+      "source_matches": true
+    },
+    {
+      "case_study": "vlm",
+      "design_examples": 5,
+      "executed": 0,
+      "status": "NOT RUN",
+      "sha256": "47fbe782bef114d847c65851dfee3f377380bdc2862d14c6d9207434cc612269",
+      "related_independent_proof_links": 2,
+      "source_matches": true
+    },
+    {
+      "case_study": "wtvglobal",
+      "design_examples": 5,
+      "executed": 0,
+      "status": "NOT RUN",
+      "sha256": "db320d9dd5b47e291349a94a62973402b98fddb3b2603c7d44edcf5f5f7ebaa9",
+      "related_independent_proof_links": 1,
+      "source_matches": true
+    }
+  ]
+}

@@ -69,6 +69,37 @@ def main():
                 assert page.locator(".evidence-row:visible").count()==1
                 assert page.locator(".evidence-row:visible h3").inner_text()=="LLM Answer Quality Evaluator"
                 results.append({"viewport":width,"check":"evidence filters, no results, reset, shareable area and judged-state","status":"PASS"})
+                # Professional samples are demonstrably reconstructed and never treated as executed.
+                professional=json.loads((ROOT/"assets/professional-case-samples.json").read_text())
+                links=json.loads((ROOT/"assets/professional-related-evidence.json").read_text())
+                for slug,sample in professional["case_studies"].items():
+                    route="/projects/"+slug+".html";resp=page.goto(base+route);assert resp.status==200
+                    nav=page.locator(".case-quick-proof")
+                    assert nav.locator("a").count()==2
+                    nav.locator("a[href='#runnable-proof']").focus();page.keyboard.press("Enter")
+                    page.wait_for_function("location.hash==='#runnable-proof'")
+                    nav.locator("a[href='#test-design']").focus();page.keyboard.press("Enter")
+                    page.wait_for_function("location.hash==='#test-design'")
+                    scope=page.locator("#test-design")
+                    assert scope.count()==1 and "NOT RUN" in scope.inner_text()
+                    assert scope.locator(".risk-example:visible").count()==3
+                    assert scope.locator(".risk-more").count()==1
+                    summary=scope.locator("summary");summary.focus();page.keyboard.press("Enter")
+                    assert scope.locator(".risk-more").evaluate("e=>e.open")
+                    actual=scope.locator(".risk-example:visible").evaluate_all("els=>els.map(e=>[e.dataset.designId,e.dataset.designStatus])")
+                    assert len(actual)==len(sample["rows"]) and {x[0] for x in actual}=={r["id"] for r in sample["rows"]}
+                    assert all(x[1]=="NOT RUN" for x in actual)
+                    source=scope.locator(".risk-source a").get_attribute("href")
+                    assert professional["source_commit"] in source and source.endswith(sample["source_path"])
+                    proof=page.locator(".matched-proof a")
+                    assert proof.count()==len(links[slug]) and proof.evaluate_all("els=>els.map(a=>a.getAttribute('href'))")==[x[1] for x in links[slug]]
+                    assert "separate system" in page.locator(".matched-proof .eyebrow").inner_text().lower()
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+                    results.append({"viewport":width,"check":"public design evidence provenance, expansion and related proof "+slug,"status":"PASS"})
+                page.goto(base+"/projects/turing.html")
+                assert page.locator("#test-design,.matched-proof").count()==0
+                assert page.get_by_role("heading",name="Evidence boundary").count()==1
+                results.append({"viewport":width,"check":"Turing evidence boundary, no inferred tests","status":"PASS"})
                 # Hiring guide: each role has three distinct proof links; keyboard jump and narrow layout.
                 page.goto(base+"/roles/")
                 recruiters=json.loads((ROOT/"assets/recruiter-evidence.json").read_text())

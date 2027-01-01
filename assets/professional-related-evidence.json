@@ -1,0 +1,142 @@
+{
+  "otoride": [
+    [
+      "Mobility QA Orchestrator",
+      "../engineering/lab-evidence/mobility-expanded/",
+      "262/262 clean fictional HTTP cases; reservation, state, policy and failure handling. No original fleet, payment or hardware testing is represented."
+    ]
+  ],
+  "skootel": [
+    [
+      "Mobility QA Orchestrator",
+      "../engineering/lab-evidence/mobility-expanded/",
+      "Fictional mobility scenarios and tenant boundaries. Not a deployed white-label client system."
+    ]
+  ],
+  "raycon-notes": [
+    [
+      "Meeting Notes Quality Lab",
+      "../engineering/lab-evidence/meeting-notes-quality-lab/",
+      "293 deterministic content/lifecycle cases; separate real-model checks found failures. No recordings or physical Raycon validation."
+    ],
+    [
+      "LLM Answer Quality Evaluator",
+      "../engineering/lab-evidence/answer-quality-evaluation/",
+      "216 actual local judge decisions, including false passes; related answer evaluation only."
+    ]
+  ],
+  "raycon-tunes": [
+    [
+      "Native mobile / cross-surface evidence",
+      "../automation/reports/native-full-aosp/",
+      "219 Appium and 219 Walker logical cases on an independent synthetic Android application; not Bluetooth, firmware or real-device validation."
+    ]
+  ],
+  "powerley": [
+    [
+      "Service recovery work sample",
+      "../engineering/lab-evidence/microservice-quality-lab/hosted-kind-recovery/",
+      "217/217 corrected synthetic service deployment tests; analogous recovery/state verification, not a power measurement or physical hardware test."
+    ]
+  ],
+  "qvin": [
+    [
+      "Native / browser state reconciliation",
+      "../automation/reports/native-full-aosp/",
+      "219 Appium and 219 Walker cases on a synthetic non-clinical application; no healthcare records or original system testing."
+    ]
+  ],
+  "canvas8": [
+    [
+      "Playwright browser regression",
+      "../automation/reports/post-fix-hosted/",
+      "Real executed browser and API regression on OrderFlow; analogous web QA, not tests of Canvas8."
+    ]
+  ],
+  "wtvglobal": [
+    [
+      "Playwright browser regression",
+      "../automation/reports/post-fix-hosted/",
+      "Independent browser/API state and recovery validation; not media playback, video infrastructure or WTVGlobal testing."
+    ]
+  ],
+  "orchestrator": [
+    [
+      "Agentic QA Lab",
+      "../engineering/lab-evidence/agentic-expanded/",
+      "268 deterministic synthetic ticket-to-test contracts and nine injected fault families."
+    ],
+    [
+      "Locator Recovery QA",
+      "../engineering/lab-evidence/locator-recovery-qa/",
+      "260 actual browser cases and safe recovery checks; an independent reconstruction of relevant techniques."
+    ]
+  ],
+  "ocr": [
+    [
+      "Document Intelligence QA Lab",
+      "../engineering/lab-evidence/document-intelligence-qa/",
+      "216 real synthetic OCR inputs; strict candidate improved to 202 passes, 14 failures remain. Not client OCR scores."
+    ]
+  ],
+  "ai-reports": [
+    [
+      "Document Intelligence QA Lab",
+      "../engineering/lab-evidence/document-intelligence-qa/",
+      "Independent OCR evidence for extraction quality, not PDF/PPT generation sign-off."
+    ],
+    [
+      "Meeting Notes Quality Lab",
+      "../engineering/lab-evidence/meeting-notes-quality-lab/",
+      "Independent content validation and local-model failures, not original report-generation execution."
+    ]
+  ],
+  "vlm": [
+    [
+      "Document Intelligence QA Lab",
+      "../engineering/lab-evidence/document-intelligence-qa/",
+      "Related document/OCR evaluation on synthetic images; not full VLM or production platform verification."
+    ],
+    [
+      "LLM judge calibration",
+      "../engineering/lab-evidence/answer-quality-evaluation/",
+      "Actual local answer-judgment evaluation; 16 holdout false passes, not full multimodal inference."
+    ]
+  ],
+  "enterprise": [
+    [
+      "Volume and Pagination QA",
+      "../engineering/lab-evidence/volume-pagination-qa-lab/",
+      "243/243 actual data and paging contracts on 100,003 synthetic rows; not production capacity."
+    ],
+    [
+      "REST API automation",
+      "../automation/reports/api-automation-expanded/",
+      "249/249 hosted API cases on an independent application, with SQLite state checks."
+    ]
+  ],
+  "performance": [
+    [
+      "k6 contract and performance",
+      "../automation/reports/k6-performance-expanded/",
+      "278/278 hosted post-fix contract cases plus separate bounded local load profiles, not production benchmarks."
+    ],
+    [
+      "Volume and Pagination QA",
+      "../engineering/lab-evidence/volume-pagination-qa-lab/",
+      "243/243 cases on 100,003 fictional rows, baseline and indexed; not a production load result."
+    ]
+  ],
+  "case-management": [
+    [
+      "Delivery planning simulation",
+      "../roles/work-samples/delivery-planning/output/",
+      "Independent risk, backlog and change-impact sample, not an employer delivery record."
+    ],
+    [
+      "Document Intelligence QA",
+      "../engineering/lab-evidence/document-intelligence-qa/",
+      "Independent extraction and validation evidence, not client print/PDF execution."
+    ]
+  ]
+}

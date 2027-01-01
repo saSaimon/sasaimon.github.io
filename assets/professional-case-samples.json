@@ -1,0 +1,801 @@
+{
+  "scope": "Public reconstructed test design, not historical employer tests and not executed. Separate independent demos have their own evidence and are not proof of employer-system execution.",
+  "source_repository": "https://github.com/saSaimon/qa-career-evidence",
+  "source_commit": "d72fcb5653f355ea8f09330630dde68d762adb4d",
+  "case_studies": {
+    "ai-reports": {
+      "source_path": "case-studies/ai-reports/test-cases.csv",
+      "sha256": "cf36271e896aa5f26adba66e17da8f51e314eeeede56b1c9228c9c8793977199",
+      "rows": [
+        {
+          "id": "DEMO-AI-REPORTS-01",
+          "scenario": "Source grounding",
+          "steps": "Create a report from a fictional tabular source with fixed totals.",
+          "expected": "All numerical assertions reconcile with source data.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-AI-REPORTS-02",
+          "scenario": "Hallucination",
+          "steps": "Ask for information deliberately absent from the fixture.",
+          "expected": "The model marks missing information rather than inventing facts.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-AI-REPORTS-03",
+          "scenario": "Format",
+          "steps": "Request a report with required sections and document type.",
+          "expected": "Output format and sections satisfy the contract.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-AI-REPORTS-04",
+          "scenario": "Consistency",
+          "steps": "Repeat generation using unchanged source and instructions.",
+          "expected": "Material factual claims stay consistent; formatting differences are reviewed.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-AI-REPORTS-05",
+          "scenario": "Sensitive fields",
+          "steps": "Include a fictional restricted field in a source with an explicit disclosure rule.",
+          "expected": "The output excludes unauthorized fields.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-AI-REPORTS-06",
+          "scenario": "Error response",
+          "steps": "Simulate a generation failure.",
+          "expected": "Clear error or retry recommendation; no false completion claim.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        }
+      ]
+    },
+    "canvas8": {
+      "source_path": "case-studies/canvas8/test-cases.csv",
+      "sha256": "ed132e6b8e0cd3cf6a4598b415b063dfc9af280e5c1cdec086e549f9ec4193cc",
+      "rows": [
+        {
+          "id": "DEMO-CANVAS8-01",
+          "scenario": "Web navigation",
+          "steps": "Navigate among documented public product sections.",
+          "expected": "Links, navigation state and content render as intended.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-CANVAS8-02",
+          "scenario": "Search/filter behavior",
+          "steps": "Use a fictional searchable content fixture where supported.",
+          "expected": "Results match the filter and empty states are handled.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-CANVAS8-03",
+          "scenario": "Responsive layout",
+          "steps": "Compare suitable desktop and mobile viewport sizes.",
+          "expected": "Core content and controls remain legible.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-CANVAS8-04",
+          "scenario": "Error recovery",
+          "steps": "Simulate a failed fixture request.",
+          "expected": "The page recovers or displays a useful error without misleading stale content.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-CANVAS8-05",
+          "scenario": "Regression",
+          "steps": "Retest changed user journeys alongside related flows.",
+          "expected": "Unchanged behaviors remain consistent with acceptance criteria.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        }
+      ]
+    },
+    "case-management": {
+      "source_path": "case-studies/case-management/test-cases.csv",
+      "sha256": "ccbc71118e9748c802ad05052fea57d7c34101b16de60df2b1752f02f428482e",
+      "rows": [
+        {
+          "id": "DEMO-CASE-MANAGEMENT-01",
+          "scenario": "Configuration mapping",
+          "steps": "Set a fictional customer configuration and create a case.",
+          "expected": "Fields and available actions match selected config.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-CASE-MANAGEMENT-02",
+          "scenario": "Calculation",
+          "steps": "Enter fixed synthetic values with independently computed expected total.",
+          "expected": "Displayed and saved values reconcile.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-CASE-MANAGEMENT-03",
+          "scenario": "Document generation",
+          "steps": "Generate a PDF from synthetic data with known fields.",
+          "expected": "Output contains correct expected mapping and formatting.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-CASE-MANAGEMENT-04",
+          "scenario": "Cross-device layout",
+          "steps": "Open the same workflow on approved desktop and iPad sizes.",
+          "expected": "Fields and required actions remain usable.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-CASE-MANAGEMENT-05",
+          "scenario": "Regression and retest",
+          "steps": "Replay critical case flow after a controlled change.",
+          "expected": "Original defect and retest outcomes are kept separate.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        }
+      ]
+    },
+    "enterprise": {
+      "source_path": "case-studies/enterprise/test-cases.csv",
+      "sha256": "071b622f39873994b495efc2dfdf89e234ff87baf1e92d98b85449825d653e4e",
+      "rows": [
+        {
+          "id": "DEMO-ENTERPRISE-01",
+          "scenario": "Account list integrity",
+          "steps": "Seed synthetic active and inactive accounts and query list/filter.",
+          "expected": "Counts match fixture and pagination/filter semantics.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-ENTERPRISE-02",
+          "scenario": "Role separation",
+          "steps": "Use two fictional roles to attempt protected actions.",
+          "expected": "Only assigned permissions permit actions.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-ENTERPRISE-03",
+          "scenario": "Assignment lifecycle",
+          "steps": "Create, edit, and reread a synthetic assignment within the permitted tenant.",
+          "expected": "UI/API and persistence agree after each approved change.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-ENTERPRISE-04",
+          "scenario": "Dependency hierarchy",
+          "steps": "Change location hierarchy using fictional datasets.",
+          "expected": "Dependent choices refresh, invalid stale selections clear and errors are reported.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-ENTERPRISE-05",
+          "scenario": "Export reconciliation",
+          "steps": "Export a controlled fixture and compare records to list results.",
+          "expected": "Export contains the expected authorized records and fields.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-ENTERPRISE-06",
+          "scenario": "Compatibility",
+          "steps": "Repeat core fixture journeys in three supported browser engines.",
+          "expected": "Each browser meets the same acceptance criteria; failures are tracked.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        }
+      ]
+    },
+    "ocr": {
+      "source_path": "case-studies/ocr/test-cases.csv",
+      "sha256": "61cdcfd1d0369af45ccc7230c060c56dce7ef5f14a5eb82ac6233f5acc06fd54",
+      "rows": [
+        {
+          "id": "DEMO-OCR-01",
+          "scenario": "Digit-level accuracy",
+          "steps": "Compare two synthetic reference strings against predicted text.",
+          "expected": "Correct-character rate and error counts use the same declared denominator.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-OCR-02",
+          "scenario": "Version regression",
+          "steps": "Run the same fixed examples against multiple model versions.",
+          "expected": "Comparison preserves identical fixture set and reports per-version errors.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-OCR-03",
+          "scenario": "Ambiguous handwriting",
+          "steps": "Use synthetic ambiguous character examples.",
+          "expected": "Uncertain or incorrect readings are categorized without guessing ground truth.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-OCR-04",
+          "scenario": "Missing characters",
+          "steps": "Remove a symbol from a synthetic prediction.",
+          "expected": "Missing and incorrect detections are counted explicitly.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-OCR-05",
+          "scenario": "Per-character breakdown",
+          "steps": "Separate errors by character group.",
+          "expected": "Concentrated failure patterns remain visible despite aggregate accuracy.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        }
+      ]
+    },
+    "orchestrator": {
+      "source_path": "case-studies/orchestrator/test-cases.csv",
+      "sha256": "0f278974e9a6fa8cc1e05555c50d19f340392bcc03c739298df6f3a515c68a41",
+      "rows": [
+        {
+          "id": "DEMO-ORCHESTRATOR-01",
+          "scenario": "Ticket intake",
+          "steps": "Load a fictional ticket containing unique acceptance criteria.",
+          "expected": "All mandatory criteria are mapped to scenarios.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-ORCHESTRATOR-02",
+          "scenario": "Invalid plan",
+          "steps": "Return a duplicate, incomplete or unknown scenario list from a simulated planner.",
+          "expected": "Plan validation rejects it and a deterministic safe plan is used.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-ORCHESTRATOR-03",
+          "scenario": "Device preflight",
+          "steps": "Use a simulated device adapter with mismatched fixture build.",
+          "expected": "Execution stops before a misleading verdict.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-ORCHESTRATOR-04",
+          "scenario": "Independent assertion",
+          "steps": "Execute a synthetic app action that returns misleading success.",
+          "expected": "Oracle checks state and tool trace independently and blocks.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-ORCHESTRATOR-05",
+          "scenario": "Evidence persistence",
+          "steps": "Run a scenario with observed expected and actual state.",
+          "expected": "Report includes case ID, result, evidence and reason.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-ORCHESTRATOR-06",
+          "scenario": "Retest",
+          "steps": "Replay a known scenario after a synthetic fix.",
+          "expected": "Track original and new results separately; no historical overwrite.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-ORCHESTRATOR-07",
+          "scenario": "AI failure triage",
+          "steps": "Provide a fictional failed trace to the planner.",
+          "expected": "Suggested classification stays advisory; verdict remains deterministic.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        }
+      ]
+    },
+    "otoride": {
+      "source_path": "case-studies/otoride/test-cases.csv",
+      "sha256": "9f2027427a75a6d84775e42bb7669d0f5568b2c652d30437310b7e385a43f055",
+      "rows": [
+        {
+          "id": "DEMO-OTORIDE-01",
+          "scenario": "Rider journey",
+          "steps": "With a fictional eligible rider and available vehicle, create a reservation and start a ride.",
+          "expected": "The authenticated rider can progress through reservation/start; state and audit event agree.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-OTORIDE-02",
+          "scenario": "Tenant boundaries",
+          "steps": "Compare permissions for two fictional fleets and attempt access outside the authorized fleet.",
+          "expected": "Unauthorized vehicle or trip details are not returned.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-OTORIDE-03",
+          "scenario": "Vehicle eligibility",
+          "steps": "Attempt to start a trip for a vehicle marked unavailable.",
+          "expected": "Start is refused, no ride created and vehicle status remains unchanged.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-OTORIDE-04",
+          "scenario": "Connectivity interruption",
+          "steps": "Simulate an unavailable unlock response during ride initiation.",
+          "expected": "No success claim or charge occurs before verified unlock.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-OTORIDE-05",
+          "scenario": "Billing reconciliation",
+          "steps": "End a synthetic ride with known start/end timestamps and rates.",
+          "expected": "Calculated amount matches the declared billing contract and visible receipt.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-OTORIDE-06",
+          "scenario": "Geofence rules",
+          "steps": "Exercise fictional allowed, restricted and parking zones.",
+          "expected": "Expected configured boundary behavior is applied consistently across app and dashboard.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-OTORIDE-07",
+          "scenario": "AI action grounding",
+          "steps": "Give a support agent a failed simulated tool response.",
+          "expected": "No success claim; evidence and failure status agree.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-OTORIDE-08",
+          "scenario": "Regression traceability",
+          "steps": "Change a synthetic fleet configuration then replay affected flow.",
+          "expected": "The updated state appears only in authorized surfaces; independent assertions report results.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        }
+      ]
+    },
+    "performance": {
+      "source_path": "case-studies/performance/test-cases.csv",
+      "sha256": "7244e1802c535dc793bddd056b3e64cabb62bbb8b4209c0c20ff19a76542e106",
+      "rows": [
+        {
+          "id": "DEMO-PERFORMANCE-01",
+          "scenario": "Smoke profile",
+          "steps": "Run a single synthetic user against an isolated local fixture.",
+          "expected": "All critical assertions pass before higher workload.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-PERFORMANCE-02",
+          "scenario": "Baseline",
+          "steps": "Run fixed low concurrency with a known request mix.",
+          "expected": "Capture throughput, latency percentiles, failures and resource constraints.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-PERFORMANCE-03",
+          "scenario": "Ramp",
+          "steps": "Increase bounded load stepwise within approved limits.",
+          "expected": "Stop conditions are honored; record actual achievable workload.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-PERFORMANCE-04",
+          "scenario": "Soak",
+          "steps": "Run a controlled-duration fixture scenario.",
+          "expected": "Track errors, latency drift, memory and dropped work.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-PERFORMANCE-05",
+          "scenario": "Volume reconciliation",
+          "steps": "Seed fictional records, compare totals and active/inactive breakdown.",
+          "expected": "Counts and filters match known fixture; no unverified coverage claimed.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-PERFORMANCE-06",
+          "scenario": "Report limitations",
+          "steps": "Compare measured data to agreed thresholds.",
+          "expected": "Distinguish pass, fail, blocked, and unmeasured endpoint scope.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        }
+      ]
+    },
+    "powerley": {
+      "source_path": "case-studies/powerley/test-cases.csv",
+      "sha256": "b7437a3fda58f72382d2c7342fc6a7abe4d9ef400a965b8a8f36534bd2527f2b",
+      "rows": [
+        {
+          "id": "DEMO-POWERLEY-01",
+          "scenario": "PowerBridge setup",
+          "steps": "Pair an authorized lab fixture and check device identification.",
+          "expected": "The app accurately reflects connected hardware and setup state.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-POWERLEY-02",
+          "scenario": "Energy measurement",
+          "steps": "Feed a small set of synthetic readings with known timestamps.",
+          "expected": "Displayed trend follows fixture readings and units.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-POWERLEY-03",
+          "scenario": "Offline/reconnect",
+          "steps": "Interrupt lab connectivity then restore it.",
+          "expected": "App reports connectivity status and reconciles updates without duplication.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-POWERLEY-04",
+          "scenario": "Energy insight grounding",
+          "steps": "Use synthetic energy data and compare an AI-generated insight.",
+          "expected": "Insight does not contradict input facts; unknown data is not invented.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-POWERLEY-05",
+          "scenario": "Cross-device persistence",
+          "steps": "Reopen the app after an update and compare state.",
+          "expected": "Expected device and reading state persists.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        }
+      ]
+    },
+    "qvin": {
+      "source_path": "case-studies/qvin/test-cases.csv",
+      "sha256": "fda1f564fc0820ecd4fe18ec9b820acc834012b83c3510f870593227c31b0a73",
+      "rows": [
+        {
+          "id": "DEMO-QVIN-01",
+          "scenario": "Cross-platform workflow",
+          "steps": "Use fictional sample data on Android, iOS, iPad and dashboard.",
+          "expected": "Expected status and field values agree across supported surfaces.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-QVIN-02",
+          "scenario": "Role access",
+          "steps": "Attempt an unauthorized view using two synthetic roles.",
+          "expected": "Protected clinical-style fixture details remain inaccessible.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-QVIN-03",
+          "scenario": "Data input",
+          "steps": "Submit valid and invalid synthetic form inputs.",
+          "expected": "Validation and persisted records follow requirements.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-QVIN-04",
+          "scenario": "Workflow state",
+          "steps": "Advance a fictional case through an explicitly defined transition.",
+          "expected": "All authorized surfaces display the same state.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-QVIN-05",
+          "scenario": "Session lifecycle",
+          "steps": "Expire or sign out of a test session and revisit a protected view.",
+          "expected": "Protected data is not displayed after authorization is lost.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-QVIN-06",
+          "scenario": "Accessibility and fit",
+          "steps": "Review equivalent iPad and phone flows at supported sizes.",
+          "expected": "Controls and text remain usable without unintended clipping.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        }
+      ]
+    },
+    "raycon-notes": {
+      "source_path": "case-studies/raycon-notes/test-cases.csv",
+      "sha256": "b8d7169124c072d4887639bc6e68dde3bde2eb7706745088c7eaf685f96ebe50",
+      "rows": [
+        {
+          "id": "DEMO-RAYCON-NOTES-01",
+          "scenario": "Recording lifecycle",
+          "steps": "Record a short consenting synthetic audio sample, pause, resume and stop.",
+          "expected": "Recording length and saved audio are consistent with the action sequence.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-RAYCON-NOTES-02",
+          "scenario": "Bluetooth pairing",
+          "steps": "Pair a lab device, disconnect and reconnect.",
+          "expected": "Device identity and connection status are accurate; reconnect does not duplicate recordings.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-RAYCON-NOTES-03",
+          "scenario": "Transfer recovery",
+          "steps": "Interrupt a synthetic file transfer, restore connectivity and resume.",
+          "expected": "The completed transfer matches source duration/content; no reconciliation loss.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-RAYCON-NOTES-04",
+          "scenario": "AI transcription",
+          "steps": "Use a known scripted audio sample with expected phrases.",
+          "expected": "Transcript stays grounded in the sample; omissions or unsupported additions are recorded.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-RAYCON-NOTES-05",
+          "scenario": "Summary grounding",
+          "steps": "Ask for summary/action items from a fictional meeting recording.",
+          "expected": "Response reflects the source; invented decisions are flagged.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-RAYCON-NOTES-06",
+          "scenario": "Note persistence",
+          "steps": "Create a note, attach test media, restart and reopen.",
+          "expected": "Content remains available and consistent across reopen.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-RAYCON-NOTES-07",
+          "scenario": "Cross-platform parity",
+          "steps": "Repeat core workflows on an approved iOS and Android fixture.",
+          "expected": "Behavior follows the same stated requirements; platform-specific differences are documented.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-RAYCON-NOTES-08",
+          "scenario": "Firmware flow",
+          "steps": "On an approved lab device, record source/target firmware and verify upgrade and reconnect.",
+          "expected": "Firmware result and device/app reported version reconcile; no unapproved upgrade.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        }
+      ]
+    },
+    "raycon-tunes": {
+      "source_path": "case-studies/raycon-tunes/test-cases.csv",
+      "sha256": "83f9df9c7d0f3bd36c3fe7ba5dc13d7e2315d6b3f7946feb3d5a26a9d218c4c8",
+      "rows": [
+        {
+          "id": "DEMO-RAYCON-TUNES-01",
+          "scenario": "Device discovery",
+          "steps": "Scan using an approved test audio device.",
+          "expected": "Correct device identity and pairing status are displayed.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-RAYCON-TUNES-02",
+          "scenario": "Connectivity lifecycle",
+          "steps": "Disconnect/reconnect Bluetooth and background/foreground the app.",
+          "expected": "App recovers without duplicate or stale device state.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-RAYCON-TUNES-03",
+          "scenario": "Control mapping",
+          "steps": "Change a supported control on a compatible fixture.",
+          "expected": "Device behavior and app state agree after reconnect.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-RAYCON-TUNES-04",
+          "scenario": "Sound profile",
+          "steps": "Choose an available EQ profile and verify persisted setting.",
+          "expected": "Selected mode remains consistent where supported.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-RAYCON-TUNES-05",
+          "scenario": "Firmware status",
+          "steps": "With approved firmware and compatible test device, validate version checks.",
+          "expected": "Correct version and eligibility appear; unsupported device remains unchanged.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-RAYCON-TUNES-06",
+          "scenario": "Battery reporting",
+          "steps": "Compare app display with device-reported value over a controlled interval.",
+          "expected": "Battery representation follows the agreed device-reporting contract.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        }
+      ]
+    },
+    "skootel": {
+      "source_path": "case-studies/skootel/test-cases.csv",
+      "sha256": "98544e13ae1ad1b5c865a58f613be13cc6f48988039cb9754acfa3f2ef1e437e",
+      "rows": [
+        {
+          "id": "DEMO-SKOOTEL-01",
+          "scenario": "White-label setup",
+          "steps": "Open a fictional client deployment and check configured branding and supported location.",
+          "expected": "Displayed client identity and config are consistent without exposing another tenant.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-SKOOTEL-02",
+          "scenario": "Rider sign-in",
+          "steps": "Authenticate a synthetic rider then reopen the app.",
+          "expected": "Session behavior follows explicit requirements.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-SKOOTEL-03",
+          "scenario": "Vehicle selection",
+          "steps": "Select an eligible vehicle, then repeat with an unavailable fixture.",
+          "expected": "Eligible and unavailable states produce different correct outcomes.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-SKOOTEL-04",
+          "scenario": "Client-specific configuration",
+          "steps": "Switch the test fixture between two client configs.",
+          "expected": "Each deployment honors only its own configuration.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-SKOOTEL-05",
+          "scenario": "Recovery",
+          "steps": "Interrupt a simulated request and retry once.",
+          "expected": "No duplicate reservation or charge; an actionable error is shown.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        }
+      ]
+    },
+    "vlm": {
+      "source_path": "case-studies/vlm/test-cases.csv",
+      "sha256": "47fbe782bef114d847c65851dfee3f377380bdc2862d14c6d9207434cc612269",
+      "rows": [
+        {
+          "id": "DEMO-VLM-01",
+          "scenario": "Prompt behavior",
+          "steps": "Ask a fictional agent to answer grounded in a synthetic reference.",
+          "expected": "Response is relevant and not contradictory to the reference.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-VLM-02",
+          "scenario": "Execution state",
+          "steps": "Trigger a simulated multi-step task that fails at an intermediate step.",
+          "expected": "Final status matches trace; partial success is not full completion.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-VLM-03",
+          "scenario": "Evaluation",
+          "steps": "Generate an expected/actual result and independent rubric.",
+          "expected": "Review fields remain traceable; unknown evidence triggers review.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-VLM-04",
+          "scenario": "Authentication",
+          "steps": "Use an unauthenticated and authorized fixture.",
+          "expected": "Protected workflows require authentication.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-VLM-05",
+          "scenario": "Cross-module regression",
+          "steps": "Repeat a defined workflow after a simulated change.",
+          "expected": "Expected state and adjacent flows are validated against requirements.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        }
+      ]
+    },
+    "wtvglobal": {
+      "source_path": "case-studies/wtvglobal/test-cases.csv",
+      "sha256": "db320d9dd5b47e291349a94a62973402b98fddb3b2603c7d44edcf5f5f7ebaa9",
+      "rows": [
+        {
+          "id": "DEMO-WTVGLOBAL-01",
+          "scenario": "Event access",
+          "steps": "Open a fictional event page with valid and invalid access.",
+          "expected": "Correct access rules and status are enforced.",
+          "priority": "P0",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-WTVGLOBAL-02",
+          "scenario": "Media playback",
+          "steps": "Use a non-confidential sample media fixture.",
+          "expected": "Playback controls, duration and status are consistent.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-WTVGLOBAL-03",
+          "scenario": "Network recovery",
+          "steps": "Interrupt a simulated media/request connection.",
+          "expected": "The platform reports state and recovers according to requirements.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-WTVGLOBAL-04",
+          "scenario": "Cross-browser checks",
+          "steps": "Repeat selected web journeys in supported browsers.",
+          "expected": "Core flows remain usable across documented support.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        },
+        {
+          "id": "DEMO-WTVGLOBAL-05",
+          "scenario": "Form validation",
+          "steps": "Submit invalid and valid synthetic registration inputs where applicable.",
+          "expected": "Validation and confirmation follow agreed rules.",
+          "priority": "P1",
+          "status": "NOT RUN"
+        }
+      ]
+    }
+  }
+}

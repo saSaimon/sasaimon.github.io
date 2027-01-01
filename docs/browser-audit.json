@@ -1,7 +1,7 @@
 {
   "scope": "local actual Chromium responsive navigation smoke",
-  "case_count": 252,
-  "passed": 252,
+  "case_count": 300,
+  "passed": 300,
   "cases": [
     {
       "viewport": 320,
@@ -290,6 +290,86 @@
     },
     {
       "viewport": 320,
+      "check": "public design evidence provenance, expansion and related proof ai-reports",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "public design evidence provenance, expansion and related proof canvas8",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "public design evidence provenance, expansion and related proof case-management",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "public design evidence provenance, expansion and related proof enterprise",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "public design evidence provenance, expansion and related proof ocr",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "public design evidence provenance, expansion and related proof orchestrator",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "public design evidence provenance, expansion and related proof otoride",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "public design evidence provenance, expansion and related proof performance",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "public design evidence provenance, expansion and related proof powerley",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "public design evidence provenance, expansion and related proof qvin",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "public design evidence provenance, expansion and related proof raycon-notes",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "public design evidence provenance, expansion and related proof raycon-tunes",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "public design evidence provenance, expansion and related proof skootel",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "public design evidence provenance, expansion and related proof vlm",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "public design evidence provenance, expansion and related proof wtvglobal",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "Turing evidence boundary, no inferred tests",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
       "check": "hiring guide keyboard & proof ai-qa",
       "status": "PASS"
     },
@@ -734,6 +814,86 @@
     },
     {
       "viewport": 390,
+      "check": "public design evidence provenance, expansion and related proof ai-reports",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "public design evidence provenance, expansion and related proof canvas8",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "public design evidence provenance, expansion and related proof case-management",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "public design evidence provenance, expansion and related proof enterprise",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "public design evidence provenance, expansion and related proof ocr",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "public design evidence provenance, expansion and related proof orchestrator",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "public design evidence provenance, expansion and related proof otoride",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "public design evidence provenance, expansion and related proof performance",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "public design evidence provenance, expansion and related proof powerley",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "public design evidence provenance, expansion and related proof qvin",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "public design evidence provenance, expansion and related proof raycon-notes",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "public design evidence provenance, expansion and related proof raycon-tunes",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "public design evidence provenance, expansion and related proof skootel",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "public design evidence provenance, expansion and related proof vlm",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "public design evidence provenance, expansion and related proof wtvglobal",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "Turing evidence boundary, no inferred tests",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
       "check": "hiring guide keyboard & proof ai-qa",
       "status": "PASS"
     },
@@ -1174,6 +1334,86 @@
     {
       "viewport": 1440,
       "check": "evidence filters, no results, reset, shareable area and judged-state",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "public design evidence provenance, expansion and related proof ai-reports",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "public design evidence provenance, expansion and related proof canvas8",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "public design evidence provenance, expansion and related proof case-management",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "public design evidence provenance, expansion and related proof enterprise",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "public design evidence provenance, expansion and related proof ocr",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "public design evidence provenance, expansion and related proof orchestrator",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "public design evidence provenance, expansion and related proof otoride",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "public design evidence provenance, expansion and related proof performance",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "public design evidence provenance, expansion and related proof powerley",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "public design evidence provenance, expansion and related proof qvin",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "public design evidence provenance, expansion and related proof raycon-notes",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "public design evidence provenance, expansion and related proof raycon-tunes",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "public design evidence provenance, expansion and related proof skootel",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "public design evidence provenance, expansion and related proof vlm",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "public design evidence provenance, expansion and related proof wtvglobal",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "Turing evidence boundary, no inferred tests",
       "status": "PASS"
     },
     {
