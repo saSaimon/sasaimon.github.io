@@ -1,5 +1,5 @@
 {
-  "status": "HOLD / NO-GO by scope",
+  "status": "HOLD / NO-GO by scope; microservice recovery gate PASS",
   "scope": "Independent synthetic evidence-based leadership work sample, not employer release approval. Numbers observed in linked artifacts; owners and gates illustrative.",
   "decisions": [
     {
@@ -26,19 +26,23 @@
     },
     {
       "area": "Microservice deployment",
-      "decision": "NO-GO for cluster recovery",
-      "observed": "Standalone 225/225; actual Compose 217/217; original kind 216/217. MSQ-213 failed with gateway not ready after inventory rollout. Final invariants passed.",
-      "risk": "A deployment readiness signal did not establish end-to-end recovery. Premature retry can produce false failure or an ambiguous business outcome.",
+      "decision": "PASS scoped recovery verification; production approval separate",
+      "observed": "Initial kind 216/217 with MSQ-213 failure retained. Fresh corrected hosted Compose and kind 217/217 each; actual 432 and 434 HTTP steps respectively, all final invariants true. Kind readiness 503 \u2192 503 \u2192 200 READY, followed by one POST 201 and independent state reconciliation.",
+      "risk": "Pod rollout availability did not prove end-to-end readiness. The corrected test waits on the real gateway response without repeating writes; this learning fixture does not establish a production SLA or multi-replica safety.",
       "owner": "Platform / QA (illustrative)",
-      "exit": "Read-only polling confirms gateway READY within bounded 30s; one retry only and actual independent state reconciliation. Fresh cluster matrix required; preserve initial failed artifact.",
+      "exit": "Scoped recovery verification satisfied on corrected source. Production or distributed deployment would still require real representation of network loss, multi-replica behavior, monitoring and separately approved rollout.",
       "links": [
+        [
+          "Corrected kind evidence",
+          "../../../engineering/lab-evidence/microservice-quality-lab/hosted-kind-recovery/"
+        ],
+        [
+          "Corrected Compose evidence",
+          "../../../engineering/lab-evidence/microservice-quality-lab/hosted-compose-recovery/"
+        ],
         [
           "Original kind failure",
           "../../../engineering/lab-evidence/microservice-quality-lab/hosted-kind-full/"
-        ],
-        [
-          "Compose full pass",
-          "../../../engineering/lab-evidence/microservice-quality-lab/hosted-compose-full/"
         ],
         [
           "Bounded correction",

@@ -1,4 +1,42 @@
 {
+  "deployment_reconciliation": [
+    {
+      "artifact": "hosted-compose-full",
+      "mode": "compose",
+      "logical_ids": 217,
+      "passed": 217,
+      "failed": 0,
+      "http_calls": 432,
+      "report_sha256": "5561fff165391a79e4d53a8388563275115e02696594bf7e92f6a8c7520b785b"
+    },
+    {
+      "artifact": "hosted-kind-full",
+      "mode": "kind",
+      "logical_ids": 217,
+      "passed": 216,
+      "failed": 1,
+      "http_calls": 432,
+      "report_sha256": "c6005e1b72ec7cb7fefb9a06cfa47b1a290ee89dc9f6826b2af00d57bee25f39"
+    },
+    {
+      "artifact": "hosted-compose-recovery",
+      "mode": "compose",
+      "logical_ids": 217,
+      "passed": 217,
+      "failed": 0,
+      "http_calls": 432,
+      "report_sha256": "4c7da0ebf7690676a37f75208942f56bcbd46d3c4f8680f39bd9fd2a8c13d39b"
+    },
+    {
+      "artifact": "hosted-kind-recovery",
+      "mode": "kind",
+      "logical_ids": 217,
+      "passed": 217,
+      "failed": 0,
+      "http_calls": 434,
+      "report_sha256": "7a7d4ecc6e530c51451e2ebcaaa16a5573c883aa0e0b9f14ba8677792d2c0974"
+    }
+  ],
   "walker_retest_reconciliation": {
     "source_sha256": "d0a9525642e51da9aa01a1ee4b0bf17c278d99bbfe6016470ab5f25c0399a4f1",
     "unique_pass_at_least_once": 219,

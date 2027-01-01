@@ -1,0 +1,70 @@
+{
+  "source_commit": "ed0e9d98a80657a3fa77a9debc7aeec97528e8e8",
+  "run_id": 53068528680,
+  "summary": {
+    "project": "Microservice Quality Lab deployment integration",
+    "timestamp_utc": "2027-01-01T01:35:26.138158+00:00",
+    "python": "3.14.11",
+    "manifest_sha256": "34ab9b52fe2afccda62c4b55a0e0970874a5b3a742a68e134198f7df98704845",
+    "deployment_mode": "compose",
+    "scope": "Real Docker Compose container network and separate mounted SQLite volumes",
+    "full_catalogue": 225,
+    "scheduled": 217,
+    "executed": 217,
+    "passed": 217,
+    "failed": 0,
+    "errors": 0,
+    "not_scheduled_local_mutation_cases": 8,
+    "excluded_case_ids": [
+      "MSQ-218",
+      "MSQ-219",
+      "MSQ-220",
+      "MSQ-221",
+      "MSQ-222",
+      "MSQ-223",
+      "MSQ-224",
+      "MSQ-225"
+    ],
+    "actual_client_http_calls": 432,
+    "final_cross_service_invariants": {
+      "stock_balance": true,
+      "no_orphan_active_reservation": true,
+      "order_reservation_alignment": true
+    },
+    "automation_gate": "PASS"
+  },
+  "report_sha256": "4c7da0ebf7690676a37f75208942f56bcbd46d3c4f8680f39bd9fd2a8c13d39b",
+  "junit_sha256": "400efcfd7fcce70a2c43bcd5e39d36a316a7cbae2605edaf8741803666dfa443",
+  "exact_junit_ids": 217,
+  "MSQ-213": {
+    "verdict": "PASS",
+    "readiness_poll_count": 1,
+    "http_trace": [
+      {
+        "method": "GET",
+        "path": "/ready",
+        "status": 503,
+        "code": "NOT_READY"
+      },
+      {
+        "method": "POST",
+        "path": "/orders",
+        "status": 503,
+        "code": "RECOVERY_REQUIRED"
+      },
+      {
+        "method": "GET",
+        "path": "/ready",
+        "status": 200,
+        "code": "READY"
+      },
+      {
+        "method": "POST",
+        "path": "/orders",
+        "status": 201,
+        "code": null
+      }
+    ],
+    "all_checks_passed": true
+  }
+}

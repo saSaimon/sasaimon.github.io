@@ -1,7 +1,7 @@
 {
   "scope": "local actual Chromium responsive navigation smoke",
-  "case_count": 153,
-  "passed": 153,
+  "case_count": 195,
+  "passed": 195,
   "cases": [
     {
       "viewport": 320,
@@ -240,6 +240,16 @@
     },
     {
       "viewport": 320,
+      "route": "/engineering/lab-evidence/microservice-quality-lab/hosted-compose-recovery/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/engineering/lab-evidence/microservice-quality-lab/hosted-kind-recovery/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -255,7 +265,91 @@
     },
     {
       "viewport": 320,
-      "check": "full-page certificate and keyboard dismiss",
+      "check": "evidence filters, no results, reset, shareable area and judged-state",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "full certificate View certificate preview: Introduction to agent skills",
+      "natural_width": 1400,
+      "natural_height": 1081,
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "full certificate View certificate preview: Claude 101",
+      "natural_width": 1400,
+      "natural_height": 1081,
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "full certificate View certificate preview: Introduction to Claude Cowork",
+      "natural_width": 1400,
+      "natural_height": 1081,
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "full certificate View certificate preview: Introduction to subagents",
+      "natural_width": 1400,
+      "natural_height": 1081,
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "full certificate View certificate preview: Introduction to Software Testing",
+      "natural_width": 1400,
+      "natural_height": 1081,
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "full certificate View certificate preview: Multistep Model Predictive Control for Power Electronics & Electrical Drives",
+      "natural_width": 1400,
+      "natural_height": 990,
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "full certificate View certificate preview: International Conference on Innovations in Science, Engineering and Technology (ICISET 2018)",
+      "natural_width": 1400,
+      "natural_height": 990,
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "full certificate View certificate preview: Solar Photovoltaic Energy in 100% Cleaner Energy World Vision by 2050",
+      "natural_width": 1400,
+      "natural_height": 973,
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "full certificate View certificate preview: Outstanding Contribution \u00b7 Q3 2023",
+      "natural_width": 1400,
+      "natural_height": 1006,
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "full certificate View certificate preview: Assistant Secretary (Public) \u00b7 EEE Club",
+      "natural_width": 1400,
+      "natural_height": 990,
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "full certificate View certificate preview: 7th Niaz Memorial Football Tournament \u00b7 Assistant Secretary",
+      "natural_width": 1400,
+      "natural_height": 990,
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "full certificate View certificate preview: 7th Niaz Memorial Football Tournament \u00b7 Referee",
+      "natural_width": 1400,
+      "natural_height": 990,
       "status": "PASS"
     },
     {
@@ -495,6 +589,16 @@
     },
     {
       "viewport": 390,
+      "route": "/engineering/lab-evidence/microservice-quality-lab/hosted-compose-recovery/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/engineering/lab-evidence/microservice-quality-lab/hosted-kind-recovery/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -510,7 +614,91 @@
     },
     {
       "viewport": 390,
-      "check": "full-page certificate and keyboard dismiss",
+      "check": "evidence filters, no results, reset, shareable area and judged-state",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "full certificate View certificate preview: Introduction to agent skills",
+      "natural_width": 1400,
+      "natural_height": 1081,
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "full certificate View certificate preview: Claude 101",
+      "natural_width": 1400,
+      "natural_height": 1081,
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "full certificate View certificate preview: Introduction to Claude Cowork",
+      "natural_width": 1400,
+      "natural_height": 1081,
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "full certificate View certificate preview: Introduction to subagents",
+      "natural_width": 1400,
+      "natural_height": 1081,
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "full certificate View certificate preview: Introduction to Software Testing",
+      "natural_width": 1400,
+      "natural_height": 1081,
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "full certificate View certificate preview: Multistep Model Predictive Control for Power Electronics & Electrical Drives",
+      "natural_width": 1400,
+      "natural_height": 990,
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "full certificate View certificate preview: International Conference on Innovations in Science, Engineering and Technology (ICISET 2018)",
+      "natural_width": 1400,
+      "natural_height": 990,
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "full certificate View certificate preview: Solar Photovoltaic Energy in 100% Cleaner Energy World Vision by 2050",
+      "natural_width": 1400,
+      "natural_height": 973,
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "full certificate View certificate preview: Outstanding Contribution \u00b7 Q3 2023",
+      "natural_width": 1400,
+      "natural_height": 1006,
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "full certificate View certificate preview: Assistant Secretary (Public) \u00b7 EEE Club",
+      "natural_width": 1400,
+      "natural_height": 990,
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "full certificate View certificate preview: 7th Niaz Memorial Football Tournament \u00b7 Assistant Secretary",
+      "natural_width": 1400,
+      "natural_height": 990,
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "full certificate View certificate preview: 7th Niaz Memorial Football Tournament \u00b7 Referee",
+      "natural_width": 1400,
+      "natural_height": 990,
       "status": "PASS"
     },
     {
@@ -750,6 +938,16 @@
     },
     {
       "viewport": 1440,
+      "route": "/engineering/lab-evidence/microservice-quality-lab/hosted-compose-recovery/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/engineering/lab-evidence/microservice-quality-lab/hosted-kind-recovery/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -765,7 +963,91 @@
     },
     {
       "viewport": 1440,
-      "check": "full-page certificate and keyboard dismiss",
+      "check": "evidence filters, no results, reset, shareable area and judged-state",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "full certificate View certificate preview: Introduction to agent skills",
+      "natural_width": 1400,
+      "natural_height": 1081,
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "full certificate View certificate preview: Claude 101",
+      "natural_width": 1400,
+      "natural_height": 1081,
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "full certificate View certificate preview: Introduction to Claude Cowork",
+      "natural_width": 1400,
+      "natural_height": 1081,
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "full certificate View certificate preview: Introduction to subagents",
+      "natural_width": 1400,
+      "natural_height": 1081,
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "full certificate View certificate preview: Introduction to Software Testing",
+      "natural_width": 1400,
+      "natural_height": 1081,
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "full certificate View certificate preview: Multistep Model Predictive Control for Power Electronics & Electrical Drives",
+      "natural_width": 1400,
+      "natural_height": 990,
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "full certificate View certificate preview: International Conference on Innovations in Science, Engineering and Technology (ICISET 2018)",
+      "natural_width": 1400,
+      "natural_height": 990,
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "full certificate View certificate preview: Solar Photovoltaic Energy in 100% Cleaner Energy World Vision by 2050",
+      "natural_width": 1400,
+      "natural_height": 973,
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "full certificate View certificate preview: Outstanding Contribution \u00b7 Q3 2023",
+      "natural_width": 1400,
+      "natural_height": 1006,
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "full certificate View certificate preview: Assistant Secretary (Public) \u00b7 EEE Club",
+      "natural_width": 1400,
+      "natural_height": 990,
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "full certificate View certificate preview: 7th Niaz Memorial Football Tournament \u00b7 Assistant Secretary",
+      "natural_width": 1400,
+      "natural_height": 990,
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "full certificate View certificate preview: 7th Niaz Memorial Football Tournament \u00b7 Referee",
+      "natural_width": 1400,
+      "natural_height": 990,
       "status": "PASS"
     }
   ]

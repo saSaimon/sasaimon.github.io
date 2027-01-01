@@ -1,0 +1,82 @@
+{
+  "source_commit": "ed0e9d98a80657a3fa77a9debc7aeec97528e8e8",
+  "run_id": 53068529273,
+  "summary": {
+    "project": "Microservice Quality Lab deployment integration",
+    "timestamp_utc": "2027-01-01T01:41:06.794819+00:00",
+    "python": "3.14.11",
+    "manifest_sha256": "34ab9b52fe2afccda62c4b55a0e0970874a5b3a742a68e134198f7df98704845",
+    "deployment_mode": "kind",
+    "scope": "Real disposable kind/Kubernetes pods and mounted PVCs",
+    "full_catalogue": 225,
+    "scheduled": 217,
+    "executed": 217,
+    "passed": 217,
+    "failed": 0,
+    "errors": 0,
+    "not_scheduled_local_mutation_cases": 8,
+    "excluded_case_ids": [
+      "MSQ-218",
+      "MSQ-219",
+      "MSQ-220",
+      "MSQ-221",
+      "MSQ-222",
+      "MSQ-223",
+      "MSQ-224",
+      "MSQ-225"
+    ],
+    "actual_client_http_calls": 434,
+    "final_cross_service_invariants": {
+      "stock_balance": true,
+      "no_orphan_active_reservation": true,
+      "order_reservation_alignment": true
+    },
+    "automation_gate": "PASS"
+  },
+  "report_sha256": "7a7d4ecc6e530c51451e2ebcaaa16a5573c883aa0e0b9f14ba8677792d2c0974",
+  "junit_sha256": "7a6ef2f6a7aca2fd8389550296fd786f0d1acdef9ae7a5cf21b81e64be194d94",
+  "exact_junit_ids": 217,
+  "MSQ-213": {
+    "verdict": "PASS",
+    "readiness_poll_count": 3,
+    "http_trace": [
+      {
+        "method": "GET",
+        "path": "/ready",
+        "status": 503,
+        "code": "NOT_READY"
+      },
+      {
+        "method": "POST",
+        "path": "/orders",
+        "status": 503,
+        "code": "RECOVERY_REQUIRED"
+      },
+      {
+        "method": "GET",
+        "path": "/ready",
+        "status": 503,
+        "code": "NOT_READY"
+      },
+      {
+        "method": "GET",
+        "path": "/ready",
+        "status": 503,
+        "code": "NOT_READY"
+      },
+      {
+        "method": "GET",
+        "path": "/ready",
+        "status": 200,
+        "code": "READY"
+      },
+      {
+        "method": "POST",
+        "path": "/orders",
+        "status": 201,
+        "code": null
+      }
+    ],
+    "all_checks_passed": true
+  }
+}

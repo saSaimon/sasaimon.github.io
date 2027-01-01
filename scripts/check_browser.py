@@ -22,7 +22,7 @@ def main():
             browser=p.chromium.launch(channel=args.channel or None)
             for width in (320,390,1440):
                 page=browser.new_page(viewport={"width":width,"height":900})
-                for route in ("/","/roles/","/qa-leadership/","/manual-qa/","/project-management/","/product-management/","/technical-support/","/automation/","/engineering/","/research/","/certifications/","/projects/document-intelligence-qa.html","/projects/locator-recovery-qa.html","/projects/support-ops-quality-lab.html","/engineering/lab-evidence/document-intelligence-qa/","/engineering/lab-evidence/locator-recovery-qa/","/engineering/lab-evidence/support-ops-quality-lab/","/projects/ai-reliability-lab.html","/projects/mobility-demo.html","/projects/agentic-lab.html","/engineering/lab-evidence/reliability-expanded/","/engineering/lab-evidence/agentic-expanded/","/engineering/lab-evidence/mobility-expanded/","/evidence/","/engineering/lab-evidence/model-holdout/","/projects/meeting-notes-quality-lab.html","/engineering/lab-evidence/meeting-notes-quality-lab/","/automation/reports/native-full-initial/","/roles/work-samples/product-discovery/","/roles/work-samples/delivery-planning/output/","/projects/secure-saas-quality-gate.html","/engineering/lab-evidence/secure-saas-quality-gate/","/automation/reports/walker-retest/","/projects/microservice-quality-lab.html","/engineering/lab-evidence/microservice-quality-lab/","/roles/work-samples/manual-qa/","/automation/reports/race-regression/","/automation/reports/post-fix-hosted/","/roles/work-samples/support-incident/","/projects/answer-quality-evaluation.html","/engineering/lab-evidence/answer-quality-evaluation/","/engineering/lab-evidence/microservice-quality-lab/deployment-local-bridge/","/automation/reports/native-full-aosp/","/automation/reports/maestro-full-native/","/engineering/lab-evidence/microservice-quality-lab/hosted-compose-full/","/engineering/lab-evidence/microservice-quality-lab/hosted-kind-full/","/roles/work-samples/quality-release-decision/"):
+                for route in ("/","/roles/","/qa-leadership/","/manual-qa/","/project-management/","/product-management/","/technical-support/","/automation/","/engineering/","/research/","/certifications/","/projects/document-intelligence-qa.html","/projects/locator-recovery-qa.html","/projects/support-ops-quality-lab.html","/engineering/lab-evidence/document-intelligence-qa/","/engineering/lab-evidence/locator-recovery-qa/","/engineering/lab-evidence/support-ops-quality-lab/","/projects/ai-reliability-lab.html","/projects/mobility-demo.html","/projects/agentic-lab.html","/engineering/lab-evidence/reliability-expanded/","/engineering/lab-evidence/agentic-expanded/","/engineering/lab-evidence/mobility-expanded/","/evidence/","/engineering/lab-evidence/model-holdout/","/projects/meeting-notes-quality-lab.html","/engineering/lab-evidence/meeting-notes-quality-lab/","/automation/reports/native-full-initial/","/roles/work-samples/product-discovery/","/roles/work-samples/delivery-planning/output/","/projects/secure-saas-quality-gate.html","/engineering/lab-evidence/secure-saas-quality-gate/","/automation/reports/walker-retest/","/projects/microservice-quality-lab.html","/engineering/lab-evidence/microservice-quality-lab/","/roles/work-samples/manual-qa/","/automation/reports/race-regression/","/automation/reports/post-fix-hosted/","/roles/work-samples/support-incident/","/projects/answer-quality-evaluation.html","/engineering/lab-evidence/answer-quality-evaluation/","/engineering/lab-evidence/microservice-quality-lab/deployment-local-bridge/","/automation/reports/native-full-aosp/","/automation/reports/maestro-full-native/","/engineering/lab-evidence/microservice-quality-lab/hosted-compose-full/","/engineering/lab-evidence/microservice-quality-lab/hosted-kind-full/","/roles/work-samples/quality-release-decision/","/engineering/lab-evidence/microservice-quality-lab/hosted-compose-recovery/","/engineering/lab-evidence/microservice-quality-lab/hosted-kind-recovery/"):
                     errors=[]; page.on("pageerror",lambda exc:errors.append(str(exc)))
                     response=page.goto(base+route); assert response.status==200,route
                     assert page.locator("h1").count()==1,route
@@ -52,16 +52,37 @@ def main():
                 assert page.locator("#support-ops-quality-lab").is_visible()
                 assert not page.locator("#locator-recovery-qa").is_visible()
                 results.append({"viewport":width,"check":"project search, empty state, reset and delivery filter","status":"PASS"})
+                page.goto(base+"/evidence/")
+                total=page.locator(".evidence-row").count();assert total==len(json.loads((ROOT/"assets/evidence-index.json").read_text()))
+                page.locator("#evidence-search").fill("playwright typescript")
+                assert page.locator(".evidence-row:visible").count()==1
+                assert page.locator(".evidence-row:visible h3").inner_text()=="Playwright TypeScript"
+                page.locator("#evidence-group").select_option("Mobile automation")
+                assert page.locator(".evidence-row:visible").count()==0 and page.locator("#evidence-empty").is_visible()
+                page.locator("#evidence-reset").click()
+                assert page.locator(".evidence-row:visible").count()==total and page.locator("#evidence-search").evaluate("e => e===document.activeElement")
+                page.goto(base+"/evidence/?area=Mobile+automation")
+                assert page.locator(".evidence-row:visible").count()==3
+                assert page.locator("#evidence-group").input_value()=="Mobile automation"
+                page.locator("#evidence-reset").click()
+                page.locator("#evidence-status").select_option("Evaluated")
+                assert page.locator(".evidence-row:visible").count()==1
+                assert page.locator(".evidence-row:visible h3").inner_text()=="LLM Answer Quality Evaluator"
+                results.append({"viewport":width,"check":"evidence filters, no results, reset, shareable area and judged-state","status":"PASS"})
                 page.goto(base+"/certifications/")
-                page.locator(".cert-preview").first.click()
-                assert page.locator("#certificate-dialog").is_visible()
-                image=page.locator("#certificate-full-image")
-                image.wait_for(state="visible")
-                page.wait_for_function("document.querySelector('#certificate-full-image').naturalWidth > 0")
-                assert image.evaluate("e => getComputedStyle(e).objectFit") in ("contain","scale-down","fill")
-                page.keyboard.press("Escape")
-                assert not page.locator("#certificate-dialog").is_visible()
-                results.append({"viewport":width,"check":"full-page certificate and keyboard dismiss","status":"PASS"})
+                previews=page.locator(".cert-preview");assert previews.count()==len(json.loads((ROOT/"assets/academic.json").read_text())["certificates"])
+                for i in range(previews.count()):
+                    a=previews.nth(i);url=a.evaluate("e=>e.href");name=a.get_attribute("aria-label")
+                    a.click()
+                    assert page.locator("#certificate-dialog").is_visible()
+                    image=page.locator("#certificate-full-image")
+                    image.wait_for(state="visible")
+                    page.wait_for_function("url=>{const e=document.querySelector('#certificate-full-image');return e.complete&&e.naturalWidth>0&&e.naturalHeight>0&&e.src===url}",arg=url)
+                    geometry=image.evaluate("""e=>{const r=e.getBoundingClientRect(),d=document.querySelector('#certificate-dialog').getBoundingClientRect();return {width:e.naturalWidth,height:e.naturalHeight,fit:getComputedStyle(e).objectFit,insideHorizontal:r.left>=d.left-1&&r.right<=d.right+1,originalLink:document.querySelector('#certificate-open-original').href===e.src}}""")
+                    assert geometry["fit"] in ("contain","scale-down") and geometry["insideHorizontal"] and geometry["originalLink"],(width,name,geometry)
+                    page.keyboard.press("Escape")
+                    assert not page.locator("#certificate-dialog").is_visible()
+                    results.append({"viewport":width,"check":"full certificate "+name,"natural_width":geometry["width"],"natural_height":geometry["height"],"status":"PASS"})
                 page.close()
             browser.close()
     finally: http.shutdown();http.server_close()

@@ -43,3 +43,26 @@ if(certDialog&&typeof certDialog.showModal==="function"){
  document.querySelector("#close-certificate-bottom").addEventListener("click",()=>certDialog.close());
  certDialog.addEventListener("click",event=>{if(event.target===certDialog){const box=certDialog.getBoundingClientRect();if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)certDialog.close();}});
 }
+
+// Evidence finder: works with shareable queries; no-JavaScript fallback retains all reports.
+const evidenceFilters=document.querySelector("#evidence-filters");
+if(evidenceFilters){
+ const input=document.querySelector("#evidence-search"),area=document.querySelector("#evidence-group"),state=document.querySelector("#evidence-status"),count=document.querySelector("#evidence-count"),empty=document.querySelector("#evidence-empty");
+ const rows=[...document.querySelectorAll(".evidence-row")];
+ const params=new URLSearchParams(location.search);
+ input.value=(params.get("q")||"").slice(0,200);
+ if([...area.options].some(o=>o.value===params.get("area")))area.value=params.get("area");
+ if([...state.options].some(o=>o.value===params.get("state")))state.value=params.get("state");
+ function applyEvidence(){
+  const terms=input.value.trim().toLowerCase().split(/\s+/).filter(Boolean),category=area.value,verdict=state.value;
+  let visible=0;
+  rows.forEach(r=>{const show=terms.every(t=>r.textContent.toLowerCase().includes(t))&&(!category||r.dataset.evidenceGroup===category)&&(!verdict||r.dataset.evidenceState===verdict);r.hidden=!show;if(show)visible++;});
+  count.textContent=visible===rows.length?visible+" evidence scopes":"Showing "+visible+" of "+rows.length+" evidence scopes";
+  empty.hidden=visible!==0;
+  const url=new URL(location.href);for(const [key,value] of [["q",input.value.trim()],["area",category],["state",verdict]])value?url.searchParams.set(key,value):url.searchParams.delete(key);
+  if(url.href!==location.href)history.replaceState(null,"",url);
+ }
+ input.addEventListener("input",applyEvidence);area.addEventListener("change",applyEvidence);state.addEventListener("change",applyEvidence);
+ document.querySelector("#evidence-reset").addEventListener("click",()=>{input.value=area.value=state.value="";applyEvidence();input.focus();});
+ evidenceFilters.hidden=false;applyEvidence();
+}

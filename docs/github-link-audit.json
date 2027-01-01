@@ -1,7 +1,7 @@
 {
   "scope": "public personal GitHub source/evidence URL audit",
-  "unique_urls": 176,
-  "verified": 176,
+  "unique_urls": 175,
+  "verified": 175,
   "review": 0,
   "review_links": [],
   "results": [
@@ -207,11 +207,6 @@
     },
     {
       "url": "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53056401874",
-      "status": "PASS",
-      "method": "Exact public Actions run"
-    },
-    {
-      "url": "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53061053755",
       "status": "PASS",
       "method": "Exact public Actions run"
     },

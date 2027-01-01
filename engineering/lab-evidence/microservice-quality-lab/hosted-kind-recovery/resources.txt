@@ -1,0 +1,13 @@
+NAME                            READY   STATUS    RESTARTS   AGE   IP            NODE                                          NOMINATED NODE   READINESS GATES
+pod/gateway-65bf4b4f4c-vxhqs    1/1     Running   0          18m   10.244.0.7    microservice-ci-53068529273-1-control-plane   <none>           <none>
+pod/inventory-dd7577747-q46wp   1/1     Running   0          57s   10.244.0.10   microservice-ci-53068529273-1-control-plane   <none>           <none>
+pod/order-54cbb98894-kwxlz      1/1     Running   0          17s   10.244.0.11   microservice-ci-53068529273-1-control-plane   <none>           <none>
+
+NAME                                   STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE   VOLUMEMODE
+persistentvolumeclaim/inventory-data   Bound    pvc-60216ce1-0f69-46e7-b34e-7df7f9faac60   64Mi       RWO            standard       <unset>                 18m   Filesystem
+persistentvolumeclaim/order-data       Bound    pvc-0da958bf-5ea9-4133-978f-7e02f255b9f5   64Mi       RWO            standard       <unset>                 18m   Filesystem
+
+NAME                TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE   SELECTOR
+service/gateway     ClusterIP   10.96.228.141   <none>        8853/TCP   18m   app=gateway
+service/inventory   ClusterIP   10.96.219.64    <none>        8851/TCP   18m   app=inventory
+service/order       ClusterIP   10.96.110.244   <none>        8852/TCP   18m   app=order

@@ -1,0 +1,218 @@
+id,group,title,kind,verdict,actual_client_http_calls,elapsed_ms
+MSQ-001,Authentication,missing auth: list,scenario,PASS,1,2551.831
+MSQ-002,Authentication,missing auth: detail,scenario,PASS,1,2570.602
+MSQ-003,Authentication,missing auth: create,scenario,PASS,1,2591.392
+MSQ-004,Authentication,missing auth: cancel,scenario,PASS,1,2561.386
+MSQ-005,Authentication,unknown auth: list,scenario,PASS,1,2560.824
+MSQ-006,Authentication,unknown auth: detail,scenario,PASS,1,2571.745
+MSQ-007,Authentication,unknown auth: create,scenario,PASS,1,2559.732
+MSQ-008,Authentication,unknown auth: cancel,scenario,PASS,1,2576.546
+MSQ-009,Authentication,case mismatch auth: list,scenario,PASS,1,2570.814
+MSQ-010,Authentication,case mismatch auth: detail,scenario,PASS,1,2580.769
+MSQ-011,Authentication,case mismatch auth: create,scenario,PASS,1,2595.337
+MSQ-012,Authentication,case mismatch auth: cancel,scenario,PASS,1,2580.73
+MSQ-013,Authentication,wrong scheme auth: list,scenario,PASS,1,2620.425
+MSQ-014,Authentication,wrong scheme auth: detail,scenario,PASS,1,2558.008
+MSQ-015,Authentication,wrong scheme auth: create,scenario,PASS,1,2575.042
+MSQ-016,Authentication,wrong scheme auth: cancel,scenario,PASS,1,2579.266
+MSQ-017,Authentication,wrong prefix auth: list,scenario,PASS,1,2586.465
+MSQ-018,Authentication,wrong prefix auth: detail,scenario,PASS,1,2569.503
+MSQ-019,Authentication,wrong prefix auth: create,scenario,PASS,1,2564.918
+MSQ-020,Authentication,wrong prefix auth: cancel,scenario,PASS,1,2619.604
+MSQ-021,Authorization,alpha-manager reads own order,scenario,PASS,2,3707.958
+MSQ-022,Authorization,beta-manager cannot read alpha order,scenario,PASS,2,3742.141
+MSQ-023,Authorization,beta-manager tenant list hides alpha order,scenario,PASS,2,3641.366
+MSQ-024,Authorization,alpha-viewer reads own order,scenario,PASS,2,3647.903
+MSQ-025,Authorization,beta-viewer cannot read alpha order,scenario,PASS,2,3683.458
+MSQ-026,Authorization,beta-viewer tenant list hides alpha order,scenario,PASS,2,3773.088
+MSQ-027,Authorization,alpha viewer cannot create,scenario,PASS,1,2574.902
+MSQ-028,Authorization,alpha viewer cannot cancel own order,scenario,PASS,3,4701.961
+MSQ-029,Authorization,beta manager cannot cancel alpha order,scenario,PASS,3,4780.159
+MSQ-030,Authorization,beta-manager reads own order,scenario,PASS,2,3682.62
+MSQ-031,Authorization,alpha-manager cannot read beta order,scenario,PASS,2,3715.188
+MSQ-032,Authorization,alpha-manager tenant list hides beta order,scenario,PASS,2,3663.489
+MSQ-033,Authorization,beta-viewer reads own order,scenario,PASS,2,3644.463
+MSQ-034,Authorization,alpha-viewer cannot read beta order,scenario,PASS,2,3663.416
+MSQ-035,Authorization,alpha-viewer tenant list hides beta order,scenario,PASS,2,3659.034
+MSQ-036,Authorization,beta viewer cannot create,scenario,PASS,1,2598.686
+MSQ-037,Authorization,beta viewer cannot cancel own order,scenario,PASS,3,4753.053
+MSQ-038,Authorization,alpha manager cannot cancel beta order,scenario,PASS,3,4755.83
+MSQ-039,Quantity validation,reject quantity -1,scenario,PASS,1,2615.397
+MSQ-040,Quantity validation,reject quantity 0,scenario,PASS,1,2607.32
+MSQ-041,Quantity validation,reject quantity 11,scenario,PASS,1,2571.875
+MSQ-042,Quantity validation,reject quantity 100,scenario,PASS,1,2566.406
+MSQ-043,Quantity validation,reject quantity 1.5,scenario,PASS,1,2567.487
+MSQ-044,Quantity validation,reject quantity 10.1,scenario,PASS,1,2574.959
+MSQ-045,Quantity validation,reject quantity '1',scenario,PASS,1,2559.388
+MSQ-046,Quantity validation,reject quantity '10',scenario,PASS,1,2595.724
+MSQ-047,Quantity validation,reject quantity '',scenario,PASS,1,2579.231
+MSQ-048,Quantity validation,reject quantity None,scenario,PASS,1,2620.533
+MSQ-049,Quantity validation,reject quantity True,scenario,PASS,1,2574.392
+MSQ-050,Quantity validation,reject quantity False,scenario,PASS,1,2562.41
+MSQ-051,Quantity validation,reject quantity [],scenario,PASS,1,2580.012
+MSQ-052,Quantity validation,reject quantity {},scenario,PASS,1,2547.673
+MSQ-053,Quantity validation,reject quantity [1],scenario,PASS,1,2576.79
+MSQ-054,Customer validation,reject customer '' length/type 0,scenario,PASS,1,2566.204
+MSQ-055,Customer validation,reject customer ' ' length/type 1,scenario,PASS,1,2602.6
+MSQ-056,Customer validation,reject customer '\t' length/type 1,scenario,PASS,1,2557.161
+MSQ-057,Customer validation,reject customer '\n' length/type 1,scenario,PASS,1,2608.52
+MSQ-058,Customer validation,reject customer 'XXXXXXXXXX' length/type 81,scenario,PASS,1,2586.497
+MSQ-059,Customer validation,reject customer 'XXXXXXXXXX' length/type 100,scenario,PASS,1,2585.543
+MSQ-060,Customer validation,reject customer 'None' length/type NoneType,scenario,PASS,1,2564.736
+MSQ-061,Customer validation,reject customer '0' length/type int,scenario,PASS,1,2602.946
+MSQ-062,Customer validation,reject customer 'True' length/type bool,scenario,PASS,1,2559.97
+MSQ-063,Customer validation,reject customer '[]' length/type list,scenario,PASS,1,2589.86
+MSQ-064,Customer validation,reject customer '{}' length/type dict,scenario,PASS,1,2554.878
+MSQ-065,SKU validation,reject SKU '',scenario,PASS,1,2563.138
+MSQ-066,SKU validation,reject SKU 'lamp',scenario,PASS,1,2557.671
+MSQ-067,SKU validation,reject SKU 'LAMP ',scenario,PASS,1,2575.109
+MSQ-068,SKU validation,reject SKU ' UNKNOWN',scenario,PASS,1,2575.856
+MSQ-069,SKU validation,reject SKU 'UNKNOWN',scenario,PASS,1,2592.625
+MSQ-070,SKU validation,reject SKU None,scenario,PASS,1,2578.826
+MSQ-071,SKU validation,reject SKU 2,scenario,PASS,1,2590.417
+MSQ-072,SKU validation,reject SKU True,scenario,PASS,1,2594.642
+MSQ-073,SKU validation,reject SKU [],scenario,PASS,1,2560.681
+MSQ-074,SKU validation,reject SKU {},scenario,PASS,1,2571.723
+MSQ-075,Body validation,required sku missing,scenario,PASS,1,2570.806
+MSQ-076,Body validation,required quantity missing,scenario,PASS,1,2575.708
+MSQ-077,Body validation,required customer missing,scenario,PASS,1,2565.332
+MSQ-078,Body validation,invalid JSON truncated,scenario,PASS,1,2591.096
+MSQ-079,Body validation,invalid JSON array,scenario,PASS,1,2573.445
+MSQ-080,Body validation,invalid JSON null,scenario,PASS,1,2564.352
+MSQ-081,Body validation,invalid JSON bool,scenario,PASS,1,2561.637
+MSQ-082,Body validation,invalid JSON two documents,scenario,PASS,1,2586.387
+MSQ-083,Body validation,invalid JSON empty,scenario,PASS,1,2580.022
+MSQ-084,Body validation,invalid JSON invalid syntax,scenario,PASS,1,2575.647
+MSQ-085,Body validation,invalid JSON oversize,scenario,PASS,1,2590.762
+MSQ-086,Body validation,unknown extra field,scenario,PASS,1,2601.17
+MSQ-087,Idempotency validation,invalid key missing,scenario,PASS,1,2542.723
+MSQ-088,Idempotency validation,invalid key empty,scenario,PASS,1,2560.846
+MSQ-089,Idempotency validation,invalid key space only,scenario,PASS,1,2580.241
+MSQ-090,Idempotency validation,invalid key 129 chars,scenario,PASS,1,2574.419
+MSQ-091,Idempotency validation,invalid key 256 chars,scenario,PASS,1,2595.822
+MSQ-092,Creation & consistency,alpha LAMP quantity 1 reservation reconciled,scenario,PASS,2,3748.311
+MSQ-093,Creation & consistency,alpha LAMP quantity 5 reservation reconciled,scenario,PASS,2,3669.621
+MSQ-094,Creation & consistency,alpha LAMP quantity 10 reservation reconciled,scenario,PASS,2,3680.244
+MSQ-095,Creation & consistency,alpha MUG quantity 1 reservation reconciled,scenario,PASS,2,3652.361
+MSQ-096,Creation & consistency,alpha MUG quantity 5 reservation reconciled,scenario,PASS,2,3653.232
+MSQ-097,Creation & consistency,alpha MUG quantity 10 reservation reconciled,scenario,PASS,2,3702.06
+MSQ-098,Creation & consistency,alpha CABLE quantity 1 reservation reconciled,scenario,PASS,2,3719.742
+MSQ-099,Creation & consistency,alpha CABLE quantity 5 reservation reconciled,scenario,PASS,2,3672.563
+MSQ-100,Creation & consistency,alpha CABLE quantity 10 reservation reconciled,scenario,PASS,2,3653.674
+MSQ-101,Creation & consistency,beta LAMP quantity 1 reservation reconciled,scenario,PASS,2,3683.099
+MSQ-102,Creation & consistency,beta LAMP quantity 5 reservation reconciled,scenario,PASS,2,3653.298
+MSQ-103,Creation & consistency,beta LAMP quantity 10 reservation reconciled,scenario,PASS,2,3667.139
+MSQ-104,Creation & consistency,beta MUG quantity 1 reservation reconciled,scenario,PASS,2,3639.917
+MSQ-105,Creation & consistency,beta MUG quantity 5 reservation reconciled,scenario,PASS,2,3667.38
+MSQ-106,Creation & consistency,beta MUG quantity 10 reservation reconciled,scenario,PASS,2,3702.522
+MSQ-107,Creation & consistency,beta CABLE quantity 1 reservation reconciled,scenario,PASS,2,3664.237
+MSQ-108,Creation & consistency,beta CABLE quantity 5 reservation reconciled,scenario,PASS,2,3660.569
+MSQ-109,Creation & consistency,beta CABLE quantity 10 reservation reconciled,scenario,PASS,2,3640.349
+MSQ-110,Creation & consistency,customer one character,scenario,PASS,2,3669.899
+MSQ-111,Creation & consistency,customer 80 characters,scenario,PASS,2,3727.072
+MSQ-112,Creation & consistency,customer normalized whitespaces,scenario,PASS,2,3647.891
+MSQ-113,Creation & consistency,customer Unicode,scenario,PASS,2,3657.478
+MSQ-114,Creation & consistency,customer apostrophe,scenario,PASS,2,3680.823
+MSQ-115,Creation & consistency,single char key,scenario,PASS,2,3686.531
+MSQ-116,Creation & consistency,128 char key,scenario,PASS,2,3697.217
+MSQ-117,Creation & consistency,trimmed key,scenario,PASS,2,3665.258
+MSQ-118,Idempotency,alpha LAMP exact replay has no second stock decrement,scenario,PASS,3,4783.225
+MSQ-119,Idempotency,alpha MUG exact replay has no second stock decrement,scenario,PASS,3,4789.141
+MSQ-120,Idempotency,alpha CABLE exact replay has no second stock decrement,scenario,PASS,3,4856.062
+MSQ-121,Idempotency,alpha conflicting sku=MUG,scenario,PASS,3,4728.621
+MSQ-122,Idempotency,alpha conflicting quantity=1,scenario,PASS,3,4781.399
+MSQ-123,Idempotency,alpha conflicting quantity=10,scenario,PASS,3,4757.124
+MSQ-124,Idempotency,alpha conflicting customer=Changed,scenario,PASS,3,4740.329
+MSQ-125,Idempotency,alpha normalized key/customer replay,scenario,PASS,3,4731.218
+MSQ-126,Idempotency,alpha replay after cancellation returns current state,scenario,PASS,3,4794.286
+MSQ-127,Idempotency,beta LAMP exact replay has no second stock decrement,scenario,PASS,3,4749.985
+MSQ-128,Idempotency,beta MUG exact replay has no second stock decrement,scenario,PASS,3,4770.713
+MSQ-129,Idempotency,beta CABLE exact replay has no second stock decrement,scenario,PASS,3,4796.535
+MSQ-130,Idempotency,beta conflicting sku=MUG,scenario,PASS,3,4767.861
+MSQ-131,Idempotency,beta conflicting quantity=1,scenario,PASS,3,4723.81
+MSQ-132,Idempotency,beta conflicting quantity=10,scenario,PASS,3,4806.706
+MSQ-133,Idempotency,beta conflicting customer=Changed,scenario,PASS,3,4767.086
+MSQ-134,Idempotency,beta normalized key/customer replay,scenario,PASS,3,4717.351
+MSQ-135,Idempotency,beta replay after cancellation returns current state,scenario,PASS,3,4814.707
+MSQ-136,Idempotency,LAMP same key isolated across tenants,scenario,PASS,4,5839.904
+MSQ-137,Idempotency,MUG same key isolated across tenants,scenario,PASS,4,5815.376
+MSQ-138,Idempotency,CABLE same key isolated across tenants,scenario,PASS,4,5842.493
+MSQ-139,Cancellation,alpha LAMP: release and read-back,scenario,PASS,3,4718.208
+MSQ-140,Cancellation,alpha LAMP: repeat cancellation idempotency,scenario,PASS,4,5902.545
+MSQ-141,Cancellation,"alpha LAMP: dependency release failure, confirmed retry",scenario,PASS,5,7078.345
+MSQ-142,Cancellation,alpha MUG: release and read-back,scenario,PASS,3,4754.985
+MSQ-143,Cancellation,alpha MUG: repeat cancellation idempotency,scenario,PASS,4,5856.511
+MSQ-144,Cancellation,"alpha MUG: dependency release failure, confirmed retry",scenario,PASS,5,7086.83
+MSQ-145,Cancellation,alpha CABLE: release and read-back,scenario,PASS,3,4932.095
+MSQ-146,Cancellation,alpha CABLE: repeat cancellation idempotency,scenario,PASS,4,5979.531
+MSQ-147,Cancellation,"alpha CABLE: dependency release failure, confirmed retry",scenario,PASS,5,6944.563
+MSQ-148,Cancellation,alpha: rejected confirmation False,scenario,PASS,3,4880.736
+MSQ-149,Cancellation,alpha: rejected confirmation None,scenario,PASS,3,4860.304
+MSQ-150,Cancellation,alpha: rejected confirmation 1,scenario,PASS,3,4833.268
+MSQ-151,Cancellation,alpha: rejected confirmation 'true',scenario,PASS,3,4788.554
+MSQ-152,Cancellation,alpha: rejected confirmation [],scenario,PASS,3,4926.01
+MSQ-153,Cancellation,alpha: rejected confirmation {},scenario,PASS,3,4880.343
+MSQ-154,Cancellation,alpha: missing order,scenario,PASS,1,2645.253
+MSQ-155,Cancellation,beta LAMP: release and read-back,scenario,PASS,3,4836.126
+MSQ-156,Cancellation,beta LAMP: repeat cancellation idempotency,scenario,PASS,4,5874.047
+MSQ-157,Cancellation,"beta LAMP: dependency release failure, confirmed retry",scenario,PASS,5,6937.503
+MSQ-158,Cancellation,beta MUG: release and read-back,scenario,PASS,3,4811.121
+MSQ-159,Cancellation,beta MUG: repeat cancellation idempotency,scenario,PASS,4,5900.725
+MSQ-160,Cancellation,"beta MUG: dependency release failure, confirmed retry",scenario,PASS,5,7009.961
+MSQ-161,Cancellation,beta CABLE: release and read-back,scenario,PASS,3,4920.073
+MSQ-162,Cancellation,beta CABLE: repeat cancellation idempotency,scenario,PASS,4,5876.286
+MSQ-163,Cancellation,"beta CABLE: dependency release failure, confirmed retry",scenario,PASS,5,6924.845
+MSQ-164,Cancellation,beta: rejected confirmation False,scenario,PASS,3,4756.146
+MSQ-165,Cancellation,beta: rejected confirmation None,scenario,PASS,3,4781.966
+MSQ-166,Cancellation,beta: rejected confirmation 1,scenario,PASS,3,4756.593
+MSQ-167,Cancellation,beta: rejected confirmation 'true',scenario,PASS,3,4811.964
+MSQ-168,Cancellation,beta: rejected confirmation [],scenario,PASS,3,4770.888
+MSQ-169,Cancellation,beta: rejected confirmation {},scenario,PASS,3,4801.903
+MSQ-170,Cancellation,beta: missing order,scenario,PASS,1,2585.114
+MSQ-171,Dependency & compensation,alpha LAMP: inventory_failure,scenario,PASS,1,2578.555
+MSQ-172,Dependency & compensation,alpha LAMP: inventory_timeout_before,scenario,PASS,1,2955.145
+MSQ-173,Dependency & compensation,alpha LAMP: inventory_ambiguous,scenario,PASS,1,2558.638
+MSQ-174,Dependency & compensation,alpha LAMP: inventory_timeout_after,scenario,PASS,1,2933.173
+MSQ-175,Dependency & compensation,alpha LAMP: order_write_failure,scenario,PASS,1,2605.158
+MSQ-176,Dependency & compensation,alpha MUG: inventory_failure,scenario,PASS,1,2597.735
+MSQ-177,Dependency & compensation,alpha MUG: inventory_timeout_before,scenario,PASS,1,2961.254
+MSQ-178,Dependency & compensation,alpha MUG: inventory_ambiguous,scenario,PASS,1,2604.562
+MSQ-179,Dependency & compensation,alpha MUG: inventory_timeout_after,scenario,PASS,1,2919.893
+MSQ-180,Dependency & compensation,alpha MUG: order_write_failure,scenario,PASS,1,2607.017
+MSQ-181,Dependency & compensation,alpha: retry same key after inventory_failure,scenario,PASS,3,4776.541
+MSQ-182,Dependency & compensation,alpha: retry same key after inventory_ambiguous,scenario,PASS,3,4758.027
+MSQ-183,Dependency & compensation,alpha: retry same key after inventory_timeout_after,scenario,PASS,3,5150.661
+MSQ-184,Dependency & compensation,alpha: retry same key after order_write_failure,scenario,PASS,3,4747.505
+MSQ-185,Dependency & compensation,beta LAMP: inventory_failure,scenario,PASS,1,2598.614
+MSQ-186,Dependency & compensation,beta LAMP: inventory_timeout_before,scenario,PASS,1,2933.773
+MSQ-187,Dependency & compensation,beta LAMP: inventory_ambiguous,scenario,PASS,1,2588.047
+MSQ-188,Dependency & compensation,beta LAMP: inventory_timeout_after,scenario,PASS,1,2920.84
+MSQ-189,Dependency & compensation,beta LAMP: order_write_failure,scenario,PASS,1,2667.188
+MSQ-190,Dependency & compensation,beta MUG: inventory_failure,scenario,PASS,1,2575.652
+MSQ-191,Dependency & compensation,beta MUG: inventory_timeout_before,scenario,PASS,1,2956.545
+MSQ-192,Dependency & compensation,beta MUG: inventory_ambiguous,scenario,PASS,1,2577.536
+MSQ-193,Dependency & compensation,beta MUG: inventory_timeout_after,scenario,PASS,1,2968.303
+MSQ-194,Dependency & compensation,beta MUG: order_write_failure,scenario,PASS,1,2573.584
+MSQ-195,Dependency & compensation,beta: retry same key after inventory_failure,scenario,PASS,3,4805.413
+MSQ-196,Dependency & compensation,beta: retry same key after inventory_ambiguous,scenario,PASS,3,4834.996
+MSQ-197,Dependency & compensation,beta: retry same key after inventory_timeout_after,scenario,PASS,3,5265.405
+MSQ-198,Dependency & compensation,beta: retry same key after order_write_failure,scenario,PASS,3,4761.607
+MSQ-199,Stock boundary,alpha uses last two scarce units; beta out-of-stock; release restores,scenario,PASS,5,6907.732
+MSQ-200,Stock boundary,beta uses last two scarce units; alpha out-of-stock; release restores,scenario,PASS,5,6997.021
+MSQ-201,Internal boundaries,order /orders missing internal credential,scenario,PASS,1,2588.273
+MSQ-202,Internal boundaries,order /orders wrong internal credential,scenario,PASS,1,2584.405
+MSQ-203,Internal boundaries,inventory /stock/LAMP missing internal credential,scenario,PASS,1,2581.658
+MSQ-204,Internal boundaries,inventory /stock/LAMP wrong internal credential,scenario,PASS,1,2573.125
+MSQ-205,Internal boundaries,inventory /reservations/A-0000000000000000 missing internal credential,scenario,PASS,1,2639.773
+MSQ-206,Internal boundaries,inventory /reservations/A-0000000000000000 wrong internal credential,scenario,PASS,1,2553.837
+MSQ-207,Health & recovery,gateway /health healthy,scenario,PASS,1,2587.362
+MSQ-208,Health & recovery,gateway /ready healthy,scenario,PASS,1,2568.179
+MSQ-209,Health & recovery,order /health healthy,scenario,PASS,1,2587.496
+MSQ-210,Health & recovery,order /ready healthy,scenario,PASS,1,2564.7
+MSQ-211,Health & recovery,inventory /health healthy,scenario,PASS,1,2544.189
+MSQ-212,Health & recovery,inventory /ready healthy,scenario,PASS,1,2577.083
+MSQ-213,Health & recovery,"inventory stopped: gateway not ready, no write; restart recovers",recovery,PASS,4,7416.083
+MSQ-214,Health & recovery,"order stopped: gateway not ready, no write; restart recovers",recovery,PASS,4,7898.052
+MSQ-215,Concurrency,alpha: eight simultaneous same-key requests create one order/reservation,concurrency,PASS,8,2655.951
+MSQ-216,Concurrency,beta: eight simultaneous same-key requests create one order/reservation,concurrency,PASS,8,2758.155
+MSQ-217,Concurrency,two tenants compete for last two scarce units; exactly one succeeds,concurrency,PASS,3,2957.136

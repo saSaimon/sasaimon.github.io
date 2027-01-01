@@ -183,10 +183,10 @@
     "title": "Microservice Quality Lab",
     "group": "API & integration",
     "logical_cases": 225,
-    "result": "225/225 standalone; Compose 217/217; kind 216/217",
-    "scope": "432 actual HTTP calls per original deployment matrix; 8 standalone-only mutations excluded. Kind MSQ-213 readiness failure retained; bounded readiness correction and full retest pending.",
-    "report": "../engineering/lab-evidence/microservice-quality-lab/hosted-compose-full/",
-    "ci": "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53061053755",
+    "result": "225/225 standalone; corrected Compose and kind 217/217 each",
+    "scope": "432 actual Compose and 434 kind HTTP steps. Eight local mutations excluded; original kind 216/217 retained. Verified bounded readiness, one retry and independent state reconciliation.",
+    "report": "../engineering/lab-evidence/microservice-quality-lab/hosted-kind-recovery/",
+    "ci": "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53068529273",
     "status": "Executed"
   }
 ]
