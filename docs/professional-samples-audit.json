@@ -142,5 +142,14 @@
       "related_independent_proof_links": 1,
       "source_matches": true
     }
-  ]
+  ],
+  "live_verification": {
+    "source_commit": "debb4945390cbd67b109357edd6d2fa70925bd7e",
+    "pages_run_id": 53093260266,
+    "professional_pages_http_200": 15,
+    "live_unexecuted_examples": 88,
+    "related_proof_placements": 22,
+    "distinct_related_proof_http_200": 13,
+    "turing_boundary_verified": true
+  }
 }

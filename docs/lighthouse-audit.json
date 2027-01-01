@@ -633,5 +633,117 @@
         }
       }
     ]
+  },
+  "professional_case_proof_live": {
+    "source_commit": "debb4945390cbd67b109357edd6d2fa70925bd7e",
+    "pages_run": 3,
+    "scope": "Actual live mobile-simulated Lighthouse lab audit for OTORide, Raycon Notes and autonomous QA; no ranking or field CWV guarantee.",
+    "runs": [
+      {
+        "route": "https://sasaimon.github.io/projects/orchestrator.html",
+        "timestamp": "2027-01-01T05:16:43.846Z",
+        "lighthouse_version": "13.9.1",
+        "form_factor": "mobile",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100,
+          "agentic-browsing": 100
+        },
+        "metrics": {
+          "first-contentful-paint": {
+            "value": 901.5215,
+            "unit": "millisecond"
+          },
+          "largest-contentful-paint": {
+            "value": 901.5215,
+            "unit": "millisecond"
+          },
+          "total-blocking-time": {
+            "value": 0,
+            "unit": "millisecond"
+          },
+          "cumulative-layout-shift": {
+            "value": 0,
+            "unit": "unitless"
+          },
+          "speed-index": {
+            "value": 1054.860334216213,
+            "unit": "millisecond"
+          }
+        }
+      },
+      {
+        "route": "https://sasaimon.github.io/projects/otoride.html",
+        "timestamp": "2027-01-01T05:16:31.031Z",
+        "lighthouse_version": "13.9.1",
+        "form_factor": "mobile",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100,
+          "agentic-browsing": 100
+        },
+        "metrics": {
+          "first-contentful-paint": {
+            "value": 1154.5215,
+            "unit": "millisecond"
+          },
+          "largest-contentful-paint": {
+            "value": 1154.5215,
+            "unit": "millisecond"
+          },
+          "total-blocking-time": {
+            "value": 0,
+            "unit": "millisecond"
+          },
+          "cumulative-layout-shift": {
+            "value": 0,
+            "unit": "unitless"
+          },
+          "speed-index": {
+            "value": 1401.1357021833421,
+            "unit": "millisecond"
+          }
+        }
+      },
+      {
+        "route": "https://sasaimon.github.io/projects/raycon-notes.html",
+        "timestamp": "2027-01-01T05:16:38.256Z",
+        "lighthouse_version": "13.9.1",
+        "form_factor": "mobile",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100,
+          "agentic-browsing": 100
+        },
+        "metrics": {
+          "first-contentful-paint": {
+            "value": 901.571,
+            "unit": "millisecond"
+          },
+          "largest-contentful-paint": {
+            "value": 901.571,
+            "unit": "millisecond"
+          },
+          "total-blocking-time": {
+            "value": 0,
+            "unit": "millisecond"
+          },
+          "cumulative-layout-shift": {
+            "value": 0,
+            "unit": "unitless"
+          },
+          "speed-index": {
+            "value": 995.3464982365608,
+            "unit": "millisecond"
+          }
+        }
+      }
+    ]
   }
 }
