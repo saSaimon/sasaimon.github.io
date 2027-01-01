@@ -100,6 +100,16 @@
     "status": "Executed"
   },
   {
+    "title": "LLM Answer Quality Evaluator",
+    "group": "AI quality engineering",
+    "logical_cases": 216,
+    "result": "216 actual local judgments; 125/144 holdout agreement; 16 false passes",
+    "scope": "72 calibration, 144 group-disjoint frozen holdout. Assistant-authored reference labels, not human sign-off. Hosted CI lexical-only; full judge output local.",
+    "report": "../engineering/lab-evidence/answer-quality-evaluation/",
+    "ci": "https://github.com/saSaimon/ai-reliability-lab/actions/runs/53061074745",
+    "status": "Evaluated"
+  },
+  {
     "title": "Agentic QA Lab",
     "group": "AI quality engineering",
     "logical_cases": 268,

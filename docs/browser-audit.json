@@ -1,7 +1,7 @@
 {
   "scope": "local actual Chromium responsive navigation smoke",
-  "case_count": 129,
-  "passed": 129,
+  "case_count": 138,
+  "passed": 138,
   "cases": [
     {
       "viewport": 320,
@@ -200,6 +200,21 @@
     },
     {
       "viewport": 320,
+      "route": "/projects/answer-quality-evaluation.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/engineering/lab-evidence/answer-quality-evaluation/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/engineering/lab-evidence/microservice-quality-lab/deployment-local-bridge/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -415,6 +430,21 @@
     },
     {
       "viewport": 390,
+      "route": "/projects/answer-quality-evaluation.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/engineering/lab-evidence/answer-quality-evaluation/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/engineering/lab-evidence/microservice-quality-lab/deployment-local-bridge/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -626,6 +656,21 @@
     {
       "viewport": 1440,
       "route": "/roles/work-samples/support-incident/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/projects/answer-quality-evaluation.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/engineering/lab-evidence/answer-quality-evaluation/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/engineering/lab-evidence/microservice-quality-lab/deployment-local-bridge/",
       "status": "PASS"
     },
     {

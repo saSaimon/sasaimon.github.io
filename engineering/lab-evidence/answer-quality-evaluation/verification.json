@@ -1,0 +1,9 @@
+{
+  "unique_cases": 216,
+  "calibration": 72,
+  "holdout": 144,
+  "case_ids_exact": true,
+  "group_disjoint": true,
+  "metrics_recomputed": true,
+  "actual_local_judgments": 216
+}

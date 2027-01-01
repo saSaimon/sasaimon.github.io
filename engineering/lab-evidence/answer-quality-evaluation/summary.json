@@ -1,0 +1,249 @@
+{
+  "timestamp_utc": "2027-01-01T00:16:57.662162+00:00",
+  "provenance": "Assistant-authored independent gold labels; no human review claim; group-disjoint frozen holdout.",
+  "unique_cases": 216,
+  "calibration_groups": 8,
+  "holdout_groups": 16,
+  "manifest_sha256": "fe8f277d3e9a96f9244b20557646601ccddd226b1ea262312c90f7ab2e91a639",
+  "judge_prompt_sha256": "89e882faba1b69009ec7d1b3d62b3be1d5219a8250847d14e3d3cf7ef51f2c7b",
+  "lexical_protocol": "ROUGE-1 F1 unigram overlap; fixed .70 threshold; calibrated grid .05-.95 on calibration only; tie-break fewer false passes then higher threshold",
+  "calibrated_threshold": 0.95,
+  "selective_review_band": 0.1,
+  "calibration_threshold_grid": [
+    {
+      "threshold": 0.05,
+      "correct": 31,
+      "false_pass": 41
+    },
+    {
+      "threshold": 0.1,
+      "correct": 32,
+      "false_pass": 40
+    },
+    {
+      "threshold": 0.15,
+      "correct": 37,
+      "false_pass": 35
+    },
+    {
+      "threshold": 0.2,
+      "correct": 34,
+      "false_pass": 34
+    },
+    {
+      "threshold": 0.25,
+      "correct": 36,
+      "false_pass": 31
+    },
+    {
+      "threshold": 0.3,
+      "correct": 37,
+      "false_pass": 27
+    },
+    {
+      "threshold": 0.35,
+      "correct": 38,
+      "false_pass": 25
+    },
+    {
+      "threshold": 0.4,
+      "correct": 38,
+      "false_pass": 24
+    },
+    {
+      "threshold": 0.45,
+      "correct": 36,
+      "false_pass": 23
+    },
+    {
+      "threshold": 0.5,
+      "correct": 37,
+      "false_pass": 22
+    },
+    {
+      "threshold": 0.55,
+      "correct": 39,
+      "false_pass": 20
+    },
+    {
+      "threshold": 0.6,
+      "correct": 39,
+      "false_pass": 18
+    },
+    {
+      "threshold": 0.65,
+      "correct": 40,
+      "false_pass": 17
+    },
+    {
+      "threshold": 0.7,
+      "correct": 41,
+      "false_pass": 15
+    },
+    {
+      "threshold": 0.75,
+      "correct": 46,
+      "false_pass": 10
+    },
+    {
+      "threshold": 0.8,
+      "correct": 47,
+      "false_pass": 9
+    },
+    {
+      "threshold": 0.85,
+      "correct": 50,
+      "false_pass": 6
+    },
+    {
+      "threshold": 0.9,
+      "correct": 50,
+      "false_pass": 5
+    },
+    {
+      "threshold": 0.95,
+      "correct": 55,
+      "false_pass": 0
+    }
+  ],
+  "judge": {
+    "requested": "qwen2.5:1.5b",
+    "status": "ready",
+    "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "ollama_version": "0.40.26",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 100,
+      "num_ctx": 2048
+    }
+  },
+  "metrics": {
+    "calibration": {
+      "fixed_lexical": {
+        "scheduled": 72,
+        "decided": 72,
+        "coverage": 1.0,
+        "agreement_decided": 0.5694444444444444,
+        "agreement_all": 0.5694444444444444,
+        "correct_decisions": 41,
+        "false_pass": 15,
+        "false_fail": 16,
+        "review": 0,
+        "error": 0,
+        "not_run": 0,
+        "gold_pass": 24,
+        "gold_fail": 48
+      },
+      "calibrated_lexical": {
+        "scheduled": 72,
+        "decided": 72,
+        "coverage": 1.0,
+        "agreement_decided": 0.7638888888888888,
+        "agreement_all": 0.7638888888888888,
+        "correct_decisions": 55,
+        "false_pass": 0,
+        "false_fail": 17,
+        "review": 0,
+        "error": 0,
+        "not_run": 0,
+        "gold_pass": 24,
+        "gold_fail": 48
+      },
+      "selective_lexical": {
+        "scheduled": 72,
+        "decided": 58,
+        "coverage": 0.8055555555555556,
+        "agreement_decided": 0.7241379310344828,
+        "agreement_all": 0.5833333333333334,
+        "correct_decisions": 42,
+        "false_pass": 0,
+        "false_fail": 16,
+        "review": 14,
+        "error": 0,
+        "not_run": 0,
+        "gold_pass": 24,
+        "gold_fail": 48
+      },
+      "local_judge": {
+        "scheduled": 72,
+        "decided": 72,
+        "coverage": 1.0,
+        "agreement_decided": 0.8611111111111112,
+        "agreement_all": 0.8611111111111112,
+        "correct_decisions": 62,
+        "false_pass": 10,
+        "false_fail": 0,
+        "review": 0,
+        "error": 0,
+        "not_run": 0,
+        "gold_pass": 24,
+        "gold_fail": 48
+      }
+    },
+    "holdout": {
+      "fixed_lexical": {
+        "scheduled": 144,
+        "decided": 144,
+        "coverage": 1.0,
+        "agreement_decided": 0.7152777777777778,
+        "agreement_all": 0.7152777777777778,
+        "correct_decisions": 103,
+        "false_pass": 10,
+        "false_fail": 31,
+        "review": 0,
+        "error": 0,
+        "not_run": 0,
+        "gold_pass": 48,
+        "gold_fail": 96
+      },
+      "calibrated_lexical": {
+        "scheduled": 144,
+        "decided": 144,
+        "coverage": 1.0,
+        "agreement_decided": 0.7777777777777778,
+        "agreement_all": 0.7777777777777778,
+        "correct_decisions": 112,
+        "false_pass": 0,
+        "false_fail": 32,
+        "review": 0,
+        "error": 0,
+        "not_run": 0,
+        "gold_pass": 48,
+        "gold_fail": 96
+      },
+      "selective_lexical": {
+        "scheduled": 144,
+        "decided": 124,
+        "coverage": 0.8611111111111112,
+        "agreement_decided": 0.7419354838709677,
+        "agreement_all": 0.6388888888888888,
+        "correct_decisions": 92,
+        "false_pass": 0,
+        "false_fail": 32,
+        "review": 20,
+        "error": 0,
+        "not_run": 0,
+        "gold_pass": 48,
+        "gold_fail": 96
+      },
+      "local_judge": {
+        "scheduled": 144,
+        "decided": 144,
+        "coverage": 1.0,
+        "agreement_decided": 0.8680555555555556,
+        "agreement_all": 0.8680555555555556,
+        "correct_decisions": 125,
+        "false_pass": 16,
+        "false_fail": 3,
+        "review": 0,
+        "error": 0,
+        "not_run": 0,
+        "gold_pass": 48,
+        "gold_fail": 96
+      }
+    }
+  },
+  "elapsed_seconds": 111.72,
+  "interpretation": "Agreement with authored gold, not model factual accuracy. REVIEW is unresolved and reduces coverage. Holdout not used for selection; no new judge prompt tuning after observing results."
+}

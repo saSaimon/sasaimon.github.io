@@ -1,7 +1,7 @@
 {
   "scope": "public personal GitHub source/evidence URL audit",
-  "unique_urls": 166,
-  "verified": 166,
+  "unique_urls": 172,
+  "verified": 172,
   "review": 0,
   "review_links": [],
   "results": [
@@ -66,6 +66,21 @@
       "method": "Exact public Actions run"
     },
     {
+      "url": "https://github.com/saSaimon/ai-reliability-lab/actions/runs/53061074745",
+      "status": "PASS",
+      "method": "Exact public Actions run"
+    },
+    {
+      "url": "https://github.com/saSaimon/ai-reliability-lab/blob/main/answer_quality.py",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/ai-reliability-lab/blob/main/evidence/answer-quality/results.json",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
       "url": "https://github.com/saSaimon/ai-reliability-lab/blob/main/evidence/clean/report.json",
       "status": "PASS",
       "method": "Exact public Git tree path"
@@ -87,6 +102,11 @@
     },
     {
       "url": "https://github.com/saSaimon/ai-reliability-lab/blob/main/evidence/ollama-v2/model-report.json",
+      "status": "PASS",
+      "method": "Exact public Git tree path"
+    },
+    {
+      "url": "https://github.com/saSaimon/ai-reliability-lab/blob/main/fixtures/answer-quality.json",
       "status": "PASS",
       "method": "Exact public Git tree path"
     },
@@ -187,6 +207,16 @@
     },
     {
       "url": "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53056401874",
+      "status": "PASS",
+      "method": "Exact public Actions run"
+    },
+    {
+      "url": "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53061053755",
+      "status": "PASS",
+      "method": "Exact public Actions run"
+    },
+    {
+      "url": "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53061054014",
       "status": "PASS",
       "method": "Exact public Actions run"
     },

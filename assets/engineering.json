@@ -9,6 +9,10 @@
       "status": "240/240 new deterministic contract cases passed; 7/7 fault families detected; combined 144 failures block release",
       "evidence": [
         [
+          "Frozen answer-evaluator calibration",
+          "../engineering/lab-evidence/answer-quality-evaluation/"
+        ],
+        [
           "Expanded 240-case report",
           "../engineering/lab-evidence/reliability-expanded/"
         ],
@@ -405,6 +409,18 @@
       "status": "225/225 standalone cases passed; actual hosted Docker Compose and disposable Kubernetes smoke each 6/6",
       "evidence": [
         [
+          "217/217 locally verified deployment adapter (not Kubernetes)",
+          "../engineering/lab-evidence/microservice-quality-lab/deployment-local-bridge/"
+        ],
+        [
+          "Full Compose workflow (pending)",
+          "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53061053755"
+        ],
+        [
+          "Full kind workflow (pending)",
+          "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53061054014"
+        ],
+        [
           "Interactive 225-case report",
           "../engineering/lab-evidence/microservice-quality-lab/"
         ],
@@ -458,7 +474,8 @@
       "implemented": [
         "Three real separate local HTTP subprocesses: gateway, orders and inventory; orders and inventory own separate SQLite stores. Independently reconciled stock balances, active reservation ownership and order alignment.",
         "Actual local dependency stop/restart, timeout before and after commit, controlled compensation on ambiguous responses, failed writes, concurrent eight-request same-key probes and competing final-stock requests.",
-        "Scoped Docker Compose services and a single-replica disposable kind Kubernetes cluster. Both hosted in-network smoke runs passed 6/6 distinct checks and 10 HTTP steps each, verifying health, create, replay, stock reservation, tenant isolation and cancellation/release."
+        "Scoped Docker Compose services and a single-replica disposable kind Kubernetes cluster. Both hosted in-network smoke runs passed 6/6 distinct checks and 10 HTTP steps each, verifying health, create, replay, stock reservation, tenant isolation and cancellation/release.",
+        "217 deployment-compatible existing case IDs verified through local external-probe adapter (432 HTTP calls), with eight local-only mutation cases explicitly excluded. Actual full hosted Compose and kind matrix execution pending; previous six-check deployment smokes remain distinct."
       ],
       "limitations": "225/225 standalone cases passed on Python 3.14 and 3.15 locally and hosted, 456 client-facing HTTP steps per run. Actual Docker Compose and isolated kind Kubernetes smokes are separate 6/6 tests with 10 requests each, not the full 225 cases in a cluster. Three deployments observed ready; disposable cluster deleted. Educational synthetic sample, not production deployment, prior Kubernetes employment, distributed transaction or SLA.",
       "related": [
@@ -469,6 +486,61 @@
         [
           "Independent security QA",
           "secure-saas-quality-gate.html"
+        ]
+      ]
+    },
+    {
+      "id": "answer-quality-evaluation",
+      "title": "LLM Answer Quality & Evaluator Calibration",
+      "tag": "LLM-as-judge · ROUGE · frozen holdout",
+      "summary": "Black-box answer evaluation with frozen group-disjoint cases, honest false-pass/false-fail accounting, selective decisions, and actual local LLM judgment.",
+      "repo": "https://github.com/saSaimon/ai-reliability-lab",
+      "status": "216/216 actual local model judgments; 144 independent holdout candidate answers. Local judge 125/144 agreement but 16 false passes. Not a release approval.",
+      "evidence": [
+        [
+          "Interactive evaluator comparison",
+          "../engineering/lab-evidence/answer-quality-evaluation/"
+        ],
+        [
+          "Frozen complete fixture",
+          "https://github.com/saSaimon/ai-reliability-lab/blob/main/fixtures/answer-quality.json"
+        ],
+        [
+          "Reproducible evaluator source",
+          "https://github.com/saSaimon/ai-reliability-lab/blob/main/answer_quality.py"
+        ],
+        [
+          "Local model judgments",
+          "https://github.com/saSaimon/ai-reliability-lab/blob/main/evidence/answer-quality/results.json"
+        ],
+        [
+          "Hosted lexical-only reproducibility",
+          "https://github.com/saSaimon/ai-reliability-lab/actions/runs/53061074745"
+        ]
+      ],
+      "detail": "../projects/answer-quality-evaluation.html",
+      "results": {
+        "Distinct authored cases": "216",
+        "Frozen holdout": "144",
+        "Actual local judge decisions": "216",
+        "Holdout judge false passes": "16"
+      },
+      "problem": "Automated evaluation can disagree with the expected policy even when the LLM judge has higher aggregate accuracy. Selective review and independent gold must distinguish similarity from correctness.",
+      "implemented": [
+        "24 policy groups with nine candidate contracts each; 72 calibration cases and 144 holdout cases from disjoint topics. Assistant-authored reference labels and rationale, not actual human-reviewed ground truth.",
+        "Fixed ROUGE-1 F1 .70 vs calibration-only threshold .95; compare false pass, false fail, coverage and agreement. Selective ±.10 review band makes 20 holdout cases unresolved.",
+        "Actual local Qwen2.5:1.5b judged all 216 candidates with frozen prompt, temperature 0, seed 42, exact model digest. The holdout was not used to select the threshold or tune the model prompt.",
+        "Holdout fixed ROUGE: 103/144 agreements, 10 FP, 31 FF. Calibrated ROUGE: 112/144, 0 FP, 32 FF. Local judge: 125/144, 16 FP, 3 FF. Higher agreement conceals unsafe acceptance of wrong answers. Selective ROUGE: coverage 124/144 and 92/124 decided agreement; no automatic improvement."
+      ],
+      "limitations": "Assistant-authored labels are a synthetic reference, not human-validated truth or industry benchmark. Local inference is actual; hosted workflow reproduces only fixed/calibrated lexical logic. No judge alone authorizes release; human verification and larger independent samples required.",
+      "related": [
+        [
+          "AI reliability contract and model tests",
+          "ai-reliability-lab.html"
+        ],
+        [
+          "Autonomous QA workflow",
+          "orchestrator.html"
         ]
       ]
     }
