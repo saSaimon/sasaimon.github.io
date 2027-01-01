@@ -297,5 +297,264 @@
       "accessibility_findings": []
     }
   ],
-  "change": "Darkened project-count text from #837564 to #6f604e. On the measured live mobile lab runs, homepage accessibility improved 96 to 100; all six audited pages scored 100 in four categories. These are lab results, not production-user Core Web Vitals, accessibility certification or SEO ranking."
+  "change": "Darkened project-count text from #837564 to #6f604e. On the measured live mobile lab runs, homepage accessibility improved 96 to 100; all six audited pages scored 100 in four categories. These are lab results, not production-user Core Web Vitals, accessibility certification or SEO ranking.",
+  "current_after_full_native": {
+    "source_commit": "2aac66779591ad1fc7af5ad765ec32aa26a45845",
+    "pages_run": 7,
+    "scope": "Actual live mobile-simulated lab measurements, rounded scores; not field Core Web Vitals, indexing or ranking.",
+    "runs": [
+      {
+        "route": "https://sasaimon.github.io/evidence/",
+        "timestamp": "2027-01-01T03:16:17.666Z",
+        "lighthouse_version": "13.9.1",
+        "form_factor": "mobile",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100,
+          "agentic-browsing": 100
+        },
+        "metrics": {
+          "first-contentful-paint": {
+            "value": 902.4935,
+            "unit": "millisecond"
+          },
+          "largest-contentful-paint": {
+            "value": 902.4935,
+            "unit": "millisecond"
+          },
+          "total-blocking-time": {
+            "value": 0,
+            "unit": "millisecond"
+          },
+          "cumulative-layout-shift": {
+            "value": 0,
+            "unit": "unitless"
+          },
+          "speed-index": {
+            "value": 1057.368908023739,
+            "unit": "millisecond"
+          }
+        },
+        "weighted_accessibility_failures": []
+      },
+      {
+        "route": "https://sasaimon.github.io/",
+        "timestamp": "2027-01-01T03:16:10.191Z",
+        "lighthouse_version": "13.9.1",
+        "form_factor": "mobile",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100,
+          "agentic-browsing": 100
+        },
+        "metrics": {
+          "first-contentful-paint": {
+            "value": 1155.545,
+            "unit": "millisecond"
+          },
+          "largest-contentful-paint": {
+            "value": 1155.545,
+            "unit": "millisecond"
+          },
+          "total-blocking-time": {
+            "value": 42,
+            "unit": "millisecond"
+          },
+          "cumulative-layout-shift": {
+            "value": 0,
+            "unit": "unitless"
+          },
+          "speed-index": {
+            "value": 1531.3249961032866,
+            "unit": "millisecond"
+          }
+        },
+        "weighted_accessibility_failures": []
+      },
+      {
+        "route": "https://sasaimon.github.io/product-management/",
+        "timestamp": "2027-01-01T03:16:29.160Z",
+        "lighthouse_version": "13.9.1",
+        "form_factor": "mobile",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100,
+          "agentic-browsing": 100
+        },
+        "metrics": {
+          "first-contentful-paint": {
+            "value": 905.5575,
+            "unit": "millisecond"
+          },
+          "largest-contentful-paint": {
+            "value": 905.5575,
+            "unit": "millisecond"
+          },
+          "total-blocking-time": {
+            "value": 0,
+            "unit": "millisecond"
+          },
+          "cumulative-layout-shift": {
+            "value": 0,
+            "unit": "unitless"
+          },
+          "speed-index": {
+            "value": 947.1745561761854,
+            "unit": "millisecond"
+          }
+        },
+        "weighted_accessibility_failures": []
+      },
+      {
+        "route": "https://sasaimon.github.io/project-management/",
+        "timestamp": "2027-01-01T03:16:34.685Z",
+        "lighthouse_version": "13.9.1",
+        "form_factor": "mobile",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100,
+          "agentic-browsing": 100
+        },
+        "metrics": {
+          "first-contentful-paint": {
+            "value": 903.3825,
+            "unit": "millisecond"
+          },
+          "largest-contentful-paint": {
+            "value": 903.3825,
+            "unit": "millisecond"
+          },
+          "total-blocking-time": {
+            "value": 0,
+            "unit": "millisecond"
+          },
+          "cumulative-layout-shift": {
+            "value": 0,
+            "unit": "unitless"
+          },
+          "speed-index": {
+            "value": 956.4465620312691,
+            "unit": "millisecond"
+          }
+        },
+        "weighted_accessibility_failures": []
+      },
+      {
+        "route": "https://sasaimon.github.io/qa-leadership/",
+        "timestamp": "2027-01-01T03:16:23.375Z",
+        "lighthouse_version": "13.9.1",
+        "form_factor": "mobile",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100,
+          "agentic-browsing": 100
+        },
+        "metrics": {
+          "first-contentful-paint": {
+            "value": 902.9425,
+            "unit": "millisecond"
+          },
+          "largest-contentful-paint": {
+            "value": 902.9425,
+            "unit": "millisecond"
+          },
+          "total-blocking-time": {
+            "value": 0,
+            "unit": "millisecond"
+          },
+          "cumulative-layout-shift": {
+            "value": 0,
+            "unit": "unitless"
+          },
+          "speed-index": {
+            "value": 957.3617180452347,
+            "unit": "millisecond"
+          }
+        },
+        "weighted_accessibility_failures": []
+      },
+      {
+        "route": "https://sasaimon.github.io/projects/rag-retrieval-quality-lab.html",
+        "timestamp": "2027-01-01T03:16:45.991Z",
+        "lighthouse_version": "13.9.1",
+        "form_factor": "mobile",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100,
+          "agentic-browsing": 100
+        },
+        "metrics": {
+          "first-contentful-paint": {
+            "value": 1187.23,
+            "unit": "millisecond"
+          },
+          "largest-contentful-paint": {
+            "value": 1187.23,
+            "unit": "millisecond"
+          },
+          "total-blocking-time": {
+            "value": 0,
+            "unit": "millisecond"
+          },
+          "cumulative-layout-shift": {
+            "value": 0,
+            "unit": "unitless"
+          },
+          "speed-index": {
+            "value": 1485.8010879440308,
+            "unit": "millisecond"
+          }
+        },
+        "weighted_accessibility_failures": []
+      },
+      {
+        "route": "https://sasaimon.github.io/technical-support/",
+        "timestamp": "2027-01-01T03:16:40.298Z",
+        "lighthouse_version": "13.9.1",
+        "form_factor": "mobile",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100,
+          "agentic-browsing": 100
+        },
+        "metrics": {
+          "first-contentful-paint": {
+            "value": 904.7445,
+            "unit": "millisecond"
+          },
+          "largest-contentful-paint": {
+            "value": 904.7445,
+            "unit": "millisecond"
+          },
+          "total-blocking-time": {
+            "value": 0,
+            "unit": "millisecond"
+          },
+          "cumulative-layout-shift": {
+            "value": 0,
+            "unit": "unitless"
+          },
+          "speed-index": {
+            "value": 1075.3943581579208,
+            "unit": "millisecond"
+          }
+        },
+        "weighted_accessibility_failures": []
+      }
+    ]
+  }
 }

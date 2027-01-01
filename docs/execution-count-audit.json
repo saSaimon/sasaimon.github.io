@@ -106,7 +106,14 @@
       "primary_evidence_not_run": 0,
       "source": "automation/reports/maestro-subset/matrix-expansion-summary.json",
       "source_sha256": "cc540ab40ca9aa527937eaa60c2769880fcb3f545a2a884bc690e5639325a553",
-      "status": "PASS"
+      "status": "PASS",
+      "current_hosted_native_run": 53068296701,
+      "current_hosted_native_source": "0c1ef6dc24e635dbed8472a7ad09c7dc1b973f58",
+      "current_hosted_native_sha256": "7b4149fce216c63346b4b033b6f2d5f084a910f53c1466466e0f59f175d8f0e4",
+      "current_hosted_native_verification_sha256": "991756a99133ff45ba04a8cc25b79a83a6626a1ff0d6543270b8edac06020f6e",
+      "native_junit_attachments": 216,
+      "logical_native_pass": 198,
+      "separate_web_api_pass": 18
     },
     {
       "project": "REST API automation",

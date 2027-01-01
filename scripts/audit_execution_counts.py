@@ -2,7 +2,7 @@
 This audits source report counts; it never infers extra unique cases from browsers,
 HTTP steps, repeat runs, assertions, mutation phases, or hosted job conclusions.
 """
-import hashlib,json
+import csv,hashlib,json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 rows={r['title']:r for r in json.loads((ROOT/'assets/evidence-index.json').read_text())}
@@ -18,12 +18,18 @@ check('Playwright TypeScript','automation/reports/race-regression/full-typescrip
 check('Selenium Grid','automation/reports/selenium-grid-expanded/verification.json',lambda d:(d['unique_design']+d['legacy_or_other'],d['all_pytest']['PASSED'],d['all_pytest']['FAILED'],d['all_pytest']['SKIPPED']))
 for title,slug in [('Appium + Selenium','appium-selenium'),('Playwright Mobile Walker','playwright-mobile-walker')]:
  check(title,'automation/reports/native-full-aosp/aggregate.json',lambda d,slug=slug:(lambda x:(x['designed'],x['passed'],x['failed'],x['not_run']))(d['suite_summary'][slug]))
-# The local matrix was design-discovered; corrected hosted native subset is a separate report.
-maestro_full,_=load('automation/reports/maestro-full-native/full-matrix-summary.json')
-maestro_verify,_=load('automation/reports/maestro-full-native/verification.json')
+# Separate local browser/API and current corrected hosted native matrix, with exact IDs and artifact digests.
+maestro_full,maestro_sha=load('automation/reports/maestro-full-native/full-matrix-summary.json')
+maestro_verify,maestro_verify_sha=load('automation/reports/maestro-full-native/verification.json')
 assert maestro_full['counts']=={'PASS':198,'FAIL':0,'NOT_RUN':0} and maestro_full['total_expected']==198 and not maestro_full['integrity_errors']
 assert maestro_verify['verified_cross_case_ids']==198 and maestro_verify['verified_native_junit_attachments']==216 and maestro_verify['verified_playwright_junit_cases']==198
+assert maestro_verify['run_id']==53068296701 and maestro_verify['source_commit']=='0c1ef6dc24e635dbed8472a7ad09c7dc1b973f58' and maestro_verify['aggregate_sha256']==maestro_sha
+maestro_rows=list(csv.DictReader((ROOT/'automation/reports/maestro-full-native/full-matrix-results.csv').open()))
+assert len(maestro_rows)==198 and {r['id'] for r in maestro_rows}=={f'XM-{i:03}' for i in range(1,199)} and all(r['status']=='PASS' for r in maestro_rows)
+assert len(maestro_verify['attachments'])==216 and {a['id'] for a in maestro_verify['attachments']}=={r['id'] for r in maestro_rows}
+
 check('Playwright + Maestro','automation/reports/maestro-subset/matrix-expansion-summary.json',lambda d:(d['total_new_designed'],d['new_passed']+maestro_full['counts']['PASS'],d['new_failed'],d['new_not_executed']-maestro_full['counts']['PASS']))
+result[-1].update({'current_hosted_native_run':maestro_verify['run_id'],'current_hosted_native_source':maestro_verify['source_commit'],'current_hosted_native_sha256':maestro_sha,'current_hosted_native_verification_sha256':maestro_verify_sha,'native_junit_attachments':216,'logical_native_pass':198,'separate_web_api_pass':18})
 for title,rel in [('REST API automation','api-automation-expanded'),('Postman / Newman','postman-newman-expanded')]:
  check(title,'automation/reports/'+rel+'/report.json',lambda d:(d['summary']['scheduled'],d['summary']['passed'],len(d['cases'])-d['summary']['passed'],d['summary']['scheduled']-len(d['cases'])))
 check('k6 Contract & Performance','automation/reports/k6-performance-expanded/contract-local-summary.json',lambda d:(d['declared_cases'],d['case_verdicts']['PASS'],d['case_verdicts']['FAIL']+d['case_verdicts']['INVALID'],d['case_verdicts']['NOT_RUN']))

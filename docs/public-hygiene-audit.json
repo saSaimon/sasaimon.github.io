@@ -1,0 +1,25 @@
+{
+  "scope": "tracked working-tree public portfolio files and small ZIP members; pattern checks only, not complete history or data-leak proof",
+  "tracked_files_scanned": 1331,
+  "repositories": {
+    "sasaimon.github.io": 450,
+    "orderflow-quality-platform": 354,
+    "ai-reliability-lab": 50,
+    "qa-career-evidence": 80,
+    "document-intelligence-qa": 33,
+    "locator-recovery-qa": 31,
+    "support-ops-quality-lab": 27,
+    "meeting-notes-quality-lab": 22,
+    "secure-saas-quality-gate": 17,
+    "microservice-quality-lab": 68,
+    "volume-pagination-qa-lab": 40,
+    "rag-retrieval-quality-lab": 16,
+    "delivery-planning-lab": 33,
+    "product-discovery-lab": 20,
+    "manual-qa-work-sample": 29,
+    "agentic-qa-lab": 61
+  },
+  "pattern_findings": [],
+  "sensitive_filename_candidates": [],
+  "limitations": "Known-token and key filename screening only; not a complete repository history scan or contractual privacy review. No credentials or raw employer records examined."
+}
