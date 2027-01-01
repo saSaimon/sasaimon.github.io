@@ -1,0 +1,222 @@
+{
+  "scope": "Actual GitHub Actions artifacts collected from post-race-correction source; counts are framework-specific and not globally unique. Native setup failure not a product verdict.",
+  "source_commit": "8b6097be0d6e610398f6bae7385c098f73fb1aa1",
+  "suites": [
+    {
+      "suite": "Playwright Python",
+      "logical_cases": 231,
+      "run_id": "53056993899",
+      "workflow": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993899",
+      "executed": 924,
+      "passed": 924,
+      "reports": [
+        {
+          "artifact_file": "53056993899/playwright-python-chromium-both/junit.xml",
+          "sha256": "3c16722fdb3150b76fe3ca72f8590d9f4e002f5754b00ad709083f1ec6a90db0",
+          "executed": 462,
+          "passed": 462,
+          "failure": 0,
+          "error": 0,
+          "skipped": 0
+        },
+        {
+          "artifact_file": "53056993899/playwright-python-firefox-desktop/junit.xml",
+          "sha256": "9a36e3f0e6df7fe834b59c4a6830307fd9fc6f115098d64fabd526e5dc3d13ae",
+          "executed": 231,
+          "passed": 231,
+          "failure": 0,
+          "error": 0,
+          "skipped": 0
+        },
+        {
+          "artifact_file": "53056993899/playwright-python-webkit-desktop/junit.xml",
+          "sha256": "a66fc9c50f8ab2bacfe4dd5d54305817016da151ce4be49197f6f72dd5b9fbb2",
+          "executed": 231,
+          "passed": 231,
+          "failure": 0,
+          "error": 0,
+          "skipped": 0
+        }
+      ]
+    },
+    {
+      "suite": "Playwright TypeScript",
+      "logical_cases": 242,
+      "run_id": "53056993805",
+      "workflow": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993805",
+      "executed": 968,
+      "passed": 968,
+      "reports": [
+        {
+          "artifact_file": "53056993805/playwright-typescript-chromium/junit.xml",
+          "sha256": "511314af67a21d887c32ecfd0e0bd25259fe0a5d277a087c4eea50a0b6828742",
+          "executed": 484,
+          "passed": 484,
+          "failure": 0,
+          "error": 0,
+          "skipped": 0
+        },
+        {
+          "artifact_file": "53056993805/playwright-typescript-firefox/junit.xml",
+          "sha256": "5a32b6a3b483b5d0529051406786343a012927d7be14dc43fc7064d3a9a34c06",
+          "executed": 242,
+          "passed": 242,
+          "failure": 0,
+          "error": 0,
+          "skipped": 0
+        },
+        {
+          "artifact_file": "53056993805/playwright-typescript-webkit/junit.xml",
+          "sha256": "509fd74dc9098498a7d360933edf7a9f451d8a38fd8b7cf5f4bc2ae46ce6f4b6",
+          "executed": 242,
+          "passed": 242,
+          "failure": 0,
+          "error": 0,
+          "skipped": 0
+        }
+      ]
+    },
+    {
+      "suite": "Selenium Grid",
+      "logical_cases": 251,
+      "run_id": "53056993864",
+      "workflow": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993864",
+      "executed": 502,
+      "passed": 502,
+      "reports": [
+        {
+          "artifact_file": "53056993864/selenium-grid-chrome/suites/selenium-grid/runs/grid-chrome/junit.xml",
+          "sha256": "5ec3da7a19c78525d57ec3df3c05f77a885bb6234fd6de620271c630ee4637b2",
+          "executed": 251,
+          "passed": 251,
+          "failure": 0,
+          "error": 0,
+          "skipped": 0
+        },
+        {
+          "artifact_file": "53056993864/selenium-grid-firefox/suites/selenium-grid/runs/grid-firefox/junit.xml",
+          "sha256": "3d81b6af5bfeb7cfc7280aeccbced0d7d30f14f0657d1eee36f84799bba172c4",
+          "executed": 251,
+          "passed": 251,
+          "failure": 0,
+          "error": 0,
+          "skipped": 0
+        }
+      ]
+    },
+    {
+      "suite": "REST API automation",
+      "logical_cases": 249,
+      "run_id": "53056993867",
+      "workflow": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993867",
+      "executed": 249,
+      "passed": 249,
+      "reports": [
+        {
+          "artifact_file": "53056993867/api-contract-evidence/matrix/junit.xml",
+          "sha256": "603752e28115a2af1678dc5ad75cd9089c32481ddc36fdf1a84920f09733ece5",
+          "executed": 249,
+          "passed": 249,
+          "failure": 0,
+          "error": 0,
+          "skipped": 0
+        }
+      ]
+    },
+    {
+      "suite": "Postman / Newman",
+      "logical_cases": 249,
+      "run_id": "53056993867",
+      "workflow": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993867",
+      "executed": 249,
+      "passed": 249,
+      "reports": [
+        {
+          "artifact_file": "53056993867/newman-flow-evidence/matrix/junit.xml",
+          "sha256": "3b0ce618fcebfda050e98db415c71357ae8de9420a05933d9aafbb603e2afdbf",
+          "executed": 249,
+          "passed": 249,
+          "failure": 0,
+          "error": 0,
+          "skipped": 0
+        }
+      ]
+    },
+    {
+      "suite": "k6 contract testing",
+      "logical_cases": 278,
+      "run_id": "53056993796",
+      "workflow": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993796",
+      "executed": 278,
+      "passed": 278,
+      "reports": [
+        {
+          "artifact_file": "53056993796/orderflow-k6-ci-evidence/run-ci-contract-summary.json",
+          "sha256": "1d8eee9b1a4dee0ab20ba01928db00f6a4553b2c2275b8160ec499d7056a1aba",
+          "executed": 278,
+          "passed": 278,
+          "http_requests_including_preflight": 341,
+          "k6_checks_passed": 1115,
+          "database_checks_passed": 48
+        }
+      ]
+    },
+    {
+      "suite": "Playwright + Maestro (web/API only)",
+      "logical_cases": 18,
+      "run_id": "53056993841",
+      "workflow": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993841",
+      "executed": 18,
+      "passed": 18,
+      "reports": [
+        {
+          "artifact_file": "53056993841/playwright-web-api-evidence/web-matrix-2026-12-31T23-42-17-309Z/playwright-junit.xml",
+          "sha256": "799f01f03c884365c972811ae1e33ec8c23ee2e43c38780c43cba452c105b85f",
+          "executed": 18,
+          "passed": 18,
+          "failure": 0,
+          "error": 0,
+          "skipped": 0
+        }
+      ]
+    }
+  ],
+  "blocked_native": [
+    {
+      "suite": "appium-selenium",
+      "selected": 13,
+      "attempted": 0,
+      "selected_not_run": 13,
+      "setup_error": "InfrastructureUnavailable: External Android Pixel Launcher ANR covering synthetic app; no dialog dismissed",
+      "artifact_file": "53056993806/native-mobile-executed-evidence/appium-risk/report.json",
+      "sha256": "4666fa951b1516b10985f2d99f2e6f2d5f57378951db1b9b41a93a462ba7e8ad"
+    },
+    {
+      "suite": "playwright-mobile-walker",
+      "selected": 13,
+      "attempted": 0,
+      "selected_not_run": 13,
+      "setup_error": "InfrastructureUnavailable: External Android Pixel Launcher ANR covering synthetic app; no dialog dismissed",
+      "artifact_file": "53056993806/native-mobile-executed-evidence/walker-risk/report.json",
+      "sha256": "9d145e87bb1a5ac2304e34326bde27ae279c177645075c5248aae12ea81d2f98"
+    }
+  ],
+  "blocked_run": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993806",
+  "infra_correction_commit": "0c1ef6dc24e635dbed8472a7ad09c7dc1b973f58",
+  "native_rerun": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849",
+  "release_gate": "HOLD: fresh native environment result pending; no production sign-off.",
+  "maestro_selected_native": {
+    "selected_ids": [
+      "XM-020",
+      "XM-091",
+      "XM-109",
+      "XM-181"
+    ],
+    "passed": 4,
+    "executed": 4,
+    "artifact_file": "53056993841/playwright-maestro-cross-surface-evidence/cross-matrix-2026-12-31T23-44-50-163Z/playwright-junit.xml",
+    "sha256": "064aca985fdcf9c50f89faee3fe301d60ad47b383561f988c5ce83dfea6a1927",
+    "workflow": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993841",
+    "full_previous_source_workflow": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53054415080"
+  }
+}

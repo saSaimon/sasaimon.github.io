@@ -36,6 +36,8 @@ def main():
     ref=parts[3];file='/'.join(parts[4:]);tk=(key,ref)
     if tk not in trees:trees[tk]=api(f'repos/{full}/git/trees/{ref}?recursive=1')
     t=trees[tk];ok=bool(t and not t.get('truncated') and (not file or any(x['path']==file for x in t.get('tree',[]))));reason='Exact public Git tree path'
+   elif len(parts)==4 and parts[2]=='commit':
+    ref=parts[3];c=api(f'repos/{full}/commits/{ref}');ok=bool(c and c.get('sha','').startswith(ref));reason='Exact public Git commit'
    elif len(parts)>=5 and parts[2:4]==['actions','runs']:
     rid=parts[4];rk=(key,rid)
     if rk not in runs:runs[rk]=api(f'repos/{full}/actions/runs/{rid}')

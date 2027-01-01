@@ -1,7 +1,7 @@
 {
   "scope": "local actual Chromium responsive navigation smoke",
-  "case_count": 123,
-  "passed": 123,
+  "case_count": 126,
+  "passed": 126,
   "cases": [
     {
       "viewport": 320,
@@ -190,6 +190,11 @@
     },
     {
       "viewport": 320,
+      "route": "/automation/reports/post-fix-hosted/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -395,6 +400,11 @@
     },
     {
       "viewport": 390,
+      "route": "/automation/reports/post-fix-hosted/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -596,6 +606,11 @@
     {
       "viewport": 1440,
       "route": "/automation/reports/race-regression/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/automation/reports/post-fix-hosted/",
       "status": "PASS"
     },
     {

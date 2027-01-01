@@ -5,11 +5,19 @@
       "id": "playwright-python",
       "title": "Playwright Python",
       "group": "Web automation",
-      "tag": "Python \u00b7 Playwright \u00b7 pytest",
+      "tag": "Python · Playwright · pytest",
       "summary": "Page objects, browser workflows, API-backed assertions, role/tenant checks, and independent run reports.",
       "path": "suites/playwright-python",
-      "status": "231/231 post-fix local Chromium regression passed; prior 924/924 hosted browser executions on original version; new hosted rerun pending.",
+      "status": "231 unique logical cases; 924/924 hosted post-fix browser combinations passed.",
       "evidence": [
+        [
+          "Post-fix hosted artifact reconciliation",
+          "reports/post-fix-hosted/"
+        ],
+        [
+          "Post-fix hosted workflow",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993899"
+        ],
         [
           "Post-fix Python verification",
           "reports/race-regression/full-python-summary.json"
@@ -40,11 +48,19 @@
       "id": "playwright-typescript",
       "title": "Playwright TypeScript",
       "group": "Web automation",
-      "tag": "TypeScript \u00b7 Playwright Test",
+      "tag": "TypeScript · Playwright Test",
       "summary": "Typed fixtures, browser and mobile viewport journeys, API reconciliation, reusable POM and trace reporting.",
       "path": "suites/playwright-typescript",
-      "status": "242/242 post-fix local Chromium cases incl. 11 real race regressions; prior 231 logical cases had 924/924 hosted executions; new hosted run pending.",
+      "status": "242 unique logical cases including 11 race regressions; 968/968 hosted post-fix browser combinations passed.",
       "evidence": [
+        [
+          "Post-fix hosted artifact reconciliation",
+          "reports/post-fix-hosted/"
+        ],
+        [
+          "Post-fix hosted workflow",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993805"
+        ],
         [
           "Actual UI defect before/after report",
           "reports/race-regression/"
@@ -75,11 +91,19 @@
       "id": "selenium-grid",
       "title": "Advanced Selenium Grid & AI diagnostics",
       "group": "Web automation",
-      "tag": "Python \u00b7 Selenium \u00b7 Grid \u00b7 AI",
+      "tag": "Python · Selenium · Grid · AI",
       "summary": "Explicit waits, page objects, remote Grid parallel execution, screenshots and advisory AI failure triage.",
       "path": "suites/selenium-grid",
-      "status": "251 unique logical cases; 502/502 expanded hosted Grid browser executions passed (Chrome + Firefox)",
+      "status": "251 logical cases; 502/502 post-fix hosted remote Chrome and Firefox executions passed.",
       "evidence": [
+        [
+          "Post-fix hosted artifact reconciliation",
+          "reports/post-fix-hosted/"
+        ],
+        [
+          "Post-fix hosted workflow",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993864"
+        ],
         [
           "Expanded interactive report",
           "reports/selenium-grid-expanded/"
@@ -110,11 +134,19 @@
       "id": "appium-selenium",
       "title": "Appium + Selenium",
       "group": "Mobile & cross-surface",
-      "tag": "Android \u00b7 Appium \u00b7 Selenium",
+      "tag": "Android · Appium · Selenium",
       "summary": "Native mobile interaction paired with browser and independent API verification of the same order lifecycle.",
       "path": "suites/appium-selenium",
-      "status": "219/219 full hosted mixed native/browser/API risk cases passed, four isolated shards",
+      "status": "219/219 full hosted mixed native/browser/API risk cases passed, four isolated shards Latest selected run blocked by external launcher ANR; new full AOSP run pending.",
       "evidence": [
+        [
+          "Current full native rerun",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849"
+        ],
+        [
+          "Post-fix setup diagnosis",
+          "reports/post-fix-hosted/"
+        ],
         [
           "Full native initial run aggregate",
           "reports/native-full-initial/"
@@ -157,11 +189,19 @@
       "id": "playwright-mobile-walker",
       "title": "Playwright + Python Mobile Walker",
       "group": "Mobile & cross-surface",
-      "tag": "Python \u00b7 Appium \u00b7 YAML \u00b7 Playwright",
+      "tag": "Python · Appium · YAML · Playwright",
       "summary": "Declarative mobile steps, accessibility locators and web-to-mobile state verification using a clean-room Walker.",
       "path": "suites/playwright-mobile-walker",
-      "status": "219 unique IDs observed PASS across initial 110 passes and 109/109 targeted AOSP retest; first run 54 FAIL/55 NOT_RUN retained. Not a single full clean run.",
+      "status": "219 unique IDs observed PASS across initial 110 passes and 109/109 targeted AOSP retest; first run 54 FAIL/55 NOT_RUN retained. Not a single full clean run. Latest selected run blocked by external launcher ANR; new full AOSP run pending.",
       "evidence": [
+        [
+          "Current full native rerun",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849"
+        ],
+        [
+          "Post-fix setup diagnosis",
+          "reports/post-fix-hosted/"
+        ],
         [
           "Targeted retest reconciliation",
           "reports/walker-retest/"
@@ -212,7 +252,7 @@
       "id": "playwright-maestro",
       "title": "Playwright TypeScript + Maestro",
       "group": "Mobile & cross-surface",
-      "tag": "TypeScript \u00b7 Playwright \u00b7 Maestro",
+      "tag": "TypeScript · Playwright · Maestro",
       "summary": "Browser-created order verified and cancelled through a native mobile flow, reconciled through API and browser.",
       "path": "suites/playwright-maestro",
       "status": "216 new logical cases; 18/18 hosted web/API and 4/4 selected native passed after Android readiness fix; 194 native not yet run",
@@ -259,11 +299,19 @@
       "id": "api-automation",
       "title": "REST API automation",
       "group": "API & performance",
-      "tag": "Python \u00b7 REST \u00b7 HTTP contracts",
+      "tag": "Python · REST · HTTP contracts",
       "summary": "Typed client, tenant isolation, authorization, idempotency, lifecycle and audit checks against real SQLite state.",
       "path": "suites/api-automation",
-      "status": "249/249 logical cases passed in hosted CI and on local Python 3.14 and 3.15; independent SQLite reconciliation",
+      "status": "249/249 post-fix hosted logical API cases passed; independent SQLite reconciliation.",
       "evidence": [
+        [
+          "Post-fix hosted artifact reconciliation",
+          "reports/post-fix-hosted/"
+        ],
+        [
+          "Post-fix hosted workflow",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993867"
+        ],
         [
           "Expanded interactive report",
           "reports/api-automation-expanded/"
@@ -298,11 +346,19 @@
       "id": "postman-newman",
       "title": "Postman workflows + Newman",
       "group": "API & performance",
-      "tag": "Postman Collection \u00b7 Newman \u00b7 JavaScript",
+      "tag": "Postman Collection · Newman · JavaScript",
       "summary": "Multi-step authenticated collection, runtime variables, response assertions and independent state reconciliation.",
       "path": "suites/postman-newman",
-      "status": "249/249 cases passed in hosted CI and locally; 450 HTTP steps, 1,350 assertions; DB oracle reconciled",
+      "status": "249/249 post-fix hosted logical cases passed; 450 HTTP steps, 1,350 assertions and database reconciliation.",
       "evidence": [
+        [
+          "Post-fix hosted artifact reconciliation",
+          "reports/post-fix-hosted/"
+        ],
+        [
+          "Post-fix hosted workflow",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993867"
+        ],
         [
           "Expanded interactive report",
           "reports/postman-newman-expanded/"
@@ -337,11 +393,19 @@
       "id": "k6-performance",
       "title": "k6 performance testing",
       "group": "API & performance",
-      "tag": "Grafana k6 \u00b7 Load profiles \u00b7 Thresholds",
+      "tag": "Grafana k6 · Load profiles · Thresholds",
       "summary": "Parameterized local workload scenarios, percentile latency, business checks, threshold gates and reusable reports.",
       "path": "suites/k6-performance",
-      "status": "278/278 functional contract cases passed locally and in hosted CI; 1,115 local checks, 48 DB checks; four separate load profiles",
+      "status": "278/278 hosted post-fix functional contract cases passed; 1,115 checks + 48 DB checks; separate load profiles.",
       "evidence": [
+        [
+          "Post-fix hosted artifact reconciliation",
+          "reports/post-fix-hosted/"
+        ],
+        [
+          "Post-fix hosted workflow",
+          "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993796"
+        ],
         [
           "Expanded interactive report",
           "reports/k6-performance-expanded/"
