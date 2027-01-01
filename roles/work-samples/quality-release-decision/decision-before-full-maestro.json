@@ -1,0 +1,72 @@
+{
+  "status": "HOLD / NO-GO by scope; microservice recovery gate PASS",
+  "scope": "Independent synthetic evidence-based leadership work sample, not employer release approval. Numbers observed in linked artifacts; owners and gates illustrative.",
+  "decisions": [
+    {
+      "area": "OrderFlow Web & Mobile",
+      "decision": "HOLD current-source native parity",
+      "observed": "968 TS, 924 Python, 502 Selenium post-fix browser executions passed; 219/219 Appium and 219/219 Walker on current source. Prior source Maestro 198/198 native + separate 18/18 web/API; selected post-fix 4/4.",
+      "risk": "Full post-fix Maestro native coverage is not yet complete; earlier external launcher ANR is resolved on the lean AOSP configuration.",
+      "owner": "QA Lead / Mobile automation (illustrative)",
+      "exit": "Exact 198/198 current-source native cases with genuine attachments passing; review immutable evidence and separate human approval.",
+      "links": [
+        [
+          "Post-fix browser/API",
+          "../../../automation/reports/post-fix-hosted/"
+        ],
+        [
+          "Full native AOSP",
+          "../../../automation/reports/native-full-aosp/"
+        ],
+        [
+          "Prior full Maestro",
+          "../../../automation/reports/maestro-full-native/"
+        ]
+      ]
+    },
+    {
+      "area": "Microservice deployment",
+      "decision": "PASS scoped recovery verification; production approval separate",
+      "observed": "Initial kind 216/217 with MSQ-213 failure retained. Fresh corrected hosted Compose and kind 217/217 each; actual 432 and 434 HTTP steps respectively, all final invariants true. Kind readiness 503 \u2192 503 \u2192 200 READY, followed by one POST 201 and independent state reconciliation.",
+      "risk": "Pod rollout availability did not prove end-to-end readiness. The corrected test waits on the real gateway response without repeating writes; this learning fixture does not establish a production SLA or multi-replica safety.",
+      "owner": "Platform / QA (illustrative)",
+      "exit": "Scoped recovery verification satisfied on corrected source. Production or distributed deployment would still require real representation of network loss, multi-replica behavior, monitoring and separately approved rollout.",
+      "links": [
+        [
+          "Corrected kind evidence",
+          "../../../engineering/lab-evidence/microservice-quality-lab/hosted-kind-recovery/"
+        ],
+        [
+          "Corrected Compose evidence",
+          "../../../engineering/lab-evidence/microservice-quality-lab/hosted-compose-recovery/"
+        ],
+        [
+          "Original kind failure",
+          "../../../engineering/lab-evidence/microservice-quality-lab/hosted-kind-full/"
+        ],
+        [
+          "Bounded correction",
+          "https://github.com/saSaimon/microservice-quality-lab/blob/main/evidence/kind-readiness-diagnosis.md"
+        ]
+      ]
+    },
+    {
+      "area": "LLM answer evaluator",
+      "decision": "NO-GO as sole automated release gate",
+      "observed": "216 actual local judgments, 144 group-disjoint holdout answers; 125/144 judge agreement but 16 false passes. Calibrated ROUGE avoids false passes on this sample but has 32 false fails.",
+      "risk": "High agreement can hide incorrect or unsafe answers; assistant-authored reference labels are not actual human-reviewed truth.",
+      "owner": "AI Quality / Product risk owner (illustrative)",
+      "exit": "Human-reviewed representative frozen sample, explicit critical-failure guardrails and calibrated REVIEW path; validate independent policy/authorization checks and disagreement severity.",
+      "links": [
+        [
+          "Evaluator report",
+          "../../../engineering/lab-evidence/answer-quality-evaluation/"
+        ],
+        [
+          "Full case study",
+          "../../../projects/answer-quality-evaluation.html"
+        ]
+      ]
+    }
+  ]
+}

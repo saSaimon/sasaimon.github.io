@@ -14,7 +14,7 @@
       "id": "XM-001",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 20395,
+      "duration_ms": 21171,
       "native_junit": [
         "native-junit/XM-001-dismiss-junit.xml"
       ],
@@ -24,7 +24,7 @@
       "id": "XM-002",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 19743,
+      "duration_ms": 21461,
       "native_junit": [
         "native-junit/XM-002-dismiss-junit.xml"
       ],
@@ -34,7 +34,7 @@
       "id": "XM-003",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 19494,
+      "duration_ms": 21530,
       "native_junit": [
         "native-junit/XM-003-dismiss-junit.xml"
       ],
@@ -44,7 +44,7 @@
       "id": "XM-004",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 20279,
+      "duration_ms": 21293,
       "native_junit": [
         "native-junit/XM-004-dismiss-junit.xml"
       ],
@@ -54,7 +54,7 @@
       "id": "XM-005",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 19547,
+      "duration_ms": 21681,
       "native_junit": [
         "native-junit/XM-005-dismiss-junit.xml"
       ],
@@ -64,7 +64,7 @@
       "id": "XM-006",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 19647,
+      "duration_ms": 21547,
       "native_junit": [
         "native-junit/XM-006-dismiss-junit.xml"
       ],
@@ -74,7 +74,7 @@
       "id": "XM-007",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 19761,
+      "duration_ms": 21042,
       "native_junit": [
         "native-junit/XM-007-dismiss-junit.xml"
       ],
@@ -84,7 +84,7 @@
       "id": "XM-008",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 19499,
+      "duration_ms": 21430,
       "native_junit": [
         "native-junit/XM-008-dismiss-junit.xml"
       ],
@@ -94,7 +94,7 @@
       "id": "XM-009",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 19929,
+      "duration_ms": 20862,
       "native_junit": [
         "native-junit/XM-009-dismiss-junit.xml"
       ],
@@ -104,7 +104,7 @@
       "id": "XM-010",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 19844,
+      "duration_ms": 20779,
       "native_junit": [
         "native-junit/XM-010-dismiss-junit.xml"
       ],
@@ -114,7 +114,7 @@
       "id": "XM-011",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 19563,
+      "duration_ms": 21030,
       "native_junit": [
         "native-junit/XM-011-dismiss-junit.xml"
       ],
@@ -124,7 +124,7 @@
       "id": "XM-012",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 19615,
+      "duration_ms": 21279,
       "native_junit": [
         "native-junit/XM-012-dismiss-junit.xml"
       ],
@@ -134,7 +134,7 @@
       "id": "XM-013",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 19618,
+      "duration_ms": 21331,
       "native_junit": [
         "native-junit/XM-013-dismiss-junit.xml"
       ],
@@ -144,7 +144,7 @@
       "id": "XM-014",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 19474,
+      "duration_ms": 21012,
       "native_junit": [
         "native-junit/XM-014-dismiss-junit.xml"
       ],
@@ -154,7 +154,7 @@
       "id": "XM-015",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 19281,
+      "duration_ms": 21261,
       "native_junit": [
         "native-junit/XM-015-dismiss-junit.xml"
       ],
@@ -164,7 +164,7 @@
       "id": "XM-016",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 20095,
+      "duration_ms": 20914,
       "native_junit": [
         "native-junit/XM-016-dismiss-junit.xml"
       ],
@@ -174,7 +174,7 @@
       "id": "XM-017",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 19463,
+      "duration_ms": 21045,
       "native_junit": [
         "native-junit/XM-017-dismiss-junit.xml"
       ],
@@ -184,7 +184,7 @@
       "id": "XM-018",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 19712,
+      "duration_ms": 21046,
       "native_junit": [
         "native-junit/XM-018-dismiss-junit.xml"
       ],
@@ -194,7 +194,7 @@
       "id": "XM-019",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 23464,
+      "duration_ms": 22035,
       "native_junit": [
         "native-junit/XM-019-cancel-junit.xml"
       ],
@@ -204,7 +204,7 @@
       "id": "XM-020",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22910,
+      "duration_ms": 21979,
       "native_junit": [
         "native-junit/XM-020-cancel-junit.xml"
       ],
@@ -214,7 +214,7 @@
       "id": "XM-021",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22195,
+      "duration_ms": 20946,
       "native_junit": [
         "native-junit/XM-021-cancel-junit.xml"
       ],
@@ -224,7 +224,7 @@
       "id": "XM-022",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22096,
+      "duration_ms": 21029,
       "native_junit": [
         "native-junit/XM-022-cancel-junit.xml"
       ],
@@ -234,7 +234,7 @@
       "id": "XM-023",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22280,
+      "duration_ms": 21897,
       "native_junit": [
         "native-junit/XM-023-cancel-junit.xml"
       ],
@@ -244,7 +244,7 @@
       "id": "XM-024",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22145,
+      "duration_ms": 21228,
       "native_junit": [
         "native-junit/XM-024-cancel-junit.xml"
       ],
@@ -254,7 +254,7 @@
       "id": "XM-025",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22647,
+      "duration_ms": 20429,
       "native_junit": [
         "native-junit/XM-025-cancel-junit.xml"
       ],
@@ -264,7 +264,7 @@
       "id": "XM-026",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22729,
+      "duration_ms": 20830,
       "native_junit": [
         "native-junit/XM-026-cancel-junit.xml"
       ],
@@ -274,7 +274,7 @@
       "id": "XM-027",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22997,
+      "duration_ms": 21414,
       "native_junit": [
         "native-junit/XM-027-cancel-junit.xml"
       ],
@@ -284,7 +284,7 @@
       "id": "XM-028",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22462,
+      "duration_ms": 20746,
       "native_junit": [
         "native-junit/XM-028-cancel-junit.xml"
       ],
@@ -294,7 +294,7 @@
       "id": "XM-029",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22377,
+      "duration_ms": 20880,
       "native_junit": [
         "native-junit/XM-029-cancel-junit.xml"
       ],
@@ -304,7 +304,7 @@
       "id": "XM-030",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22330,
+      "duration_ms": 21030,
       "native_junit": [
         "native-junit/XM-030-cancel-junit.xml"
       ],
@@ -314,7 +314,7 @@
       "id": "XM-031",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22429,
+      "duration_ms": 21030,
       "native_junit": [
         "native-junit/XM-031-cancel-junit.xml"
       ],
@@ -324,7 +324,7 @@
       "id": "XM-032",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22580,
+      "duration_ms": 21164,
       "native_junit": [
         "native-junit/XM-032-cancel-junit.xml"
       ],
@@ -334,7 +334,7 @@
       "id": "XM-033",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 23610,
+      "duration_ms": 21512,
       "native_junit": [
         "native-junit/XM-033-cancel-junit.xml"
       ],
@@ -344,7 +344,7 @@
       "id": "XM-034",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 23130,
+      "duration_ms": 21730,
       "native_junit": [
         "native-junit/XM-034-cancel-junit.xml"
       ],
@@ -354,7 +354,7 @@
       "id": "XM-035",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 23913,
+      "duration_ms": 21130,
       "native_junit": [
         "native-junit/XM-035-cancel-junit.xml"
       ],
@@ -364,7 +364,7 @@
       "id": "XM-036",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22977,
+      "duration_ms": 21146,
       "native_junit": [
         "native-junit/XM-036-cancel-junit.xml"
       ],
@@ -374,7 +374,7 @@
       "id": "XM-037",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 16359,
+      "duration_ms": 20097,
       "native_junit": [
         "native-junit/XM-037-viewer-junit.xml"
       ],
@@ -384,7 +384,7 @@
       "id": "XM-038",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 15473,
+      "duration_ms": 19577,
       "native_junit": [
         "native-junit/XM-038-viewer-junit.xml"
       ],
@@ -394,7 +394,7 @@
       "id": "XM-039",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 15429,
+      "duration_ms": 19445,
       "native_junit": [
         "native-junit/XM-039-viewer-junit.xml"
       ],
@@ -404,7 +404,7 @@
       "id": "XM-040",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 15570,
+      "duration_ms": 19216,
       "native_junit": [
         "native-junit/XM-040-viewer-junit.xml"
       ],
@@ -414,7 +414,7 @@
       "id": "XM-041",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 15553,
+      "duration_ms": 18841,
       "native_junit": [
         "native-junit/XM-041-viewer-junit.xml"
       ],
@@ -424,7 +424,7 @@
       "id": "XM-042",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 15478,
+      "duration_ms": 19630,
       "native_junit": [
         "native-junit/XM-042-viewer-junit.xml"
       ],
@@ -434,7 +434,7 @@
       "id": "XM-043",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 15530,
+      "duration_ms": 18914,
       "native_junit": [
         "native-junit/XM-043-viewer-junit.xml"
       ],
@@ -444,7 +444,7 @@
       "id": "XM-044",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 15513,
+      "duration_ms": 19378,
       "native_junit": [
         "native-junit/XM-044-viewer-junit.xml"
       ],
@@ -454,7 +454,7 @@
       "id": "XM-045",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 15512,
+      "duration_ms": 18929,
       "native_junit": [
         "native-junit/XM-045-viewer-junit.xml"
       ],
@@ -464,7 +464,7 @@
       "id": "XM-046",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 15596,
+      "duration_ms": 19161,
       "native_junit": [
         "native-junit/XM-046-viewer-junit.xml"
       ],
@@ -474,7 +474,7 @@
       "id": "XM-047",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 15948,
+      "duration_ms": 19029,
       "native_junit": [
         "native-junit/XM-047-viewer-junit.xml"
       ],
@@ -484,7 +484,7 @@
       "id": "XM-048",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 15528,
+      "duration_ms": 19048,
       "native_junit": [
         "native-junit/XM-048-viewer-junit.xml"
       ],
@@ -494,7 +494,7 @@
       "id": "XM-049",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 15364,
+      "duration_ms": 19043,
       "native_junit": [
         "native-junit/XM-049-viewer-junit.xml"
       ],
@@ -504,7 +504,7 @@
       "id": "XM-050",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 15580,
+      "duration_ms": 18711,
       "native_junit": [
         "native-junit/XM-050-viewer-junit.xml"
       ],
@@ -514,7 +514,7 @@
       "id": "XM-051",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 15546,
+      "duration_ms": 18681,
       "native_junit": [
         "native-junit/XM-051-viewer-junit.xml"
       ],
@@ -524,7 +524,7 @@
       "id": "XM-052",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 15912,
+      "duration_ms": 18379,
       "native_junit": [
         "native-junit/XM-052-viewer-junit.xml"
       ],
@@ -534,7 +534,7 @@
       "id": "XM-053",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 15447,
+      "duration_ms": 18163,
       "native_junit": [
         "native-junit/XM-053-viewer-junit.xml"
       ],
@@ -544,7 +544,7 @@
       "id": "XM-054",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 15530,
+      "duration_ms": 18850,
       "native_junit": [
         "native-junit/XM-054-viewer-junit.xml"
       ],
@@ -554,7 +554,7 @@
       "id": "XM-055",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22955,
+      "duration_ms": 22556,
       "native_junit": [
         "native-junit/XM-055-viewer-junit.xml"
       ],
@@ -564,7 +564,7 @@
       "id": "XM-056",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22195,
+      "duration_ms": 21228,
       "native_junit": [
         "native-junit/XM-056-viewer-junit.xml"
       ],
@@ -574,7 +574,7 @@
       "id": "XM-057",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 23242,
+      "duration_ms": 21794,
       "native_junit": [
         "native-junit/XM-057-viewer-junit.xml"
       ],
@@ -584,7 +584,7 @@
       "id": "XM-058",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21728,
+      "duration_ms": 21529,
       "native_junit": [
         "native-junit/XM-058-viewer-junit.xml"
       ],
@@ -594,7 +594,7 @@
       "id": "XM-059",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22061,
+      "duration_ms": 21394,
       "native_junit": [
         "native-junit/XM-059-viewer-junit.xml"
       ],
@@ -604,7 +604,7 @@
       "id": "XM-060",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 22010,
+      "duration_ms": 21167,
       "native_junit": [
         "native-junit/XM-060-viewer-junit.xml"
       ],
@@ -614,7 +614,7 @@
       "id": "XM-061",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21446,
+      "duration_ms": 21839,
       "native_junit": [
         "native-junit/XM-061-viewer-junit.xml"
       ],
@@ -624,7 +624,7 @@
       "id": "XM-062",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21859,
+      "duration_ms": 21143,
       "native_junit": [
         "native-junit/XM-062-viewer-junit.xml"
       ],
@@ -634,7 +634,7 @@
       "id": "XM-063",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21613,
+      "duration_ms": 21112,
       "native_junit": [
         "native-junit/XM-063-viewer-junit.xml"
       ],
@@ -644,7 +644,7 @@
       "id": "XM-064",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21130,
+      "duration_ms": 21397,
       "native_junit": [
         "native-junit/XM-064-viewer-junit.xml"
       ],
@@ -654,7 +654,7 @@
       "id": "XM-065",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21512,
+      "duration_ms": 20927,
       "native_junit": [
         "native-junit/XM-065-viewer-junit.xml"
       ],
@@ -664,7 +664,7 @@
       "id": "XM-066",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21078,
+      "duration_ms": 21096,
       "native_junit": [
         "native-junit/XM-066-viewer-junit.xml"
       ],
@@ -674,7 +674,7 @@
       "id": "XM-067",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 20712,
+      "duration_ms": 21043,
       "native_junit": [
         "native-junit/XM-067-viewer-junit.xml"
       ],
@@ -684,7 +684,7 @@
       "id": "XM-068",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21513,
+      "duration_ms": 21246,
       "native_junit": [
         "native-junit/XM-068-viewer-junit.xml"
       ],
@@ -694,7 +694,7 @@
       "id": "XM-069",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21394,
+      "duration_ms": 21028,
       "native_junit": [
         "native-junit/XM-069-viewer-junit.xml"
       ],
@@ -704,7 +704,7 @@
       "id": "XM-070",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21061,
+      "duration_ms": 21145,
       "native_junit": [
         "native-junit/XM-070-viewer-junit.xml"
       ],
@@ -714,7 +714,7 @@
       "id": "XM-071",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21780,
+      "duration_ms": 20894,
       "native_junit": [
         "native-junit/XM-071-viewer-junit.xml"
       ],
@@ -724,7 +724,7 @@
       "id": "XM-072",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21794,
+      "duration_ms": 21080,
       "native_junit": [
         "native-junit/XM-072-viewer-junit.xml"
       ],
@@ -734,7 +734,7 @@
       "id": "XM-073",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17814,
+      "duration_ms": 18969,
       "native_junit": [
         "native-junit/XM-073-foreign-manager-junit.xml"
       ],
@@ -744,7 +744,7 @@
       "id": "XM-074",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17361,
+      "duration_ms": 18628,
       "native_junit": [
         "native-junit/XM-074-foreign-manager-junit.xml"
       ],
@@ -754,7 +754,7 @@
       "id": "XM-075",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17397,
+      "duration_ms": 18292,
       "native_junit": [
         "native-junit/XM-075-foreign-manager-junit.xml"
       ],
@@ -764,7 +764,7 @@
       "id": "XM-076",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17862,
+      "duration_ms": 18927,
       "native_junit": [
         "native-junit/XM-076-foreign-manager-junit.xml"
       ],
@@ -774,7 +774,7 @@
       "id": "XM-077",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17778,
+      "duration_ms": 18862,
       "native_junit": [
         "native-junit/XM-077-foreign-manager-junit.xml"
       ],
@@ -784,7 +784,7 @@
       "id": "XM-078",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17262,
+      "duration_ms": 18396,
       "native_junit": [
         "native-junit/XM-078-foreign-manager-junit.xml"
       ],
@@ -794,7 +794,7 @@
       "id": "XM-079",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17798,
+      "duration_ms": 18729,
       "native_junit": [
         "native-junit/XM-079-foreign-manager-junit.xml"
       ],
@@ -804,7 +804,7 @@
       "id": "XM-080",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17595,
+      "duration_ms": 18129,
       "native_junit": [
         "native-junit/XM-080-foreign-manager-junit.xml"
       ],
@@ -814,7 +814,7 @@
       "id": "XM-081",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17495,
+      "duration_ms": 18262,
       "native_junit": [
         "native-junit/XM-081-foreign-manager-junit.xml"
       ],
@@ -824,7 +824,7 @@
       "id": "XM-082",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17913,
+      "duration_ms": 18280,
       "native_junit": [
         "native-junit/XM-082-foreign-manager-junit.xml"
       ],
@@ -834,7 +834,7 @@
       "id": "XM-083",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17231,
+      "duration_ms": 18679,
       "native_junit": [
         "native-junit/XM-083-foreign-manager-junit.xml"
       ],
@@ -844,7 +844,7 @@
       "id": "XM-084",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17261,
+      "duration_ms": 18314,
       "native_junit": [
         "native-junit/XM-084-foreign-manager-junit.xml"
       ],
@@ -854,7 +854,7 @@
       "id": "XM-085",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17547,
+      "duration_ms": 18462,
       "native_junit": [
         "native-junit/XM-085-foreign-manager-junit.xml"
       ],
@@ -864,7 +864,7 @@
       "id": "XM-086",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17513,
+      "duration_ms": 18412,
       "native_junit": [
         "native-junit/XM-086-foreign-manager-junit.xml"
       ],
@@ -874,7 +874,7 @@
       "id": "XM-087",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17498,
+      "duration_ms": 18212,
       "native_junit": [
         "native-junit/XM-087-foreign-manager-junit.xml"
       ],
@@ -884,7 +884,7 @@
       "id": "XM-088",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17431,
+      "duration_ms": 18580,
       "native_junit": [
         "native-junit/XM-088-foreign-manager-junit.xml"
       ],
@@ -894,7 +894,7 @@
       "id": "XM-089",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17464,
+      "duration_ms": 18463,
       "native_junit": [
         "native-junit/XM-089-foreign-manager-junit.xml"
       ],
@@ -904,7 +904,7 @@
       "id": "XM-090",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17230,
+      "duration_ms": 17993,
       "native_junit": [
         "native-junit/XM-090-foreign-manager-junit.xml"
       ],
@@ -914,7 +914,7 @@
       "id": "XM-091",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21705,
+      "duration_ms": 18601,
       "native_junit": [
         "native-junit/XM-091-foreign-viewer-junit.xml"
       ],
@@ -924,7 +924,7 @@
       "id": "XM-092",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21561,
+      "duration_ms": 18174,
       "native_junit": [
         "native-junit/XM-092-foreign-viewer-junit.xml"
       ],
@@ -934,7 +934,7 @@
       "id": "XM-093",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21129,
+      "duration_ms": 17828,
       "native_junit": [
         "native-junit/XM-093-foreign-viewer-junit.xml"
       ],
@@ -944,7 +944,7 @@
       "id": "XM-094",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21094,
+      "duration_ms": 17780,
       "native_junit": [
         "native-junit/XM-094-foreign-viewer-junit.xml"
       ],
@@ -954,7 +954,7 @@
       "id": "XM-095",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 20680,
+      "duration_ms": 17846,
       "native_junit": [
         "native-junit/XM-095-foreign-viewer-junit.xml"
       ],
@@ -964,7 +964,7 @@
       "id": "XM-096",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 20830,
+      "duration_ms": 18128,
       "native_junit": [
         "native-junit/XM-096-foreign-viewer-junit.xml"
       ],
@@ -974,7 +974,7 @@
       "id": "XM-097",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21078,
+      "duration_ms": 17813,
       "native_junit": [
         "native-junit/XM-097-foreign-viewer-junit.xml"
       ],
@@ -984,7 +984,7 @@
       "id": "XM-098",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21278,
+      "duration_ms": 17849,
       "native_junit": [
         "native-junit/XM-098-foreign-viewer-junit.xml"
       ],
@@ -994,7 +994,7 @@
       "id": "XM-099",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 20928,
+      "duration_ms": 17830,
       "native_junit": [
         "native-junit/XM-099-foreign-viewer-junit.xml"
       ],
@@ -1004,7 +1004,7 @@
       "id": "XM-100",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21160,
+      "duration_ms": 18381,
       "native_junit": [
         "native-junit/XM-100-foreign-viewer-junit.xml"
       ],
@@ -1014,7 +1014,7 @@
       "id": "XM-101",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 20683,
+      "duration_ms": 17712,
       "native_junit": [
         "native-junit/XM-101-foreign-viewer-junit.xml"
       ],
@@ -1024,7 +1024,7 @@
       "id": "XM-102",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 20978,
+      "duration_ms": 17829,
       "native_junit": [
         "native-junit/XM-102-foreign-viewer-junit.xml"
       ],
@@ -1034,7 +1034,7 @@
       "id": "XM-103",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 20862,
+      "duration_ms": 18130,
       "native_junit": [
         "native-junit/XM-103-foreign-viewer-junit.xml"
       ],
@@ -1044,7 +1044,7 @@
       "id": "XM-104",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21045,
+      "duration_ms": 18095,
       "native_junit": [
         "native-junit/XM-104-foreign-viewer-junit.xml"
       ],
@@ -1054,7 +1054,7 @@
       "id": "XM-105",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21076,
+      "duration_ms": 18080,
       "native_junit": [
         "native-junit/XM-105-foreign-viewer-junit.xml"
       ],
@@ -1064,7 +1064,7 @@
       "id": "XM-106",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 21379,
+      "duration_ms": 18097,
       "native_junit": [
         "native-junit/XM-106-foreign-viewer-junit.xml"
       ],
@@ -1074,7 +1074,7 @@
       "id": "XM-107",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 20762,
+      "duration_ms": 17864,
       "native_junit": [
         "native-junit/XM-107-foreign-viewer-junit.xml"
       ],
@@ -1084,7 +1084,7 @@
       "id": "XM-108",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 20766,
+      "duration_ms": 18079,
       "native_junit": [
         "native-junit/XM-108-foreign-viewer-junit.xml"
       ],
@@ -1094,7 +1094,7 @@
       "id": "XM-109",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 57650,
+      "duration_ms": 48812,
       "native_junit": [
         "native-junit/XM-109-create-junit.xml",
         "native-junit/XM-109-cancelled-manager-junit.xml"
@@ -1105,7 +1105,7 @@
       "id": "XM-110",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 56388,
+      "duration_ms": 46759,
       "native_junit": [
         "native-junit/XM-110-create-junit.xml",
         "native-junit/XM-110-cancelled-manager-junit.xml"
@@ -1116,7 +1116,7 @@
       "id": "XM-111",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 56996,
+      "duration_ms": 47193,
       "native_junit": [
         "native-junit/XM-111-create-junit.xml",
         "native-junit/XM-111-cancelled-manager-junit.xml"
@@ -1127,7 +1127,7 @@
       "id": "XM-112",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 55843,
+      "duration_ms": 47446,
       "native_junit": [
         "native-junit/XM-112-create-junit.xml",
         "native-junit/XM-112-cancelled-manager-junit.xml"
@@ -1138,7 +1138,7 @@
       "id": "XM-113",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 55588,
+      "duration_ms": 47895,
       "native_junit": [
         "native-junit/XM-113-create-junit.xml",
         "native-junit/XM-113-cancelled-manager-junit.xml"
@@ -1149,7 +1149,7 @@
       "id": "XM-114",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 55861,
+      "duration_ms": 47545,
       "native_junit": [
         "native-junit/XM-114-create-junit.xml",
         "native-junit/XM-114-cancelled-manager-junit.xml"
@@ -1160,7 +1160,7 @@
       "id": "XM-115",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 55931,
+      "duration_ms": 47428,
       "native_junit": [
         "native-junit/XM-115-create-junit.xml",
         "native-junit/XM-115-cancelled-manager-junit.xml"
@@ -1171,7 +1171,7 @@
       "id": "XM-116",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 55872,
+      "duration_ms": 47044,
       "native_junit": [
         "native-junit/XM-116-create-junit.xml",
         "native-junit/XM-116-cancelled-manager-junit.xml"
@@ -1182,7 +1182,7 @@
       "id": "XM-117",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 55725,
+      "duration_ms": 46898,
       "native_junit": [
         "native-junit/XM-117-create-junit.xml",
         "native-junit/XM-117-cancelled-manager-junit.xml"
@@ -1193,7 +1193,7 @@
       "id": "XM-118",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 55360,
+      "duration_ms": 47160,
       "native_junit": [
         "native-junit/XM-118-create-junit.xml",
         "native-junit/XM-118-cancelled-manager-junit.xml"
@@ -1204,7 +1204,7 @@
       "id": "XM-119",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 55378,
+      "duration_ms": 46613,
       "native_junit": [
         "native-junit/XM-119-create-junit.xml",
         "native-junit/XM-119-cancelled-manager-junit.xml"
@@ -1215,7 +1215,7 @@
       "id": "XM-120",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 55378,
+      "duration_ms": 47161,
       "native_junit": [
         "native-junit/XM-120-create-junit.xml",
         "native-junit/XM-120-cancelled-manager-junit.xml"
@@ -1226,7 +1226,7 @@
       "id": "XM-121",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 56343,
+      "duration_ms": 47380,
       "native_junit": [
         "native-junit/XM-121-create-junit.xml",
         "native-junit/XM-121-cancelled-manager-junit.xml"
@@ -1237,7 +1237,7 @@
       "id": "XM-122",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 55411,
+      "duration_ms": 47345,
       "native_junit": [
         "native-junit/XM-122-create-junit.xml",
         "native-junit/XM-122-cancelled-manager-junit.xml"
@@ -1248,7 +1248,7 @@
       "id": "XM-123",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 56061,
+      "duration_ms": 47580,
       "native_junit": [
         "native-junit/XM-123-create-junit.xml",
         "native-junit/XM-123-cancelled-manager-junit.xml"
@@ -1259,7 +1259,7 @@
       "id": "XM-124",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 55947,
+      "duration_ms": 47729,
       "native_junit": [
         "native-junit/XM-124-create-junit.xml",
         "native-junit/XM-124-cancelled-manager-junit.xml"
@@ -1270,7 +1270,7 @@
       "id": "XM-125",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 56175,
+      "duration_ms": 47463,
       "native_junit": [
         "native-junit/XM-125-create-junit.xml",
         "native-junit/XM-125-cancelled-manager-junit.xml"
@@ -1281,7 +1281,7 @@
       "id": "XM-126",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 55497,
+      "duration_ms": 49129,
       "native_junit": [
         "native-junit/XM-126-create-junit.xml",
         "native-junit/XM-126-cancelled-manager-junit.xml"
@@ -1292,7 +1292,7 @@
       "id": "XM-127",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 36076,
+      "duration_ms": 32338,
       "native_junit": [
         "native-junit/XM-127-create-junit.xml"
       ],
@@ -1302,7 +1302,7 @@
       "id": "XM-128",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 35943,
+      "duration_ms": 31960,
       "native_junit": [
         "native-junit/XM-128-create-junit.xml"
       ],
@@ -1312,7 +1312,7 @@
       "id": "XM-129",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 35111,
+      "duration_ms": 32849,
       "native_junit": [
         "native-junit/XM-129-create-junit.xml"
       ],
@@ -1322,7 +1322,7 @@
       "id": "XM-130",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 34793,
+      "duration_ms": 32526,
       "native_junit": [
         "native-junit/XM-130-create-junit.xml"
       ],
@@ -1332,7 +1332,7 @@
       "id": "XM-131",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 34948,
+      "duration_ms": 32146,
       "native_junit": [
         "native-junit/XM-131-create-junit.xml"
       ],
@@ -1342,7 +1342,7 @@
       "id": "XM-132",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 36327,
+      "duration_ms": 32228,
       "native_junit": [
         "native-junit/XM-132-create-junit.xml"
       ],
@@ -1352,7 +1352,7 @@
       "id": "XM-133",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 34792,
+      "duration_ms": 31611,
       "native_junit": [
         "native-junit/XM-133-create-junit.xml"
       ],
@@ -1362,7 +1362,7 @@
       "id": "XM-134",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 34995,
+      "duration_ms": 31613,
       "native_junit": [
         "native-junit/XM-134-create-junit.xml"
       ],
@@ -1372,7 +1372,7 @@
       "id": "XM-135",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 35441,
+      "duration_ms": 32351,
       "native_junit": [
         "native-junit/XM-135-create-junit.xml"
       ],
@@ -1382,7 +1382,7 @@
       "id": "XM-136",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 34748,
+      "duration_ms": 31987,
       "native_junit": [
         "native-junit/XM-136-create-junit.xml"
       ],
@@ -1392,7 +1392,7 @@
       "id": "XM-137",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 35145,
+      "duration_ms": 31780,
       "native_junit": [
         "native-junit/XM-137-create-junit.xml"
       ],
@@ -1402,7 +1402,7 @@
       "id": "XM-138",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 34960,
+      "duration_ms": 33495,
       "native_junit": [
         "native-junit/XM-138-create-junit.xml"
       ],
@@ -1412,7 +1412,7 @@
       "id": "XM-139",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 35547,
+      "duration_ms": 33327,
       "native_junit": [
         "native-junit/XM-139-create-junit.xml"
       ],
@@ -1422,7 +1422,7 @@
       "id": "XM-140",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 35040,
+      "duration_ms": 34156,
       "native_junit": [
         "native-junit/XM-140-create-junit.xml"
       ],
@@ -1432,7 +1432,7 @@
       "id": "XM-141",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 35112,
+      "duration_ms": 33562,
       "native_junit": [
         "native-junit/XM-141-create-junit.xml"
       ],
@@ -1442,7 +1442,7 @@
       "id": "XM-142",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 35412,
+      "duration_ms": 34313,
       "native_junit": [
         "native-junit/XM-142-create-junit.xml"
       ],
@@ -1452,7 +1452,7 @@
       "id": "XM-143",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 35462,
+      "duration_ms": 33760,
       "native_junit": [
         "native-junit/XM-143-create-junit.xml"
       ],
@@ -1462,7 +1462,7 @@
       "id": "XM-144",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 34947,
+      "duration_ms": 33577,
       "native_junit": [
         "native-junit/XM-144-create-junit.xml"
       ],
@@ -1472,7 +1472,7 @@
       "id": "XM-145",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17329,
+      "duration_ms": 21028,
       "native_junit": [
         "native-junit/XM-145-cancelled-manager-junit.xml"
       ],
@@ -1482,7 +1482,7 @@
       "id": "XM-146",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17060,
+      "duration_ms": 20825,
       "native_junit": [
         "native-junit/XM-146-cancelled-manager-junit.xml"
       ],
@@ -1492,7 +1492,7 @@
       "id": "XM-147",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 16981,
+      "duration_ms": 19930,
       "native_junit": [
         "native-junit/XM-147-cancelled-manager-junit.xml"
       ],
@@ -1502,7 +1502,7 @@
       "id": "XM-148",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17129,
+      "duration_ms": 20476,
       "native_junit": [
         "native-junit/XM-148-cancelled-manager-junit.xml"
       ],
@@ -1512,7 +1512,7 @@
       "id": "XM-149",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 16880,
+      "duration_ms": 19896,
       "native_junit": [
         "native-junit/XM-149-cancelled-manager-junit.xml"
       ],
@@ -1522,7 +1522,7 @@
       "id": "XM-150",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 16797,
+      "duration_ms": 20080,
       "native_junit": [
         "native-junit/XM-150-cancelled-manager-junit.xml"
       ],
@@ -1532,7 +1532,7 @@
       "id": "XM-151",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17030,
+      "duration_ms": 20193,
       "native_junit": [
         "native-junit/XM-151-cancelled-manager-junit.xml"
       ],
@@ -1542,7 +1542,7 @@
       "id": "XM-152",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17062,
+      "duration_ms": 20444,
       "native_junit": [
         "native-junit/XM-152-cancelled-manager-junit.xml"
       ],
@@ -1552,7 +1552,7 @@
       "id": "XM-153",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17028,
+      "duration_ms": 19965,
       "native_junit": [
         "native-junit/XM-153-cancelled-manager-junit.xml"
       ],
@@ -1562,7 +1562,7 @@
       "id": "XM-154",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17031,
+      "duration_ms": 20392,
       "native_junit": [
         "native-junit/XM-154-cancelled-manager-junit.xml"
       ],
@@ -1572,7 +1572,7 @@
       "id": "XM-155",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17026,
+      "duration_ms": 20313,
       "native_junit": [
         "native-junit/XM-155-cancelled-manager-junit.xml"
       ],
@@ -1582,7 +1582,7 @@
       "id": "XM-156",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17364,
+      "duration_ms": 20329,
       "native_junit": [
         "native-junit/XM-156-cancelled-manager-junit.xml"
       ],
@@ -1592,7 +1592,7 @@
       "id": "XM-157",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17261,
+      "duration_ms": 20132,
       "native_junit": [
         "native-junit/XM-157-cancelled-manager-junit.xml"
       ],
@@ -1602,7 +1602,7 @@
       "id": "XM-158",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17347,
+      "duration_ms": 20660,
       "native_junit": [
         "native-junit/XM-158-cancelled-manager-junit.xml"
       ],
@@ -1612,7 +1612,7 @@
       "id": "XM-159",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17062,
+      "duration_ms": 20312,
       "native_junit": [
         "native-junit/XM-159-cancelled-manager-junit.xml"
       ],
@@ -1622,7 +1622,7 @@
       "id": "XM-160",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17181,
+      "duration_ms": 20063,
       "native_junit": [
         "native-junit/XM-160-cancelled-manager-junit.xml"
       ],
@@ -1632,7 +1632,7 @@
       "id": "XM-161",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17497,
+      "duration_ms": 20645,
       "native_junit": [
         "native-junit/XM-161-cancelled-manager-junit.xml"
       ],
@@ -1642,7 +1642,7 @@
       "id": "XM-162",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17195,
+      "duration_ms": 20197,
       "native_junit": [
         "native-junit/XM-162-cancelled-manager-junit.xml"
       ],
@@ -1652,7 +1652,7 @@
       "id": "XM-163",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17792,
+      "duration_ms": 18146,
       "native_junit": [
         "native-junit/XM-163-processing-manager-junit.xml"
       ],
@@ -1662,7 +1662,7 @@
       "id": "XM-164",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17182,
+      "duration_ms": 17279,
       "native_junit": [
         "native-junit/XM-164-processing-manager-junit.xml"
       ],
@@ -1672,7 +1672,7 @@
       "id": "XM-165",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 16708,
+      "duration_ms": 17561,
       "native_junit": [
         "native-junit/XM-165-processing-manager-junit.xml"
       ],
@@ -1682,7 +1682,7 @@
       "id": "XM-166",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17028,
+      "duration_ms": 17712,
       "native_junit": [
         "native-junit/XM-166-processing-manager-junit.xml"
       ],
@@ -1692,7 +1692,7 @@
       "id": "XM-167",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 16878,
+      "duration_ms": 17542,
       "native_junit": [
         "native-junit/XM-167-processing-manager-junit.xml"
       ],
@@ -1702,7 +1702,7 @@
       "id": "XM-168",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 16630,
+      "duration_ms": 17347,
       "native_junit": [
         "native-junit/XM-168-processing-manager-junit.xml"
       ],
@@ -1712,7 +1712,7 @@
       "id": "XM-169",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17146,
+      "duration_ms": 18030,
       "native_junit": [
         "native-junit/XM-169-processing-manager-junit.xml"
       ],
@@ -1722,7 +1722,7 @@
       "id": "XM-170",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 16863,
+      "duration_ms": 17259,
       "native_junit": [
         "native-junit/XM-170-processing-manager-junit.xml"
       ],
@@ -1732,7 +1732,7 @@
       "id": "XM-171",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17096,
+      "duration_ms": 17046,
       "native_junit": [
         "native-junit/XM-171-processing-manager-junit.xml"
       ],
@@ -1742,7 +1742,7 @@
       "id": "XM-172",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17476,
+      "duration_ms": 17132,
       "native_junit": [
         "native-junit/XM-172-processing-manager-junit.xml"
       ],
@@ -1752,7 +1752,7 @@
       "id": "XM-173",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17298,
+      "duration_ms": 17119,
       "native_junit": [
         "native-junit/XM-173-processing-manager-junit.xml"
       ],
@@ -1762,7 +1762,7 @@
       "id": "XM-174",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17364,
+      "duration_ms": 17430,
       "native_junit": [
         "native-junit/XM-174-processing-manager-junit.xml"
       ],
@@ -1772,7 +1772,7 @@
       "id": "XM-175",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 16727,
+      "duration_ms": 17546,
       "native_junit": [
         "native-junit/XM-175-processing-manager-junit.xml"
       ],
@@ -1782,7 +1782,7 @@
       "id": "XM-176",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 16762,
+      "duration_ms": 17363,
       "native_junit": [
         "native-junit/XM-176-processing-manager-junit.xml"
       ],
@@ -1792,7 +1792,7 @@
       "id": "XM-177",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 16984,
+      "duration_ms": 17311,
       "native_junit": [
         "native-junit/XM-177-processing-manager-junit.xml"
       ],
@@ -1802,7 +1802,7 @@
       "id": "XM-178",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17008,
+      "duration_ms": 17630,
       "native_junit": [
         "native-junit/XM-178-processing-manager-junit.xml"
       ],
@@ -1812,7 +1812,7 @@
       "id": "XM-179",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17015,
+      "duration_ms": 17398,
       "native_junit": [
         "native-junit/XM-179-processing-manager-junit.xml"
       ],
@@ -1822,7 +1822,7 @@
       "id": "XM-180",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 17600,
+      "duration_ms": 17443,
       "native_junit": [
         "native-junit/XM-180-processing-manager-junit.xml"
       ],
@@ -1832,7 +1832,7 @@
       "id": "XM-181",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 36623,
+      "duration_ms": 36442,
       "native_junit": [
         "native-junit/XM-181-invalid-junit.xml"
       ],
@@ -1842,7 +1842,7 @@
       "id": "XM-182",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 34624,
+      "duration_ms": 34275,
       "native_junit": [
         "native-junit/XM-182-invalid-junit.xml"
       ],
@@ -1852,7 +1852,7 @@
       "id": "XM-183",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 29013,
+      "duration_ms": 28761,
       "native_junit": [
         "native-junit/XM-183-invalid-blank-junit.xml"
       ],
@@ -1862,7 +1862,7 @@
       "id": "XM-184",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 34388,
+      "duration_ms": 34646,
       "native_junit": [
         "native-junit/XM-184-invalid-junit.xml"
       ],
@@ -1872,7 +1872,7 @@
       "id": "XM-185",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 35260,
+      "duration_ms": 34576,
       "native_junit": [
         "native-junit/XM-185-invalid-junit.xml"
       ],
@@ -1882,7 +1882,7 @@
       "id": "XM-186",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 29228,
+      "duration_ms": 29149,
       "native_junit": [
         "native-junit/XM-186-invalid-blank-junit.xml"
       ],
@@ -1892,7 +1892,7 @@
       "id": "XM-187",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 34594,
+      "duration_ms": 35840,
       "native_junit": [
         "native-junit/XM-187-invalid-junit.xml"
       ],
@@ -1902,7 +1902,7 @@
       "id": "XM-188",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 35728,
+      "duration_ms": 35814,
       "native_junit": [
         "native-junit/XM-188-invalid-junit.xml"
       ],
@@ -1912,7 +1912,7 @@
       "id": "XM-189",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 29178,
+      "duration_ms": 29163,
       "native_junit": [
         "native-junit/XM-189-invalid-blank-junit.xml"
       ],
@@ -1922,7 +1922,7 @@
       "id": "XM-190",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 35062,
+      "duration_ms": 35303,
       "native_junit": [
         "native-junit/XM-190-invalid-junit.xml"
       ],
@@ -1932,7 +1932,7 @@
       "id": "XM-191",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 34511,
+      "duration_ms": 35275,
       "native_junit": [
         "native-junit/XM-191-invalid-junit.xml"
       ],
@@ -1942,7 +1942,7 @@
       "id": "XM-192",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 29311,
+      "duration_ms": 29414,
       "native_junit": [
         "native-junit/XM-192-invalid-blank-junit.xml"
       ],
@@ -1952,7 +1952,7 @@
       "id": "XM-193",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 35109,
+      "duration_ms": 34658,
       "native_junit": [
         "native-junit/XM-193-invalid-junit.xml"
       ],
@@ -1962,7 +1962,7 @@
       "id": "XM-194",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 35198,
+      "duration_ms": 35363,
       "native_junit": [
         "native-junit/XM-194-invalid-junit.xml"
       ],
@@ -1972,7 +1972,7 @@
       "id": "XM-195",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 28993,
+      "duration_ms": 28595,
       "native_junit": [
         "native-junit/XM-195-invalid-blank-junit.xml"
       ],
@@ -1982,7 +1982,7 @@
       "id": "XM-196",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 34610,
+      "duration_ms": 34326,
       "native_junit": [
         "native-junit/XM-196-invalid-junit.xml"
       ],
@@ -1992,7 +1992,7 @@
       "id": "XM-197",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 35260,
+      "duration_ms": 34482,
       "native_junit": [
         "native-junit/XM-197-invalid-junit.xml"
       ],
@@ -2002,7 +2002,7 @@
       "id": "XM-198",
       "status": "PASS",
       "reason": "Actual Playwright pass with real native JUnit attachments",
-      "duration_ms": 29812,
+      "duration_ms": 29940,
       "native_junit": [
         "native-junit/XM-198-invalid-blank-junit.xml"
       ],

@@ -1,14 +1,14 @@
 {
-  "status": "HOLD / NO-GO by scope; microservice recovery gate PASS",
+  "status": "PASS scoped OrderFlow regression and microservice recovery; NO-GO AI evaluator alone",
   "scope": "Independent synthetic evidence-based leadership work sample, not employer release approval. Numbers observed in linked artifacts; owners and gates illustrative.",
   "decisions": [
     {
       "area": "OrderFlow Web & Mobile",
-      "decision": "HOLD current-source native parity",
-      "observed": "968 TS, 924 Python, 502 Selenium post-fix browser executions passed; 219/219 Appium and 219/219 Walker on current source. Prior source Maestro 198/198 native + separate 18/18 web/API; selected post-fix 4/4.",
-      "risk": "Full post-fix Maestro native coverage is not yet complete; earlier external launcher ANR is resolved on the lean AOSP configuration.",
+      "decision": "PASS scoped synthetic regression; production approval separate",
+      "observed": "968 TS, 924 Python, 502 Selenium post-fix browser executions passed; 219/219 Appium and 219/219 Walker on current source. Full corrected-source Maestro 198/198 native cross-surface cases with 216 verified native JUnit attachments, plus separate 18/18 web/API cases.",
+      "risk": "Earlier browser timing defects and external launcher ANR remain documented; the corrected synthetic application and isolated AOSP environment passed. This does not establish real-device or production release readiness.",
       "owner": "QA Lead / Mobile automation (illustrative)",
-      "exit": "Exact 198/198 current-source native cases with genuine attachments passing; review immutable evidence and separate human approval.",
+      "exit": "Current-source exact native regression gate satisfied. Separate production approval requires target hardware coverage, environment checks and accountable human sign-off.",
       "links": [
         [
           "Post-fix browser/API",
@@ -19,7 +19,7 @@
           "../../../automation/reports/native-full-aosp/"
         ],
         [
-          "Prior full Maestro",
+          "Full corrected Maestro",
           "../../../automation/reports/maestro-full-native/"
         ]
       ]
@@ -27,7 +27,7 @@
     {
       "area": "Microservice deployment",
       "decision": "PASS scoped recovery verification; production approval separate",
-      "observed": "Initial kind 216/217 with MSQ-213 failure retained. Fresh corrected hosted Compose and kind 217/217 each; actual 432 and 434 HTTP steps respectively, all final invariants true. Kind readiness 503 \u2192 503 \u2192 200 READY, followed by one POST 201 and independent state reconciliation.",
+      "observed": "Initial kind 216/217 with MSQ-213 failure retained. Fresh corrected hosted Compose and kind 217/217 each; actual 432 and 434 HTTP steps respectively, all final invariants true. Kind readiness 503 → 503 → 200 READY, followed by one POST 201 and independent state reconciliation.",
       "risk": "Pod rollout availability did not prove end-to-end readiness. The corrected test waits on the real gateway response without repeating writes; this learning fixture does not establish a production SLA or multi-replica safety.",
       "owner": "Platform / QA (illustrative)",
       "exit": "Scoped recovery verification satisfied on corrected source. Production or distributed deployment would still require real representation of network loss, multi-replica behavior, monitoring and separately approved rollout.",

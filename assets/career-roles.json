@@ -85,8 +85,8 @@
         "metrics": {
           "Full Appium AOSP": "219/219",
           "Full Walker AOSP": "219/219",
-          "Full Maestro prior source": "198/198",
-          "Decision": "HOLD / NO-GO by scope"
+          "Full Maestro corrected source": "198/198",
+          "Decision": "Scoped regression PASS; AI evaluator NO-GO"
         },
         "report": "../roles/work-samples/quality-release-decision/",
         "repo": "https://github.com/saSaimon/orderflow-quality-platform",

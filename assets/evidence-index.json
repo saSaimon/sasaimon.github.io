@@ -54,9 +54,9 @@
     "group": "Mobile automation",
     "logical_cases": 216,
     "result": "198/198 actual native + separate 18/18 web/API",
-    "scope": "216 genuine native JUnit attachments nested in 198 cases, not extra unique cases. Native full prior source; full post-fix campaign pending.",
+    "scope": "216 genuine native JUnit attachments nested in 198 cases, not extra unique cases. Full corrected-source AOSP campaign independently reconciled; prior full run preserved.",
     "report": "../automation/reports/maestro-full-native/",
-    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53054415080",
+    "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53068296701",
     "status": "Executed"
   },
   {

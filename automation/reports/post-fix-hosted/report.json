@@ -204,7 +204,7 @@
   "blocked_run": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993806",
   "infra_correction_commit": "0c1ef6dc24e635dbed8472a7ad09c7dc1b973f58",
   "native_rerun": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849",
-  "release_gate": "HOLD: current source full Maestro retest pending, no production sign-off.",
+  "release_gate": "PASS scoped synthetic regression after current-source full Maestro verification; no production sign-off.",
   "maestro_selected_native": {
     "selected_ids": [
       "XM-020",
@@ -283,5 +283,15 @@
     "walker_passed": 219,
     "independent_shards": 8,
     "scope": "Latest full AOSP campaign passed, original Google APIs environment failure preserved."
+  },
+  "subsequent_maestro_full_campaign": {
+    "run": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53068296701",
+    "source_commit": "0c1ef6dc24e635dbed8472a7ad09c7dc1b973f58",
+    "cross_surface_logical_passed": 198,
+    "native_junit_attachments": 216,
+    "independent_shards": 11,
+    "web_api_separately_passed": 18,
+    "verification": "../maestro-full-native/verification.json",
+    "scope": "Prior results preserved; actual corrected hosted AOSP campaign complete."
   }
 }

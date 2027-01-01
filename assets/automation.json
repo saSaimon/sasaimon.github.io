@@ -271,7 +271,7 @@
       "tag": "TypeScript · Playwright · Maestro",
       "summary": "Browser-created order verified and cancelled through a native mobile flow, reconciled through API and browser.",
       "path": "suites/playwright-maestro",
-      "status": "198/198 full hosted native cross-surface cases; 216 actual native JUnit attachments. Separate 18/18 browser/API cases; full post-fix rerun pending.",
+      "status": "198/198 full hosted native cross-surface cases; 216 actual native JUnit attachments. Separate 18/18 browser/API cases; full post-fix campaign independently verified.",
       "evidence": [
         [
           "Verified full 198 native case matrix",
