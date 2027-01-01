@@ -1,0 +1,49 @@
+{
+  "scope": "Actual Chromium one-page PDF output for each isolated role print state; no-JavaScript fallback retains all 21 proof links. PDFs not published.",
+  "role_pdfs": [
+    {
+      "role": "ai-qa",
+      "actual_pdf_pages": 1,
+      "proof_links": 3,
+      "status": "PASS"
+    },
+    {
+      "role": "automation",
+      "actual_pdf_pages": 1,
+      "proof_links": 3,
+      "status": "PASS"
+    },
+    {
+      "role": "qa-leadership",
+      "actual_pdf_pages": 1,
+      "proof_links": 3,
+      "status": "PASS"
+    },
+    {
+      "role": "manual-qa",
+      "actual_pdf_pages": 1,
+      "proof_links": 3,
+      "status": "PASS"
+    },
+    {
+      "role": "project-management",
+      "actual_pdf_pages": 1,
+      "proof_links": 3,
+      "status": "PASS"
+    },
+    {
+      "role": "product-management",
+      "actual_pdf_pages": 1,
+      "proof_links": 3,
+      "status": "PASS"
+    },
+    {
+      "role": "technical-support",
+      "actual_pdf_pages": 1,
+      "proof_links": 3,
+      "status": "PASS"
+    }
+  ],
+  "no_js_links": 21,
+  "status": "PASS"
+}

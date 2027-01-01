@@ -199,3 +199,47 @@ h1,h2,h3,p{letter-spacing:normal}
 .evidence-state.evaluated{color:#385982;background:#e5ecf6}
 @media(max-width:800px){.evidence-filters{grid-template-columns:1fr 1fr}.evidence-filters label:first-child{grid-column:1/-1}.evidence-filters .button{grid-column:1/-1;justify-self:start}}
 @media(max-width:380px){.evidence-filters{grid-template-columns:1fr}.evidence-filters label,.evidence-filters label:first-child,.evidence-filters .button{grid-column:1}}
+
+/* Recruiter-focused role evidence: compact static anchors, three proof links per role. */
+.hiring-hero{padding-bottom:18px}.hiring-hero h1{max-width:850px}.recruiter-shortcuts{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 18px}
+.recruiter-shortcuts a{border:1px solid var(--line);border-radius:999px;padding:8px 12px;background:#fffdf8;color:var(--dark);font-size:13px;font-weight:600;text-decoration:none}
+.recruiter-shortcuts a:hover,.recruiter-shortcuts a:focus-visible{border-color:var(--accent);text-decoration:underline}
+.recruiter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.recruiter-card{min-width:0;display:flex;flex-direction:column;padding:19px;background:#fffdf8;border:1px solid var(--line);border-radius:12px;scroll-margin-top:calc(var(--header-height,80px) + 15px)}
+.recruiter-card:target{outline:3px solid #9d641b;outline-offset:3px}
+.recruiter-card-heading h2{font-size:23px;line-height:1.2;margin:0 0 7px}.recruiter-card-heading p{font-size:14px;color:var(--muted);line-height:1.5;margin:0 0 9px}
+.recruiter-proofs{list-style:none;padding:0;margin:0 0 10px;counter-reset:proof;flex:1}
+.recruiter-proofs li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:3px 7px;padding:9px 0;border-top:1px solid var(--line);counter-increment:proof}
+.recruiter-proofs li:before{content:counter(proof,decimal-leading-zero);grid-column:1;grid-row:1/3;color:#73501d;font-size:12px;font-weight:700;padding-top:2px}
+.recruiter-proofs li .proof-type{grid-column:2;color:#655b4b;font-size:11px;line-height:1.3;font-weight:600}
+.recruiter-proofs li a{grid-column:2;font-size:14px;font-weight:650;line-height:1.4;overflow-wrap:anywhere}
+.recruiter-card-actions{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto}
+.recruiter-card-actions .recruiter-print{font-size:12px;min-height:36px;flex-shrink:0}
+.recruiter-disclosure{margin:16px 0}.recruiter-more{padding-top:0}.recruiter-print-identity{display:none}
+@media(max-width:760px){.recruiter-grid{grid-template-columns:1fr}.recruiter-card{padding:15px}.recruiter-card-heading h2{font-size:21px}.recruiter-shortcuts{gap:6px}.recruiter-shortcuts a{font-size:12px;padding:8px 10px}}
+@media print{
+ body.print-role .hiring-hero,body.print-role .recruiter-shortcuts,body.print-role .recruiter-more,body.print-role .academic-page>.back-link{display:none!important}
+ body.print-role .recruiter-print-identity{display:block;margin:0 0 15px;border-bottom:2px solid #4c3420;padding-bottom:8px}
+ body.print-role .recruiter-print-identity p{margin:0 0 3px;font-size:11pt;color:#222}
+ body.print-role .recruiter-grid{display:block}
+ body.print-role .recruiter-card:not(.print-selected){display:none!important}
+ body.print-role .recruiter-card.print-selected{background:white;border:0;outline:0;box-shadow:none;padding:0;break-inside:avoid}
+ body.print-role .recruiter-card-actions,.recruiter-print{display:none!important}
+ body.print-role .recruiter-proofs li a{color:#111;text-decoration:none}
+ body.print-role .recruiter-proofs li a:after{content:" (" attr(data-print-url) ")";font-size:9pt;font-weight:400;overflow-wrap:anywhere}
+ body.print-role .recruiter-disclosure{font-size:10pt;color:#222}
+}
+
+.recruiter-shortcuts{width:auto;height:auto}.recruiter-shortcuts a{height:auto;justify-content:flex-start;min-height:36px;line-height:1.35}
+@media(max-width:760px){
+ .hiring-hero{padding-top:5px;padding-bottom:12px}
+ .hiring-hero h1{font-size:clamp(34px,9.8vw,42px);margin:10px 0}
+ .hiring-hero>p:not(.eyebrow){margin-bottom:12px}
+ .recruiter-shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));justify-content:initial;gap:6px;margin-bottom:13px}
+ .recruiter-shortcuts a{border-radius:8px;min-height:39px;padding:6px 8px;white-space:normal;font-size:11.5px;line-height:1.3;display:flex;align-items:center}
+}
+@media print{
+ html:has(body.print-role),body.print-role{background:#fff!important;color:#111!important}
+ body.print-role .recruiter-print-identity strong{font-size:14pt;line-height:1.4}
+ body.print-role .recruiter-card.print-selected{border-radius:0}
+}

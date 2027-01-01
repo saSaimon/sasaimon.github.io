@@ -16,11 +16,13 @@ if(search){search.addEventListener("input",update);filter.addEventListener("chan
  tabs.forEach(t=>t.addEventListener("click",()=>{selected=t.dataset.group;update();}));
  document.querySelector("#reset").addEventListener("click",()=>{selected="All";filter.value="All";search.value="";update();search.focus();});
  document.querySelector("#print").addEventListener("click",()=>window.print());update();}
-const header=document.querySelector("header"),navItems=Array.from(document.querySelectorAll("nav a"));
+const header=document.querySelector("header"),navItems=Array.from(document.querySelectorAll("header nav a"));
 const sections=navItems.map(link=>({link,section:link.hash&&document.getElementById(link.hash.slice(1))})).filter(x=>x.section);
+function syncHeaderHeight(){if(!header)return 0;const height=Math.ceil(header.getBoundingClientRect().height);document.documentElement.style.setProperty("--header-height",height+"px");return height;}
+if(header){syncHeaderHeight();if("ResizeObserver" in window)new ResizeObserver(syncHeaderHeight).observe(header);else window.addEventListener("resize",syncHeaderHeight);}
 function markSection(){
  if(!sections.length)return;
- const height=Math.ceil(header.getBoundingClientRect().height);document.documentElement.style.setProperty("--header-height",height+"px");
+ const height=syncHeaderHeight();
  const offset=height+Math.min(125,innerHeight*.17);let active=null;
  sections.forEach(x=>{if(x.section.getBoundingClientRect().top<=offset)active=x;});
  if(window.innerHeight+scrollY>=document.documentElement.scrollHeight-5&&scrollY>0)active=sections.at(-1);
@@ -66,3 +68,16 @@ if(evidenceFilters){
  document.querySelector("#evidence-reset").addEventListener("click",()=>{input.value=area.value=state.value="";applyEvidence();input.focus();});
  evidenceFilters.hidden=false;applyEvidence();
 }
+
+// Print only the selected role's compact evidence summary; all links remain usable without JS.
+document.querySelectorAll("[data-print-role]").forEach(button=>{
+ const card=document.getElementById(button.dataset.printRole);
+ if(!card)return;
+ button.hidden=false;
+ button.addEventListener("click",()=>{
+  document.querySelectorAll(".recruiter-card.print-selected").forEach(x=>x.classList.remove("print-selected"));
+  card.classList.add("print-selected");document.body.classList.add("print-role");
+  window.print();
+ });
+});
+window.addEventListener("afterprint",()=>{document.body.classList.remove("print-role");document.querySelectorAll(".recruiter-card.print-selected").forEach(x=>x.classList.remove("print-selected"));});

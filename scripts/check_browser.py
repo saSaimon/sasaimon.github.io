@@ -69,6 +69,39 @@ def main():
                 assert page.locator(".evidence-row:visible").count()==1
                 assert page.locator(".evidence-row:visible h3").inner_text()=="LLM Answer Quality Evaluator"
                 results.append({"viewport":width,"check":"evidence filters, no results, reset, shareable area and judged-state","status":"PASS"})
+                # Hiring guide: each role has three distinct proof links; keyboard jump and narrow layout.
+                page.goto(base+"/roles/")
+                recruiters=json.loads((ROOT/"assets/recruiter-evidence.json").read_text())
+                assert page.locator(".recruiter-card").count()==len(recruiters)==7
+                assert page.locator(".recruiter-shortcuts a").count()==7
+                for role in recruiters:
+                    card=page.locator("#"+role["slug"])
+                    assert card.locator(".recruiter-proofs li a").count()==3
+                    assert len(set(card.locator(".recruiter-proofs li a").evaluate_all("els=>els.map(a=>a.href)")))==3
+                    jump=page.locator('.recruiter-shortcuts a[href="#'+role["slug"]+'"]')
+                    jump.focus();page.keyboard.press("Enter")
+                    page.wait_for_function("id=>location.hash==='#'+id",arg=role["slug"])
+                    assert card.locator("h2").inner_text()==role["title"]
+                    assert card.evaluate("e=>e.matches(':target')")
+                    assert card.locator(".recruiter-card-actions a").get_attribute("href")==role["profile"]
+                    assert card.locator("[data-print-role]").is_visible()
+                    results.append({"viewport":width,"check":"hiring guide keyboard & proof "+role["slug"],"status":"PASS"})
+                page.evaluate("window.print=()=>{window.__printRequested=true;}")
+                for role in recruiters:
+                    card=page.locator("#"+role["slug"]);card.locator("[data-print-role]").click()
+                    assert page.evaluate("window.__printRequested&&document.body.classList.contains('print-role')")
+                    page.emulate_media(media="print")
+                    assert page.locator(".recruiter-card:visible").count()==1
+                    assert card.is_visible() and card.locator(".recruiter-proofs li a").count()==3
+                    assert page.locator(".recruiter-print-identity").is_visible()
+                    assert all(x.startswith("https://sasaimon.github.io/") for x in card.locator(".recruiter-proofs li a").evaluate_all("els=>els.map(a=>a.dataset.printUrl)"))
+                    page.emulate_media(media="screen")
+                    page.evaluate("window.dispatchEvent(new Event('afterprint'));window.__printRequested=false")
+                    assert page.locator(".recruiter-card:visible").count()==7
+                    results.append({"viewport":width,"check":"single role print state and restore "+role["slug"],"status":"PASS"})
+                page.goto(base+"/")
+                assert page.get_by_role("link",name="Hiring? Start here").get_attribute("href")=="roles/"
+                results.append({"viewport":width,"check":"homepage hiring overview CTA","status":"PASS"})
                 page.goto(base+"/certifications/")
                 previews=page.locator(".cert-preview");assert previews.count()==len(json.loads((ROOT/"assets/academic.json").read_text())["certificates"])
                 for i in range(previews.count()):

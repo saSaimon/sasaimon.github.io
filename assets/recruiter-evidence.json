@@ -1,0 +1,163 @@
+[
+  {
+    "slug": "ai-qa",
+    "title": "AI QA & Agentic Quality",
+    "profile": "../engineering/",
+    "scope": "Knowledge-assisted ticket-to-test orchestration, AI output evaluation, grounding and tool validation.",
+    "proofs": [
+      [
+        "Professional agentic QA workflow",
+        "../projects/orchestrator.html",
+        "Professional context"
+      ],
+      [
+        "AI reliability: 240 deterministic contracts",
+        "../engineering/lab-evidence/reliability-expanded/",
+        "Executed synthetic tests"
+      ],
+      [
+        "LLM evaluator: 216 judgments, including 16 holdout false passes",
+        "../engineering/lab-evidence/answer-quality-evaluation/",
+        "Actual model evaluation"
+      ]
+    ]
+  },
+  {
+    "slug": "automation",
+    "title": "QA Automation & SDET",
+    "profile": "../automation/",
+    "scope": "Hands-on web, API, mobile and performance quality engineering with Python, TypeScript, browser and native frameworks.",
+    "proofs": [
+      [
+        "Playwright Python/TypeScript: 231 and 242 logical cases",
+        "../automation/reports/post-fix-hosted/",
+        "Hosted regression"
+      ],
+      [
+        "Native Appium and Walker: 219 logical cases each",
+        "../automation/reports/native-full-aosp/",
+        "Hosted Android evidence"
+      ],
+      [
+        "All framework reports (including API, Newman and k6)",
+        "../evidence/",
+        "Execution directory"
+      ]
+    ]
+  },
+  {
+    "slug": "qa-leadership",
+    "title": "QA Lead & Quality Strategy",
+    "profile": "../qa-leadership/",
+    "scope": "Led teams of up to 10 at QA Harbor, 7–8 at Ekopii and 4 at Tulip Tech; risk, mentoring and release decision-making.",
+    "proofs": [
+      [
+        "Leadership scope and professional history",
+        "../qa-leadership/",
+        "Professional context"
+      ],
+      [
+        "Evidence-based release decision",
+        "../roles/work-samples/quality-release-decision/",
+        "Independent work sample"
+      ],
+      [
+        "Full corrected Maestro matrix",
+        "../automation/reports/maestro-full-native/",
+        "Hosted regression"
+      ]
+    ]
+  },
+  {
+    "slug": "manual-qa",
+    "title": "Senior Manual & Exploratory QA",
+    "profile": "../manual-qa/",
+    "scope": "Hands-on functional, exploratory and regression QA for mobile, web, IoT, AI and enterprise workflows.",
+    "proofs": [
+      [
+        "OTORide mobile, dashboard and IoT work",
+        "../projects/otoride.html",
+        "Professional context"
+      ],
+      [
+        "Raycon mobile AI and connected hardware",
+        "../projects/raycon-notes.html",
+        "Professional context"
+      ],
+      [
+        "42 planned; 30 actually observed, including 2 failures",
+        "../roles/work-samples/manual-qa/",
+        "Independent work sample"
+      ]
+    ]
+  },
+  {
+    "slug": "project-management",
+    "title": "Project Manager & Scrum Master",
+    "profile": "../project-management/",
+    "scope": "Project coordination, team leadership, release planning, risk, dependencies and stakeholder communication.",
+    "proofs": [
+      [
+        "Delivery responsibilities and leadership cases",
+        "../project-management/",
+        "Professional context"
+      ],
+      [
+        "28-item baseline plan, change impact and risk",
+        "../roles/work-samples/delivery-planning/output/",
+        "Independent planning sample"
+      ],
+      [
+        "Quality gate with evidence and release risk",
+        "../roles/work-samples/quality-release-decision/",
+        "Independent work sample"
+      ]
+    ]
+  },
+  {
+    "slug": "product-management",
+    "title": "Product Manager & Product Owner",
+    "profile": "../product-management/",
+    "scope": "Product requirements and prioritization, acceptance criteria, cross-functional alignment and quality-informed decisions.",
+    "proofs": [
+      [
+        "Product ownership and requirements cases",
+        "../product-management/",
+        "Professional context"
+      ],
+      [
+        "Product discovery: 240 fictional workspaces, 32 validations",
+        "../roles/work-samples/product-discovery/",
+        "Independent analytics sample"
+      ],
+      [
+        "Locator recovery safety and quality tradeoffs",
+        "../projects/locator-recovery-qa.html",
+        "Independent engineering evidence"
+      ]
+    ]
+  },
+  {
+    "slug": "technical-support",
+    "title": "Technical Support Engineer & Lead",
+    "profile": "../technical-support/",
+    "scope": "Remote troubleshooting, reproduction, API and state diagnostics, customer guidance, escalation and fix verification.",
+    "proofs": [
+      [
+        "Support scope and escalation examples",
+        "../technical-support/",
+        "Professional context"
+      ],
+      [
+        "23-check incident investigation with correlated evidence",
+        "../roles/work-samples/support-incident/",
+        "Independent incident sample"
+      ],
+      [
+        "SupportOps 223 synthetic contract cases",
+        "../engineering/lab-evidence/support-ops-quality-lab/",
+        "Executed synthetic tests"
+      ]
+    ]
+  }
+]

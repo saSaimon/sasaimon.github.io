@@ -1,7 +1,7 @@
 {
   "scope": "local actual Chromium responsive navigation smoke",
-  "case_count": 207,
-  "passed": 207,
+  "case_count": 252,
+  "passed": 252,
   "cases": [
     {
       "viewport": 320,
@@ -290,6 +290,81 @@
     },
     {
       "viewport": 320,
+      "check": "hiring guide keyboard & proof ai-qa",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "hiring guide keyboard & proof automation",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "hiring guide keyboard & proof qa-leadership",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "hiring guide keyboard & proof manual-qa",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "hiring guide keyboard & proof project-management",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "hiring guide keyboard & proof product-management",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "hiring guide keyboard & proof technical-support",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "single role print state and restore ai-qa",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "single role print state and restore automation",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "single role print state and restore qa-leadership",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "single role print state and restore manual-qa",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "single role print state and restore project-management",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "single role print state and restore product-management",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "single role print state and restore technical-support",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "homepage hiring overview CTA",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
       "check": "full certificate View certificate preview: Introduction to agent skills",
       "natural_width": 1400,
       "natural_height": 1081,
@@ -659,6 +734,81 @@
     },
     {
       "viewport": 390,
+      "check": "hiring guide keyboard & proof ai-qa",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "hiring guide keyboard & proof automation",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "hiring guide keyboard & proof qa-leadership",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "hiring guide keyboard & proof manual-qa",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "hiring guide keyboard & proof project-management",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "hiring guide keyboard & proof product-management",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "hiring guide keyboard & proof technical-support",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "single role print state and restore ai-qa",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "single role print state and restore automation",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "single role print state and restore qa-leadership",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "single role print state and restore manual-qa",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "single role print state and restore project-management",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "single role print state and restore product-management",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "single role print state and restore technical-support",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "homepage hiring overview CTA",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
       "check": "full certificate View certificate preview: Introduction to agent skills",
       "natural_width": 1400,
       "natural_height": 1081,
@@ -1024,6 +1174,81 @@
     {
       "viewport": 1440,
       "check": "evidence filters, no results, reset, shareable area and judged-state",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "hiring guide keyboard & proof ai-qa",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "hiring guide keyboard & proof automation",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "hiring guide keyboard & proof qa-leadership",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "hiring guide keyboard & proof manual-qa",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "hiring guide keyboard & proof project-management",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "hiring guide keyboard & proof product-management",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "hiring guide keyboard & proof technical-support",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "single role print state and restore ai-qa",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "single role print state and restore automation",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "single role print state and restore qa-leadership",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "single role print state and restore manual-qa",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "single role print state and restore project-management",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "single role print state and restore product-management",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "single role print state and restore technical-support",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "homepage hiring overview CTA",
       "status": "PASS"
     },
     {

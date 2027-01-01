@@ -2,7 +2,7 @@
 
 Public site: https://sasaimon.github.io/
 
-- Home: professional projects, 25 independently linkable case studies, experience and skills.
+- Home: professional projects, 28 independently linkable case studies, experience and skills.
 - Research: four distinct published papers with DOI/publisher links, Scholar and ResearchGate profiles, academic background and teaching.
 - Certifications: twelve supplied certificates and awards; public images are full-page redacted previews, not original documents.
 
@@ -18,15 +18,15 @@ Technical portfolio: https://sasaimon.github.io/engineering/ — independently e
 
 Full-stack automation portfolio: https://sasaimon.github.io/automation/ — nine live-executed independent framework projects against the public OrderFlow synthetic web/API/native target, with real Playwright HTML reports and verified hosted Grid/browser CI. Local native device results and hosted reruns are identified separately.
 
-Role-specific portfolios: [Project Management & Scrum](https://sasaimon.github.io/project-management/), [Product Management & Ownership](https://sasaimon.github.io/product-management/), and [Technical Support Engineering](https://sasaimon.github.io/technical-support/). Source-grounded career summaries are separate from illustrative downloadable work samples.
+Role-specific portfolios: [Hiring overview](https://sasaimon.github.io/roles/) provides seven concise role summaries, each with three labelled public proof links and a single-page print option. [Project Management & Scrum](https://sasaimon.github.io/project-management/), [Product Management & Ownership](https://sasaimon.github.io/product-management/), and [Technical Support Engineering](https://sasaimon.github.io/technical-support/). Source-grounded career summaries are separate from illustrative downloadable work samples.
 
-SEO: canonical pages, unique metadata, Person/ProfilePage structured data, Open Graph previews, robots.txt, sitemap.xml and direct professional-profile links. Ranking, indexing and hiring are not guaranteed. Validate the generated site with `python3 scripts/audit_seo.py`. The local [browser smoke audit](docs/browser-audit.json) verifies 123 actual Chromium checks at 320, 390 and 1440px, including scroll navigation and role links (`python scripts/check_browser.py` with Playwright and Chrome installed).
+SEO: canonical pages, unique metadata, Person/ProfilePage structured data, Open Graph previews, robots.txt, sitemap.xml and direct professional-profile links. Ranking, indexing and hiring are not guaranteed. Validate the generated site with `python3 scripts/audit_seo.py`. The local [browser smoke audit](docs/browser-audit.json) verifies 252 actual Chromium checks at 320, 390 and 1440px, including scroll navigation, role-jump keyboard navigation, print-state isolation and certificate previews (`python scripts/check_browser.py` with Playwright and Chrome installed).
 
-Expanded automation: the nine framework suites contain 216–278 logical cases each; direct interactive reports distinguish actual local execution, prior hosted CI, and unexecuted native cases. Shared scenarios are not additive as globally unique business risks.
+Expanded automation: the nine framework suites contain 216–278 logical cases each; direct interactive reports distinguish actual local execution, hosted CI, successful corrected full native campaigns and preserved historical failures. Shared scenarios are not additive as globally unique business risks.
 
 Independent case studies and evidence dashboards: [Document Intelligence QA](https://sasaimon.github.io/projects/document-intelligence-qa.html), [Locator Recovery QA](https://sasaimon.github.io/projects/locator-recovery-qa.html), and [SupportOps Quality Lab](https://sasaimon.github.io/projects/support-ops-quality-lab.html). The document release gate remains blocked despite a measured extraction improvement; support and locator recovery are deterministic, not model-inference claims.
 
-[Execution evidence directory](https://sasaimon.github.io/evidence/) gives a compact view of actual tests, partial native coverage and release gates for 18 projects.
+[Execution evidence directory](https://sasaimon.github.io/evidence/) gives a compact view of actual tests, full current native coverage and release gates for 21 independent evidence scopes.
 
 [Frozen model holdout](https://sasaimon.github.io/engineering/lab-evidence/model-holdout/) compares two genuine local models without tuning; both remain below quality expectations. [Meeting Notes Quality Lab](https://sasaimon.github.io/projects/meeting-notes-quality-lab.html) adds 293 deterministic content/lifecycle checks and a separate 3-case actual local model experiment.
 
@@ -36,7 +36,7 @@ Role work samples now include [Stock Signal delivery planning](https://sasaimon.
 
 [QA leadership profile](https://sasaimon.github.io/qa-leadership/) presents personally confirmed team scope (up to 10) and quality-gate work sample; it does not present independent synthetic demo results as employer achievements.
 
-[Measured mobile Lighthouse lab audit](docs/lighthouse-audit.json): six live routes scored 100 in performance, accessibility, best practices and technical SEO after a real contrast correction (homepage accessibility 96→100). This does not establish real-user Core Web Vitals, search ranking or accessibility certification. [Public GitHub proof link audit](docs/github-link-audit.json): 145/145 verified unique links at this snapshot.
+[Measured mobile Lighthouse lab audit](docs/lighthouse-audit.json): seven latest live routes scored 100 in performance, accessibility, best practices and technical SEO after a real contrast correction (homepage accessibility 96→100). This does not establish real-user Core Web Vitals, search ranking or accessibility certification. [Public GitHub proof link audit](docs/github-link-audit.json): 182/182 verified unique links at this snapshot.
 
 [Case-count reconciliation audit](docs/execution-count-audit.json) validates each directory logical-case count against copied execution evidence, without treating repeated browser/mutation runs as new unique cases. [Search Console handoff](docs/SEARCH-CONSOLE.md) documents the remaining owner-verification step; no index or ranking claim.
 
@@ -46,4 +46,6 @@ Role work samples now include [Stock Signal delivery planning](https://sasaimon.
 
 [Manual QA and exploratory profile](https://sasaimon.github.io/manual-qa/) includes 42 designed cases, 30 actual assistant-assisted observations (28 pass, two genuine synthetic UI race failures, 12 not run), original raw evidence, and test plan/defect reports. These are not employer records or human-authored execution claims. The independent microservice lab now also has a successful separate disposable kind smoke (6/6 with 10 actual HTTP steps); no prior work or full Kubernetes matrix claim.
 
-[Actual before/after race regression](https://sasaimon.github.io/automation/reports/race-regression/): the two independent stale-response UI defects were reproduced before repair; 11/11 focused tests then passed, with 242/242 TypeScript and 231/231 full local Chromium regressions. Earlier hosted counts are version-specific and the new hosted regression is pending.
+[Actual before/after race regression](https://sasaimon.github.io/automation/reports/race-regression/): the two independent stale-response UI defects were reproduced before repair; 11/11 focused tests then passed, with 242/242 TypeScript and 231/231 full local Chromium regressions. Corrected hosted browser regression passed 968/968 TypeScript and 924/924 Python executions, with Selenium 502/502; separate current full native AOSP campaigns verified 219/219 Appium, 219/219 Walker and 198/198 Maestro cases (plus 18 separate web/API cases).
+
+[Recruiter print audit](docs/recruiter-print-audit.json) verified seven actual one-page PDF outputs and 21 proof links accessible without JavaScript. Run `python scripts/check_recruiter_print.py` with Playwright and Chrome. Generated PDFs are private review artifacts; the live print action generates the selected summary without downloading private CVs.
