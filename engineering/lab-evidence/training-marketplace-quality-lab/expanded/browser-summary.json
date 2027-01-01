@@ -1,0 +1,15 @@
+{
+  "total": 20,
+  "passed": 20,
+  "failed": 0,
+  "browser": "local Google Chrome",
+  "framework": "Playwright TypeScript 1.66.1",
+  "stats": {
+    "startTime": "2027-01-01T06:57:45.455Z",
+    "duration": 5774.26,
+    "expected": 20,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

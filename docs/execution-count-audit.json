@@ -45,7 +45,7 @@
     "note": "Cross-run only; source initial verdicts remain preserved."
   },
   "scope": "Primary copied evidence counts reconcile to the portfolio logical case catalogue; separate hosted browser repetitions, real model holdouts and controlled fault experiments are not summed. Latest AOSP complete native campaign is primary; original full mobile failure counts remain archived, no product diagnosis inferred.",
-  "project_counts_reconciled": 21,
+  "project_counts_reconciled": 23,
   "status": "PASS",
   "projects": [
     {
@@ -267,6 +267,26 @@
       "source_sha256": "e56b1c9020c9d481a4897d2824de08fe143363a70b267c77b17ae6f76f5200b7",
       "status": "PASS",
       "scope": "Count audit only; 24 dense contract failures, 36 lexical. Not product PASS."
+    },
+    {
+      "project": "FlowStudio No-code QA Workflow Lab",
+      "logical_cases": 211,
+      "primary_evidence_pass": 211,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "engineering/lab-evidence/flowstudio-no-code-quality-lab/report.json",
+      "source_sha256": "ee53387d72921b9d8323283149bdf125132d7b08200c1dda04107e5c193947fb",
+      "status": "PASS"
+    },
+    {
+      "project": "Training Marketplace Quality Lab",
+      "logical_cases": 229,
+      "primary_evidence_pass": 229,
+      "primary_evidence_fail": 0,
+      "primary_evidence_not_run": 0,
+      "source": "engineering/lab-evidence/training-marketplace-quality-lab/expanded/report.json",
+      "source_sha256": "dbae441da219c9bd0c25e5d1209eb26226b21e9017739996fa88a0850e9a9e5f",
+      "status": "PASS"
     }
   ]
 }

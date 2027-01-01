@@ -1,0 +1,553 @@
+{
+  "scope": "Actual integrated case explorer loaded from real catalogue, deep-link and exact expected/observed/verdict verification on three viewports. These are site checks, not product test executions.",
+  "checks": 78,
+  "passed": 78,
+  "results": [
+    {
+      "suite": "playwright-python",
+      "case_id": "test_manager_login_seed_order[desktop]",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "playwright-typescript",
+      "case_id": "TS-01",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "selenium-grid",
+      "case_id": "SEL-CANCEL-A-M-CABLE-Q01",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "appium-selenium",
+      "case_id": "AS-RISK-001",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "playwright-mobile-walker",
+      "case_id": "PW-RISK-001",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "playwright-maestro",
+      "case_id": "XM-001",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "api-automation",
+      "case_id": "OF-001",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "postman-newman",
+      "case_id": "OF-001",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "k6-performance",
+      "case_id": "AUTH-001",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "ai-reliability",
+      "case_id": "AIR-SRC-A-RETURNS-TENANT",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "llm-answer-evaluator",
+      "case_id": "AQ-09-02",
+      "viewport": 320,
+      "actual_verdict": "FALSE FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "agentic-qa",
+      "case_id": "AGQ-001",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "mobility",
+      "case_id": "MV2-001",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "document-intelligence",
+      "case_id": "DIQ-110",
+      "viewport": 320,
+      "actual_verdict": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "locator-recovery",
+      "case_id": "LR-001",
+      "viewport": 320,
+      "actual_verdict": "passed",
+      "status": "PASS"
+    },
+    {
+      "suite": "support-ops",
+      "case_id": "SUP-001",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "meeting-notes",
+      "case_id": "MNQ-001",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "secure-saas",
+      "case_id": "SEC-A-ADMIN-A1-API",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "microservice",
+      "case_id": "MSQ-001",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "volume-pagination",
+      "case_id": "VOL-001",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "rag-retrieval",
+      "case_id": "RAG-01-PARA",
+      "viewport": 320,
+      "actual_verdict": "BM25 FAIL | BGE FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "manual-qa-work-sample",
+      "case_id": "MQ-034",
+      "viewport": 320,
+      "actual_verdict": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "flowstudio-no-code-quality-lab",
+      "case_id": "FLOW-CREATE-PEN-1",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "flowstudio-browser",
+      "case_id": "UI-DEFAULT-LIFECYCLE",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "training-marketplace-quality-lab",
+      "case_id": "TMQ-001",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "training-marketplace-browser",
+      "case_id": "UI-01",
+      "viewport": 320,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "playwright-python",
+      "case_id": "test_manager_login_seed_order[desktop]",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "playwright-typescript",
+      "case_id": "TS-01",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "selenium-grid",
+      "case_id": "SEL-CANCEL-A-M-CABLE-Q01",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "appium-selenium",
+      "case_id": "AS-RISK-001",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "playwright-mobile-walker",
+      "case_id": "PW-RISK-001",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "playwright-maestro",
+      "case_id": "XM-001",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "api-automation",
+      "case_id": "OF-001",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "postman-newman",
+      "case_id": "OF-001",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "k6-performance",
+      "case_id": "AUTH-001",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "ai-reliability",
+      "case_id": "AIR-SRC-A-RETURNS-TENANT",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "llm-answer-evaluator",
+      "case_id": "AQ-09-02",
+      "viewport": 390,
+      "actual_verdict": "FALSE FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "agentic-qa",
+      "case_id": "AGQ-001",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "mobility",
+      "case_id": "MV2-001",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "document-intelligence",
+      "case_id": "DIQ-110",
+      "viewport": 390,
+      "actual_verdict": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "locator-recovery",
+      "case_id": "LR-001",
+      "viewport": 390,
+      "actual_verdict": "passed",
+      "status": "PASS"
+    },
+    {
+      "suite": "support-ops",
+      "case_id": "SUP-001",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "meeting-notes",
+      "case_id": "MNQ-001",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "secure-saas",
+      "case_id": "SEC-A-ADMIN-A1-API",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "microservice",
+      "case_id": "MSQ-001",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "volume-pagination",
+      "case_id": "VOL-001",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "rag-retrieval",
+      "case_id": "RAG-01-PARA",
+      "viewport": 390,
+      "actual_verdict": "BM25 FAIL | BGE FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "manual-qa-work-sample",
+      "case_id": "MQ-034",
+      "viewport": 390,
+      "actual_verdict": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "flowstudio-no-code-quality-lab",
+      "case_id": "FLOW-CREATE-PEN-1",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "flowstudio-browser",
+      "case_id": "UI-DEFAULT-LIFECYCLE",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "training-marketplace-quality-lab",
+      "case_id": "TMQ-001",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "training-marketplace-browser",
+      "case_id": "UI-01",
+      "viewport": 390,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "playwright-python",
+      "case_id": "test_manager_login_seed_order[desktop]",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "playwright-typescript",
+      "case_id": "TS-01",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "selenium-grid",
+      "case_id": "SEL-CANCEL-A-M-CABLE-Q01",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "appium-selenium",
+      "case_id": "AS-RISK-001",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "playwright-mobile-walker",
+      "case_id": "PW-RISK-001",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "playwright-maestro",
+      "case_id": "XM-001",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "api-automation",
+      "case_id": "OF-001",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "postman-newman",
+      "case_id": "OF-001",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "k6-performance",
+      "case_id": "AUTH-001",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "ai-reliability",
+      "case_id": "AIR-SRC-A-RETURNS-TENANT",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "llm-answer-evaluator",
+      "case_id": "AQ-09-02",
+      "viewport": 1440,
+      "actual_verdict": "FALSE FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "agentic-qa",
+      "case_id": "AGQ-001",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "mobility",
+      "case_id": "MV2-001",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "document-intelligence",
+      "case_id": "DIQ-110",
+      "viewport": 1440,
+      "actual_verdict": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "locator-recovery",
+      "case_id": "LR-001",
+      "viewport": 1440,
+      "actual_verdict": "passed",
+      "status": "PASS"
+    },
+    {
+      "suite": "support-ops",
+      "case_id": "SUP-001",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "meeting-notes",
+      "case_id": "MNQ-001",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "secure-saas",
+      "case_id": "SEC-A-ADMIN-A1-API",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "microservice",
+      "case_id": "MSQ-001",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "volume-pagination",
+      "case_id": "VOL-001",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "rag-retrieval",
+      "case_id": "RAG-01-PARA",
+      "viewport": 1440,
+      "actual_verdict": "BM25 FAIL | BGE FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "manual-qa-work-sample",
+      "case_id": "MQ-034",
+      "viewport": 1440,
+      "actual_verdict": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "flowstudio-no-code-quality-lab",
+      "case_id": "FLOW-CREATE-PEN-1",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "flowstudio-browser",
+      "case_id": "UI-DEFAULT-LIFECYCLE",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "training-marketplace-quality-lab",
+      "case_id": "TMQ-001",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "training-marketplace-browser",
+      "case_id": "UI-01",
+      "viewport": 1440,
+      "actual_verdict": "PASS",
+      "status": "PASS"
+    }
+  ]
+}

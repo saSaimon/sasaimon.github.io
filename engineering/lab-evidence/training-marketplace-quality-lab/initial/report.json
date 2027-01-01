@@ -1,0 +1,98 @@
+{
+  "scope": "fictional training booking, fresh local HTTP/SQLite",
+  "total": 22,
+  "pass": 22,
+  "fail": 0,
+  "error": 0,
+  "seconds": 0.633,
+  "cases": [
+    {
+      "case": "test_01_catalog",
+      "result": "PASS"
+    },
+    {
+      "case": "test_02_filter_provider",
+      "result": "PASS"
+    },
+    {
+      "case": "test_03_filter_date",
+      "result": "PASS"
+    },
+    {
+      "case": "test_04_filter_no_match",
+      "result": "PASS"
+    },
+    {
+      "case": "test_05_book_success",
+      "result": "PASS"
+    },
+    {
+      "case": "test_06_full_capacity",
+      "result": "PASS"
+    },
+    {
+      "case": "test_07_over_capacity",
+      "result": "PASS"
+    },
+    {
+      "case": "test_08_same_key_replay",
+      "result": "PASS"
+    },
+    {
+      "case": "test_09_changed_key_conflict",
+      "result": "PASS"
+    },
+    {
+      "case": "test_10_missing_identity",
+      "result": "PASS"
+    },
+    {
+      "case": "test_11_missing_key",
+      "result": "PASS"
+    },
+    {
+      "case": "test_12_zero_qty",
+      "result": "PASS"
+    },
+    {
+      "case": "test_13_bool_qty",
+      "result": "PASS"
+    },
+    {
+      "case": "test_14_malformed_json",
+      "result": "PASS"
+    },
+    {
+      "case": "test_15_unknown_course",
+      "result": "PASS"
+    },
+    {
+      "case": "test_16_booking_owner_read",
+      "result": "PASS"
+    },
+    {
+      "case": "test_17_foreign_booking_isolation",
+      "result": "PASS"
+    },
+    {
+      "case": "test_18_key_scope",
+      "result": "PASS"
+    },
+    {
+      "case": "test_19_provider_read",
+      "result": "PASS"
+    },
+    {
+      "case": "test_20_foreign_provider",
+      "result": "PASS"
+    },
+    {
+      "case": "test_21_last_seat_race",
+      "result": "PASS"
+    },
+    {
+      "case": "test_22_concurrent_replay",
+      "result": "PASS"
+    }
+  ]
+}

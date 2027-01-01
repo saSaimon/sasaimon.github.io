@@ -1,0 +1,24 @@
+{
+  "source_commit": "26e9f2631c15cf0fefe4f502f5e10f99b2e3a459",
+  "run_id": 53103943314,
+  "exact_core_ids_verified": 211,
+  "core_runs": [
+    {
+      "artifact": "flowstudio-core-3.14",
+      "case_ids": 211,
+      "passed": 211,
+      "failed": 0,
+      "sha256": "d2b96ac55c28c36ee6f2e598ce32391b3082f5607c5f58e1e5af12bb830c9369"
+    },
+    {
+      "artifact": "flowstudio-core-3.15",
+      "case_ids": 211,
+      "passed": 211,
+      "failed": 0,
+      "sha256": "452b5ed468d376183d6eac8b8ef3e53b58dd31aba4c65821fc7e8e97f1491b21"
+    }
+  ],
+  "browser_actual_passed": 5,
+  "browser_artifact_sha256": "df3857c491fa2b6f81f0a4fae2fbde41ffb556cec34926c4f600fc46bd4b739e",
+  "scope": "Hosted repetition of the same primary logical cases and separate browser checks; not additional unique cases or historical employer proof."
+}

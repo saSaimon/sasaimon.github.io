@@ -1,0 +1,8 @@
+{
+  "unique_core_contracts": 211,
+  "core_passed": 211,
+  "actual_browser_smoke": 5,
+  "verified_ids": true,
+  "manifest_sha256": "20b9b61f3caa11450aed9ec948f7214752c71233b0d5e1754524498a4339f511",
+  "trace_counts_recomputed": true
+}

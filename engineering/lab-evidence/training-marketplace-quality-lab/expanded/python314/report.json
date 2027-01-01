@@ -1,0 +1,2071 @@
+{
+  "scope": "new fictional training marketplace / actual HTTP, fresh SQLite per case",
+  "total": 229,
+  "passed": 229,
+  "failed": 0,
+  "seconds": 4.133,
+  "http_calls": 401,
+  "cases": [
+    {
+      "case_id": "TMQ-001",
+      "group": "catalog",
+      "description": "Filter {}",
+      "expected": "200, sessions=['S1', 'S2', 'S3', 'S4', 'S5'], total=5",
+      "actual": "[{\"path\":\"/sessions?\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-002",
+      "group": "catalog",
+      "description": "Filter {'open': 'true'}",
+      "expected": "200, sessions=['S1', 'S2', 'S3', 'S4'], total=4",
+      "actual": "[{\"path\":\"/sessions?open=true\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4}],\"total\":4,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-003",
+      "group": "catalog",
+      "description": "Filter {'open': 'false'}",
+      "expected": "200, sessions=['S5'], total=1",
+      "actual": "[{\"path\":\"/sessions?open=false\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":1,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-004",
+      "group": "catalog",
+      "description": "Filter {'date': '2030-03-05'}",
+      "expected": "200, sessions=['S1', 'S3'], total=2",
+      "actual": "[{\"path\":\"/sessions?date=2030-03-05\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2}],\"total\":2,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-005",
+      "group": "catalog",
+      "description": "Filter {'date': '2030-03-05', 'open': 'true'}",
+      "expected": "200, sessions=['S1', 'S3'], total=2",
+      "actual": "[{\"path\":\"/sessions?date=2030-03-05&open=true\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2}],\"total\":2,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-006",
+      "group": "catalog",
+      "description": "Filter {'date': '2030-03-05', 'open': 'false'}",
+      "expected": "200, sessions=[], total=0",
+      "actual": "[{\"path\":\"/sessions?date=2030-03-05&open=false\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-007",
+      "group": "catalog",
+      "description": "Filter {'date': '2030-03-06'}",
+      "expected": "200, sessions=['S2', 'S4'], total=2",
+      "actual": "[{\"path\":\"/sessions?date=2030-03-06\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4}],\"total\":2,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-008",
+      "group": "catalog",
+      "description": "Filter {'date': '2030-03-06', 'open': 'true'}",
+      "expected": "200, sessions=['S2', 'S4'], total=2",
+      "actual": "[{\"path\":\"/sessions?date=2030-03-06&open=true\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4}],\"total\":2,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-009",
+      "group": "catalog",
+      "description": "Filter {'date': '2030-03-06', 'open': 'false'}",
+      "expected": "200, sessions=[], total=0",
+      "actual": "[{\"path\":\"/sessions?date=2030-03-06&open=false\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-010",
+      "group": "catalog",
+      "description": "Filter {'date': '2030-03-07'}",
+      "expected": "200, sessions=['S5'], total=1",
+      "actual": "[{\"path\":\"/sessions?date=2030-03-07\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":1,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-011",
+      "group": "catalog",
+      "description": "Filter {'date': '2030-03-07', 'open': 'true'}",
+      "expected": "200, sessions=[], total=0",
+      "actual": "[{\"path\":\"/sessions?date=2030-03-07&open=true\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-012",
+      "group": "catalog",
+      "description": "Filter {'date': '2030-03-07', 'open': 'false'}",
+      "expected": "200, sessions=['S5'], total=1",
+      "actual": "[{\"path\":\"/sessions?date=2030-03-07&open=false\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":1,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-013",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P1'}",
+      "expected": "200, sessions=['S1', 'S2', 'S3'], total=3",
+      "actual": "[{\"path\":\"/sessions?provider=P1\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2}],\"total\":3,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-014",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P1', 'open': 'true'}",
+      "expected": "200, sessions=['S1', 'S2', 'S3'], total=3",
+      "actual": "[{\"path\":\"/sessions?provider=P1&open=true\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2}],\"total\":3,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-015",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P1', 'open': 'false'}",
+      "expected": "200, sessions=[], total=0",
+      "actual": "[{\"path\":\"/sessions?provider=P1&open=false\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-016",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P1', 'date': '2030-03-05'}",
+      "expected": "200, sessions=['S1', 'S3'], total=2",
+      "actual": "[{\"path\":\"/sessions?provider=P1&date=2030-03-05\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2}],\"total\":2,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-017",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P1', 'date': '2030-03-05', 'open': 'true'}",
+      "expected": "200, sessions=['S1', 'S3'], total=2",
+      "actual": "[{\"path\":\"/sessions?provider=P1&date=2030-03-05&open=true\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2}],\"total\":2,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-018",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P1', 'date': '2030-03-05', 'open': 'false'}",
+      "expected": "200, sessions=[], total=0",
+      "actual": "[{\"path\":\"/sessions?provider=P1&date=2030-03-05&open=false\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-019",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P1', 'date': '2030-03-06'}",
+      "expected": "200, sessions=['S2'], total=1",
+      "actual": "[{\"path\":\"/sessions?provider=P1&date=2030-03-06\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1}],\"total\":1,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-020",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P1', 'date': '2030-03-06', 'open': 'true'}",
+      "expected": "200, sessions=['S2'], total=1",
+      "actual": "[{\"path\":\"/sessions?provider=P1&date=2030-03-06&open=true\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1}],\"total\":1,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-021",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P1', 'date': '2030-03-06', 'open': 'false'}",
+      "expected": "200, sessions=[], total=0",
+      "actual": "[{\"path\":\"/sessions?provider=P1&date=2030-03-06&open=false\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-022",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P1', 'date': '2030-03-07'}",
+      "expected": "200, sessions=[], total=0",
+      "actual": "[{\"path\":\"/sessions?provider=P1&date=2030-03-07\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-023",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P1', 'date': '2030-03-07', 'open': 'true'}",
+      "expected": "200, sessions=[], total=0",
+      "actual": "[{\"path\":\"/sessions?provider=P1&date=2030-03-07&open=true\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-024",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P1', 'date': '2030-03-07', 'open': 'false'}",
+      "expected": "200, sessions=[], total=0",
+      "actual": "[{\"path\":\"/sessions?provider=P1&date=2030-03-07&open=false\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-025",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P2'}",
+      "expected": "200, sessions=['S4', 'S5'], total=2",
+      "actual": "[{\"path\":\"/sessions?provider=P2\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":2,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-026",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P2', 'open': 'true'}",
+      "expected": "200, sessions=['S4'], total=1",
+      "actual": "[{\"path\":\"/sessions?provider=P2&open=true\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4}],\"total\":1,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-027",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P2', 'open': 'false'}",
+      "expected": "200, sessions=['S5'], total=1",
+      "actual": "[{\"path\":\"/sessions?provider=P2&open=false\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":1,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-028",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P2', 'date': '2030-03-05'}",
+      "expected": "200, sessions=[], total=0",
+      "actual": "[{\"path\":\"/sessions?provider=P2&date=2030-03-05\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-029",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P2', 'date': '2030-03-05', 'open': 'true'}",
+      "expected": "200, sessions=[], total=0",
+      "actual": "[{\"path\":\"/sessions?provider=P2&date=2030-03-05&open=true\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-030",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P2', 'date': '2030-03-05', 'open': 'false'}",
+      "expected": "200, sessions=[], total=0",
+      "actual": "[{\"path\":\"/sessions?provider=P2&date=2030-03-05&open=false\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-031",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P2', 'date': '2030-03-06'}",
+      "expected": "200, sessions=['S4'], total=1",
+      "actual": "[{\"path\":\"/sessions?provider=P2&date=2030-03-06\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4}],\"total\":1,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-032",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P2', 'date': '2030-03-06', 'open': 'true'}",
+      "expected": "200, sessions=['S4'], total=1",
+      "actual": "[{\"path\":\"/sessions?provider=P2&date=2030-03-06&open=true\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4}],\"total\":1,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-033",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P2', 'date': '2030-03-06', 'open': 'false'}",
+      "expected": "200, sessions=[], total=0",
+      "actual": "[{\"path\":\"/sessions?provider=P2&date=2030-03-06&open=false\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-034",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P2', 'date': '2030-03-07'}",
+      "expected": "200, sessions=['S5'], total=1",
+      "actual": "[{\"path\":\"/sessions?provider=P2&date=2030-03-07\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":1,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-035",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P2', 'date': '2030-03-07', 'open': 'true'}",
+      "expected": "200, sessions=[], total=0",
+      "actual": "[{\"path\":\"/sessions?provider=P2&date=2030-03-07&open=true\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-036",
+      "group": "catalog",
+      "description": "Filter {'provider': 'P2', 'date': '2030-03-07', 'open': 'false'}",
+      "expected": "200, sessions=['S5'], total=1",
+      "actual": "[{\"path\":\"/sessions?provider=P2&date=2030-03-07&open=false\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":1,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-037",
+      "group": "pagination",
+      "description": "{'offset': 0, 'limit': 1}",
+      "expected": "200, page=['S1'], total=5",
+      "actual": "[{\"path\":\"/sessions?offset=0&limit=1\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3}],\"total\":5,\"offset\":0,\"limit\":1}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-038",
+      "group": "pagination",
+      "description": "{'offset': 1, 'limit': 1}",
+      "expected": "200, page=['S2'], total=5",
+      "actual": "[{\"path\":\"/sessions?offset=1&limit=1\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1}],\"total\":5,\"offset\":1,\"limit\":1}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-039",
+      "group": "pagination",
+      "description": "{'offset': 0, 'limit': 2}",
+      "expected": "200, page=['S1', 'S2'], total=5",
+      "actual": "[{\"path\":\"/sessions?offset=0&limit=2\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1}],\"total\":5,\"offset\":0,\"limit\":2}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-040",
+      "group": "pagination",
+      "description": "{'offset': 2, 'limit': 2}",
+      "expected": "200, page=['S3', 'S4'], total=5",
+      "actual": "[{\"path\":\"/sessions?offset=2&limit=2\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4}],\"total\":5,\"offset\":2,\"limit\":2}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-041",
+      "group": "pagination",
+      "description": "{'offset': 4, 'limit': 2}",
+      "expected": "200, page=['S5'], total=5",
+      "actual": "[{\"path\":\"/sessions?offset=4&limit=2\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":4,\"limit\":2}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-042",
+      "group": "pagination",
+      "description": "{'offset': 5, 'limit': 5}",
+      "expected": "200, page=[], total=5",
+      "actual": "[{\"path\":\"/sessions?offset=5&limit=5\",\"status\":200,\"body\":{\"items\":[],\"total\":5,\"offset\":5,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-043",
+      "group": "pagination",
+      "description": "{'offset': 0, 'limit': 1, 'provider': 'P1'}",
+      "expected": "200, page=['S1'], total=3",
+      "actual": "[{\"path\":\"/sessions?offset=0&limit=1&provider=P1\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3}],\"total\":3,\"offset\":0,\"limit\":1}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-044",
+      "group": "pagination",
+      "description": "{'offset': 1, 'limit': 1, 'provider': 'P1'}",
+      "expected": "200, page=['S2'], total=3",
+      "actual": "[{\"path\":\"/sessions?offset=1&limit=1&provider=P1\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1}],\"total\":3,\"offset\":1,\"limit\":1}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-045",
+      "group": "pagination",
+      "description": "{'offset': 0, 'limit': 2, 'provider': 'P1'}",
+      "expected": "200, page=['S1', 'S2'], total=3",
+      "actual": "[{\"path\":\"/sessions?offset=0&limit=2&provider=P1\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1}],\"total\":3,\"offset\":0,\"limit\":2}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-046",
+      "group": "pagination",
+      "description": "{'offset': 2, 'limit': 2, 'provider': 'P1'}",
+      "expected": "200, page=['S3'], total=3",
+      "actual": "[{\"path\":\"/sessions?offset=2&limit=2&provider=P1\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2}],\"total\":3,\"offset\":2,\"limit\":2}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-047",
+      "group": "pagination",
+      "description": "{'offset': 4, 'limit': 2, 'provider': 'P1'}",
+      "expected": "200, page=[], total=3",
+      "actual": "[{\"path\":\"/sessions?offset=4&limit=2&provider=P1\",\"status\":200,\"body\":{\"items\":[],\"total\":3,\"offset\":4,\"limit\":2}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-048",
+      "group": "pagination",
+      "description": "{'offset': 5, 'limit': 5, 'provider': 'P1'}",
+      "expected": "200, page=[], total=3",
+      "actual": "[{\"path\":\"/sessions?offset=5&limit=5&provider=P1\",\"status\":200,\"body\":{\"items\":[],\"total\":3,\"offset\":5,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-049",
+      "group": "pagination",
+      "description": "{'offset': 0, 'limit': 1, 'provider': 'P2'}",
+      "expected": "200, page=['S4'], total=2",
+      "actual": "[{\"path\":\"/sessions?offset=0&limit=1&provider=P2\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4}],\"total\":2,\"offset\":0,\"limit\":1}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-050",
+      "group": "pagination",
+      "description": "{'offset': 1, 'limit': 1, 'provider': 'P2'}",
+      "expected": "200, page=['S5'], total=2",
+      "actual": "[{\"path\":\"/sessions?offset=1&limit=1&provider=P2\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":2,\"offset\":1,\"limit\":1}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-051",
+      "group": "pagination",
+      "description": "{'offset': 0, 'limit': 2, 'provider': 'P2'}",
+      "expected": "200, page=['S4', 'S5'], total=2",
+      "actual": "[{\"path\":\"/sessions?offset=0&limit=2&provider=P2\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":2,\"offset\":0,\"limit\":2}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-052",
+      "group": "pagination",
+      "description": "{'offset': 2, 'limit': 2, 'provider': 'P2'}",
+      "expected": "200, page=[], total=2",
+      "actual": "[{\"path\":\"/sessions?offset=2&limit=2&provider=P2\",\"status\":200,\"body\":{\"items\":[],\"total\":2,\"offset\":2,\"limit\":2}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-053",
+      "group": "pagination",
+      "description": "{'offset': 4, 'limit': 2, 'provider': 'P2'}",
+      "expected": "200, page=[], total=2",
+      "actual": "[{\"path\":\"/sessions?offset=4&limit=2&provider=P2\",\"status\":200,\"body\":{\"items\":[],\"total\":2,\"offset\":4,\"limit\":2}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-054",
+      "group": "pagination",
+      "description": "{'offset': 5, 'limit': 5, 'provider': 'P2'}",
+      "expected": "200, page=[], total=2",
+      "actual": "[{\"path\":\"/sessions?offset=5&limit=5&provider=P2\",\"status\":200,\"body\":{\"items\":[],\"total\":2,\"offset\":5,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-055",
+      "group": "invalid query",
+      "description": "offset=-1",
+      "expected": "400 QUERY",
+      "actual": "[{\"path\":\"/sessions?offset=-1\",\"status\":400,\"body\":{\"error\":\"QUERY\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-056",
+      "group": "invalid query",
+      "description": "offset=a",
+      "expected": "400 QUERY",
+      "actual": "[{\"path\":\"/sessions?offset=a\",\"status\":400,\"body\":{\"error\":\"QUERY\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-057",
+      "group": "invalid query",
+      "description": "limit=0",
+      "expected": "400 QUERY",
+      "actual": "[{\"path\":\"/sessions?limit=0\",\"status\":400,\"body\":{\"error\":\"QUERY\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-058",
+      "group": "invalid query",
+      "description": "limit=6",
+      "expected": "400 QUERY",
+      "actual": "[{\"path\":\"/sessions?limit=6\",\"status\":400,\"body\":{\"error\":\"QUERY\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-059",
+      "group": "invalid query",
+      "description": "limit=x",
+      "expected": "400 QUERY",
+      "actual": "[{\"path\":\"/sessions?limit=x\",\"status\":400,\"body\":{\"error\":\"QUERY\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-060",
+      "group": "invalid query",
+      "description": "limit=",
+      "expected": "400 QUERY",
+      "actual": "[{\"path\":\"/sessions?limit=\",\"status\":400,\"body\":{\"error\":\"QUERY\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-061",
+      "group": "invalid query",
+      "description": "open=yes",
+      "expected": "400 QUERY",
+      "actual": "[{\"path\":\"/sessions?open=yes\",\"status\":400,\"body\":{\"error\":\"QUERY\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-062",
+      "group": "invalid query",
+      "description": "provider=P1&provider=P2",
+      "expected": "400 QUERY",
+      "actual": "[{\"path\":\"/sessions?provider=P1&provider=P2\",\"status\":400,\"body\":{\"error\":\"QUERY\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-063",
+      "group": "invalid query",
+      "description": "extra=1",
+      "expected": "400 QUERY",
+      "actual": "[{\"path\":\"/sessions?extra=1\",\"status\":400,\"body\":{\"error\":\"QUERY\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-064",
+      "group": "invalid query",
+      "description": "date=2030-03-05&date=2030-03-06",
+      "expected": "400 QUERY",
+      "actual": "[{\"path\":\"/sessions?date=2030-03-05&date=2030-03-06\",\"status\":400,\"body\":{\"error\":\"QUERY\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-065",
+      "group": "course scheduling",
+      "description": "{'course': 'C1'}",
+      "expected": "200 sessions=['S1', 'S2']",
+      "actual": "[{\"path\":\"/sessions?course=C1\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1}],\"total\":2,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-066",
+      "group": "course scheduling",
+      "description": "{'course': 'C1', 'date': '2030-03-05'}",
+      "expected": "200 sessions=['S1']",
+      "actual": "[{\"path\":\"/sessions?course=C1&date=2030-03-05\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3}],\"total\":1,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-067",
+      "group": "course scheduling",
+      "description": "{'course': 'C1', 'date': '2030-03-06'}",
+      "expected": "200 sessions=['S2']",
+      "actual": "[{\"path\":\"/sessions?course=C1&date=2030-03-06\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1}],\"total\":1,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-068",
+      "group": "course scheduling",
+      "description": "{'course': 'C1', 'date': '2030-03-07'}",
+      "expected": "200 sessions=[]",
+      "actual": "[{\"path\":\"/sessions?course=C1&date=2030-03-07\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-069",
+      "group": "course scheduling",
+      "description": "{'course': 'C2'}",
+      "expected": "200 sessions=['S3']",
+      "actual": "[{\"path\":\"/sessions?course=C2\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2}],\"total\":1,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-070",
+      "group": "course scheduling",
+      "description": "{'course': 'C2', 'date': '2030-03-05'}",
+      "expected": "200 sessions=['S3']",
+      "actual": "[{\"path\":\"/sessions?course=C2&date=2030-03-05\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2}],\"total\":1,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-071",
+      "group": "course scheduling",
+      "description": "{'course': 'C2', 'date': '2030-03-06'}",
+      "expected": "200 sessions=[]",
+      "actual": "[{\"path\":\"/sessions?course=C2&date=2030-03-06\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-072",
+      "group": "course scheduling",
+      "description": "{'course': 'C2', 'date': '2030-03-07'}",
+      "expected": "200 sessions=[]",
+      "actual": "[{\"path\":\"/sessions?course=C2&date=2030-03-07\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-073",
+      "group": "course scheduling",
+      "description": "{'course': 'C3'}",
+      "expected": "200 sessions=['S4', 'S5']",
+      "actual": "[{\"path\":\"/sessions?course=C3\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":2,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-074",
+      "group": "course scheduling",
+      "description": "{'course': 'C3', 'date': '2030-03-05'}",
+      "expected": "200 sessions=[]",
+      "actual": "[{\"path\":\"/sessions?course=C3&date=2030-03-05\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-075",
+      "group": "course scheduling",
+      "description": "{'course': 'C3', 'date': '2030-03-06'}",
+      "expected": "200 sessions=['S4']",
+      "actual": "[{\"path\":\"/sessions?course=C3&date=2030-03-06\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4}],\"total\":1,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-076",
+      "group": "course scheduling",
+      "description": "{'course': 'C3', 'date': '2030-03-07'}",
+      "expected": "200 sessions=['S5']",
+      "actual": "[{\"path\":\"/sessions?course=C3&date=2030-03-07\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":1,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-077",
+      "group": "course scheduling",
+      "description": "{'course': 'unknown'}",
+      "expected": "200 sessions=[]",
+      "actual": "[{\"path\":\"/sessions?course=unknown\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-078",
+      "group": "course scheduling",
+      "description": "{'course': 'unknown', 'date': '2030-03-05'}",
+      "expected": "200 sessions=[]",
+      "actual": "[{\"path\":\"/sessions?course=unknown&date=2030-03-05\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-079",
+      "group": "course scheduling",
+      "description": "{'course': 'unknown', 'date': '2030-03-06'}",
+      "expected": "200 sessions=[]",
+      "actual": "[{\"path\":\"/sessions?course=unknown&date=2030-03-06\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-080",
+      "group": "course scheduling",
+      "description": "{'course': 'unknown', 'date': '2030-03-07'}",
+      "expected": "200 sessions=[]",
+      "actual": "[{\"path\":\"/sessions?course=unknown&date=2030-03-07\",\"status\":200,\"body\":{\"items\":[],\"total\":0,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-081",
+      "group": "capacity",
+      "description": "S1: book 1 of 3",
+      "expected": "201, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":2},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-082",
+      "group": "capacity",
+      "description": "S1: book 2 of 3",
+      "expected": "201, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":2,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",2,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":1},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-083",
+      "group": "capacity",
+      "description": "S1: book 3 of 3",
+      "expected": "201, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":3,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",3,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":0},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-084",
+      "group": "capacity",
+      "description": "S1: book 4 of 3",
+      "expected": "409, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"CAPACITY\"}},{\"db_bookings\":[],\"db_events\":[]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-085",
+      "group": "capacity",
+      "description": "S2: book 1 of 1",
+      "expected": "201, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":0},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-086",
+      "group": "capacity",
+      "description": "S2: book 2 of 1",
+      "expected": "409, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"CAPACITY\"}},{\"db_bookings\":[],\"db_events\":[]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-087",
+      "group": "capacity",
+      "description": "S2: book 3 of 1",
+      "expected": "409, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"CAPACITY\"}},{\"db_bookings\":[],\"db_events\":[]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-088",
+      "group": "capacity",
+      "description": "S2: book 4 of 1",
+      "expected": "409, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"CAPACITY\"}},{\"db_bookings\":[],\"db_events\":[]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-089",
+      "group": "capacity",
+      "description": "S3: book 1 of 2",
+      "expected": "201, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S3\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":1},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-090",
+      "group": "capacity",
+      "description": "S3: book 2 of 2",
+      "expected": "201, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S3\",\"qty\":2,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",2,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":0},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-091",
+      "group": "capacity",
+      "description": "S3: book 3 of 2",
+      "expected": "409, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"CAPACITY\"}},{\"db_bookings\":[],\"db_events\":[]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-092",
+      "group": "capacity",
+      "description": "S3: book 4 of 2",
+      "expected": "409, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"CAPACITY\"}},{\"db_bookings\":[],\"db_events\":[]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-093",
+      "group": "capacity",
+      "description": "S4: book 1 of 4",
+      "expected": "201, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":3},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-094",
+      "group": "capacity",
+      "description": "S4: book 2 of 4",
+      "expected": "201, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":2,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",2,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":2},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-095",
+      "group": "capacity",
+      "description": "S4: book 3 of 4",
+      "expected": "201, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":3,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",3,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":1},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-096",
+      "group": "capacity",
+      "description": "S4: book 4 of 4",
+      "expected": "201, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":4,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",4,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":0},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-097",
+      "group": "capacity",
+      "description": "S5: book 1 of 0",
+      "expected": "409, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"CAPACITY\"}},{\"db_bookings\":[],\"db_events\":[]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-098",
+      "group": "capacity",
+      "description": "S5: book 2 of 0",
+      "expected": "409, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"CAPACITY\"}},{\"db_bookings\":[],\"db_events\":[]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-099",
+      "group": "capacity",
+      "description": "S5: book 3 of 0",
+      "expected": "409, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"CAPACITY\"}},{\"db_bookings\":[],\"db_events\":[]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-100",
+      "group": "capacity",
+      "description": "S5: book 4 of 0",
+      "expected": "409, persisted quantity and remaining-seat reconciliation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"CAPACITY\"}},{\"db_bookings\":[],\"db_events\":[]},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-101",
+      "group": "validation",
+      "description": "empty",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-102",
+      "group": "validation",
+      "description": "missing quantity",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-103",
+      "group": "validation",
+      "description": "missing session",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-104",
+      "group": "validation",
+      "description": "zero",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-105",
+      "group": "validation",
+      "description": "negative",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-106",
+      "group": "validation",
+      "description": "over max",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-107",
+      "group": "validation",
+      "description": "bool",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-108",
+      "group": "validation",
+      "description": "float",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-109",
+      "group": "validation",
+      "description": "string qty",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-110",
+      "group": "validation",
+      "description": "null qty",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-111",
+      "group": "validation",
+      "description": "null session",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-112",
+      "group": "validation",
+      "description": "numeric session",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-113",
+      "group": "validation",
+      "description": "empty session",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-114",
+      "group": "validation",
+      "description": "unexpected tenant",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-115",
+      "group": "validation",
+      "description": "array",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-116",
+      "group": "validation",
+      "description": "scalar",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-117",
+      "group": "validation",
+      "description": "malformed",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-118",
+      "group": "validation",
+      "description": "invalid UTF8",
+      "expected": "400 INVALID; zero booking and audit writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"INVALID\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-119",
+      "group": "key validation",
+      "description": "missing",
+      "expected": "400 KEY; zero writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"KEY\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-120",
+      "group": "key validation",
+      "description": "empty",
+      "expected": "400 KEY; zero writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"KEY\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-121",
+      "group": "key validation",
+      "description": "65 chars",
+      "expected": "400 KEY; zero writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"KEY\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-122",
+      "group": "key validation",
+      "description": "space",
+      "expected": "400 KEY; zero writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"KEY\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-123",
+      "group": "key validation",
+      "description": "slash",
+      "expected": "400 KEY; zero writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"KEY\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-124",
+      "group": "key validation",
+      "description": "dot",
+      "expected": "400 KEY; zero writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"KEY\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-125",
+      "group": "key validation",
+      "description": "colon",
+      "expected": "400 KEY; zero writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":400,\"body\":{\"error\":\"KEY\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-126",
+      "group": "session reference",
+      "description": "'unknown'",
+      "expected": "404 NOT_FOUND; zero writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":404,\"body\":{\"error\":\"NOT_FOUND\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-127",
+      "group": "session reference",
+      "description": "'s1'",
+      "expected": "404 NOT_FOUND; zero writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":404,\"body\":{\"error\":\"NOT_FOUND\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-128",
+      "group": "session reference",
+      "description": "' S1'",
+      "expected": "404 NOT_FOUND; zero writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":404,\"body\":{\"error\":\"NOT_FOUND\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-129",
+      "group": "session reference",
+      "description": "'S1 '",
+      "expected": "404 NOT_FOUND; zero writes",
+      "actual": "[{\"path\":\"/bookings\",\"status\":404,\"body\":{\"error\":\"NOT_FOUND\"}},{\"db_bookings\":[],\"db_events\":[]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-130",
+      "group": "authorization",
+      "description": "None attempts create",
+      "expected": "401; no state change",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings\",\"status\":401,\"body\":{\"error\":\"AUTH\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-131",
+      "group": "authorization",
+      "description": "None attempts own lookup",
+      "expected": "401; no state change",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings/key\",\"status\":401,\"body\":{\"error\":\"AUTH\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-132",
+      "group": "authorization",
+      "description": "None attempts cancel",
+      "expected": "401; no state change",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/cancel/key\",\"status\":401,\"body\":{\"error\":\"AUTH\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-133",
+      "group": "authorization",
+      "description": "unknown attempts create",
+      "expected": "401; no state change",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings\",\"status\":401,\"body\":{\"error\":\"AUTH\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-134",
+      "group": "authorization",
+      "description": "unknown attempts own lookup",
+      "expected": "401; no state change",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings/key\",\"status\":401,\"body\":{\"error\":\"AUTH\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-135",
+      "group": "authorization",
+      "description": "unknown attempts cancel",
+      "expected": "401; no state change",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/cancel/key\",\"status\":401,\"body\":{\"error\":\"AUTH\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-136",
+      "group": "authorization",
+      "description": "V attempts create",
+      "expected": "403; no state change",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-137",
+      "group": "authorization",
+      "description": "V attempts own lookup",
+      "expected": "403; no state change",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings/key\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-138",
+      "group": "authorization",
+      "description": "V attempts cancel",
+      "expected": "403; no state change",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/cancel/key\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-139",
+      "group": "authorization",
+      "description": "M1 attempts create",
+      "expected": "403; no state change",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-140",
+      "group": "authorization",
+      "description": "M1 attempts own lookup",
+      "expected": "403; no state change",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings/key\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-141",
+      "group": "authorization",
+      "description": "M1 attempts cancel",
+      "expected": "403; no state change",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/cancel/key\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-142",
+      "group": "authorization",
+      "description": "M2 attempts create",
+      "expected": "403; no state change",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-143",
+      "group": "authorization",
+      "description": "M2 attempts own lookup",
+      "expected": "403; no state change",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings/key\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-144",
+      "group": "authorization",
+      "description": "M2 attempts cancel",
+      "expected": "403; no state change",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/cancel/key\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-145",
+      "group": "provider authorization",
+      "description": "None reads P1",
+      "expected": "401, only own provider records on success",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/provider/P1\",\"status\":401,\"body\":{\"error\":\"AUTH\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-146",
+      "group": "provider authorization",
+      "description": "None reads P2",
+      "expected": "401, only own provider records on success",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/provider/P2\",\"status\":401,\"body\":{\"error\":\"AUTH\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-147",
+      "group": "provider authorization",
+      "description": "unknown reads P1",
+      "expected": "401, only own provider records on success",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/provider/P1\",\"status\":401,\"body\":{\"error\":\"AUTH\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-148",
+      "group": "provider authorization",
+      "description": "unknown reads P2",
+      "expected": "401, only own provider records on success",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/provider/P2\",\"status\":401,\"body\":{\"error\":\"AUTH\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-149",
+      "group": "provider authorization",
+      "description": "A reads P1",
+      "expected": "403, only own provider records on success",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/provider/P1\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-150",
+      "group": "provider authorization",
+      "description": "A reads P2",
+      "expected": "403, only own provider records on success",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/provider/P2\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-151",
+      "group": "provider authorization",
+      "description": "B reads P1",
+      "expected": "403, only own provider records on success",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/provider/P1\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-152",
+      "group": "provider authorization",
+      "description": "B reads P2",
+      "expected": "403, only own provider records on success",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/provider/P2\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-153",
+      "group": "provider authorization",
+      "description": "C reads P1",
+      "expected": "403, only own provider records on success",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/provider/P1\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-154",
+      "group": "provider authorization",
+      "description": "C reads P2",
+      "expected": "403, only own provider records on success",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/provider/P2\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-155",
+      "group": "provider authorization",
+      "description": "V reads P1",
+      "expected": "403, only own provider records on success",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/provider/P1\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-156",
+      "group": "provider authorization",
+      "description": "V reads P2",
+      "expected": "403, only own provider records on success",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/provider/P2\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-157",
+      "group": "provider authorization",
+      "description": "M1 reads P1",
+      "expected": "200, only own provider records on success",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/provider/P1\",\"status\":200,\"body\":[{\"id\":\"S1\",\"bookings\":1},{\"id\":\"S2\",\"bookings\":0},{\"id\":\"S3\",\"bookings\":0}]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-158",
+      "group": "provider authorization",
+      "description": "M1 reads P2",
+      "expected": "403, only own provider records on success",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/provider/P2\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-159",
+      "group": "provider authorization",
+      "description": "M2 reads P1",
+      "expected": "403, only own provider records on success",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/provider/P1\",\"status\":403,\"body\":{\"error\":\"FORBIDDEN\"}}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-160",
+      "group": "provider authorization",
+      "description": "M2 reads P2",
+      "expected": "200, only own provider records on success",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/provider/P2\",\"status\":200,\"body\":[{\"id\":\"S4\",\"bookings\":0},{\"id\":\"S5\",\"bookings\":0}]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-161",
+      "group": "booking ownership",
+      "description": "A owns record, A read",
+      "expected": "200; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings/key\",\"status\":200,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-162",
+      "group": "booking ownership",
+      "description": "A owns record, A cancel",
+      "expected": "200; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-163",
+      "group": "booking ownership",
+      "description": "A owns record, B read",
+      "expected": "404; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings/key\",\"status\":404,\"body\":{\"error\":\"NOT_FOUND\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-164",
+      "group": "booking ownership",
+      "description": "A owns record, B cancel",
+      "expected": "404; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/cancel/key\",\"status\":404,\"body\":{\"error\":\"NOT_FOUND\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-165",
+      "group": "booking ownership",
+      "description": "A owns record, C read",
+      "expected": "404; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings/key\",\"status\":404,\"body\":{\"error\":\"NOT_FOUND\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-166",
+      "group": "booking ownership",
+      "description": "A owns record, C cancel",
+      "expected": "404; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/cancel/key\",\"status\":404,\"body\":{\"error\":\"NOT_FOUND\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-167",
+      "group": "booking ownership",
+      "description": "B owns record, A read",
+      "expected": "404; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"B\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings/key\",\"status\":404,\"body\":{\"error\":\"NOT_FOUND\"}},{\"db_bookings\":[[\"T1\",\"B\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-168",
+      "group": "booking ownership",
+      "description": "B owns record, A cancel",
+      "expected": "404; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"B\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/cancel/key\",\"status\":404,\"body\":{\"error\":\"NOT_FOUND\"}},{\"db_bookings\":[[\"T1\",\"B\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-169",
+      "group": "booking ownership",
+      "description": "B owns record, B read",
+      "expected": "200; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"B\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings/key\",\"status\":200,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\"}},{\"db_bookings\":[[\"T1\",\"B\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-170",
+      "group": "booking ownership",
+      "description": "B owns record, B cancel",
+      "expected": "200; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"B\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"B\",\"key\",\"S1\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-171",
+      "group": "booking ownership",
+      "description": "B owns record, C read",
+      "expected": "404; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"B\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings/key\",\"status\":404,\"body\":{\"error\":\"NOT_FOUND\"}},{\"db_bookings\":[[\"T1\",\"B\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-172",
+      "group": "booking ownership",
+      "description": "B owns record, C cancel",
+      "expected": "404; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"B\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/cancel/key\",\"status\":404,\"body\":{\"error\":\"NOT_FOUND\"}},{\"db_bookings\":[[\"T1\",\"B\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-173",
+      "group": "booking ownership",
+      "description": "C owns record, A read",
+      "expected": "404; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T2\",\"C\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings/key\",\"status\":404,\"body\":{\"error\":\"NOT_FOUND\"}},{\"db_bookings\":[[\"T2\",\"C\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-174",
+      "group": "booking ownership",
+      "description": "C owns record, A cancel",
+      "expected": "404; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T2\",\"C\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/cancel/key\",\"status\":404,\"body\":{\"error\":\"NOT_FOUND\"}},{\"db_bookings\":[[\"T2\",\"C\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-175",
+      "group": "booking ownership",
+      "description": "C owns record, B read",
+      "expected": "404; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T2\",\"C\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings/key\",\"status\":404,\"body\":{\"error\":\"NOT_FOUND\"}},{\"db_bookings\":[[\"T2\",\"C\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-176",
+      "group": "booking ownership",
+      "description": "C owns record, B cancel",
+      "expected": "404; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T2\",\"C\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/cancel/key\",\"status\":404,\"body\":{\"error\":\"NOT_FOUND\"}},{\"db_bookings\":[[\"T2\",\"C\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-177",
+      "group": "booking ownership",
+      "description": "C owns record, C read",
+      "expected": "200; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T2\",\"C\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings/key\",\"status\":200,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\"}},{\"db_bookings\":[[\"T2\",\"C\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-178",
+      "group": "booking ownership",
+      "description": "C owns record, C cancel",
+      "expected": "200; no foreign data or mutation",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T2\",\"C\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"db_bookings\":[[\"T2\",\"C\",\"key\",\"S1\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-179",
+      "group": "idempotency",
+      "description": "S1 identical",
+      "expected": "200; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-180",
+      "group": "idempotency",
+      "description": "S1 qty changed",
+      "expected": "409; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"KEY_CONFLICT\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-181",
+      "group": "idempotency",
+      "description": "S1 session changed",
+      "expected": "409; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"KEY_CONFLICT\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-182",
+      "group": "idempotency",
+      "description": "S1 cancel replay",
+      "expected": "200; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"cancelled\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-183",
+      "group": "idempotency",
+      "description": "S1 cancel then changed",
+      "expected": "409; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]},{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"KEY_CONFLICT\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-184",
+      "group": "idempotency",
+      "description": "S2 identical",
+      "expected": "200; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-185",
+      "group": "idempotency",
+      "description": "S2 qty changed",
+      "expected": "409; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"KEY_CONFLICT\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-186",
+      "group": "idempotency",
+      "description": "S2 session changed",
+      "expected": "409; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"KEY_CONFLICT\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-187",
+      "group": "idempotency",
+      "description": "S2 cancel replay",
+      "expected": "200; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"cancelled\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-188",
+      "group": "idempotency",
+      "description": "S2 cancel then changed",
+      "expected": "409; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]},{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"KEY_CONFLICT\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-189",
+      "group": "idempotency",
+      "description": "S3 identical",
+      "expected": "200; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S3\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S3\",\"qty\":1,\"status\":\"active\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-190",
+      "group": "idempotency",
+      "description": "S3 qty changed",
+      "expected": "409; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S3\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"KEY_CONFLICT\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-191",
+      "group": "idempotency",
+      "description": "S3 session changed",
+      "expected": "409; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S3\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"KEY_CONFLICT\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-192",
+      "group": "idempotency",
+      "description": "S3 cancel replay",
+      "expected": "200; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S3\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S3\",\"qty\":1,\"status\":\"cancelled\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-193",
+      "group": "idempotency",
+      "description": "S3 cancel then changed",
+      "expected": "409; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S3\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]},{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"KEY_CONFLICT\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-194",
+      "group": "idempotency",
+      "description": "S4 identical",
+      "expected": "200; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S4\",\"qty\":1,\"status\":\"active\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-195",
+      "group": "idempotency",
+      "description": "S4 qty changed",
+      "expected": "409; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"KEY_CONFLICT\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-196",
+      "group": "idempotency",
+      "description": "S4 session changed",
+      "expected": "409; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",1,\"active\"]],\"db_events\":[[1,\"created\"]]},{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"KEY_CONFLICT\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-197",
+      "group": "idempotency",
+      "description": "S4 cancel replay",
+      "expected": "200; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S4\",\"qty\":1,\"status\":\"cancelled\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-198",
+      "group": "idempotency",
+      "description": "S4 cancel then changed",
+      "expected": "409; no duplicate booking/audit",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]},{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"KEY_CONFLICT\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-199",
+      "group": "key scope",
+      "description": "A and B use same key",
+      "expected": "Both 201; two owner-scoped records/events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"],[\"T1\",\"B\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"],[2,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-200",
+      "group": "key scope",
+      "description": "A and C use same key",
+      "expected": "Both 201; two owner-scoped records/events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"],[\"T2\",\"C\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"],[2,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-201",
+      "group": "key scope",
+      "description": "B and C use same key",
+      "expected": "Both 201; two owner-scoped records/events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"B\",\"key\",\"S1\",1,\"active\"],[\"T2\",\"C\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"],[2,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-202",
+      "group": "cancellation",
+      "description": "S1: cancel restores",
+      "expected": "200 cancel, capacity restored, exactly-once events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":3,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",3,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-203",
+      "group": "cancellation",
+      "description": "S1: cancel twice",
+      "expected": "200 cancel, capacity restored, exactly-once events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":3,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",3,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-204",
+      "group": "cancellation",
+      "description": "S1: cancel then new key",
+      "expected": "200 cancel, capacity restored, exactly-once events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":3,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}},{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":3,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",3,\"cancelled\"],[\"T1\",\"A\",\"new\",\"S1\",3,\"active\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"],[2,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-205",
+      "group": "cancellation",
+      "description": "S1: cancel frees for another",
+      "expected": "200 cancel, capacity restored, exactly-once events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":3,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}},{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":3,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",3,\"cancelled\"],[\"T1\",\"B\",\"key\",\"S1\",3,\"active\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"],[2,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-206",
+      "group": "cancellation",
+      "description": "S2: cancel restores",
+      "expected": "200 cancel, capacity restored, exactly-once events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-207",
+      "group": "cancellation",
+      "description": "S2: cancel twice",
+      "expected": "200 cancel, capacity restored, exactly-once events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-208",
+      "group": "cancellation",
+      "description": "S2: cancel then new key",
+      "expected": "200 cancel, capacity restored, exactly-once events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}},{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"cancelled\"],[\"T1\",\"A\",\"new\",\"S2\",1,\"active\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"],[2,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-209",
+      "group": "cancellation",
+      "description": "S2: cancel frees for another",
+      "expected": "200 cancel, capacity restored, exactly-once events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}},{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"cancelled\"],[\"T1\",\"B\",\"key\",\"S2\",1,\"active\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"],[2,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-210",
+      "group": "cancellation",
+      "description": "S3: cancel restores",
+      "expected": "200 cancel, capacity restored, exactly-once events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S3\",\"qty\":2,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",2,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-211",
+      "group": "cancellation",
+      "description": "S3: cancel twice",
+      "expected": "200 cancel, capacity restored, exactly-once events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S3\",\"qty\":2,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",2,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-212",
+      "group": "cancellation",
+      "description": "S3: cancel then new key",
+      "expected": "200 cancel, capacity restored, exactly-once events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S3\",\"qty\":2,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}},{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S3\",\"qty\":2,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",2,\"cancelled\"],[\"T1\",\"A\",\"new\",\"S3\",2,\"active\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"],[2,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-213",
+      "group": "cancellation",
+      "description": "S3: cancel frees for another",
+      "expected": "200 cancel, capacity restored, exactly-once events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S3\",\"qty\":2,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}},{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S3\",\"qty\":2,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",2,\"cancelled\"],[\"T1\",\"B\",\"key\",\"S3\",2,\"active\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"],[2,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-214",
+      "group": "cancellation",
+      "description": "S4: cancel restores",
+      "expected": "200 cancel, capacity restored, exactly-once events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":4,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",4,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-215",
+      "group": "cancellation",
+      "description": "S4: cancel twice",
+      "expected": "200 cancel, capacity restored, exactly-once events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":4,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",4,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-216",
+      "group": "cancellation",
+      "description": "S4: cancel then new key",
+      "expected": "200 cancel, capacity restored, exactly-once events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":4,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}},{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":4,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",4,\"cancelled\"],[\"T1\",\"A\",\"new\",\"S4\",4,\"active\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"],[2,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-217",
+      "group": "cancellation",
+      "description": "S4: cancel frees for another",
+      "expected": "200 cancel, capacity restored, exactly-once events",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":4,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/sessions\",\"status\":200,\"body\":{\"items\":[{\"id\":\"S1\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-05\",\"capacity\":3,\"remaining\":3},{\"id\":\"S2\",\"course\":\"C1\",\"provider\":\"P1\",\"title\":\"Garden planning\",\"date\":\"2030-03-06\",\"capacity\":1,\"remaining\":1},{\"id\":\"S3\",\"course\":\"C2\",\"provider\":\"P1\",\"title\":\"Studio lighting\",\"date\":\"2030-03-05\",\"capacity\":2,\"remaining\":2},{\"id\":\"S4\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-06\",\"capacity\":4,\"remaining\":4},{\"id\":\"S5\",\"course\":\"C3\",\"provider\":\"P2\",\"title\":\"Urban cycling\",\"date\":\"2030-03-07\",\"capacity\":0,\"remaining\":0}],\"total\":5,\"offset\":0,\"limit\":5}},{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":4,\"status\":\"active\",\"replayed\":false}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",4,\"cancelled\"],[\"T1\",\"B\",\"key\",\"S4\",4,\"active\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"],[2,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-218",
+      "group": "concurrency",
+      "description": "S1 competing full-capacity requests",
+      "expected": "One 201, one 409; single booking/event",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":3,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"CAPACITY\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",3,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-219",
+      "group": "concurrency",
+      "description": "S2 competing full-capacity requests",
+      "expected": "One 201, one 409; single booking/event",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"CAPACITY\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-220",
+      "group": "concurrency",
+      "description": "S3 competing full-capacity requests",
+      "expected": "One 201, one 409; single booking/event",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S3\",\"qty\":2,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"CAPACITY\"}},{\"db_bookings\":[[\"T1\",\"B\",\"key\",\"S3\",2,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-221",
+      "group": "concurrency",
+      "description": "S4 competing full-capacity requests",
+      "expected": "One 201, one 409; single booking/event",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":4,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/bookings\",\"status\":409,\"body\":{\"error\":\"CAPACITY\"}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",4,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-222",
+      "group": "concurrency",
+      "description": "S1 concurrent same-key retries",
+      "expected": "One 201, three 200, exactly one event",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":true}},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":true}},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-223",
+      "group": "concurrency",
+      "description": "S2 concurrent same-key retries",
+      "expected": "One 201, three 200, exactly one event",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":true}},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":true}},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-224",
+      "group": "concurrency",
+      "description": "S3 concurrent same-key retries",
+      "expected": "One 201, three 200, exactly one event",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S3\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S3\",\"qty\":1,\"status\":\"active\",\"replayed\":true}},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S3\",\"qty\":1,\"status\":\"active\",\"replayed\":true}},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S3\",\"qty\":1,\"status\":\"active\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-225",
+      "group": "concurrency",
+      "description": "S4 concurrent same-key retries",
+      "expected": "One 201, three 200, exactly one event",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S4\",\"qty\":1,\"status\":\"active\",\"replayed\":true}},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S4\",\"qty\":1,\"status\":\"active\",\"replayed\":true}},{\"path\":\"/bookings\",\"status\":200,\"body\":{\"session\":\"S4\",\"qty\":1,\"status\":\"active\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",1,\"active\"]],\"db_events\":[[1,\"created\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-226",
+      "group": "concurrency",
+      "description": "S1 concurrent cancel retries",
+      "expected": "One actual cancellation, two replays, one cancel event",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S1\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":true}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S1\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-227",
+      "group": "concurrency",
+      "description": "S2 concurrent cancel retries",
+      "expected": "One actual cancellation, two replays, one cancel event",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S2\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":true}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S2\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-228",
+      "group": "concurrency",
+      "description": "S3 concurrent cancel retries",
+      "expected": "One actual cancellation, two replays, one cancel event",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S3\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":true}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S3\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    },
+    {
+      "case_id": "TMQ-229",
+      "group": "concurrency",
+      "description": "S4 concurrent cancel retries",
+      "expected": "One actual cancellation, two replays, one cancel event",
+      "actual": "[{\"path\":\"/bookings\",\"status\":201,\"body\":{\"session\":\"S4\",\"qty\":1,\"status\":\"active\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":false}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":true}},{\"path\":\"/cancel/key\",\"status\":200,\"body\":{\"status\":\"cancelled\",\"replayed\":true}},{\"db_bookings\":[[\"T1\",\"A\",\"key\",\"S4\",1,\"cancelled\"]],\"db_events\":[[1,\"created\"],[1,\"cancelled\"]]}]",
+      "verdict": "PASS",
+      "error": ""
+    }
+  ]
+}

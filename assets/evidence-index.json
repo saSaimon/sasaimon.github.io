@@ -7,7 +7,8 @@
     "scope": "Actual post-fix hosted artifact counts; independent shared synthetic application. Historical reports remain available on the automation page.",
     "report": "../automation/reports/playwright-python-expanded/",
     "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993899",
-    "status": "Executed"
+    "status": "Executed",
+    "explorer_id": "playwright-python"
   },
   {
     "title": "Playwright TypeScript",
@@ -17,7 +18,8 @@
     "scope": "Actual post-fix hosted artifact counts; independent shared synthetic application. Historical reports remain available on the automation page.",
     "report": "../automation/reports/race-regression/",
     "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993805",
-    "status": "Executed"
+    "status": "Executed",
+    "explorer_id": "playwright-typescript"
   },
   {
     "title": "Selenium Grid",
@@ -27,7 +29,8 @@
     "scope": "Actual post-fix hosted artifact counts; independent shared synthetic application. Historical reports remain available on the automation page.",
     "report": "../automation/reports/selenium-grid-expanded/",
     "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993864",
-    "status": "Executed"
+    "status": "Executed",
+    "explorer_id": "selenium-grid"
   },
   {
     "title": "Appium + Selenium",
@@ -37,7 +40,8 @@
     "scope": "Four isolated shards per suite, same source and AOSP 34 image family. Mixed Android native/browser/API coverage. Earlier failed Walker first run is preserved.",
     "report": "../automation/reports/native-full-aosp/",
     "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849",
-    "status": "Executed"
+    "status": "Executed",
+    "explorer_id": "appium-selenium"
   },
   {
     "title": "Playwright Mobile Walker",
@@ -47,7 +51,8 @@
     "scope": "Four isolated shards per suite, same source and AOSP 34 image family. Mixed Android native/browser/API coverage. Earlier failed Walker first run is preserved.",
     "report": "../automation/reports/native-full-aosp/",
     "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849",
-    "status": "Executed"
+    "status": "Executed",
+    "explorer_id": "playwright-mobile-walker"
   },
   {
     "title": "Playwright + Maestro",
@@ -57,7 +62,8 @@
     "scope": "216 genuine native JUnit attachments nested in 198 cases, not extra unique cases. Full corrected-source AOSP campaign independently reconciled; prior full run preserved.",
     "report": "../automation/reports/maestro-full-native/",
     "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53068296701",
-    "status": "Executed"
+    "status": "Executed",
+    "explorer_id": "playwright-maestro"
   },
   {
     "title": "REST API automation",
@@ -67,7 +73,8 @@
     "scope": "Actual post-fix hosted artifact counts; independent shared synthetic application. Historical reports remain available on the automation page.",
     "report": "../automation/reports/api-automation-expanded/",
     "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993867",
-    "status": "Executed"
+    "status": "Executed",
+    "explorer_id": "api-automation"
   },
   {
     "title": "Postman / Newman",
@@ -77,7 +84,8 @@
     "scope": "Actual post-fix hosted artifact counts; independent shared synthetic application. Historical reports remain available on the automation page.",
     "report": "../automation/reports/postman-newman-expanded/",
     "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993867",
-    "status": "Executed"
+    "status": "Executed",
+    "explorer_id": "postman-newman"
   },
   {
     "title": "k6 Contract & Performance",
@@ -87,7 +95,8 @@
     "scope": "Actual post-fix hosted artifact counts; independent shared synthetic application. Historical reports remain available on the automation page.",
     "report": "../automation/reports/k6-performance-expanded/",
     "ci": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53056993796",
-    "status": "Executed"
+    "status": "Executed",
+    "explorer_id": "k6-performance"
   },
   {
     "title": "AI Reliability Lab",
@@ -97,7 +106,8 @@
     "scope": "Deterministic actual HTTP/SQLite; combined 144 failures block release; earlier model evidence separate",
     "report": "../engineering/lab-evidence/reliability-expanded/",
     "ci": "https://github.com/saSaimon/ai-reliability-lab/actions/runs/53049420730",
-    "status": "Executed"
+    "status": "Executed",
+    "explorer_id": "ai-reliability"
   },
   {
     "title": "LLM Answer Quality Evaluator",
@@ -107,7 +117,8 @@
     "scope": "72 calibration, 144 group-disjoint frozen holdout. Assistant-authored reference labels, not human sign-off. Hosted CI lexical-only; full judge output local.",
     "report": "../engineering/lab-evidence/answer-quality-evaluation/",
     "ci": "https://github.com/saSaimon/ai-reliability-lab/actions/runs/53061074745",
-    "status": "Evaluated"
+    "status": "Evaluated",
+    "explorer_id": "llm-answer-evaluator"
   },
   {
     "title": "Agentic QA Lab",
@@ -117,7 +128,8 @@
     "scope": "Both Python versions; deterministic contracts; human review required",
     "report": "../engineering/lab-evidence/agentic-expanded/",
     "ci": "https://github.com/saSaimon/agentic-qa-lab/actions/runs/53049644210",
-    "status": "Executed"
+    "status": "Executed",
+    "explorer_id": "agentic-qa"
   },
   {
     "title": "Mobility QA Orchestrator",
@@ -127,7 +139,8 @@
     "scope": "Actual HTTP/SQLite; combined 62 failed cases block release; prior local Ollama separate",
     "report": "../engineering/lab-evidence/mobility-expanded/",
     "ci": "https://github.com/saSaimon/qa-career-evidence/actions/runs/53049432488",
-    "status": "Executed"
+    "status": "Executed",
+    "explorer_id": "mobility"
   },
   {
     "title": "Document Intelligence QA",
@@ -137,7 +150,8 @@
     "scope": "Real local Apple Vision OCR. 14 strict failures remain; no production sign-off",
     "report": "../engineering/lab-evidence/document-intelligence-qa/",
     "ci": "https://github.com/saSaimon/document-intelligence-qa/actions/runs/53048602999",
-    "status": "Release blocked"
+    "status": "Release blocked",
+    "explorer_id": "document-intelligence"
   },
   {
     "title": "Locator Recovery QA",
@@ -147,7 +161,8 @@
     "scope": "Deterministic safe recovery; 208 abstentions, zero unintended persisted effects",
     "report": "../engineering/lab-evidence/locator-recovery-qa/",
     "ci": "https://github.com/saSaimon/locator-recovery-qa/actions/runs/53048621440",
-    "status": "Executed"
+    "status": "Executed",
+    "explorer_id": "locator-recovery"
   },
   {
     "title": "SupportOps Quality Lab",
@@ -157,7 +172,8 @@
     "scope": "Deterministic incident triage, SLA and prioritization; illustrative release NO_GO",
     "report": "../engineering/lab-evidence/support-ops-quality-lab/",
     "ci": "https://github.com/saSaimon/support-ops-quality-lab/actions/runs/53048544925",
-    "status": "Executed"
+    "status": "Executed",
+    "explorer_id": "support-ops"
   },
   {
     "title": "Meeting Notes Quality Lab",
@@ -167,7 +183,8 @@
     "scope": "210 real local HTTP calls; 176 invalid content candidates rejected; 9 service faults detected; release requires review.",
     "report": "../engineering/lab-evidence/meeting-notes-quality-lab/",
     "ci": "https://github.com/saSaimon/meeting-notes-quality-lab/actions/runs/53050464550",
-    "status": "Release blocked"
+    "status": "Release blocked",
+    "explorer_id": "meeting-notes"
   },
   {
     "title": "Secure SaaS Quality Gate",
@@ -177,7 +194,8 @@
     "scope": "282 HTTP responses per phase; parameterized literal search and defensive controls; 202 combined fault failures. Educational sample, not professional security claim.",
     "report": "../engineering/lab-evidence/secure-saas-quality-gate/",
     "ci": "https://github.com/saSaimon/secure-saas-quality-gate/actions/runs/53055103602",
-    "status": "Executed"
+    "status": "Executed",
+    "explorer_id": "secure-saas"
   },
   {
     "title": "Microservice Quality Lab",
@@ -187,7 +205,8 @@
     "scope": "432 actual Compose and 434 kind HTTP steps. Eight local mutations excluded; original kind 216/217 retained. Verified bounded readiness, one retry and independent state reconciliation.",
     "report": "../engineering/lab-evidence/microservice-quality-lab/hosted-kind-recovery/",
     "ci": "https://github.com/saSaimon/microservice-quality-lab/actions/runs/53068529273",
-    "status": "Executed"
+    "status": "Executed",
+    "explorer_id": "microservice"
   },
   {
     "title": "Volume & Pagination QA Lab",
@@ -197,7 +216,8 @@
     "scope": "1,371 checks per clean phase, read-only file/content verification, six detected faults; actual local+hosted, distinct from load/performance capacity.",
     "report": "../engineering/lab-evidence/volume-pagination-qa-lab/",
     "ci": "https://github.com/saSaimon/volume-pagination-qa-lab/actions/runs/53074508277",
-    "status": "Executed"
+    "status": "Executed",
+    "explorer_id": "volume-pagination"
   },
   {
     "title": "RAG Retrieval Quality Lab",
@@ -207,6 +227,29 @@
     "scope": "132 synthetic records, 216 frozen queries; two retrieval methods, dense 88.89% Recall@3, 24 failed contracts. Hosted lexical-only; no human-reviewed gold or release approval.",
     "report": "../engineering/lab-evidence/rag-retrieval-quality-lab/",
     "ci": "https://github.com/saSaimon/rag-retrieval-quality-lab/actions/runs/53074582699",
-    "status": "Release blocked"
+    "status": "Release blocked",
+    "explorer_id": "rag-retrieval"
+  },
+  {
+    "title": "FlowStudio No-code QA Workflow Lab",
+    "group": "AI & engineering",
+    "logical_cases": 211,
+    "result": "211/211 core contracts; separate 5/5 Chrome authoring smoke passed.",
+    "scope": "Actual local synthetic HTTP workflow contracts and separate visual authoring smoke; 32 expected failed workflows correctly halt. Hosted CI verified. Not Scriptless.",
+    "report": "../engineering/lab-evidence/flowstudio-no-code-quality-lab/",
+    "ci": "https://github.com/saSaimon/flowstudio-no-code-quality-lab/actions/runs/53103943314",
+    "status": "Executed",
+    "explorer_id": "flowstudio-no-code-quality-lab"
+  },
+  {
+    "title": "Training Marketplace Quality Lab",
+    "group": "API & performance",
+    "logical_cases": 229,
+    "result": "229/229 API logical cases; separate 20/20 Chrome Playwright TypeScript cases.",
+    "scope": "Actual fictional training booking API/SQLite and browser UI; 401 HTTP calls per API run. Browser overlap separate. Not historical Acceler8 execution.",
+    "report": "../engineering/lab-evidence/training-marketplace-quality-lab/",
+    "ci": "https://github.com/saSaimon/training-marketplace-quality-lab/actions/runs/53103960757",
+    "status": "Executed",
+    "explorer_id": "training-marketplace-quality-lab"
   }
 ]

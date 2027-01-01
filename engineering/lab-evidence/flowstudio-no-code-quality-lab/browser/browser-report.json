@@ -1,0 +1,222 @@
+{
+  "summary": {
+    "mode": "actual local headless Chrome authoring UI",
+    "cases": 5,
+    "passed": 5,
+    "failed": 0,
+    "capabilities": {
+      "browser": "chrome",
+      "version": "159.0.8154.113"
+    },
+    "note": "Separate browser smoke; not added to core 211 logical HTTP contract count."
+  },
+  "cases": [
+    {
+      "id": "UI-DEFAULT-LIFECYCLE",
+      "verdict": "PASS",
+      "error": null,
+      "status": "HTTP 200 · PASS",
+      "result": "{\n  \"run_id\": 1,\n  \"revision\": 1,\n  \"verdict\": \"PASS\",\n  \"executed\": 3,\n  \"trace\": [\n    {\n      \"step\": 1,\n      \"op\": \"visit\",\n      \"expected\": null,\n      \"actual\": {\n        \"path\": \"/target/home\",\n        \"status\": 200,\n        \"body\": \"<!doctype html><h1>FlowStudio synthetic shop</h1>\"\n      },\n      \"status\": \"PASS\",\n      \"reason\": \"\"\n    },\n    {\n      \"step\": 2,\n      \"op\": \"assert_status\",\n      \"expected\": 200,\n      \"actual\": 200,\n      \"status\": \"PASS\",\n      \"reason\": \"\"\n    },\n    {\n      \"step\": 3,\n      \"op\": \"assert_text\",\n      \"expected\": \"FlowStudio\",\n      \"actual\": \"<!doctype html><h1>FlowStudio synthetic shop</h1>\",\n      \"status\": \"PASS\",\n      \"reason\": \"\"\n    }\n  ],\n  \"remaining\": 0\n}",
+      "persisted": {
+        "flows": 1,
+        "orders": [],
+        "runs": [
+          {
+            "verdict": "PASS",
+            "executed": 3,
+            "trace": [
+              {
+                "step": 1,
+                "op": "visit",
+                "expected": null,
+                "actual": {
+                  "path": "/target/home",
+                  "status": 200,
+                  "body": "<!doctype html><h1>FlowStudio synthetic shop</h1>"
+                },
+                "status": "PASS",
+                "reason": ""
+              },
+              {
+                "step": 2,
+                "op": "assert_status",
+                "expected": 200,
+                "actual": 200,
+                "status": "PASS",
+                "reason": ""
+              },
+              {
+                "step": 3,
+                "op": "assert_text",
+                "expected": "FlowStudio",
+                "actual": "<!doctype html><h1>FlowStudio synthetic shop</h1>",
+                "status": "PASS",
+                "reason": ""
+              }
+            ],
+            "remaining": 0
+          }
+        ]
+      },
+      "screenshot": "DEFAULT-LIFECYCLE.png"
+    },
+    {
+      "id": "UI-NO-ASSERTION",
+      "verdict": "PASS",
+      "error": null,
+      "status": "HTTP 400 · invalid_definition",
+      "result": "{\n  \"error\": \"invalid_definition\"\n}",
+      "persisted": {
+        "flows": 0,
+        "orders": [],
+        "runs": []
+      },
+      "screenshot": "NO-ASSERTION.png"
+    },
+    {
+      "id": "UI-VARIABLE-SUBMIT",
+      "verdict": "PASS",
+      "error": null,
+      "status": "HTTP 200 · PASS",
+      "result": "{\n  \"run_id\": 1,\n  \"revision\": 1,\n  \"verdict\": \"PASS\",\n  \"executed\": 5,\n  \"trace\": [\n    {\n      \"step\": 1,\n      \"op\": \"visit\",\n      \"expected\": null,\n      \"actual\": {\n        \"path\": \"/target/home\",\n        \"status\": 200,\n        \"body\": \"<!doctype html><h1>FlowStudio synthetic shop</h1>\"\n      },\n      \"status\": \"PASS\",\n      \"reason\": \"\"\n    },\n    {\n      \"step\": 2,\n      \"op\": \"assert_status\",\n      \"expected\": 200,\n      \"actual\": 200,\n      \"status\": \"PASS\",\n      \"reason\": \"\"\n    },\n    {\n      \"step\": 3,\n      \"op\": \"assert_text\",\n      \"expected\": \"FlowStudio\",\n      \"actual\": \"<!doctype html><h1>FlowStudio synthetic shop</h1>\",\n      \"status\": \"PASS\",\n      \"reason\": \"\"\n    },\n    {\n      \"step\": 4,\n      \"op\": \"submit\",\n      \"expected\": null,\n      \"actual\": {\n        \"path\": \"/target/orders\",\n        \"status\": 201,\n        \"body\": {\n          \"id\": 1,\n          \"sku\": \"BOOK\",\n          \"qty\": 2,\n          \"total\": 14,\n          \"label\": \"synthetic\"\n        }\n      },\n      \"status\": \"PASS\",\n      \"reason\": \"\"\n    },\n    {\n      \"step\": 5,\n      \"op\": \"assert_status\",\n      \"expected\": 201,\n      \"actual\": 201,\n      \"status\": \"PASS\",\n      \"reason\": \"\"\n    }\n  ],\n  \"remaining\": 0\n}",
+      "persisted": {
+        "flows": 1,
+        "orders": [
+          {
+            "id": 1,
+            "sku": "BOOK",
+            "qty": 2,
+            "total": 14,
+            "label": "synthetic"
+          }
+        ],
+        "runs": [
+          {
+            "verdict": "PASS",
+            "executed": 5,
+            "trace": [
+              {
+                "step": 1,
+                "op": "visit",
+                "expected": null,
+                "actual": {
+                  "path": "/target/home",
+                  "status": 200,
+                  "body": "<!doctype html><h1>FlowStudio synthetic shop</h1>"
+                },
+                "status": "PASS",
+                "reason": ""
+              },
+              {
+                "step": 2,
+                "op": "assert_status",
+                "expected": 200,
+                "actual": 200,
+                "status": "PASS",
+                "reason": ""
+              },
+              {
+                "step": 3,
+                "op": "assert_text",
+                "expected": "FlowStudio",
+                "actual": "<!doctype html><h1>FlowStudio synthetic shop</h1>",
+                "status": "PASS",
+                "reason": ""
+              },
+              {
+                "step": 4,
+                "op": "submit",
+                "expected": null,
+                "actual": {
+                  "path": "/target/orders",
+                  "status": 201,
+                  "body": {
+                    "id": 1,
+                    "sku": "BOOK",
+                    "qty": 2,
+                    "total": 14,
+                    "label": "synthetic"
+                  }
+                },
+                "status": "PASS",
+                "reason": ""
+              },
+              {
+                "step": 5,
+                "op": "assert_status",
+                "expected": 201,
+                "actual": 201,
+                "status": "PASS",
+                "reason": ""
+              }
+            ],
+            "remaining": 0
+          }
+        ]
+      },
+      "screenshot": "VARIABLE-SUBMIT.png"
+    },
+    {
+      "id": "UI-REORDER-INVALID",
+      "verdict": "PASS",
+      "error": null,
+      "status": "HTTP 400 · invalid_definition",
+      "result": "{\n  \"error\": \"invalid_definition\"\n}",
+      "persisted": {
+        "flows": 0,
+        "orders": [],
+        "runs": []
+      },
+      "screenshot": "REORDER-INVALID.png"
+    },
+    {
+      "id": "UI-SAFE-HALT",
+      "verdict": "PASS",
+      "error": null,
+      "status": "HTTP 200 · FAIL",
+      "result": "{\n  \"run_id\": 1,\n  \"revision\": 1,\n  \"verdict\": \"FAIL\",\n  \"executed\": 3,\n  \"trace\": [\n    {\n      \"step\": 1,\n      \"op\": \"visit\",\n      \"expected\": null,\n      \"actual\": {\n        \"path\": \"/target/home\",\n        \"status\": 200,\n        \"body\": \"<!doctype html><h1>FlowStudio synthetic shop</h1>\"\n      },\n      \"status\": \"PASS\",\n      \"reason\": \"\"\n    },\n    {\n      \"step\": 2,\n      \"op\": \"assert_status\",\n      \"expected\": 200,\n      \"actual\": 200,\n      \"status\": \"PASS\",\n      \"reason\": \"\"\n    },\n    {\n      \"step\": 3,\n      \"op\": \"assert_text\",\n      \"expected\": \"never match\",\n      \"actual\": \"<!doctype html><h1>FlowStudio synthetic shop</h1>\",\n      \"status\": \"FAIL\",\n      \"reason\": \"assertion mismatch\"\n    }\n  ],\n  \"remaining\": 2\n}",
+      "persisted": {
+        "flows": 1,
+        "orders": [],
+        "runs": [
+          {
+            "verdict": "FAIL",
+            "executed": 3,
+            "trace": [
+              {
+                "step": 1,
+                "op": "visit",
+                "expected": null,
+                "actual": {
+                  "path": "/target/home",
+                  "status": 200,
+                  "body": "<!doctype html><h1>FlowStudio synthetic shop</h1>"
+                },
+                "status": "PASS",
+                "reason": ""
+              },
+              {
+                "step": 2,
+                "op": "assert_status",
+                "expected": 200,
+                "actual": 200,
+                "status": "PASS",
+                "reason": ""
+              },
+              {
+                "step": 3,
+                "op": "assert_text",
+                "expected": "never match",
+                "actual": "<!doctype html><h1>FlowStudio synthetic shop</h1>",
+                "status": "FAIL",
+                "reason": "assertion mismatch"
+              }
+            ],
+            "remaining": 2
+          }
+        ]
+      },
+      "screenshot": "SAFE-HALT.png"
+    }
+  ]
+}

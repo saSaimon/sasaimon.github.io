@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>Test case explorer | Sadiqul Alam Saimon</title>
+<meta name="description" content="Review individual actual synthetic QA test cases, expected versus observed behavior, and original test reports.">
+<link rel="stylesheet" href="./explorer.css">
+<script src="./explorer.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to case explorer</a>
+<header><div class="wrap head"><a href="../" class="brand">Saimon<span>.</span></a><nav aria-label="Portfolio navigation"><a href="../evidence/">Evidence directory</a><a href="../automation/">Automation</a><a href="../roles/">Roles</a></nav></div></header>
+<main id="main" class="wrap">
+  <section class="hero" aria-labelledby="title">
+    <p class="eyebrow">Independent portfolio · Actual synthetic execution</p>
+    <h1 id="title">Test case explorer</h1>
+    <p class="intro">Inspect individual tests: the exact scenario, expected behavior, observed outcome and verdict. Source code and original execution reports remain linked. No employer data or historical production test results.</p>
+    <div class="notice" id="scope-note">A repeated execution, device combination or assertion count is not a new logical case. Model evaluation outcomes and human review gates are preserved as recorded; a passing fault-detector test does not imply that the faulty product passed.</div>
+  </section>
+  <section class="panel filters" aria-labelledby="filter-title">
+    <h2 id="filter-title" class="sr-only">Filter case evidence</h2>
+    <div class="filter-grid">
+      <label for="suite">Test suite<select id="suite" aria-label="Test suite" aria-describedby="scope-note"><option value="">All suites</option></select></label>
+      <label for="query">Search cases<input id="query" aria-label="Search cases" type="search" placeholder="Case ID, scenario or evidence" autocomplete="off"></label>
+      <label for="verdict">Verdict<select id="verdict" aria-label="Verdict"><option value="">All outcomes</option></select></label>
+      <button id="reset" type="button" class="secondary">Clear filters</button>
+    </div>
+    <div id="stats" role="status" aria-live="polite" class="stats">Loading the case catalogue…</div>
+    <div id="selected-suite" class="suite-info" hidden></div>
+  </section>
+  <noscript><section class="panel"><h2>Browse original reports</h2><p>Filtering requires JavaScript. The original reports remain readable without this explorer.</p><ul><li><a href="../automation/reports/post-fix-hosted/">Hosted browser regression summary</a></li><li><a href="../automation/reports/api-automation-expanded/">REST API execution</a></li><li><a href="../engineering/lab-evidence/mobility-expanded/">Mobility case evidence</a></li><li><a href="../engineering/lab-evidence/answer-quality-evaluation/">Model evaluator calibration</a></li><li><a href="./cases.json">Download the accessible JSON catalogue</a></li></ul></section></noscript>
+  <section aria-label="Matching cases">
+    <div id="status" class="empty" role="status">Loading the independent test catalogue.</div>
+    <div id="cases" class="case-list"></div>
+    <nav id="pagination" aria-label="Case pages" class="pagination" hidden>
+       <button id="previous" type="button" class="secondary">← Previous</button><span id="page-info" aria-live="polite"></span><button id="next" type="button" class="secondary">Next →</button>
+    </nav>
+  </section>
+  <footer><a href="./cases.json" download>Download the catalogue (JSON)</a><span>Synthetic examples. Actual evidence, bounded claims.</span></footer>
+</main>
+</body></html>

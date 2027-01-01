@@ -59,6 +59,11 @@ result.append({'project':'RAG Retrieval Quality Lab','logical_cases':216,'retrie
 for ver in ('3.14','3.15'):
  lex,_=load('engineering/lab-evidence/rag-retrieval-quality-lab/hosted/lexical-'+ver+'-summary.json')
  assert lex['queries']==216 and lex['metrics']['bm25']['passed']==180 and lex['dense']['status']=='NOT_REQUESTED'
+check('FlowStudio No-code QA Workflow Lab','engineering/lab-evidence/flowstudio-no-code-quality-lab/report.json',lambda d:(lambda x:(x['unique_cases'],x['passed'],x['failed'],0))(d['summary']))
+check('Training Marketplace Quality Lab','engineering/lab-evidence/training-marketplace-quality-lab/expanded/report.json',lambda d:(d['total'],d['passed'],d['failed'],0))
+for slug,n,b in [('flowstudio-no-code-quality-lab',211,5),('training-marketplace-quality-lab',229,20)]:
+ h,_=load('engineering/lab-evidence/'+slug+'/hosted-verification.json')
+ assert h['exact_core_ids_verified']==n and len(h['core_runs'])==2 and all(r['passed']==n==r['case_ids'] and r['failed']==0 for r in h['core_runs']) and h['browser_actual_passed']==b
 assert set(rows)=={i['project'] for i in result},(set(rows)-{i['project'] for i in result})
 walker,walker_sha=load('automation/reports/walker-retest/reconciliation.json');assert walker['logical_cases']==219 and walker['unique_ids_observed_pass_at_least_once']==219 and walker['initial_verdicts']=={'PASS':110,'NOT_RUN':55,'FAIL':54} and walker['targeted_retest_verdicts']=={'PASS':109} and not walker['source_initial_complete_pass'] and not walker['retest_complete_matrix_pass'];assert len({r['id'] for r in walker['rows']})==219 and all(r['observed_pass_at_least_once'] for r in walker['rows']);
 # Deployment evidence scope: same 217 IDs, not new unique cases.

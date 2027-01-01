@@ -680,6 +680,116 @@
           "orchestrator.html"
         ]
       ]
+    },
+    {
+      "id": "flowstudio-no-code-quality-lab",
+      "title": "FlowStudio No-code QA Workflow Lab",
+      "tag": "No-code authoring · HTTP · SQLite · Chrome",
+      "summary": "A runnable independent test-workflow authoring application: ordered steps, variables, immutable revisions, controlled failure and auditable results.",
+      "repo": "https://github.com/saSaimon/flowstudio-no-code-quality-lab",
+      "status": "211/211 distinct core cases and 5/5 actual Chrome authoring smoke passed locally; hosted workflow successful.",
+      "evidence": [
+        [
+          "Browse all 211 executed cases",
+          "../case-explorer/?suite=flowstudio-no-code-quality-lab"
+        ],
+        [
+          "Browse 5 actual browser cases",
+          "../case-explorer/?suite=flowstudio-browser"
+        ],
+        [
+          "Full execution report",
+          "../engineering/lab-evidence/flowstudio-no-code-quality-lab/"
+        ],
+        [
+          "Hosted CI",
+          "https://github.com/saSaimon/flowstudio-no-code-quality-lab/actions/runs/53103943314"
+        ]
+      ],
+      "detail": "../projects/flowstudio-no-code-quality-lab.html",
+      "results": {
+        "Core logical cases": "211/211",
+        "Chrome UI smoke": "5/5",
+        "Actual target HTTP": "144",
+        "Persisted workflow runs": "124",
+        "Expected failed workflows": "32"
+      },
+      "problem": "A no-code test can appear to run even though its definition is invalid, order is wrong, variable resolution fails, or an unsafe subsequent write occurs after a failed assertion.",
+      "implemented": [
+        "Visual authoring UI for ordered steps, typed variables, draft/publish/revise/archive and controlled run actions. Real Selenium Chrome authoring smoke: 5/5.",
+        "211 distinct actual loopback HTTP contracts in seven risk categories; 528 outer HTTP calls and 144 target HTTP calls; 124 persisted workflow runs and 484 executed workflow steps.",
+        "32 deliberately expected failed workflows correctly halt and persist their failure evidence. Independent SQLite verification reconciles immutable revisions, results and trace order."
+      ],
+      "limitations": "Independent synthetic no-code workflow demonstration, not Scriptless/Attensys implementation or historical employer tests. Local HTTP/HTML/JSON targets, no LLM, natural-language-generation or commercial self-healing engine. Browser smoke verifies visual authoring, not a full DOM runner. Core and browser counts are separate.",
+      "related": [
+        [
+          "Professional Scriptless QA scope",
+          "scriptless.html"
+        ],
+        [
+          "Executed case-level evidence",
+          "../case-explorer/?suite=flowstudio-no-code-quality-lab"
+        ],
+        [
+          "Safe locator recovery lab",
+          "locator-recovery-qa.html"
+        ]
+      ]
+    },
+    {
+      "id": "training-marketplace-quality-lab",
+      "title": "Training Marketplace Quality Lab",
+      "tag": "Training SaaS · Playwright TypeScript · API · SQLite",
+      "summary": "A runnable fictional course and session booking marketplace with API and browser tests covering search, booking/cancel, authorization, capacity, concurrency and data reconciliation.",
+      "repo": "https://github.com/saSaimon/training-marketplace-quality-lab",
+      "status": "229/229 API logical cases passed on Python 3.14 and 3.15; separate 20/20 actual Chrome Playwright TypeScript tests passed; hosted workflow successful.",
+      "evidence": [
+        [
+          "Browse 229 exact API cases",
+          "../case-explorer/?suite=training-marketplace-quality-lab"
+        ],
+        [
+          "Browse 20 browser cases",
+          "../case-explorer/?suite=training-marketplace-browser"
+        ],
+        [
+          "Full execution report",
+          "../engineering/lab-evidence/training-marketplace-quality-lab/"
+        ],
+        [
+          "Hosted CI",
+          "https://github.com/saSaimon/training-marketplace-quality-lab/actions/runs/53103960757"
+        ]
+      ],
+      "detail": "../projects/training-marketplace-quality-lab.html",
+      "results": {
+        "API logical cases": "229/229",
+        "Playwright Chrome": "20/20",
+        "Actual HTTP per API run": "401",
+        "Python runs": "3.14 / 3.15",
+        "Original baseline": "22/22"
+      },
+      "problem": "Course discovery, enrollment and capacity changes require coherent list state, tenant/provider boundaries, booking lifecycle and retry behavior; UI success alone cannot prove persisted state.",
+      "implemented": [
+        "Five fictional sessions, member/provider identities across two synthetic tenants, SQLite bookings/events and browser UI. No external integration or real learner data.",
+        "229 unique API risk contracts with fresh databases, search/filter/order/pagination, capacity and last-seat races, authorization, cancellation, invalid inputs and idempotency, 401 actual HTTP calls per run.",
+        "Actual 20 Chrome Playwright TypeScript UI cases assert response and independent SQLite booking/audit state. Same business risks overlap with API coverage and are not counted as 249 unique risks."
+      ],
+      "limitations": "Independent fictional training marketplace, not Acceler8 source or original project execution. No real attendance feature, payment/third-party sync, production auth, load guarantee or real learner data. Initial 22-case matrix and browser subset are separate, not added to 229 primary contracts.",
+      "related": [
+        [
+          "Professional Acceler8 QA scope",
+          "acceler8.html"
+        ],
+        [
+          "Executed API case evidence",
+          "../case-explorer/?suite=training-marketplace-quality-lab"
+        ],
+        [
+          "Executed Playwright TypeScript cases",
+          "../case-explorer/?suite=training-marketplace-browser"
+        ]
+      ]
     }
   ],
   "legacy": [

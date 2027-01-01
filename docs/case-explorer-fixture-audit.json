@@ -1,0 +1,116 @@
+{
+  "synthetic_fixture": true,
+  "executed": 26,
+  "passed": 26,
+  "checks": [
+    {
+      "name": "24 cards per initial page",
+      "passed": true
+    },
+    {
+      "name": "Duplicate ID excluded and explicitly warned",
+      "passed": true
+    },
+    {
+      "name": "Pagination remaining 9 records",
+      "passed": true
+    },
+    {
+      "name": "Previous returns 24 records",
+      "passed": true
+    },
+    {
+      "name": "Suite filter",
+      "passed": true
+    },
+    {
+      "name": "Suite links and scope",
+      "passed": true
+    },
+    {
+      "name": "Exact model label retained",
+      "passed": true
+    },
+    {
+      "name": "No results state",
+      "passed": true
+    },
+    {
+      "name": "Text search finds one exact case",
+      "passed": true
+    },
+    {
+      "name": "Malicious scenario displayed as literal text",
+      "passed": true
+    },
+    {
+      "name": "Malicious observed string displayed safely",
+      "passed": true
+    },
+    {
+      "name": "Case direct links include suite and exact ID",
+      "passed": true
+    },
+    {
+      "name": "Deep ID exact filter and highlight",
+      "passed": true
+    },
+    {
+      "name": "Missing observed not fabricated",
+      "passed": true
+    },
+    {
+      "name": "Disallowed URL cannot become executable link",
+      "passed": true
+    },
+    {
+      "name": "Direct suite URL loads only proper suite",
+      "passed": true
+    },
+    {
+      "name": "320px viewport has no page horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "Responsive expected/observed stack",
+      "passed": true
+    },
+    {
+      "name": "Filter labels exist",
+      "passed": true
+    },
+    {
+      "name": "Invalid suite has visible error",
+      "passed": true
+    },
+    {
+      "name": "Clear filters recovers unknown suite",
+      "passed": true
+    },
+    {
+      "name": "Manifest deep case loads only selected suite",
+      "passed": true
+    },
+    {
+      "name": "Suite switch lazy-loads other suite",
+      "passed": true
+    },
+    {
+      "name": "All-suites deliberate choice combines cached suite cases",
+      "passed": true
+    },
+    {
+      "name": "Manifest default only first suite",
+      "passed": true
+    },
+    {
+      "name": "No browser exceptions/dialogs",
+      "passed": true
+    }
+  ],
+  "environment": {
+    "browser": "160.0.8195.19",
+    "node": "v26.15.0"
+  },
+  "note": "UI tests only; not portfolio contract case results."
+}

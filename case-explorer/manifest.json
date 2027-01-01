@@ -1,0 +1,297 @@
+{
+  "suites": [
+    {
+      "id": "playwright-python",
+      "title": "Playwright Python",
+      "scope": "Post-fix local Chromium desktop; 220 matrix and 11 original regression cases. No expanded cross-browser multiplier.",
+      "source_url": "https://github.com/saSaimon/orderflow-quality-platform/tree/main/suites/playwright-python",
+      "report_url": "https://sasaimon.github.io/automation/reports/race-regression/index.html",
+      "expected_count": 231,
+      "verdict_counts": {
+        "PASS": 231
+      },
+      "source_file": "orderflow-quality-platform/suites/playwright-python/tests/risk_cases.json",
+      "file": "suites/playwright-python.json"
+    },
+    {
+      "id": "playwright-typescript",
+      "title": "Playwright TypeScript",
+      "scope": "Post-fix local Chromium desktop; 220 risk cases, 11 original, 11 stale-response race regressions. Prior hosted cross-browser runs separate.",
+      "source_url": "https://github.com/saSaimon/orderflow-quality-platform/tree/main/suites/playwright-typescript",
+      "report_url": "https://sasaimon.github.io/automation/reports/race-regression/index.html",
+      "expected_count": 242,
+      "verdict_counts": {
+        "PASS": 242
+      },
+      "source_file": "orderflow-quality-platform/suites/playwright-typescript/tests/risk_cases.json",
+      "file": "suites/playwright-typescript.json"
+    },
+    {
+      "id": "selenium-grid",
+      "title": "Selenium Grid",
+      "scope": "Local real Chrome; 244 catalog cases plus 7 legacy, observed browser and HTTP events available for catalog only.",
+      "source_url": "https://github.com/saSaimon/orderflow-quality-platform/tree/main/suites/selenium-grid",
+      "report_url": "https://sasaimon.github.io/automation/reports/selenium-grid-expanded/index.html",
+      "expected_count": 251,
+      "verdict_counts": {
+        "PASS": 251
+      },
+      "source_file": "orderflow-quality-platform/suites/selenium-grid/case-inventory.json",
+      "file": "suites/selenium-grid.json"
+    },
+    {
+      "id": "appium-selenium",
+      "title": "Appium + Selenium",
+      "scope": "Hosted AOSP Android 34 native/browser/API full matrix; GitHub Actions 53060066849; raw row verdict and time are recorded, measured individual response values are not in aggregate.",
+      "source_url": "https://github.com/saSaimon/orderflow-quality-platform/tree/main/suites/appium-selenium",
+      "report_url": "https://sasaimon.github.io/automation/reports/native-full-aosp/index.html",
+      "expected_count": 219,
+      "verdict_counts": {
+        "PASS": 219
+      },
+      "source_file": "orderflow-quality-platform/suites/appium-selenium/risk-manifest.json",
+      "run_url": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849",
+      "source_commit": "0c1ef6dc24e635dbed8472a7ad09c7dc1b973f58",
+      "file": "suites/appium-selenium.json"
+    },
+    {
+      "id": "playwright-mobile-walker",
+      "title": "Playwright Python + Mobile Walker",
+      "scope": "Hosted AOSP Android 34 native/browser/API full matrix; GitHub Actions 53060066849; raw row verdict and time are recorded, measured individual response values are not in aggregate.",
+      "source_url": "https://github.com/saSaimon/orderflow-quality-platform/tree/main/suites/playwright-mobile-walker",
+      "report_url": "https://sasaimon.github.io/automation/reports/native-full-aosp/index.html",
+      "expected_count": 219,
+      "verdict_counts": {
+        "PASS": 219
+      },
+      "source_file": "orderflow-quality-platform/suites/playwright-mobile-walker/risk-manifest.json",
+      "run_url": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53060066849",
+      "source_commit": "0c1ef6dc24e635dbed8472a7ad09c7dc1b973f58",
+      "file": "suites/playwright-mobile-walker.json"
+    },
+    {
+      "id": "playwright-maestro",
+      "title": "Playwright TypeScript + Maestro",
+      "scope": "198 hosted native cross-surface cases, Actions 53068296701; 18 distinct local web/API cases. Not 216 native tests.",
+      "source_url": "https://github.com/saSaimon/orderflow-quality-platform/tree/main/suites/playwright-maestro",
+      "report_url": "https://sasaimon.github.io/automation/reports/maestro-full-native/index.html",
+      "expected_count": 216,
+      "verdict_counts": {
+        "PASS": 216
+      },
+      "source_file": "orderflow-quality-platform/suites/playwright-maestro/evidence/matrix-inventory.csv",
+      "run_url": "https://github.com/saSaimon/orderflow-quality-platform/actions/runs/53068296701",
+      "source_commit": "0c1ef6dc24e635dbed8472a7ad09c7dc1b973f58",
+      "file": "suites/playwright-maestro.json"
+    },
+    {
+      "id": "api-automation",
+      "title": "Python API Automation",
+      "scope": "Real HTTP and read-only SQLite reconciliation per matrix case; synthetic test data only; shared 249 business scenarios, separately executed with each tool.",
+      "source_url": "https://github.com/saSaimon/orderflow-quality-platform/tree/main/suites/api-automation",
+      "report_url": "https://sasaimon.github.io/automation/reports/api-automation-expanded/index.html",
+      "expected_count": 249,
+      "verdict_counts": {
+        "PASS": 249
+      },
+      "source_file": "orderflow-quality-platform/suites/api-automation/case_matrix.json",
+      "file": "suites/api-automation.json"
+    },
+    {
+      "id": "postman-newman",
+      "title": "Postman / Newman",
+      "scope": "Real local HTTP, independent case folders and final database reconciliation; synthetic fixture only; shared 249 business scenarios, separately executed with each tool.",
+      "source_url": "https://github.com/saSaimon/orderflow-quality-platform/tree/main/suites/postman-newman",
+      "report_url": "https://sasaimon.github.io/automation/reports/postman-newman-expanded/index.html",
+      "expected_count": 249,
+      "verdict_counts": {
+        "PASS": 249
+      },
+      "source_file": "orderflow-quality-platform/suites/api-automation/case_matrix.json",
+      "file": "suites/postman-newman.json"
+    },
+    {
+      "id": "k6-performance",
+      "title": "k6 Contract & Performance",
+      "scope": "278 sequential actual functional contract cases on local synthetic loopback fixture; independent load profiles not counted here.",
+      "source_url": "https://github.com/saSaimon/orderflow-quality-platform/tree/main/suites/k6-performance",
+      "report_url": "https://sasaimon.github.io/automation/reports/k6-performance-expanded/index.html",
+      "expected_count": 278,
+      "verdict_counts": {
+        "PASS": 278
+      },
+      "source_file": "orderflow-quality-platform/suites/k6-performance/contract-cases.json",
+      "file": "suites/k6-performance.json"
+    },
+    {
+      "id": "ai-reliability",
+      "title": "AI Reliability Lab",
+      "scope": "240 deterministic synthetic HTTP + independent full SQLite snapshot contracts; clean run and paired injected-fault outcome are separate, no inference claim.",
+      "source_url": "https://github.com/saSaimon/ai-reliability-lab",
+      "report_url": "https://sasaimon.github.io/engineering/lab-evidence/reliability-expanded/",
+      "expected_count": 240,
+      "raw_report_url": "https://github.com/saSaimon/ai-reliability-lab/blob/main/evidence/expanded/clean/report.json",
+      "file": "suites/ai-reliability.json"
+    },
+    {
+      "id": "llm-answer-evaluator",
+      "title": "LLM Answer Evaluator",
+      "scope": "216 frozen authored-gold cases: 72 calibration and 144 group-disjoint holdout; actual local judge plus three lexical methods. Agreement/false pass/false fail/review, not product test verdict.",
+      "source_url": "https://github.com/saSaimon/ai-reliability-lab",
+      "report_url": "https://sasaimon.github.io/engineering/lab-evidence/answer-quality-evaluation/",
+      "expected_count": 216,
+      "raw_report_url": "https://github.com/saSaimon/ai-reliability-lab/blob/main/evidence/answer-quality/results.json",
+      "file": "suites/llm-answer-evaluator.json"
+    },
+    {
+      "id": "agentic-qa",
+      "title": "Agentic QA Orchestration",
+      "scope": "Deterministic synthetic candidate plans, real loopback HTTP and independent SQLite checks; no live LLM inference in this matrix; human review required.",
+      "source_url": "https://github.com/saSaimon/agentic-qa-lab",
+      "report_url": "https://sasaimon.github.io/engineering/lab-evidence/agentic-expanded/",
+      "expected_count": 268,
+      "raw_report_url": "https://github.com/saSaimon/agentic-qa-lab/blob/main/evidence/agentic-matrix/report.json",
+      "file": "suites/agentic-qa.json"
+    },
+    {
+      "id": "mobility",
+      "title": "Mobility Orchestrator",
+      "scope": "262 synthetic mobility workflows, deterministic planner and actual loopback HTTP/state checks; clean and combined-fault verdicts separately recorded.",
+      "source_url": "https://github.com/saSaimon/qa-career-evidence",
+      "report_url": "https://sasaimon.github.io/engineering/lab-evidence/mobility-expanded/",
+      "expected_count": 262,
+      "raw_report_url": "https://github.com/saSaimon/qa-career-evidence/blob/main/mobility-orchestrator/evidence/v2-clean/report.json",
+      "file": "suites/mobility.json"
+    },
+    {
+      "id": "document-intelligence",
+      "title": "Document Intelligence QA",
+      "scope": "216 actual Apple Vision OCR fixture cases, normalized-label candidate; 202 pass, 14 fail, release gate blocked; no claim of generative extraction.",
+      "source_url": "https://github.com/saSaimon/document-intelligence-qa",
+      "report_url": "https://sasaimon.github.io/engineering/lab-evidence/document-intelligence-qa/",
+      "expected_count": 216,
+      "raw_report_url": "https://github.com/saSaimon/document-intelligence-qa/blob/main/evidence/candidate/report.json",
+      "file": "suites/document-intelligence.json"
+    },
+    {
+      "id": "locator-recovery",
+      "title": "Locator Recovery QA",
+      "scope": "260 real Chromium desktop automation cases on independent fictional fixture; framework status is separate from applied/recovered/abstained decision.",
+      "source_url": "https://github.com/saSaimon/locator-recovery-qa",
+      "report_url": "https://sasaimon.github.io/engineering/lab-evidence/locator-recovery-qa/",
+      "expected_count": 260,
+      "raw_report_url": "https://github.com/saSaimon/locator-recovery-qa/blob/main/evidence/public/report.json",
+      "file": "suites/locator-recovery.json"
+    },
+    {
+      "id": "support-ops",
+      "title": "SupportOps Quality Lab",
+      "scope": "223 deterministic synthetic support operations workflow cases; expected and actual from saved test case report.",
+      "source_url": "https://github.com/saSaimon/support-ops-quality-lab",
+      "report_url": "https://sasaimon.github.io/engineering/lab-evidence/support-ops-quality-lab/",
+      "expected_count": 223,
+      "raw_report_url": "https://github.com/saSaimon/support-ops-quality-lab/blob/main/reports/test-cases.csv",
+      "file": "suites/support-ops.json"
+    },
+    {
+      "id": "meeting-notes",
+      "title": "Meeting Notes Quality",
+      "scope": "Deterministic structured candidate fixtures plus actual local HTTP/SQLite processing metadata; no physical device, audio recording or live inference; human review required.",
+      "source_url": "https://github.com/saSaimon/meeting-notes-quality-lab",
+      "report_url": "https://sasaimon.github.io/engineering/lab-evidence/meeting-notes-quality-lab/",
+      "expected_count": 293,
+      "raw_report_url": "https://github.com/saSaimon/meeting-notes-quality-lab/blob/main/evidence/report.json",
+      "file": "suites/meeting-notes.json"
+    },
+    {
+      "id": "secure-saas",
+      "title": "Secure SaaS Quality Gate",
+      "scope": "246 localhost synthetic defensive regression cases; clean and paired intentionally faulty result separately recorded. No external security testing.",
+      "source_url": "https://github.com/saSaimon/secure-saas-quality-gate",
+      "report_url": "https://sasaimon.github.io/engineering/lab-evidence/secure-saas-quality-gate/",
+      "expected_count": 246,
+      "raw_report_url": "https://github.com/saSaimon/secure-saas-quality-gate/blob/main/evidence/clean/report.json",
+      "file": "suites/secure-saas.json"
+    },
+    {
+      "id": "microservice",
+      "title": "Microservice Quality Lab",
+      "scope": "225 local synthetic HTTP/service contracts; hosted Compose and kind each executed 217 of the same IDs, with 8 local mutation cases excluded from deployment runs. Not 659 unique cases.",
+      "source_url": "https://github.com/saSaimon/microservice-quality-lab",
+      "report_url": "https://sasaimon.github.io/engineering/lab-evidence/microservice-quality-lab/",
+      "expected_count": 225,
+      "raw_report_url": "https://github.com/saSaimon/microservice-quality-lab/blob/main/evidence/report.json",
+      "file": "suites/microservice.json"
+    },
+    {
+      "id": "volume-pagination",
+      "title": "Volume / Pagination QA Lab",
+      "scope": "243 unique indexed local relational member-list contracts; baseline paired same cases, not double count. Actual response status, totals and ordered IDs.",
+      "source_url": "https://github.com/saSaimon/volume-pagination-qa-lab",
+      "report_url": "https://sasaimon.github.io/engineering/lab-evidence/volume-pagination-qa-lab/",
+      "expected_count": 243,
+      "raw_report_url": "https://github.com/saSaimon/volume-pagination-qa-lab/blob/main/evidence/local/indexed.csv",
+      "file": "suites/volume-pagination.json"
+    },
+    {
+      "id": "rag-retrieval",
+      "title": "RAG Retrieval Quality Lab",
+      "scope": "216 unique authored-gold synthetic retrieval queries, actual BM25 and BGE-small-en-v1.5 dense results (432 method executions, not 432 cases); no generated answers.",
+      "source_url": "https://github.com/saSaimon/rag-retrieval-quality-lab",
+      "report_url": "https://sasaimon.github.io/engineering/lab-evidence/rag-retrieval-quality-lab/",
+      "expected_count": 216,
+      "raw_report_url": "https://github.com/saSaimon/rag-retrieval-quality-lab/blob/main/evidence/results.csv",
+      "file": "suites/rag-retrieval.json"
+    },
+    {
+      "id": "manual-qa-work-sample",
+      "title": "Manual & Exploratory QA Work Sample",
+      "scope": "42 designed synthetic cases; 30 actual assistant-assisted browser/API observations (28 PASS, 2 FAIL), 12 NOT RUN. Original outcomes remain intact; not employer or solely human manual test execution.",
+      "source_url": "https://github.com/saSaimon/manual-qa-work-sample",
+      "report_url": "https://sasaimon.github.io/roles/work-samples/manual-qa/",
+      "raw_report_url": "https://sasaimon.github.io/roles/work-samples/manual-qa/test-cases.csv",
+      "expected_count": 42,
+      "file": "suites/manual-qa-work-sample.json"
+    },
+    {
+      "id": "flowstudio-no-code-quality-lab",
+      "title": "FlowStudio No-code QA Workflow Lab",
+      "scope": "211 distinct actual local HTTP contracts; 528 outer HTTP requests, 144 actual target HTTP calls, 124 persisted workflow runs. 32 expected failed workflow runs were correctly halted, so the test contracts pass. Independent no-code UI authoring and declarative local HTTP engine, not Scriptless or employer code. Browser smoke is a separate 5-case run.",
+      "source_url": "https://github.com/saSaimon/flowstudio-no-code-quality-lab/blob/main/evaluate.py",
+      "report_url": "https://sasaimon.github.io/engineering/lab-evidence/flowstudio-no-code-quality-lab/",
+      "raw_report_url": "https://sasaimon.github.io/engineering/lab-evidence/flowstudio-no-code-quality-lab/report.json",
+      "expected_count": 211,
+      "file": "suites/flowstudio-no-code-quality-lab.json"
+    },
+    {
+      "id": "flowstudio-browser",
+      "title": "FlowStudio Browser Authoring Smoke",
+      "scope": "Separate actual Chrome 5-case authoring UI smoke, not additional core logical coverage. All five passed, including safe halt on an expected failed workflow.",
+      "source_url": "https://github.com/saSaimon/flowstudio-no-code-quality-lab/blob/main/browser_smoke.py",
+      "report_url": "https://sasaimon.github.io/engineering/lab-evidence/flowstudio-no-code-quality-lab/",
+      "raw_report_url": "https://sasaimon.github.io/engineering/lab-evidence/flowstudio-no-code-quality-lab/browser/browser-report.json",
+      "expected_count": 5,
+      "file": "suites/flowstudio-browser.json"
+    },
+    {
+      "id": "training-marketplace-quality-lab",
+      "title": "Training Marketplace Integration QA",
+      "scope": "229 distinct API risk contracts: 401 real loopback HTTP calls, fresh SQLite per case; passed on Python 3.14 and 3.15. Independent fictional training marketplace, not Acceler8 internals or employer test execution. Separate actual Playwright TS UI run has 20 scenarios.",
+      "source_url": "https://github.com/saSaimon/training-marketplace-quality-lab/blob/main/matrix.py",
+      "report_url": "https://sasaimon.github.io/engineering/lab-evidence/training-marketplace-quality-lab/",
+      "raw_report_url": "https://sasaimon.github.io/engineering/lab-evidence/training-marketplace-quality-lab/expanded/report.json",
+      "expected_count": 229,
+      "file": "suites/training-marketplace-quality-lab.json"
+    },
+    {
+      "id": "training-marketplace-browser",
+      "title": "Training Marketplace Playwright TypeScript UI",
+      "scope": "20/20 actual local Chrome Playwright UI executions. Fresh server/SQLite per scenario; mutating cases use independent database checks. Overlaps API business risks; not 20 globally new logical risks.",
+      "source_url": "https://github.com/saSaimon/training-marketplace-quality-lab/blob/main/browser/marketplace.spec.ts",
+      "report_url": "https://sasaimon.github.io/engineering/lab-evidence/training-marketplace-quality-lab/",
+      "raw_report_url": "https://sasaimon.github.io/engineering/lab-evidence/training-marketplace-quality-lab/expanded/browser-case-results.csv",
+      "expected_count": 20,
+      "file": "suites/training-marketplace-browser.json"
+    }
+  ]
+}

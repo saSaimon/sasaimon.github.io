@@ -1,0 +1,24 @@
+{
+  "source_commit": "ff01d171613c3bf353cae7ec520578aea668417e",
+  "run_id": 53103960757,
+  "exact_core_ids_verified": 229,
+  "core_runs": [
+    {
+      "artifact": "training-api-3.14",
+      "case_ids": 229,
+      "passed": 229,
+      "failed": 0,
+      "sha256": "cf901e6d18d20632f222ce59501521ff80cbd6422eb65aaf3de32723c348e794"
+    },
+    {
+      "artifact": "training-api-3.15",
+      "case_ids": 229,
+      "passed": 229,
+      "failed": 0,
+      "sha256": "9215b24be595f8800c89dfe1d4feb8f801df57a72a7a1c79fe9af41b57f0eb71"
+    }
+  ],
+  "browser_actual_passed": 20,
+  "browser_artifact_sha256": "219357835703aa2a1c6a06017d1e79fae20a91f0ee5450cd3d633d01a3e65cff",
+  "scope": "Hosted repetition of the same primary logical cases and separate browser checks; not additional unique cases or historical employer proof."
+}

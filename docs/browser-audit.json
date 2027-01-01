@@ -1,7 +1,7 @@
 {
   "scope": "local actual Chromium responsive navigation smoke",
-  "case_count": 300,
-  "passed": 300,
+  "case_count": 327,
+  "passed": 327,
   "cases": [
     {
       "viewport": 320,
@@ -270,6 +270,41 @@
     },
     {
       "viewport": 320,
+      "route": "/projects/scriptless.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/projects/acceler8.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/projects/flowstudio-no-code-quality-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/projects/training-marketplace-quality-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/engineering/lab-evidence/flowstudio-no-code-quality-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/engineering/lab-evidence/training-marketplace-quality-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "route": "/case-explorer/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -286,6 +321,11 @@
     {
       "viewport": 320,
       "check": "evidence filters, no results, reset, shareable area and judged-state",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "public design evidence provenance, expansion and related proof acceler8",
       "status": "PASS"
     },
     {
@@ -346,6 +386,11 @@
     {
       "viewport": 320,
       "check": "public design evidence provenance, expansion and related proof raycon-tunes",
+      "status": "PASS"
+    },
+    {
+      "viewport": 320,
+      "check": "public design evidence provenance, expansion and related proof scriptless",
       "status": "PASS"
     },
     {
@@ -794,6 +839,41 @@
     },
     {
       "viewport": 390,
+      "route": "/projects/scriptless.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/projects/acceler8.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/projects/flowstudio-no-code-quality-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/projects/training-marketplace-quality-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/engineering/lab-evidence/flowstudio-no-code-quality-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/engineering/lab-evidence/training-marketplace-quality-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "route": "/case-explorer/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -810,6 +890,11 @@
     {
       "viewport": 390,
       "check": "evidence filters, no results, reset, shareable area and judged-state",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "public design evidence provenance, expansion and related proof acceler8",
       "status": "PASS"
     },
     {
@@ -870,6 +955,11 @@
     {
       "viewport": 390,
       "check": "public design evidence provenance, expansion and related proof raycon-tunes",
+      "status": "PASS"
+    },
+    {
+      "viewport": 390,
+      "check": "public design evidence provenance, expansion and related proof scriptless",
       "status": "PASS"
     },
     {
@@ -1318,6 +1408,41 @@
     },
     {
       "viewport": 1440,
+      "route": "/projects/scriptless.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/projects/acceler8.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/projects/flowstudio-no-code-quality-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/projects/training-marketplace-quality-lab.html",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/engineering/lab-evidence/flowstudio-no-code-quality-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/engineering/lab-evidence/training-marketplace-quality-lab/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "route": "/case-explorer/",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
       "check": "scroll-driven experience navigation",
       "status": "PASS"
     },
@@ -1334,6 +1459,11 @@
     {
       "viewport": 1440,
       "check": "evidence filters, no results, reset, shareable area and judged-state",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "public design evidence provenance, expansion and related proof acceler8",
       "status": "PASS"
     },
     {
@@ -1394,6 +1524,11 @@
     {
       "viewport": 1440,
       "check": "public design evidence provenance, expansion and related proof raycon-tunes",
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "check": "public design evidence provenance, expansion and related proof scriptless",
       "status": "PASS"
     },
     {

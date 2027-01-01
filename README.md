@@ -2,7 +2,7 @@
 
 Public site: https://sasaimon.github.io/
 
-- Home: professional projects, 28 independently linkable case studies, experience and skills.
+- Home: professional projects, 32 independently linkable case studies, experience and skills.
 - Research: four distinct published papers with DOI/publisher links, Scholar and ResearchGate profiles, academic background and teaching.
 - Certifications: twelve supplied certificates and awards; public images are full-page redacted previews, not original documents.
 
@@ -20,13 +20,13 @@ Full-stack automation portfolio: https://sasaimon.github.io/automation/ — nine
 
 Role-specific portfolios: [Hiring overview](https://sasaimon.github.io/roles/) provides seven concise role summaries, each with three labelled public proof links and a single-page print option. [Project Management & Scrum](https://sasaimon.github.io/project-management/), [Product Management & Ownership](https://sasaimon.github.io/product-management/), and [Technical Support Engineering](https://sasaimon.github.io/technical-support/). Source-grounded career summaries are separate from illustrative downloadable work samples.
 
-SEO: canonical pages, unique metadata, Person/ProfilePage structured data, Open Graph previews, robots.txt, sitemap.xml and direct professional-profile links. Ranking, indexing and hiring are not guaranteed. Validate the generated site with `python3 scripts/audit_seo.py`. The local [browser smoke audit](docs/browser-audit.json) verifies 300 actual Chromium checks at 320, 390 and 1440px, including scroll navigation, role-jump keyboard navigation, print-state isolation and certificate previews (`python scripts/check_browser.py` with Playwright and Chrome installed).
+SEO: canonical pages, unique metadata, Person/ProfilePage structured data, Open Graph previews, robots.txt, sitemap.xml and direct professional-profile links. Ranking, indexing and hiring are not guaranteed. Validate the generated site with `python3 scripts/audit_seo.py`. The local [browser smoke audit](docs/browser-audit.json) verifies 327 actual Chromium checks at 320, 390 and 1440px, including scroll navigation, role-jump keyboard navigation, print-state isolation and certificate previews (`python scripts/check_browser.py` with Playwright and Chrome installed).
 
 Expanded automation: the nine framework suites contain 216–278 logical cases each; direct interactive reports distinguish actual local execution, hosted CI, successful corrected full native campaigns and preserved historical failures. Shared scenarios are not additive as globally unique business risks.
 
 Independent case studies and evidence dashboards: [Document Intelligence QA](https://sasaimon.github.io/projects/document-intelligence-qa.html), [Locator Recovery QA](https://sasaimon.github.io/projects/locator-recovery-qa.html), and [SupportOps Quality Lab](https://sasaimon.github.io/projects/support-ops-quality-lab.html). The document release gate remains blocked despite a measured extraction improvement; support and locator recovery are deterministic, not model-inference claims.
 
-[Execution evidence directory](https://sasaimon.github.io/evidence/) gives a compact view of actual tests, full current native coverage and release gates for 21 independent evidence scopes.
+[Execution evidence directory](https://sasaimon.github.io/evidence/) gives a compact view of actual tests, full current native coverage and release gates for 23 independent evidence scopes.
 
 [Frozen model holdout](https://sasaimon.github.io/engineering/lab-evidence/model-holdout/) compares two genuine local models without tuning; both remain below quality expectations. [Meeting Notes Quality Lab](https://sasaimon.github.io/projects/meeting-notes-quality-lab.html) adds 293 deterministic content/lifecycle checks and a separate 3-case actual local model experiment.
 
@@ -36,7 +36,7 @@ Role work samples now include [Stock Signal delivery planning](https://sasaimon.
 
 [QA leadership profile](https://sasaimon.github.io/qa-leadership/) presents personally confirmed team scope (up to 10) and quality-gate work sample; it does not present independent synthetic demo results as employer achievements.
 
-[Measured mobile Lighthouse lab audit](docs/lighthouse-audit.json): seven latest live routes scored 100 in performance, accessibility, best practices and technical SEO after a real contrast correction (homepage accessibility 96→100). This does not establish real-user Core Web Vitals, search ranking or accessibility certification. [Public GitHub proof link audit](docs/github-link-audit.json): 197/197 verified unique links at this snapshot.
+[Measured mobile Lighthouse lab audit](docs/lighthouse-audit.json): seven latest live routes scored 100 in performance, accessibility, best practices and technical SEO after a real contrast correction (homepage accessibility 96→100). This does not establish real-user Core Web Vitals, search ranking or accessibility certification. [Public GitHub proof link audit](docs/github-link-audit.json): verified public GitHub links at the audited snapshot.
 
 [Case-count reconciliation audit](docs/execution-count-audit.json) validates each directory logical-case count against copied execution evidence, without treating repeated browser/mutation runs as new unique cases. [Search Console handoff](docs/SEARCH-CONSOLE.md) documents the remaining owner-verification step; no index or ranking claim.
 
@@ -50,4 +50,6 @@ Role work samples now include [Stock Signal delivery planning](https://sasaimon.
 
 [Recruiter print audit](docs/recruiter-print-audit.json) verified seven actual one-page PDF outputs and 21 proof links accessible without JavaScript. Run `python scripts/check_recruiter_print.py` with Playwright and Chrome. Generated PDFs are private review artifacts; the live print action generates the selected summary without downloading private CVs.
 
-[Professional case sample provenance audit](docs/professional-samples-audit.json) reconciles 88 publicly reconstructed design examples across 15 case studies to their immutable source commit and exact CSV digests. All are explicitly NOT RUN, separate from 22 related independent proof placements. Turing has no invented client-specific examples. Reproduce using `python scripts/import_case_samples.py ../qa-career-evidence` followed by `python scripts/audit_professional_samples.py ../qa-career-evidence`; the checkout must be the specified public source commit. These examples are not counted in the 21 automated evidence scopes.
+[Professional case sample provenance audit](docs/professional-samples-audit.json) reconciles 252 publicly reconstructed design examples across 17 case studies to their immutable source commit and exact CSV digests. All are explicitly NOT RUN, separate from 22 related independent proof placements. Turing has no invented client-specific examples. Reproduce using `python scripts/import_case_samples.py ../qa-career-evidence` followed by `python scripts/audit_professional_samples.py ../qa-career-evidence`; the checkout must be the specified public source commit. These examples are not counted in the 23 automated evidence scopes.
+
+[Exact case explorer](https://sasaimon.github.io/case-explorer/) exposes individually searchable case IDs, source-linked expected results, recorded observations and original verdicts across 26 scopes; 78 live local-browser deep-link checks passed. The 23 primary independent scopes contain 211–293 logical cases per scope, not globally unique additive counts. Scriptless (Attensys) and Acceler8 have dedicated professional case studies with separately labelled reconstructed NOT RUN designs. Independent FlowStudio (211 core tests and 5 browser tests) and Training Marketplace (229 API tests and 20 browser tests) have actual local and hosted CI evidence; these are synthetic demonstrations, not historical employer results.

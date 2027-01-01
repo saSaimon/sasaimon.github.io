@@ -138,5 +138,39 @@
       "../engineering/lab-evidence/document-intelligence-qa/",
       "Independent extraction and validation evidence, not client print/PDF execution."
     ]
+  ],
+  "scriptless": [
+    [
+      "FlowStudio — independent no-code workflow lab",
+      "../engineering/lab-evidence/flowstudio-no-code-quality-lab/",
+      "211/211 core HTTP contracts and 5/5 real Chrome authoring smoke. Public code, actual cases, expected/observed and verdict. Independent fictional system, not original Scriptless proof."
+    ],
+    [
+      "Independent safe locator recovery",
+      "../engineering/lab-evidence/locator-recovery-qa/",
+      "260/260 actual independent browser cases for selector recovery and state guards. These are not Scriptless tests or company code."
+    ],
+    [
+      "Independent Agentic QA Lab",
+      "../engineering/lab-evidence/agentic-expanded/",
+      "268 deterministic ticket-to-test and evidence contracts on fictional data; not Scriptless execution."
+    ]
+  ],
+  "acceler8": [
+    [
+      "Training Marketplace — independent booking QA lab",
+      "../engineering/lab-evidence/training-marketplace-quality-lab/",
+      "229/229 real API contracts and 20/20 Playwright TypeScript UI cases. Public code, exact cases and actual results on fictional data. Not Acceler8 employer source/execution."
+    ],
+    [
+      "Independent Playwright browser regression",
+      "../automation/reports/post-fix-hosted/",
+      "OrderFlow fixture: 231 Python and 242 TypeScript logical cases with actual hosted browser execution. Comparable automation methods, not Acceler8 tests."
+    ],
+    [
+      "Independent REST API automation",
+      "../automation/reports/api-automation-expanded/",
+      "249/249 hosted API cases against synthetic OrderFlow, not Acceler8 course data."
+    ]
   ]
 }

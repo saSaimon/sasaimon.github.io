@@ -409,5 +409,60 @@
         "https://github.com/saSaimon/agentic-qa-lab/blob/main/docs/QA_LEAD_RELEASE_REVIEW.md"
       ]
     ]
+  },
+  {
+    "id": "scriptless",
+    "name": "Scriptless (Attensys)",
+    "domain": "AI-powered no-code web QA",
+    "kind": "Professional project",
+    "tags": [
+      "AI quality",
+      "Automation",
+      "API & Web",
+      "QA leadership"
+    ],
+    "monogram": "SL",
+    "theme": "blue",
+    "summary": "QA contributions to an AI-enabled no-code web test automation platform.",
+    "role": "Led QA for Scriptless, identified as Attensys in earlier QA work history, and contributed to requirements and release priorities.",
+    "challenge": "No-code test authoring and execution require reliable action targeting, step ordering, safe failures and traceable reports. The product's public page describes running, managing and tracking QA tests.",
+    "work": [
+      "Evaluated scriptless web QA workflows and contributed to risk-based test planning.",
+      "Collaborated with QA and engineering stakeholders on requirements and release priorities.",
+      "The product supports natural-language test authoring, a visual test builder and self-healing; mobile support was described as a roadmap item, not confirmed completed testing."
+    ],
+    "evidence": "Candidate-supplied CVs support the professional role. The official product page confirms product context. Original employer source, test cases, run logs, defects and exact execution counts are not publicly available.",
+    "link": "https://nymphsolutions.com/products/scriptless",
+    "label": "Official Scriptless product"
+  },
+  {
+    "id": "acceler8",
+    "name": "Acceler8",
+    "domain": "EdTech • Training marketplace",
+    "kind": "Professional project",
+    "tags": [
+      "Automation",
+      "API & Web",
+      "QA leadership"
+    ],
+    "monogram": "A8",
+    "theme": "mint",
+    "summary": "Playwright/TypeScript UI, regression and integration automation for an EdTech training marketplace.",
+    "role": "Built a Playwright/TypeScript automation framework for Acceler8, supporting UI, regression and integration tests; contributed course/provider workflow QA planning.",
+    "challenge": "Training discovery and booking workflows need consistent course availability, provider/member access and enrollment state across UI and integrations.",
+    "work": [
+      "Developed Playwright/TypeScript UI, regression and integration automation framework for Acceler8.",
+      "Worked on framework setup/authentication and test-run troubleshooting; planned course and provider workflow checks.",
+      "Original CV and prior project setup discussions support scope, but do not establish a historical execution count or production sign-off."
+    ],
+    "evidence": "Candidate-supplied CV records the named framework. Official public product context identifies Australian training discovery and booking. Original employer test code, confidential fixtures and execution reports are not published.",
+    "link": "https://www.acceler8.com.au/about/",
+    "label": "Official Acceler8 product",
+    "more": [
+      [
+        "Course & provider FAQs",
+        "https://www.acceler8.com.au/faq"
+      ]
+    ]
   }
 ]

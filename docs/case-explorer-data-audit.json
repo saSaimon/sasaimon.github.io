@@ -1,0 +1,231 @@
+{
+  "scope": "23 primary automation/AI/integration logical suite scopes, separate manual observation and two browser smoke/validation runs; duplicated business risks not additive globally. Expected/observed fields are artifact-derived; not employer execution.",
+  "suite_count": 26,
+  "primary_suite_rows": 5502,
+  "manual_design_rows": 42,
+  "manual_observed": 30,
+  "separate_browser_cases": 25,
+  "rows": [
+    {
+      "id": "playwright-python",
+      "case_rows": 231,
+      "verdicts": {
+        "PASS": 231
+      },
+      "sha256": "29e01f84072e966ac9ab177278181d0ab8c96e074751a69f14062b82ab6cccc4"
+    },
+    {
+      "id": "playwright-typescript",
+      "case_rows": 242,
+      "verdicts": {
+        "PASS": 242
+      },
+      "sha256": "f2ac3b18cbe80a9a84dd6cac841bc52265d0a504bfc6e47146d33329249579f5"
+    },
+    {
+      "id": "selenium-grid",
+      "case_rows": 251,
+      "verdicts": {
+        "PASS": 251
+      },
+      "sha256": "540fcf24dad33310091257909c01c18e9c5a59283a3f3c1e29ab3a2716f12ea1"
+    },
+    {
+      "id": "appium-selenium",
+      "case_rows": 219,
+      "verdicts": {
+        "PASS": 219
+      },
+      "sha256": "8cf7c57f8fa6a24c828a189054102425e4f8b8bf0f813b8366a6483b903ef309"
+    },
+    {
+      "id": "playwright-mobile-walker",
+      "case_rows": 219,
+      "verdicts": {
+        "PASS": 219
+      },
+      "sha256": "b9657ab3fb687e47b06a966664c6170cba04cf4e177b9fbf4606a6bfee9a2826"
+    },
+    {
+      "id": "playwright-maestro",
+      "case_rows": 216,
+      "verdicts": {
+        "PASS": 216
+      },
+      "sha256": "01b1022e237618c707ecab148f3600eddba3c47947c2c6c02a87c391625245c1"
+    },
+    {
+      "id": "api-automation",
+      "case_rows": 249,
+      "verdicts": {
+        "PASS": 249
+      },
+      "sha256": "652a1690907713ac03677fe5f4bc06a39bc3cafaafc2b93e9c20e1e081370562"
+    },
+    {
+      "id": "postman-newman",
+      "case_rows": 249,
+      "verdicts": {
+        "PASS": 249
+      },
+      "sha256": "0dcc0122fc5d6e1471efeb6328e02c13599a88d7017211023f65ead035dbd1d2"
+    },
+    {
+      "id": "k6-performance",
+      "case_rows": 278,
+      "verdicts": {
+        "PASS": 278
+      },
+      "sha256": "15d49d99fa79ce6f45e8426a7ae93fcddb1564f17b1595bb163efdc997a101cc"
+    },
+    {
+      "id": "ai-reliability",
+      "case_rows": 240,
+      "verdicts": {
+        "PASS": 240
+      },
+      "sha256": "e1f835e95d4c32496cccda861e34a2017eb72420357fc880632a7f285df4607c"
+    },
+    {
+      "id": "llm-answer-evaluator",
+      "case_rows": 216,
+      "verdicts": {
+        "AGREEMENT": 187,
+        "FALSE PASS": 26,
+        "FALSE FAIL": 3
+      },
+      "sha256": "8b73e68a8cd0f98b475d73994d02ad1a6bd5bbd2db9ea41fe834eabd258a5e07"
+    },
+    {
+      "id": "agentic-qa",
+      "case_rows": 268,
+      "verdicts": {
+        "PASS": 268
+      },
+      "sha256": "484b24e0da50dfe11ef99dc05b0e9c1de84ec91a020620c41522dc6a4b684c66"
+    },
+    {
+      "id": "mobility",
+      "case_rows": 262,
+      "verdicts": {
+        "PASS": 262
+      },
+      "sha256": "4808d3d1dcad55c906601769a257da796a45edb0e5318a3d7571b25530607849"
+    },
+    {
+      "id": "document-intelligence",
+      "case_rows": 216,
+      "verdicts": {
+        "PASS": 202,
+        "FAIL": 14
+      },
+      "sha256": "2e2d767f0620df310147a2166a60900175e197d2514ab2170831813f49d2713f"
+    },
+    {
+      "id": "locator-recovery",
+      "case_rows": 260,
+      "verdicts": {
+        "passed": 260
+      },
+      "sha256": "702e675cffc92a732ec171dd84285997ff9efb59f03c9e911b970dc2efca569f"
+    },
+    {
+      "id": "support-ops",
+      "case_rows": 223,
+      "verdicts": {
+        "PASS": 223
+      },
+      "sha256": "cbe7e4bb85469717377f49b1ba41012cdc650eac115f21286c2607a04b871f0e"
+    },
+    {
+      "id": "meeting-notes",
+      "case_rows": 293,
+      "verdicts": {
+        "PASS": 293
+      },
+      "sha256": "494c25af8db7f6130fdb35d8351f53c8d671ba622596c49f6c7ec5d82902efc0"
+    },
+    {
+      "id": "secure-saas",
+      "case_rows": 246,
+      "verdicts": {
+        "PASS": 246
+      },
+      "sha256": "95dc965167f28d0d58468f58592207964193832760ed8b8c80eb05f26e3f9b26"
+    },
+    {
+      "id": "microservice",
+      "case_rows": 225,
+      "verdicts": {
+        "PASS": 225
+      },
+      "sha256": "dc7410e587e8c71a7c2a8eda9dfbdffc55d8b8b5bcf328eda99558c7faa84249"
+    },
+    {
+      "id": "volume-pagination",
+      "case_rows": 243,
+      "verdicts": {
+        "PASS": 243
+      },
+      "sha256": "0f5857e8d389c6f08572c048d0a6807253d7e21e058ec9cd4f0ac47b21f2279f"
+    },
+    {
+      "id": "rag-retrieval",
+      "case_rows": 216,
+      "verdicts": {
+        "BM25 PASS | BGE PASS": 166,
+        "BM25 FAIL | BGE FAIL": 10,
+        "BM25 FAIL | BGE PASS": 26,
+        "BM25 PASS | BGE FAIL": 14
+      },
+      "sha256": "33dd22588a31420a84760dbf5f9066a2f00fecd585e52bf6aeb2f805cf49d30d"
+    },
+    {
+      "id": "manual-qa-work-sample",
+      "case_rows": 42,
+      "verdicts": {
+        "PASS": 28,
+        "NOT_RUN": 12,
+        "FAIL": 2
+      },
+      "sha256": "aa5e80b7e4392148ecb2636c9df22ec4eea12648deaa3ad20857bee580bd4485"
+    },
+    {
+      "id": "flowstudio-no-code-quality-lab",
+      "case_rows": 211,
+      "verdicts": {
+        "PASS": 211
+      },
+      "sha256": "0fafd7897dd4772e7d304a8c41ed9ac3941838534cf3d3b24ab6884eb397c80b"
+    },
+    {
+      "id": "flowstudio-browser",
+      "case_rows": 5,
+      "verdicts": {
+        "PASS": 5
+      },
+      "sha256": "6eeb3f3480e90d90742ad820fd431c15e2c5e86af11ed352c695fecb30a5fb7f"
+    },
+    {
+      "id": "training-marketplace-quality-lab",
+      "case_rows": 229,
+      "verdicts": {
+        "PASS": 229
+      },
+      "sha256": "449f22979a50eab56cd18525b189de6c9f7315e96f08764e6f44ac9235000a2a"
+    },
+    {
+      "id": "training-marketplace-browser",
+      "case_rows": 20,
+      "verdicts": {
+        "PASS": 20
+      },
+      "sha256": "4a58e3d58df01f73cabd15e4d4bf853ebcaa94fd8c748da06d65064aebc47bb0"
+    }
+  ],
+  "automation_expected_source_enrichment": {
+    "exact_original_verdict_observation_duration_unchanged": 2154,
+    "source_defined_expected_behavior": 2146,
+    "expected_not_captured": 8
+  }
+}
