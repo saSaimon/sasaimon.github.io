@@ -556,5 +556,82 @@
         "weighted_accessibility_failures": []
       }
     ]
+  },
+  "hiring_guide_live": {
+    "source_commit": "eefc34d5dc923c454308768f7f37c5a725e67c91",
+    "pages_run": 2,
+    "scope": "Actual deployed home/hiring mobile-simulated Lighthouse lab audit; not search indexing, field CWV or ranking.",
+    "runs": [
+      {
+        "route": "https://sasaimon.github.io/",
+        "timestamp": "2027-01-01T04:16:25.508Z",
+        "lighthouse_version": "13.9.1",
+        "form_factor": "mobile",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100,
+          "agentic-browsing": 100
+        },
+        "metrics": {
+          "first-contentful-paint": {
+            "value": 905.8105,
+            "unit": "millisecond"
+          },
+          "largest-contentful-paint": {
+            "value": 905.8105,
+            "unit": "millisecond"
+          },
+          "total-blocking-time": {
+            "value": 23,
+            "unit": "millisecond"
+          },
+          "cumulative-layout-shift": {
+            "value": 0,
+            "unit": "unitless"
+          },
+          "speed-index": {
+            "value": 1006.0481100308418,
+            "unit": "millisecond"
+          }
+        }
+      },
+      {
+        "route": "https://sasaimon.github.io/roles/",
+        "timestamp": "2027-01-01T04:16:18.083Z",
+        "lighthouse_version": "13.9.1",
+        "form_factor": "mobile",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100,
+          "agentic-browsing": 100
+        },
+        "metrics": {
+          "first-contentful-paint": {
+            "value": 1162.1019999999999,
+            "unit": "millisecond"
+          },
+          "largest-contentful-paint": {
+            "value": 1162.1019999999999,
+            "unit": "millisecond"
+          },
+          "total-blocking-time": {
+            "value": 0,
+            "unit": "millisecond"
+          },
+          "cumulative-layout-shift": {
+            "value": 0,
+            "unit": "unitless"
+          },
+          "speed-index": {
+            "value": 1758.2302679050445,
+            "unit": "millisecond"
+          }
+        }
+      }
+    ]
   }
 }

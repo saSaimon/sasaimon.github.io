@@ -45,5 +45,13 @@
     }
   ],
   "no_js_links": 21,
-  "status": "PASS"
+  "status": "PASS",
+  "live_deployment": {
+    "source_commit": "eefc34d5dc923c454308768f7f37c5a725e67c91",
+    "pages_run_id": 53087169545,
+    "role_cards": 7,
+    "proof_link_placements": 21,
+    "distinct_http_200_destinations": 20,
+    "homepage_cta_verified": true
+  }
 }
